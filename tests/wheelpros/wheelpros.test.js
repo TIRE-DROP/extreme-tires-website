@@ -167,8 +167,8 @@ test('upstream errors are not passed through verbatim', withEnv({ WHEELPROS_USER
 
 // ---------- CORS ----------
 test('CORS: allowed origins get ACAO, others do not', withEnv({ WHEELPROS_MOCK: '1', WHEELPROS_ALLOWED_ORIGINS: 'https://staging.example.com, https://foo.test/' }, async () => {
-  const ok = ['https://extrememobiletires.com', 'https://www.extrememobiletires.com', 'https://yte3rp-um.myshopify.com', 'https://abc123.shopifypreview.com', 'https://x.y.shopifypreview.com', 'https://staging.example.com', 'https://foo.test'];
-  const no = ['https://evil.com', 'http://extrememobiletires.com', 'https://extrememobiletires.com.evil.com', 'https://evilshopifypreview.com', 'https://shopifypreview.com.evil.io', 'null'];
+  const ok = ['https://extremetires.com', 'https://www.extremetires.com', 'https://extrememobiletires.com', 'https://www.extrememobiletires.com', 'https://yte3rp-um.myshopify.com', 'https://abc123.shopifypreview.com', 'https://x.y.shopifypreview.com', 'https://staging.example.com', 'https://foo.test'];
+  const no = ['https://evil.com', 'http://extrememobiletires.com', 'https://extrememobiletires.com.evil.com', 'https://extremetires.com.evil.com', 'http://extremetires.com', 'https://evilshopifypreview.com', 'https://shopifypreview.com.evil.io', 'null'];
   for (const o of ok) { const r = await call(H.search, '/x?type=wheel', { origin: o }); assert.strictEqual(r.headers['access-control-allow-origin'], o, o); assert.strictEqual(r.headers.vary, 'Origin'); }
   for (const o of no) { const r = await call(H.search, '/x?type=wheel', { origin: o }); assert.strictEqual(r.headers['access-control-allow-origin'], undefined, o); }
   const pre = await call(H.search, '/x', { origin: ok[0], method: 'OPTIONS' });
