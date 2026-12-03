@@ -169,7 +169,8 @@ test('token is cached between requests', withEnv({ WHEELPROS_USERNAME: 'u', WHEE
 }));
 test('upstream errors are not passed through verbatim', withEnv({ WHEELPROS_USERNAME: 'u', WHEELPROS_PASSWORD: 'p' }, async () => {
   C._setFetch(async (url) => url.endsWith('/authorize') ? jsonResp(200, { accessToken: 'T' }) : jsonResp(500, { internal: 'stack trace nip=1' }));
-  const r = await call(H.search, '/x?type=wheel'); assert.strictEqual(r.statusCode, 502); assert.deepStrictEqual(r.json(), { error: 'upstream_error', status: 500 });
+  // a tire search: a wheel search that Wheel Pros refuses is answered from the parent site's catalog instead (handlers.js catalogSearch)
+  const r = await call(H.search, '/x?type=tire'); assert.strictEqual(r.statusCode, 502); assert.deepStrictEqual(r.json(), { error: 'upstream_error', status: 500 });
 }));
 
 // ---------- CORS ----------
