@@ -32,7 +32,7 @@ const assertNoCost = s => { assert.ok(!/nip/i.test(s), 'nip key leaked: ' + s.sl
 
 // ---------- price rules ----------
 test('price: markup set -> max(MAP, cost*(1+m))', () => {
-  assert.deepStrictEqual(C.computePrice(P('398', '100', '270'), 20), { display: 270, label: 'Our price', map: 270, msrp: 398 });
+  assert.deepStrictEqual(C.computePrice(P('398', '100', '270'), 20), { display: 270, label: 'each', map: 270, msrp: 398 });
   assert.strictEqual(C.computePrice(P('398', '300', '270'), 20).display, 360);
   assert.strictEqual(C.computePrice(P('398', '100', null), 25).display, 125);
   assert.strictEqual(C.computePrice(P('398', '100', '270'), 0).display, 270);

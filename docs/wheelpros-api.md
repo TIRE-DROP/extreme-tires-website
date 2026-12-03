@@ -65,7 +65,7 @@ Required: `type=wheel|tire`.
     "image": "https://media.wheelpros.com/...Medium...png", "images": ["https://media.wheelpros.com/...Large...png"],
     "size": { "diameter": 22, "width": 10.5, "offset": 35, "boltPattern": "5X112", "aspectRatio": null, "section": null },
     "finish": "GLOSS BLACK",
-    "price": { "display": 270, "label": "Our price", "map": 270, "msrp": 398 },
+    "price": { "display": 270, "label": "each", "map": 270, "msrp": 398 },
     "stock": { "status": "in_stock", "qty": 38 },
     "url": "/wheels-tires/?type=wheel&sku=ABL12-22055635BK"
   }],
