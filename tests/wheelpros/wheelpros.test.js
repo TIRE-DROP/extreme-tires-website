@@ -36,6 +36,10 @@ test('price: markup set -> max(MAP, cost*(1+m))', () => {
   assert.strictEqual(C.computePrice(P('398', '300', '270'), 20).display, 360);
   assert.strictEqual(C.computePrice(P('398', '100', null), 25).display, 125);
   assert.strictEqual(C.computePrice(P('398', '100', '270'), 0).display, 270);
+  // wheels show the list price (same as tiredroponline.com), never under MAP
+  assert.strictEqual(C.computePrice(P('398', '100', '270'), 30, true).display, 398);
+  assert.strictEqual(C.computePrice(P('398', '100', '420'), 30, true).display, 420);
+  assert.strictEqual(C.computePrice(P(null, '100', null), 30, true).display, 130);
 });
 test('price: no markup -> MAP, then MSRP, then Call for price', () => {
   assert.strictEqual(C.computePrice(P('398', '100', '270'), null).display, 270);
@@ -67,7 +71,7 @@ test('search: cost never leaks (upstream returns nip + cost-ish spec fields)', w
   assert.strictEqual(res.statusCode, 200, res.body);
   assertNoCost(res.body);
   const j = res.json();
-  assert.strictEqual(j.items[0].price.display, 270); // 123.45*1.15 < MAP
+  assert.strictEqual(j.items[0].price.display, 398); // wheels show the list price
   assert.strictEqual(j.items[1].price.display, 1035); // 900*1.15 > MAP
   assert.strictEqual(j.items[0].stock.status, 'in_stock');
   assert.ok(j.facets.brand.length && j.facets.diameter.length);
