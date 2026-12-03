@@ -94,7 +94,7 @@ test('mock mode: search returns sample wheels/tires without cost and without cre
     const res = await call(H.search, '/api/wheelpros/search/?type=' + t + '&mock=1');
     assert.strictEqual(res.statusCode, 200, res.body); assertNoCost(res.body);
     const j = res.json(); assert.ok(j.items.length >= 6 && j.items.length <= 12, t + ' count'); assert.strictEqual(j.items[0].image, null);
-    for (const i of j.items) { assert.ok(['in_stock', 'low', 'call'].includes(i.stock.status)); assert.ok(['Our price', 'Call for price'].includes(i.price.label)); }
+    for (const i of j.items) { assert.ok(['in_stock', 'low', 'call'].includes(i.stock.status)); assert.ok(['each', 'Call for price'].includes(i.price.label)); }
   }
   const prod = await call(H.product, '/api/wheelpros/product/?sku=MOCK-W-FU1&mock=1'); assert.strictEqual(prod.statusCode, 200); assertNoCost(prod.body);
 }));
