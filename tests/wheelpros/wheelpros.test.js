@@ -31,6 +31,9 @@ const P = (msrp, nip, map) => ({ msrp: [{ currencyAmount: msrp, currencyCode: 'U
 const assertNoCost = s => { assert.ok(!/nip/i.test(s), 'nip key leaked: ' + s.slice(0, 200)); assert.ok(!s.includes(String(NIP)), 'cost value leaked'); assert.ok(!/cost/i.test(s), 'cost key leaked'); };
 
 // ---------- price rules ----------
+const A = require('../../lib/wheelpros/atd');
+A._setData({ items: [] }); // the Wheel Pros tests run without ATD wheels mixed in
+
 test('price: markup set -> max(MAP, cost*(1+m))', () => {
   assert.deepStrictEqual(C.computePrice(P('398', '100', '270'), 20), { display: 270, label: 'each', map: 270, msrp: 398 });
   assert.strictEqual(C.computePrice(P('398', '300', '270'), 20).display, 360);
@@ -186,3 +189,33 @@ test('rate limit kicks in per IP', withEnv({ WHEELPROS_MOCK: '1' }, async () => 
   assert.strictEqual(last.statusCode, 429); assert.ok(Number(last.headers['retry-after']) > 0);
   assert.strictEqual((await call(H.brands, '/x?type=wheel', { ip: '8.8.8.8' })).statusCode, 200);
 }));
+
+// ---------- ATD wheels mixed into the wheel list ----------
+test('atd: paging plan lines up with Wheel Pros pages', () => {
+  assert.deepStrictEqual(A.plan(1, 24, 0), { wp: { page: 1, pageSize: 24 }, atd: null });
+  assert.deepStrictEqual(A.plan(1, 24, 30), { wp: { page: 1, pageSize: 12 }, atd: { from: 0, to: 12 } });   // 30 ATD wheels = 3 half pages, rounded up to 4 mixed pages
+  assert.deepStrictEqual(A.plan(4, 24, 30), { wp: { page: 4, pageSize: 12 }, atd: { from: 36, to: 48 } });
+  assert.deepStrictEqual(A.plan(5, 24, 30), { wp: { page: 3, pageSize: 24 }, atd: null });                   // 4 half pages = Wheel Pros pages 1-2 at full size
+  assert.deepStrictEqual(A.plan(2, 3, 30), { wp: { page: 2, pageSize: 3 }, atd: null });                     // odd page size: Wheel Pros only
+  // every Wheel Pros item is served exactly once across the mixed and the full pages
+  const seen = []; for (let pg = 1; pg <= 6; pg++) { const pl = A.plan(pg, 24, 30).wp; for (let i = (pl.page - 1) * pl.pageSize; i < pl.page * pl.pageSize; i++) seen.push(i); }
+  assert.deepStrictEqual(seen, Array.from({ length: seen.length }, (_, i) => i));
+});
+test('atd: filter, sort, item shape, facets, no cost', () => {
+  A._setData({ items: [
+    { sku: 'A100001', brand: 'TIS', model: '544', d: 20, w: 9, bolts: ['6X139.7', '6X135'], off: 18, finish: 'Gloss Black', img: '/tire-img/a.jpg', price: 398, set: true, trailer: false, mpn: '544B-2098', lugs: 6, hub: 106.1, load: 2500, mat: 'alloy' },
+    { sku: 'A100002', brand: 'DTS', model: '606', d: 17, w: 8.5, bolts: ['5X127'], off: 0, finish: 'Satin Black', img: null, price: 289, set: false, trailer: false, mpn: 'x', lugs: 5, hub: 71.5, load: 1900, mat: 'alloy' },
+  ] });
+  assert.deepStrictEqual(A.filter({ diameter: '20', boltPattern: '6x139.7' }).map(r => r.sku), ['A100001']);
+  assert.deepStrictEqual(A.filter({ brand: 'dts,Fuel' }).map(r => r.sku), ['A100002']);
+  assert.deepStrictEqual(A.filter({ finish: 'GLOSS BLACK', width: '9.00' }).map(r => r.sku), ['A100001']);
+  assert.deepStrictEqual(A.sort(A.filter({}), 'price', 'asc').map(r => r.sku), ['A100002', 'A100001']);
+  const it = A.toItem(A.bySku('A100001'), true);
+  assert.strictEqual(it.price.display, 398); assert.strictEqual(it.price.label, 'each'); assert.strictEqual(it.stock.label, 'Call to confirm stock');
+  assert.strictEqual(it.image, 'https://tiredroponline.com/tire-img/a.jpg'); assert.strictEqual(it.size.boltPattern, '6X139.7/6X135');
+  assertNoCost(JSON.stringify(it));
+  const f = A.mergeFacets({ brand: [{ value: 'Fuel', count: 5 }], diameter: [{ value: '20.0', count: 3 }], width: [], finish: [], boltPattern: [] }, A.filter({}));
+  assert.deepStrictEqual(f.diameter.find(b => b.value === '20.0'), { value: '20.0', count: 4 }); assert.ok(f.brand.find(b => b.value === 'TIS'));
+  assert.ok(A.isSku('A100001')); assert.ok(!A.isSku('AB040BX20904635')); assert.ok(!A.isSku('D53120909850'));
+  A._setData({ items: [] });
+});
