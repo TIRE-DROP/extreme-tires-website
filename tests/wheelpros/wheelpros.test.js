@@ -1,3 +1,4 @@
+process.env.MARKET_PRICES = 'off'; // no live other-site price lookups in unit tests
 // Run: node --test tests/wheelpros/
 'use strict';
 const test = require('node:test');
@@ -219,4 +220,15 @@ test('atd: filter, sort, item shape, facets, no cost', () => {
   assert.deepStrictEqual(f.diameter.find(b => b.value === '20.0'), { value: '20.0', count: 4 }); assert.ok(f.brand.find(b => b.value === 'TIS'));
   assert.ok(A.isSku('A100001')); assert.ok(!A.isSku('AB040BX20904635')); assert.ok(!A.isSku('D53120909850'));
   A._setData({ items: [] });
+});
+
+test('computePrice: tire at MAP, other-site match, floors', () => {
+  const P = (map, msrp, nip) => ({ ...(map != null ? { map: [{ currencyAmount: map, currencyCode: 'USD' }] } : {}), ...(msrp != null ? { msrp: [{ currencyAmount: msrp, currencyCode: 'USD' }] } : {}), ...(nip != null ? { nip: [{ currencyAmount: nip, currencyCode: 'USD' }] } : {}) });
+  assert.strictEqual(C.computePrice(P(235, 239, 180), 30, true, { tire: true }).display, 235);            // tire: MAP, not list
+  assert.strictEqual(C.computePrice(P(235, 239, 180), 30, true).display, 239);                            // wheel: list, never under MAP
+  assert.strictEqual(C.computePrice(P(235, 239, 180), 30, true, { tire: true, lowest: 220 }).display, 235); // match held up by MAP
+  assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, lowest: 180 }).display, 180); // no MAP: match
+  assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, lowest: 155 }).display, 162); // floor = cost + 8%
+  assert.strictEqual(C.computePrice(P(null, 200, null), 30, true, { tire: true, lowest: 150 }).display, 200); // no MAP, no cost: no match
+  assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, lowest: 250 }).display, 200); // other site higher: ours stays
 });
