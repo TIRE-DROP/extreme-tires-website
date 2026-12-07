@@ -348,3 +348,24 @@ test('search by vehicle: a trim Wheel Pros does not know is dropped, not refused
   r = await call(H.search, '/x?type=tire&vehicleYear=2024&vehicleMake=Jeep&vehicleModel=Gladiator&vehicleSubModel=Rubicon&pageSize=24');
   assert.strictEqual(r.statusCode, 200); assert.deepStrictEqual(asked, ['Gladiator|Rubicon|1', 'Gladiator|Rubicon|24'], 'a trim Wheel Pros knows is kept');
 }));
+
+test('search by vehicle: a vehicle Wheel Pros has no fitment for gives all tires, flagged vehicleFit unknown', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const asked = [];
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    if (url.includes('/pricings/')) return jsonResp(200, []);
+    const q = new URL(url).searchParams; asked.push(q.get('vehicleYear') || '-');
+    if (q.get('vehicleYear') === '2025') return jsonResp(400, { message: 'no fitment' });
+    return jsonResp(200, { totalCount: 1, results: [rawTire('T1', 'RIDGE GRAP 285/70R17 116Q')] });
+  });
+  let r = await call(H.search, '/x?type=tire&vehicleYear=2025&vehicleMake=Ford&vehicleModel=F-150&pageSize=24');
+  assert.strictEqual(r.statusCode, 200);
+  assert.strictEqual(r.json().vehicleFit, 'unknown'); assert.deepStrictEqual(r.json().vehicle, { year: 2025, make: 'Ford', model: 'F-150' });
+  assert.strictEqual(r.json().items[0].sku, 'T1'); assert.ok(asked.includes('-'), 'the list is asked again without the vehicle');
+  r = await call(H.search, '/x?type=tire&vehicleYear=2020&vehicleMake=Ford&vehicleModel=F-150&pageSize=24');
+  assert.strictEqual(r.statusCode, 200); assert.strictEqual(r.json().vehicleFit, undefined, 'a vehicle Wheel Pros knows is not flagged');
+  C._setFetch(async (url) => { if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 }); return jsonResp(400, { message: 'bad' }); });
+  r = await call(H.search, '/x?type=tire&vehicleYear=2025&vehicleMake=Ford&vehicleModel=F-150&pageSize=24');
+  assert.strictEqual(r.statusCode, 502, 'if the plain list is refused too, it is still an error');
+}));
