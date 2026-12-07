@@ -232,3 +232,98 @@ test('computePrice: tire at MAP, other-site match, floors', () => {
   assert.strictEqual(C.computePrice(P(null, 200, null), 30, true, { tire: true, lowest: 150 }).display, 200); // no MAP, no cost: no match
   assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, lowest: 250 }).display, 200); // other site higher: ours stays
 });
+
+// ---------- By vehicle: our own lists while Wheel Pros keeps /vehicles/v1 closed, and tire sizes for a vehicle ----------
+const V = require('../../lib/wheelpros/vehicles');
+const rawTire = (sku, title) => ({ sku, skuType: 'TIRE', title, brand: { code: 'NT', description: 'Nitto' }, inventory: { type: 'ST', localStock: 4, globalStock: 9 },
+  properties: { dealerCost: String(NIP), nipPrice: String(NIP) }, prices: P('250', String(NIP), '240'), images: [] });
+const CREDS = { WHEELPROS_USERNAME: 'u', WHEELPROS_PASSWORD: 'p' };
+
+test('vehicles: makes by year, model names fixed for Wheel Pros, spellings to try', () => {
+  assert.ok(V.makes(2020).includes('Ram') && !V.makes(2005).includes('Ram') && !V.makes(2020).includes('Pontiac') && V.makes(2005).includes('Pontiac'));
+  assert.deepStrictEqual(V.displayModels('Chevrolet', ['Tahoe', 'Silverado', 'Silverado', '4500HD', 'Bolt Incomplete', 'Prius Prime (PHEV)']),
+    ['Prius Prime', 'Silverado 1500', 'Silverado 2500 HD', 'Silverado 3500 HD', 'Tahoe']);
+  assert.deepStrictEqual(V.displayModels('Ford', ['F-150', 'F-250', "'34", 'Malibu Sedan']), ['F-150', 'F-250 Super Duty']);
+  assert.deepStrictEqual(V.candidates('Ford', 'F-150'), ['F-150']);
+  assert.deepStrictEqual(V.candidates('Tesla', 'Model 3'), ['3', 'Model 3']);
+  assert.deepStrictEqual(V.candidates('Mazda', 'Mazda3'), ['3', 'Mazda3']);
+  assert.strictEqual(V.candidates('Lexus', 'ES')[0], 'ES350');
+  assert.strictEqual(V.candidates('Mercedes-Benz', 'C-Class')[0], 'C300');
+  assert.deepStrictEqual(V.candidates('Lexus', 'ES350'), ['ES350']); // a Wheel Pros name is left alone
+  assert.ok(V.candidates('Mercedes-Benz', 'E-Class').length <= V.MAX_TRIES);
+});
+
+test('vehicle: Wheel Pros refuses (403) -> makes from our list, models from NHTSA, no submodels; the refusal is remembered', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const calls = [];
+  C._setFetch(async (url, opt) => {
+    calls.push(url);
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    if (url.includes('/vehicles/v1/')) return jsonResp(403, { message: 'not authorized' });
+    if (url.startsWith('https://vpic.nhtsa.dot.gov/')) { assert.ok(!opt.headers.Authorization, 'no token goes to NHTSA');
+      return jsonResp(200, { Results: /vehicletype\/truck/.test(url) ? [{ Model_Name: 'Silverado' }, { Model_Name: '4500HD' }] : /vehicletype\/car/.test(url) ? [{ Model_Name: 'Malibu' }] : [{ Model_Name: 'Tahoe' }] }); }
+    throw new Error('unexpected ' + url);
+  });
+  const makes = (await call(H.vehicle, '/x?year=2020&type=tire')).json().makes;
+  assert.ok(makes.includes('Chevrolet') && makes.includes('Toyota') && !makes.includes('Pontiac'));
+  const r = await call(H.vehicle, '/x?year=2020&make=Chevrolet&type=tire');
+  assert.strictEqual(r.statusCode, 200);
+  assert.deepStrictEqual(r.json().models, ['Malibu', 'Silverado 1500', 'Silverado 2500 HD', 'Silverado 3500 HD', 'Tahoe']);
+  assert.deepStrictEqual((await call(H.vehicle, '/x?year=2020&make=Chevrolet&model=Tahoe&type=tire')).json().submodels, []);
+  assert.strictEqual(calls.filter(u => u.includes('/vehicles/v1/')).length, 1, 'Wheel Pros is asked once, then left alone for 10 minutes');
+  assert.deepStrictEqual((await call(H.vehicle, '/x?year=2020&make=Nope')).json().models, []);
+}));
+
+test('sizes: tire sizes Wheel Pros lists for a vehicle; tries its spellings; flotation sizes left out; no cost', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const asked = [];
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    const q = new URL(url).searchParams; asked.push(q.get('vehicleModel') + ':' + q.get('page'));
+    if (q.get('vehicleModel') !== '3') return jsonResp(400, { message: 'unknown model' });
+    if (q.get('page') === '1') return jsonResp(200, { totalCount: 26, results: [rawTire('T1', 'NT555 G2 235/45ZR18 98W'), rawTire('T2', 'NT421Q 235/45R18 98W'), rawTire('T3', 'RIDGE GRAP 35X12.50R20 E'), rawTire('T4', 'NEOGEN 235/40ZR19 96W')] });
+    return jsonResp(200, { totalCount: 26, results: [rawTire('T5', 'INVO 255/35ZR20 97W'), rawTire('T1', 'NT555 G2 235/45ZR18 98W')] });
+  });
+  const r = await call(H.sizes, '/x?year=2020&make=Tesla&model=Model%203');
+  assert.strictEqual(r.statusCode, 200); assertNoCost(r.body);
+  const j = r.json();
+  assert.strictEqual(j.model, '3');
+  assert.deepStrictEqual(j.sizes.map(s => s.size + 'x' + s.count), ['235/45R18x2', '235/40R19x1', '255/35R20x1']);
+  assert.strictEqual(j.total, 5);
+  assert.ok(asked.includes('3:1') && asked.includes('3:2') && asked.includes('Model 3:1'));
+  const n = asked.length; await call(H.sizes, '/x?year=2020&make=Tesla&model=Model%203'); assert.strictEqual(asked.length, n, 'remembered');
+  assert.strictEqual((await call(H.sizes, '/x?year=2020&make=Tesla')).statusCode, 400);
+}));
+
+test('sizes: a vehicle Wheel Pros does not know answers an empty list, not an error', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  C._setFetch(async (url) => (url.endsWith('/auth/v1/authorize') ? jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 }) : jsonResp(400, { message: 'unknown model' })));
+  const r = await call(H.sizes, '/x?year=2020&make=Ford&model=Expedition%20MAX');
+  assert.strictEqual(r.statusCode, 200);
+  assert.deepStrictEqual({ model: r.json().model, sizes: r.json().sizes, total: r.json().total }, { model: null, sizes: [], total: 0 });
+}));
+
+test('sizes: Wheel Pros down is an error, not "unknown vehicle"', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  C._setFetch(async (url) => (url.endsWith('/auth/v1/authorize') ? jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 }) : jsonResp(500, { message: 'boom' })));
+  assert.strictEqual((await call(H.sizes, '/x?year=2020&make=Ford&model=F-150')).statusCode, 502);
+}));
+
+test('search by vehicle: the picked model goes to Wheel Pros in its own spelling', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const models = [];
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    if (url.includes('/pricings/')) return jsonResp(200, []);
+    const q = new URL(url).searchParams; models.push(q.get('vehicleModel') + '/' + q.get('pageSize'));
+    if (q.get('vehicleModel') === 'ES350') return jsonResp(200, { totalCount: 1, results: [rawTire('T1', 'NT421Q 235/45R18 98W')] });
+    if (q.get('vehicleModel') === 'F-150') return jsonResp(200, { totalCount: 1, results: [rawTire('T9', 'RIDGE GRAP 275/60R20 115T')] });
+    return jsonResp(400, { message: 'unknown model' });
+  });
+  const r = await call(H.search, '/x?type=tire&year=2020&make=Lexus&model=ES&pageSize=24');
+  assert.strictEqual(r.statusCode, 200); assert.strictEqual(r.json().items[0].sku, 'T1'); assertNoCost(r.body);
+  assert.ok(models.includes('ES350/24'), 'the list itself is asked with ES350: ' + models.join(' '));
+  models.length = 0;
+  assert.strictEqual((await call(H.search, '/x?type=tire&year=2020&make=Ford&model=F-150&pageSize=24')).json().items[0].sku, 'T9');
+  assert.deepStrictEqual(models, ['F-150/24'], 'one spelling = no extra calls');
+}));

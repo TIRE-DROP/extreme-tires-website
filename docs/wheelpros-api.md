@@ -50,6 +50,22 @@ Params: `year`, `make`, `model`, optional `type=wheel|tire` (default `wheel`), `
 | `year` + `make` | `{"models":["F-150",...]}` |
 | `year` + `make` + `model` | `{"submodels":["Lariat","Raptor",...]}` |
 
+While Wheel Pros keeps its Vehicle API closed for the account (403), the lists come from `lib/wheelpros/vehicles.js` instead: a fixed
+list of makes, the models from NHTSA vPIC (the free US government list) with truck and van names fixed to the Wheel Pros spelling
+("Silverado" becomes "Silverado 1500", "Silverado 2500 HD", "Silverado 3500 HD"), and an empty submodel list. One refusal is remembered
+for 10 minutes. When Wheel Pros opens the API its own lists are used again with no change here.
+
+### `GET /api/wheelpros/sizes/`
+Params: `year`, `make`, `model` (all required), `mock`. The tire sizes of the in-stock tires Wheel Pros lists as fitting that vehicle:
+
+`{"vehicle":{"year":2020,"make":"Toyota","model":"Camry"},"model":"Camry","sizes":[{"size":"235/45R18","width":235,"aspectRatio":45,"diameter":18,"count":12}],"total":56}`
+
+- The list includes larger upgrade sizes, so the page asks the shopper to confirm the size on the sidewall. It is not a factory fitment table.
+- `model` in the answer is the Wheel Pros spelling that matched (`null` when Wheel Pros does not know the vehicle; `sizes` is then empty).
+  A pick like Lexus "ES" or Mercedes-Benz "C-Class" is tried as ES350, ES300h ... (up to 8 spellings, 3 used).
+- Flotation sizes (35X12.50R20) are left out. Up to 12 pages of 24 tires are read per spelling. Answers are remembered for 6 hours.
+- `/search/` translates a picked model the same way, so `year` + `make` + `model=Model 3` reaches Wheel Pros as model `3`.
+
 ### `GET /api/wheelpros/search/`
 Required: `type=wheel|tire`.
 - **Vehicle filters:** `vehicleYear`, `vehicleMake`, `vehicleModel`, `vehicleSubModel` (the aliases `year`, `make`, `model` and `submodel` also work).
