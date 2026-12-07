@@ -69,6 +69,7 @@ Params: `year`, `make`, `model` (all required), `mock`. The tire sizes of the in
 ### `GET /api/wheelpros/search/`
 Required: `type=wheel|tire`.
 - **Vehicle filters:** `vehicleYear`, `vehicleMake`, `vehicleModel`, `vehicleSubModel` (the aliases `year`, `make`, `model` and `submodel` also work).
+- **Vehicle Wheel Pros has no fitment for** (model years from 2024 on): a tire search answers 200 with all tires, plus `vehicleFit: "unknown"` and `vehicle: {year, make, model}`, instead of 502. The page shows a "pick your size" note.
 - **Filters for both types:** `brand`, `diameter`, `width`, `q` (free text, sent as Wheel Pros `filter`), `availabilityType` (`AVAILABLE` in stock, the default; `LOCAL`; `ALL` adds special-order and discontinued items). Wheel `diameter` and `width` are sent to Wheel Pros as `20.0` and `9.00`, which is the only form it matches, `realTimeInventory`.
 - **Wheel-only filters:** `boltPattern` (for example `5X114.3`), `finish`, `minOffset`, `maxOffset`, `includeStaggered`, `includeLifted`.
 - **Tire-only filters:** `aspectRatio`, `wheelDiameter`.
