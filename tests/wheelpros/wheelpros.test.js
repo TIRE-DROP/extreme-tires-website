@@ -327,3 +327,24 @@ test('search by vehicle: the picked model goes to Wheel Pros in its own spelling
   assert.strictEqual((await call(H.search, '/x?type=tire&year=2020&make=Ford&model=F-150&pageSize=24')).json().items[0].sku, 'T9');
   assert.deepStrictEqual(models, ['F-150/24'], 'one spelling = no extra calls');
 }));
+
+test('search by vehicle: a trim Wheel Pros does not know is dropped, not refused', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const asked = [];
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    if (url.includes('/pricings/')) return jsonResp(200, []);
+    const q = new URL(url).searchParams; asked.push(q.get('vehicleModel') + '|' + (q.get('vehicleSubModel') || '-') + '|' + q.get('pageSize'));
+    if (q.get('vehicleSubModel') && q.get('vehicleSubModel') !== 'Rubicon') return jsonResp(400, { message: 'unknown submodel' });
+    return jsonResp(200, { totalCount: 1, results: [rawTire('T1', 'RIDGE GRAP 285/70R17 116Q')] });
+  });
+  let r = await call(H.search, '/x?type=tire&vehicleYear=2024&vehicleMake=Jeep&vehicleModel=Gladiator&vehicleSubModel=Not%20sure%20%2F%20any%20trim&pageSize=24');
+  assert.strictEqual(r.statusCode, 200); assert.strictEqual(r.json().items[0].sku, 'T1');
+  assert.deepStrictEqual(asked, ['Gladiator|-|24'], 'the generic trim never reaches Wheel Pros');
+  asked.length = 0;
+  r = await call(H.search, '/x?type=tire&vehicleYear=2024&vehicleMake=Jeep&vehicleModel=Gladiator&vehicleSubModel=Sport%20S%204dr&pageSize=24');
+  assert.strictEqual(r.statusCode, 200); assert.deepStrictEqual(asked, ['Gladiator|Sport S 4dr|1', 'Gladiator|-|24']);
+  asked.length = 0;
+  r = await call(H.search, '/x?type=tire&vehicleYear=2024&vehicleMake=Jeep&vehicleModel=Gladiator&vehicleSubModel=Rubicon&pageSize=24');
+  assert.strictEqual(r.statusCode, 200); assert.deepStrictEqual(asked, ['Gladiator|Rubicon|1', 'Gladiator|Rubicon|24'], 'a trim Wheel Pros knows is kept');
+}));
