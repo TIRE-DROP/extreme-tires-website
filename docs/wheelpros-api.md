@@ -66,6 +66,24 @@ Params: `year`, `make`, `model` (all required), `mock`. The tire sizes of the in
 - Flotation sizes (35X12.50R20) are left out. Up to 12 pages of 24 tires are read per spelling. Answers are remembered for 6 hours.
 - `/search/` translates a picked model the same way, so `year` + `make` + `model=Model 3` reaches Wheel Pros as model `3`.
 
+- **`factoryOnly=1`** (Dec 8 2026): only the vehicle's factory (OE) and option sizes from Wheel-Size.com, with no Wheel Pros calls
+  (fast). `{"vehicle":{...},"factoryOnly":true,"found":true,"sizes":[{"size":"215/55R17","width":215,"aspectRatio":55,"diameter":17,"factory":true,"option":false,"lt":false}],"factory":{"oeSizes":[...],"optionSizes":[...],"bolt":"5x114.3","staggered":false,"source":"Wheel-Size.com"}}`.
+  Unknown vehicle or Wheel-Size down: `found:false`, `sizes:[]`, `factory:null` (200, never an error). Without the flag nothing changes.
+
+### `GET /api/wheelpros/tires-for-wheel/`
+"Show matching tires" on a wheel. Params: `diameter` (required, rim inches), `rimWidth` (wheel width inches), `boltPattern`, `offset`,
+`fitment` (`car|truck|offroad`, overrides the guess), `year` + `make` + `model` (optional vehicle; `submodel` accepted, ignored),
+`page`, `pageSize` (default 3, max 12), `mock`.
+- Reads every in-stock tire for the rim (up to 20 pages of 24, remembered 5 minutes) and keeps only tires that fit the wheel:
+  same rim diameter; section width in the approved range for `rimWidth` (rim-width chart in handlers.js `RIM_CHART`, e.g. 7.5" -> 205-265 mm);
+  no LT or flotation tire (`LT285/75R17`, `37X13.50-17LT`) and nothing over 31" tall on a car wheel.
+- Fitment guess: 6/8-lug, 5x127, 5x139.7 or 5x150 bolt pattern -> truck; offset <= 0 -> offroad; vehicle with LT factory sizes -> truck; else car.
+- With a vehicle (Wheel-Size.com factory sizes): factory sizes for this rim first (`fit.factory`), then option sizes, then other sizes
+  whose overall diameter is within -3% / +3% (car) or +8% (truck) of a factory size; others are left out.
+- Order: factory, option, other; then in stock, low, call; then closest to the ideal width; then price.
+- Answer: the `/search/` item shape plus `fit: {size, factory, option, overallDiameter}`, `total`, `page`, `pageSize` and
+  `match: {diameter, rimWidth, widthRange, idealWidth, fitment, fitmentSource, ltAllowed, maxOverallDiameter, vehicle, vehicleFound, factorySizes, factoryNotInStock, basis}`.
+
 ### `GET /api/wheelpros/search/`
 Required: `type=wheel|tire`.
 - **Vehicle filters:** `vehicleYear`, `vehicleMake`, `vehicleModel`, `vehicleSubModel` (the aliases `year`, `make`, `model` and `submodel` also work).
