@@ -17,7 +17,7 @@ async function call(handler, url, { origin, method = 'GET', ip = '1.1.1.1' } = {
 }
 function withEnv(env, fn) {
   return async () => {
-    const keys = ['WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_COMPANY', 'WHEELPROS_CUSTOMER', 'WHEELPROS_MARKUP_PCT', 'WHEELPROS_ALLOWED_ORIGINS', 'WHEELPROS_MOCK'];
+    const keys = ['WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_COMPANY', 'WHEELPROS_CUSTOMER', 'WHEELPROS_MARKUP_PCT', 'WHEELPROS_ALLOWED_ORIGINS', 'WHEELPROS_MOCK', 'WHEEL_SIZE_OFF', 'WHEEL_SIZE_URL'];
     const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
     keys.forEach(k => delete process.env[k]); Object.assign(process.env, env);
     C._resetToken(); C._resetRateLimit();
@@ -274,7 +274,7 @@ test('vehicle: Wheel Pros refuses (403) -> makes from our list, models from NHTS
   assert.deepStrictEqual((await call(H.vehicle, '/x?year=2020&make=Nope')).json().models, []);
 }));
 
-test('sizes: tire sizes Wheel Pros lists for a vehicle; tries its spellings; flotation sizes left out; no cost', withEnv(CREDS, async () => {
+test('sizes: tire sizes Wheel Pros lists for a vehicle; tries its spellings; flotation sizes left out; no cost', withEnv({ ...CREDS, WHEEL_SIZE_OFF: '1' }, async () => {
   H._resetVehicles();
   const asked = [];
   C._setFetch(async (url) => {
@@ -293,6 +293,27 @@ test('sizes: tire sizes Wheel Pros lists for a vehicle; tries its spellings; flo
   assert.ok(asked.includes('3:1') && asked.includes('3:2') && asked.includes('Model 3:1'));
   const n = asked.length; await call(H.sizes, '/x?year=2020&make=Tesla&model=Model%203'); assert.strictEqual(asked.length, n, 'remembered');
   assert.strictEqual((await call(H.sizes, '/x?year=2020&make=Tesla')).statusCode, 400);
+}));
+
+test('sizes: factory (OE) sizes from Wheel-Size are marked; factory sizes not in stock listed; Wheel-Size down never breaks the list', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  let wsUp = true, wsCalls = 0;
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    if (url.includes('/functions/v1/wheel-size')) { wsCalls++; const q = new URL(url).searchParams; assert.strictEqual(q.get('a'), 'fit'); assert.strictEqual(q.get('model'), 'Model 3');
+      return wsUp ? jsonResp(200, { ok: true, found: true, oeSizes: ['235/45ZR18', '235/40ZR19', '235/35ZR20'], optionSizes: [], bolt: '5x114.3', staggered: false, trims: [{ secret: 'x' }] }) : jsonResp(502, { ok: false }); }
+    const q = new URL(url).searchParams;
+    if (q.get('vehicleModel') !== '3') return jsonResp(400, { message: 'unknown model' });
+    return jsonResp(200, { totalCount: 2, results: [rawTire('T1', 'NT555 G2 235/45ZR18 98W'), rawTire('T5', 'INVO 255/35ZR20 97W')] });
+  });
+  const j = (await call(H.sizes, '/x?year=2023&make=Tesla&model=Model%203')).json();
+  assert.deepStrictEqual(j.sizes.map(s => s.size + ':' + s.factory), ['235/45R18:true', '255/35R20:false']);
+  assert.deepStrictEqual(j.factoryNotInStock, ['235/40R19', '235/35R20']);
+  assert.deepStrictEqual({ bolt: j.factory.bolt, source: j.factory.source, trims: j.factory.trims }, { bolt: '5x114.3', source: 'Wheel-Size.com', trims: undefined });
+  await call(H.sizes, '/x?year=2023&make=Tesla&model=Model%203'); assert.strictEqual(wsCalls, 1, 'factory answer remembered');
+  H._resetVehicles(); wsUp = false;
+  const k = (await call(H.sizes, '/x?year=2023&make=Tesla&model=Model%203')).json();
+  assert.strictEqual(k.factory, null); assert.deepStrictEqual(k.sizes.map(s => s.size), ['235/45R18', '255/35R20']);
 }));
 
 test('sizes: a vehicle Wheel Pros does not know answers an empty list, not an error', withEnv(CREDS, async () => {
