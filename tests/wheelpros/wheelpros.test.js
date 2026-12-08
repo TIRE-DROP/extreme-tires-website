@@ -390,3 +390,109 @@ test('search by vehicle: a vehicle Wheel Pros has no fitment for gives all tires
   r = await call(H.search, '/x?type=tire&vehicleYear=2025&vehicleMake=Ford&vehicleModel=F-150&pageSize=24');
   assert.strictEqual(r.statusCode, 502, 'if the plain list is refused too, it is still an error');
 }));
+
+// ---------- tires for a wheel ("Show matching tires", audit Dec 8 2026) ----------
+// Rows shaped like live Wheel Pros tire rows (titles copied from the live answer for rim 17).
+const liveTire = (sku, title, stock = 9, prices = P('250', String(NIP), '240')) => ({ sku, skuType: 'TIRE', title, brand: { code: 'XX', description: 'Brand' },
+  inventory: { type: 'ST', localStock: 0, globalStock: stock }, properties: { dealerCost: String(NIP) }, prices, images: [] });
+const RIM17 = [
+  liveTire('MTT90000037613', 'Mickey Thompson Tire 37X13.50-17LT BAJA PRO X 37135017', 6, P('769', String(NIP), null)),
+  liveTire('N222-780', 'TER GRAP G3 LT285/75R17  128/S E 33.86', 12, P('331', String(NIP), '341')),
+  liveTire('MTT90000029618', 'Mickey Thompson Tire 285/65R17 DEEGAN 38 2856517', 8, P('237', String(NIP), null)),
+  liveTire('N261-760', 'MOTIVO 365 215/55R17 94V', 9, P('165', String(NIP), '155')),
+  liveTire('X1801007451', 'GLADIATOR X COMP HP AS1 215/45R17 91W', 24, P('76', String(NIP), null)),
+  liveTire('TOY196530', 'EXTENSA HPII 225/50R17 98V', 1, P('140', String(NIP), '137.55')),
+  liveTire('HK1', 'DYNAPRO HT 235/65R17 104H', 30, P('190', String(NIP), '180')),
+  liveTire('SM1', 'ECO 195/60R17 90H', 30, P('90', String(NIP), null)),
+  liveTire('R18', 'OTHER 225/45R18 95W', 30, P('150', String(NIP), null)),
+];
+function rimUpstream(rows, seen) {
+  return async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    if (url.includes('/pricings/v1/search')) return jsonResp(200, []);
+    if (url.includes('/functions/v1/wheel-size')) { if (seen) seen.ws++;
+      return jsonResp(200, { ok: true, found: true, oeSizes: ['205/65R16', '215/55R17', '235/45R18', '235/40ZR19'], optionSizes: [], bolt: '5x114.3', staggered: false }); }
+    const q = new URL(url).searchParams; if (seen) seen.search.push(url);
+    assert.ok(url.includes('/products/v1/search/tire')); assert.strictEqual(q.get('wheelDiameter'), '17.0'); assert.strictEqual(q.get('width'), null);
+    const page = Number(q.get('page')), per = Number(q.get('pageSize'));
+    return jsonResp(200, { totalCount: rows.length, results: rows.slice((page - 1) * per, page * per) });
+  };
+}
+const sizesOf = j => j.items.map(i => i.fit.size || i.name);
+
+test('tires-for-wheel: a 17x7.5 +45 car wheel gets car tires in the rim-width range, never LT or flotation', withEnv({ ...CREDS, WHEELPROS_MARKUP_PCT: '20' }, async () => {
+  H._resetVehicles();
+  const seen = { search: [], ws: 0 }; C._setFetch(rimUpstream(RIM17, seen));
+  const r = await call(H.tiresForWheel, '/x?diameter=17&rimWidth=7.5&boltPattern=5X114.3&offset=45&pageSize=12');
+  assert.strictEqual(r.statusCode, 200, r.body); assertNoCost(r.body);
+  const j = r.json();
+  assert.deepStrictEqual(j.match.widthRange, [205, 265]);
+  assert.strictEqual(j.match.fitment, 'car'); assert.strictEqual(j.match.ltAllowed, false); assert.strictEqual(j.match.basis, 'rim-width');
+  // in stock first, then closest to the ideal width (235), then price
+  assert.deepStrictEqual(sizesOf(j), ['235/65R17', '215/45R17', '215/55R17', '225/50R17']); // 215s tie on width: cheaper first
+  assert.ok(!/37X13|LT285|285\/65|195\/60|R18/.test(JSON.stringify(j.items.map(i => i.name + i.fit.size))));
+  assert.strictEqual(j.total, 4); assert.strictEqual(seen.ws, 0, 'no vehicle -> no Wheel-Size call');
+  // the default page is 3 tires; the rim list is remembered (no new Wheel Pros search)
+  const n = seen.search.length;
+  const d = (await call(H.tiresForWheel, '/x?diameter=17&rimWidth=7.5&boltPattern=5X114.3&offset=45')).json();
+  assert.strictEqual(d.items.length, 3); assert.strictEqual(d.pageSize, 3); assert.strictEqual(seen.search.length, n);
+}));
+
+test('tires-for-wheel: with a vehicle, its factory size comes first and sizes far from its factory diameter are left out', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const seen = { search: [], ws: 0 }; C._setFetch(rimUpstream(RIM17, seen));
+  const j = (await call(H.tiresForWheel, '/x?diameter=17&rimWidth=7.5&boltPattern=5X114.3&offset=45&year=2020&make=Toyota&model=Camry&submodel=SE&pageSize=12')).json();
+  assert.strictEqual(seen.ws, 1);
+  assert.strictEqual(j.match.basis, 'factory'); assert.deepStrictEqual(j.match.factorySizes, ['215/55R17']); assert.deepStrictEqual(j.match.factoryNotInStock, []);
+  assert.deepStrictEqual(j.match.vehicle, { year: 2020, make: 'Toyota', model: 'Camry' });
+  assert.strictEqual(j.items[0].fit.size, '215/55R17'); assert.strictEqual(j.items[0].fit.factory, true);
+  assert.ok(!sizesOf(j).includes('235/65R17'), '29" tire is >3% over the Camry factory 26.3"');
+  assert.deepStrictEqual(sizesOf(j), ['215/55R17', '225/50R17']); // 215/45R17 (24.6") is 6% under
+}));
+
+test('tires-for-wheel: a truck / off-road wheel may get LT and flotation tires; width range follows the rim', withEnv(CREDS, async () => {
+  H._resetVehicles(); C._setFetch(rimUpstream(RIM17));
+  const j = (await call(H.tiresForWheel, '/x?diameter=17&rimWidth=9&boltPattern=6X139.7&offset=0&pageSize=12')).json();
+  assert.strictEqual(j.match.fitment, 'truck'); assert.strictEqual(j.match.ltAllowed, true); assert.deepStrictEqual(j.match.widthRange, [255, 305]);
+  const names = j.items.map(i => i.fit.size || 'flotation:' + i.fit.overallDiameter);
+  assert.deepStrictEqual(names.sort(), ['285/65R17', '285/75R17', 'flotation:37']);
+  // fitment=car overrides the guess
+  const k = (await call(H.tiresForWheel, '/x?diameter=17&rimWidth=9&boltPattern=6X139.7&fitment=car&pageSize=12')).json();
+  assert.strictEqual(k.match.fitmentSource, 'param'); assert.deepStrictEqual(k.items.map(i => i.fit.size), []);
+  // negative offset alone -> off-road
+  assert.strictEqual((await call(H.tiresForWheel, '/x?diameter=17&rimWidth=9&offset=-12')).json().match.fitment, 'offroad');
+}));
+
+test('tires-for-wheel: no rim width -> rim diameter + car rules only; bad params are refused', withEnv(CREDS, async () => {
+  H._resetVehicles(); C._setFetch(rimUpstream(RIM17));
+  const j = (await call(H.tiresForWheel, '/x?diameter=17&pageSize=12')).json();
+  assert.strictEqual(j.match.basis, 'diameter'); assert.strictEqual(j.match.widthRange, null);
+  assert.deepStrictEqual(sizesOf(j).sort(), ['195/60R17', '215/45R17', '215/55R17', '225/50R17', '235/65R17']);
+  for (const [u, param] of [['/x', 'diameter'], ['/x?diameter=17&make=Toyota&model=Camry', 'year'], ['/x?diameter=17&pageSize=13', 'pageSize'],
+    ['/x?diameter=17&type=tire', 'type'], ['/x?diameter=40', 'diameter'], ['/x?diameter=17&fitment=boat', 'fitment'], ['/x?diameter=17&rimWidth=30', 'rimWidth']]) {
+    const r = await call(H.tiresForWheel, u); assert.strictEqual(r.statusCode, 400, u); assert.strictEqual(r.json().param, param, u);
+  }
+}));
+
+test('tires-for-wheel: mock mode works without credentials', withEnv({ WHEELPROS_MOCK: '1' }, async () => {
+  C._setFetch(async () => { throw new Error('no network in mock'); });
+  const r = await call(H.tiresForWheel, '/x?diameter=17&rimWidth=7.5&boltPattern=5X114.3&offset=45');
+  assert.strictEqual(r.statusCode, 200, r.body); assertNoCost(r.body);
+  assert.deepStrictEqual(sizesOf(r.json()).sort(), ['215/55R17', '225/50R17']);
+}));
+
+test('sizes factoryOnly=1: factory + option sizes from Wheel-Size only, no Wheel Pros call; unknown vehicle is not an error', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  let found = true, wp = 0;
+  C._setFetch(async (url) => {
+    if (url.includes('/functions/v1/wheel-size')) return jsonResp(200, found ? { ok: true, found: true, oeSizes: ['235/60R18', 'LT265/70R17', '235/40ZR19'], optionSizes: ['235/65R17', '235/60R18'], bolt: '5x114.3', staggered: false } : { ok: true, found: false });
+    wp++; return jsonResp(500, {});
+  });
+  const j = (await call(H.sizes, '/x?year=2018&make=Honda&model=CR-V&factoryOnly=1')).json();
+  assert.strictEqual(wp, 0);
+  assert.strictEqual(j.found, true); assert.strictEqual(j.factoryOnly, true);
+  assert.deepStrictEqual(j.sizes.map(s => s.size + (s.factory ? ':oe' : ':opt') + (s.lt ? ':lt' : '')), ['235/65R17:opt', '265/70R17:oe:lt', '235/60R18:oe', '235/40R19:oe']);
+  H._resetVehicles(); found = false;
+  const k = (await call(H.sizes, '/x?year=2018&make=Honda&model=Nope&factoryOnly=1'));
+  assert.strictEqual(k.statusCode, 200); assert.deepStrictEqual(k.json(), { vehicle: { year: 2018, make: 'Honda', model: 'Nope' }, factoryOnly: true, found: false, sizes: [], factory: null });
+}));
