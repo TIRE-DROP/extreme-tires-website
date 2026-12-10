@@ -466,6 +466,24 @@ test('tires-for-wheel: a truck / off-road wheel may get LT and flotation tires; 
   assert.strictEqual((await call(H.tiresForWheel, '/x?diameter=17&rimWidth=9&offset=-12')).json().match.fitment, 'offroad');
 }));
 
+test('tires-for-wheel: a tire past the first 200 scanned still gets cost + MAP (same price as search and checkout)', withEnv({ ...CREDS, WHEELPROS_MARKUP_PCT: '30' }, async () => {
+  H._resetVehicles();
+  // 205 filler tires (call stock) scanned first, then one in-stock tire that sorts to the top of page 1. Search rows carry list only.
+  const rows = Array.from({ length: 205 }, (_, i) => liveTire('F' + i, 'FILL 235/65R17 104H', 0, { msrp: [{ currencyAmount: 200, currencyCode: 'USD' }] }));
+  rows.push(liveTire('LATE1', 'LATE 235/65R17 104H', 40, { msrp: [{ currencyAmount: 283, currencyCode: 'USD' }] }));
+  const base = rimUpstream(rows);
+  C._setFetch(async (url, opt) => {
+    if (url.includes('/pricings/v1/search')) { const skus = JSON.parse(opt.body).filters.sku;
+      return jsonResp(200, skus.map(sku => ({ sku, prices: sku === 'LATE1' ? P('283', '269', '304') : P('200', '150', null) }))); }
+    return base(url, opt);
+  });
+  const r = await call(H.tiresForWheel, '/x?diameter=17&rimWidth=7.5&pageSize=3');
+  assert.strictEqual(r.statusCode, 200, r.body); assertNoCost(r.body);
+  const it = r.json().items[0];
+  assert.strictEqual(it.sku, 'LATE1');
+  assert.strictEqual(it.price.display, 304); // max(MAP 304, cost 269 + $35), not the $283 list price
+}));
+
 test('tires-for-wheel: no rim width -> rim diameter + car rules only; bad params are refused', withEnv(CREDS, async () => {
   H._resetVehicles(); C._setFetch(rimUpstream(RIM17));
   const j = (await call(H.tiresForWheel, '/x?diameter=17&pageSize=12')).json();
