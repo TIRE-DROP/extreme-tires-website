@@ -109,7 +109,7 @@ Required: `type=wheel|tire`.
 }
 ```
 - **Tires:** `size.diameter` is the rim diameter, `size.width` and `size.section` are the section width, and `aspectRatio` is filled in (read from the title, for example `23535ZR20`, when the property is missing). `boltPattern` and `offset` are `null`.
-- **Stock:** `qty >= 4` gives `in_stock`, 1-3 gives `low`, and 0 or unknown gives `call`.
+- **Stock:** `qty >= 11` gives `in_stock`, 1-10 gives `low` (Justin, Dec 10 2026), and 0 or unknown gives `call`.
 - **Facets:** each is a list of `{value,count}`. If Wheel Pros returns no facets, they are counted from the current page.
 - **`url`:** a placeholder deep link for the front end to route. Change it in `normalizeItem` when the product page exists.
 

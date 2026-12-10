@@ -396,13 +396,13 @@ test('search by vehicle: a vehicle Wheel Pros has no fitment for gives all tires
 
 // ---------- tires for a wheel ("Show matching tires", audit Dec 8 2026) ----------
 // Rows shaped like live Wheel Pros tire rows (titles copied from the live answer for rim 17).
-const liveTire = (sku, title, stock = 9, prices = P('250', String(NIP), '240')) => ({ sku, skuType: 'TIRE', title, brand: { code: 'XX', description: 'Brand' },
+const liveTire = (sku, title, stock = 20, prices = P('250', String(NIP), '240')) => ({ sku, skuType: 'TIRE', title, brand: { code: 'XX', description: 'Brand' },
   inventory: { type: 'ST', localStock: 0, globalStock: stock }, properties: { dealerCost: String(NIP) }, prices, images: [] });
 const RIM17 = [
   liveTire('MTT90000037613', 'Mickey Thompson Tire 37X13.50-17LT BAJA PRO X 37135017', 6, P('769', String(NIP), null)),
   liveTire('N222-780', 'TER GRAP G3 LT285/75R17  128/S E 33.86', 12, P('331', String(NIP), '341')),
   liveTire('MTT90000029618', 'Mickey Thompson Tire 285/65R17 DEEGAN 38 2856517', 8, P('237', String(NIP), null)),
-  liveTire('N261-760', 'MOTIVO 365 215/55R17 94V', 9, P('165', String(NIP), '155')),
+  liveTire('N261-760', 'MOTIVO 365 215/55R17 94V', 15, P('165', String(NIP), '155')),
   liveTire('X1801007451', 'GLADIATOR X COMP HP AS1 215/45R17 91W', 24, P('76', String(NIP), null)),
   liveTire('TOY196530', 'EXTENSA HPII 225/50R17 98V', 1, P('140', String(NIP), '137.55')),
   liveTire('HK1', 'DYNAPRO HT 235/65R17 104H', 30, P('190', String(NIP), '180')),
@@ -530,3 +530,8 @@ test('atd wheels: hidden by default (product view 404, none mixed into the list)
   } finally { delete process.env.ATD_WHEELS; A._setData({ items: [] }); }
 }));
 
+
+test('stock wording: 11 or more is in stock, 1 to 10 is low stock, none is call', () => {
+  const s = (n) => C.stockOf({ type: 'ST', localStock: 0, globalStock: n }).status;
+  assert.strictEqual(s(11), 'in_stock'); assert.strictEqual(s(10), 'low'); assert.strictEqual(s(1), 'low'); assert.strictEqual(s(0), 'call');
+});
