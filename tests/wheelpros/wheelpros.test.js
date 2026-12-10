@@ -222,15 +222,18 @@ test('atd: filter, sort, item shape, facets, no cost', () => {
   A._setData({ items: [] });
 });
 
-test('computePrice: tire at MAP, other-site match, floors', () => {
+test('computePrice: tire = cost + flat (MAP floor, no match-down); wheel = list', () => {
   const P = (map, msrp, nip) => ({ ...(map != null ? { map: [{ currencyAmount: map, currencyCode: 'USD' }] } : {}), ...(msrp != null ? { msrp: [{ currencyAmount: msrp, currencyCode: 'USD' }] } : {}), ...(nip != null ? { nip: [{ currencyAmount: nip, currencyCode: 'USD' }] } : {}) });
-  assert.strictEqual(C.computePrice(P(235, 239, 180), 30, true, { tire: true }).display, 235);            // tire: MAP, not list
+  assert.strictEqual(C.computePrice(P(235, 239, 180), 30, true, { tire: true, rim: 18 }).display, 235);   // cost+35 = 215, MAP 235 wins
+  assert.strictEqual(C.computePrice(P(200, 239, 180), 30, true, { tire: true, rim: 18 }).display, 215);   // cost+35 over MAP
   assert.strictEqual(C.computePrice(P(235, 239, 180), 30, true).display, 239);                            // wheel: list, never under MAP
-  assert.strictEqual(C.computePrice(P(235, 239, 180), 30, true, { tire: true, lowest: 220 }).display, 235); // match held up by MAP
-  assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, lowest: 180 }).display, 180); // no MAP: match
-  assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, lowest: 155 }).display, 162); // floor = cost + 8%
-  assert.strictEqual(C.computePrice(P(null, 200, null), 30, true, { tire: true, lowest: 150 }).display, 200); // no MAP, no cost: no match
-  assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, lowest: 250 }).display, 200); // other site higher: ours stays
+  assert.strictEqual(C.computePrice(P(null, 200, 150), 30, true, { tire: true, rim: 22, lowest: 155 }).display, 195); // +45, no match-down
+  assert.strictEqual(C.computePrice(P(null, 200, null), 30, true, { tire: true, lowest: 150 }).display, 200); // no MAP, no cost: list
+  // Wheel Pros tires (owner Dec 10 2026): cost + $35 (20" and under) / + $45 (21"+ or unknown)
+  assert.strictEqual(C.computePrice(P(null, 398, 100), 30, true, { tire: true, rim: 17 }).display, 135);
+  assert.strictEqual(C.computePrice(P(null, 398, 100), 30, true, { tire: true, rim: 20 }).display, 135);
+  assert.strictEqual(C.computePrice(P(null, 398, 100), 30, true, { tire: true, rim: 22 }).display, 145);
+  assert.strictEqual(C.computePrice(P(null, 398, 100), 30, true, { tire: true }).display, 145);
 });
 
 // ---------- By vehicle: our own lists while Wheel Pros keeps /vehicles/v1 closed, and tire sizes for a vehicle ----------
@@ -429,7 +432,7 @@ test('tires-for-wheel: a 17x7.5 +45 car wheel gets car tires in the rim-width ra
   assert.deepStrictEqual(j.match.widthRange, [205, 265]);
   assert.strictEqual(j.match.fitment, 'car'); assert.strictEqual(j.match.ltAllowed, false); assert.strictEqual(j.match.basis, 'rim-width');
   // in stock first, then closest to the ideal width (235), then price
-  assert.deepStrictEqual(sizesOf(j), ['235/65R17', '215/45R17', '215/55R17', '225/50R17']); // 215s tie on width: cheaper first
+  assert.deepStrictEqual(sizesOf(j), ['235/65R17', '215/55R17', '215/45R17', '225/50R17']); // 215s tie on width and, since Dec 10 (cost + $35, same fixture cost), on price too: list order
   assert.ok(!/37X13|LT285|285\/65|195\/60|R18/.test(JSON.stringify(j.items.map(i => i.name + i.fit.size))));
   assert.strictEqual(j.total, 4); assert.strictEqual(seen.ws, 0, 'no vehicle -> no Wheel-Size call');
   // the default page is 3 tires; the rim list is remembered (no new Wheel Pros search)
