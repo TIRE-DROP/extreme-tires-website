@@ -517,3 +517,16 @@ test('sizes factoryOnly=1: factory + option sizes from Wheel-Size only, no Wheel
   const k = (await call(H.sizes, '/x?year=2018&make=Honda&model=Nope&factoryOnly=1'));
   assert.strictEqual(k.statusCode, 200); assert.deepStrictEqual(k.json(), { vehicle: { year: 2018, make: 'Honda', model: 'Nope' }, factoryOnly: true, found: false, sizes: [], factory: null });
 }));
+
+// ATD wheels are hidden unless ATD_WHEELS=on (owner Dec 10 2026)
+test('atd wheels: hidden by default (product view 404, none mixed into the list); ATD_WHEELS=on brings them back', withEnv(CREDS, async () => {
+  A._setData({ items: [{ sku: 'A281165', brand: 'TIS', model: '544B', d: 20, w: 9, off: 0, bolts: ['6x139.7'], finish: 'Black', price: 438, img: null }] });
+  try {
+    C._setFetch(async (url) => url.endsWith('/auth/v1/authorize') ? jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 }) : jsonResp(200, { results: [], totalCount: 0 }));
+    const r = await call(H.product, '/x?sku=A281165'); assert.strictEqual(r.statusCode, 404);
+    const l = (await call(H.search, '/x?type=wheel&diameter=20')).json(); assert.strictEqual(l.total, 0); assert.ok(!l.items.some(i => i.sku === 'A281165'));
+    process.env.ATD_WHEELS = 'on';
+    const on = await call(H.product, '/x?sku=A281165'); assert.strictEqual(on.statusCode, 200); assert.strictEqual(on.json().item.sku, 'A281165');
+  } finally { delete process.env.ATD_WHEELS; A._setData({ items: [] }); }
+}));
+
