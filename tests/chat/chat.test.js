@@ -175,6 +175,17 @@ test('Claude API path: Opus 5.5 at low effort, tools run, results go back, fallb
   assert.strictEqual(seen[1].messages[1].content[0].type, 'thinking', 'assistant content passed back unchanged');
 }));
 
+test('Claude API: answer written beside a tool call is kept when the last turn is empty', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  let n = 0;
+  chat._anthropic = { beta: { messages: { create: async () => {
+    n++;
+    if (n === 1) return { stop_reason: 'tool_use', content: [{ type: 'text', text: 'Our oil change is $49.95, and we are open Saturday 8 to 4.' }, { type: 'tool_use', id: 't1', name: 'site_guide', input: { query: 'oil change' } }] };
+    return { stop_reason: 'end_turn', content: [{ type: 'thinking', thinking: '', signature: 's' }] };
+  } } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'oil change price and saturday hours?' }] } })).json();
+  assert.strictEqual(j.mode, 'ai'); assert.match(j.reply, /\$49\.95/);
+}));
+
 test('Claude API error or refusal falls back to guided', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
   chat._anthropic = { beta: { messages: { create: async () => ({ stop_reason: 'refusal', content: [] }) } } };
   const j = (await call({ body: { messages: [{ role: 'user', content: 'what fits' }], vehicle: VEH } })).json();
