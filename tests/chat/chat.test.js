@@ -16,11 +16,11 @@ async function call({ method = 'POST', body, origin = 'https://extremetires.com'
 }
 function withEnv(env, fn) {
   return async () => {
-    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
+    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
     const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
     keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30' }, env);
-    chat._reset(); C._resetRateLimit(); chat._fetch = null;
-    try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; }
+    chat._reset(); C._resetRateLimit(); chat._fetch = null; chat._anthropic = null;
+    try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; chat._anthropic = null; }
   };
 }
 const VEH = { year: 2020, make: 'Ford', model: 'F-150' };
@@ -155,3 +155,28 @@ test('blank (undrilled) wheels say custom drilled, not BLANK', () => {
   const w = chat.slimWheel({ sku: 'X', name: 'N', size: { diameter: 20, width: 10, boltPattern: 'BLANK', offset: -18 }, price: { display: 1 } }, '');
   assert.strictEqual(w.boltPattern, 'Custom drilled to fit');
 });
+
+test('Claude API path: Opus 5.5 at low effort, tools run, results go back, fallback on', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  const seen = [];
+  chat._anthropic = { beta: { messages: { create: async (p) => {
+    seen.push(JSON.parse(JSON.stringify(p)));
+    assert.strictEqual(p.model, 'claude-opus-5-5'); assert.strictEqual(p.output_config.effort, 'low');
+    assert.strictEqual(p.temperature, undefined); assert.strictEqual(p.fallbacks, 'default');
+    assert.ok(p.tools.some(t => t.name === 'search_wheels' && t.input_schema));
+    if (seen.length === 1) return { stop_reason: 'tool_use', content: [{ type: 'thinking', thinking: '', signature: 's' }, { type: 'tool_use', id: 't1', name: 'search_wheels', input: { year: 2020, make: 'Ford', model: 'F-150' } }] };
+    const res = p.messages[p.messages.length - 1].content[0];
+    assert.strictEqual(res.type, 'tool_result'); assert.strictEqual(res.tool_use_id, seen.length === 2 ? 't1' : 't2');
+    if (seen.length === 2) { const sku = JSON.parse(res.content).wheels[0].sku; return { stop_reason: 'tool_use', content: [{ type: 'tool_use', id: 't2', name: 'show_wheels', input: { skus: [sku, 'MADE-UP'] } }] }; }
+    return { stop_reason: 'end_turn', content: [{ type: 'text', text: 'Here are two good picks.' }] };
+  } } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'wheels for my truck' }], vehicle: VEH } })).json();
+  assert.strictEqual(j.mode, 'ai'); assert.strictEqual(j.reply, 'Here are two good picks.');
+  assert.strictEqual(j.cards.length, 1);
+  assert.strictEqual(seen[1].messages[1].content[0].type, 'thinking', 'assistant content passed back unchanged');
+}));
+
+test('Claude API error or refusal falls back to guided', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  chat._anthropic = { beta: { messages: { create: async () => ({ stop_reason: 'refusal', content: [] }) } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'what fits' }], vehicle: VEH } })).json();
+  assert.strictEqual(j.mode, 'guided'); assert.ok(j.cards.length > 0);
+}));
