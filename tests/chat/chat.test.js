@@ -19,8 +19,8 @@ function withEnv(env, fn) {
     const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_PROXY_SECRET', 'CLAUDE_PROXY_URL', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
     const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
     keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30' }, env);
-    chat._reset(); C._resetRateLimit(); chat._fetch = null; chat._anthropic = null;
-    try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; chat._anthropic = null; }
+    chat._reset(); C._resetRateLimit(); chat._fetch = null; chat._anthropic = null; chat._pageFetch = async () => ({ ok: false, status: 404 });
+    try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; chat._anthropic = null; chat._pageFetch = null; }
   };
 }
 const VEH = { year: 2020, make: 'Ford', model: 'F-150' };
@@ -198,4 +198,45 @@ test('shared-key proxy: real SDK request goes to the Supabase proxy with the sec
   chat._fetch = async () => new Response(JSON.stringify({ error: 'cap' }), { status: 503, headers: { 'content-type': 'application/json' } });
   const g = (await call({ body: { messages: [{ role: 'user', content: 'hi' }] } })).json();
   assert.strictEqual(g.mode, 'guided');
+}));
+
+// ---------- live website reading ----------
+const HOME = '<html><body><header>MENU STUFF</header><main><h1>Tires and service</h1><p>Full-synthetic oil change $49.95 &amp; up to 5 quarts</p><script>var x=1</script><ul><li>Mon&ndash;Fri 8&#8211;6:30</li></ul></main><footer>FOOT</footer></body></html>';
+test('htmlText keeps the visible main text only', () => {
+  const t = chat.htmlText(HOME);
+  assert.match(t, /oil change \$49\.95 & up to 5 quarts/);
+  assert.match(t, /- Mon–Fri 8–6:30/);
+  assert.doesNotMatch(t, /MENU STUFF|FOOT|var x/);
+});
+const readTool = () => chat.TOOLS.find(t => t.name === 'read_page');
+const mkCtx = () => ({ seenLinks: new Map(), links: [] });
+test('read_page reads the home page live and caches it', withEnv({}, async () => {
+  let n = 0;
+  chat._pageFetch = async (u) => { n++; assert.strictEqual(u, 'https://extremetires.com/'); return { ok: true, text: async () => HOME }; };
+  const a = await readTool().run({ url: 'https://www.extremetires.com' }, mkCtx());
+  assert.match(a.text, /\$49\.95/); assert.strictEqual(a.title, 'Extreme Tires home page');
+  await readTool().run({ url: 'https://extremetires.com/' }, mkCtx());
+  assert.strictEqual(n, 1);
+}));
+test('read_page refuses other sites and unknown paths, allows guide pages and makes them linkable', withEnv({}, async () => {
+  chat._pageFetch = async () => ({ ok: true, text: async () => '<main><p>Check pressure monthly.</p></main>' });
+  assert.strictEqual((await readTool().run({ url: 'https://evil.example/' }, mkCtx())).error, 'not_allowed');
+  assert.strictEqual((await readTool().run({ url: 'https://extremetires.com/admin' }, mkCtx())).error, 'not_allowed');
+  const ctx = mkCtx();
+  const r = await readTool().run({ url: 'https://extremetires.com/blogs/news/car-sitting-parked-flat-spots-dry-rot' }, ctx);
+  assert.match(r.text, /pressure monthly/);
+  assert.ok(ctx.seenLinks.has('https://extremetires.com/blogs/news/car-sitting-parked-flat-spots-dry-rot'));
+}));
+test('site_guide learns new pages from the Shopify sitemap', withEnv({}, async () => {
+  chat._pageFetch = async (u) => {
+    if (u.endsWith('/sitemap.xml')) return { ok: true, text: async () => '<sitemapindex><sitemap><loc>https://extremetires.com/sitemap_pages_1.xml?from=1&amp;to=9</loc></sitemap><sitemap><loc>https://extremetires.com/sitemap_products_1.xml</loc></sitemap></sitemapindex>' };
+    if (u.includes('sitemap_pages_1')) return { ok: true, text: async () => '<urlset><url><loc>https://extremetires.com/pages/caliper-painting-special</loc></url></urlset>' };
+    if (u.endsWith('/pages/caliper-painting-special')) return { ok: true, text: async () => '<main><p>Caliper painting in any color.</p></main>' };
+    return { ok: false };
+  };
+  const ctx = mkCtx();
+  const g = await chat.TOOLS.find(t => t.name === 'site_guide').run({ query: 'caliper painting special' }, ctx);
+  assert.ok(g.results.some(x => x.url === 'https://extremetires.com/pages/caliper-painting-special'));
+  const r = await readTool().run({ url: 'https://extremetires.com/pages/caliper-painting-special' }, ctx);
+  assert.match(r.text, /any color/);
 }));
