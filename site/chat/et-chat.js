@@ -296,7 +296,7 @@
   function bookForm(pre) {
     pre = pre || {};
     var old = log.querySelector(".etc-form"); if (old) old.remove();
-    var v = S.veh, f = document.createElement("form"); f.className = "etc-form"; f.noValidate = true;
+    var v = (S.veh && S.veh.year) ? S.veh : { year: pre.year || "", make: pre.make || "", model: pre.model || "" }, f = document.createElement("form"); f.className = "etc-form"; f.noValidate = true;
     var svcOpts = SVC_FALLBACK.map(function (x) { return '<option value="' + x[0] + '"' + (pre.service === x[0] ? " selected" : "") + '>' + esc(x[1]) + '</option>'; }).join("");
     var winOpts = ["any", "morning", "midday", "afternoon", "evening"].map(function (k) { return '<option value="' + k + '"' + ((pre.window || "any") === k ? " selected" : "") + '>' + esc(t("wins")[k]) + '</option>'; }).join("");
     var inp = function (n, ph, extra) { return '<input name="' + n + '" placeholder="' + esc(ph) + '" aria-label="' + esc(ph) + '"' + (extra || "") + '>'; };
