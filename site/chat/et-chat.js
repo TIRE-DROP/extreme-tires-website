@@ -20,21 +20,31 @@
   var T = {
     en: { open: "Ask a tech", title: "Extreme Tires Assistant", sub: "Wheels, tires, lifts & repairs", year: "Year", make: "Make", model: "Model",
       hello: "Hi! Ask me anything about wheels, tires, lift kits or car repairs. Pick your vehicle above and I can show you wheels that fit, with prices.",
-      ph: "Ask about wheels, tires, lifts, repairs…", send: "Send", chips: ["What wheels fit my car?", "Leveling kit vs lift kit?", "Why does my car shake?", "Talk to a person"],
-      quote: "Get a quote", call: "Call " + PHONE, book: "Book install", wheels: "See all wheels", each: "each", stock: { in_stock: "In stock", low: "Low stock", call: "Call for stock" },
+      ph: "Ask about wheels, tires, lifts, repairs…", send: "Send", chips: ["What wheels fit my car?", "Leveling kit vs lift kit?", "Why does my car shake?", "Talk to a person", "Book a visit"],
+      quote: "Get a quote", call: "Call " + PHONE, book: "Book a visit", wheels: "See all wheels", each: "each", stock: { in_stock: "In stock", low: "Low stock", call: "Call for stock" },
       think: "Checking our catalog…", err: "Sorry, I couldn't reach the shop's catalog. Call us at " + PHONE + ".",
       qTitle: "Get a quote", qFor: "For", name: "Name", phone: "Mobile phone", email: "E-mail (optional)", note: "Anything else? (tires, lift, timing…)",
       ok: "It is OK to call or e-mail me about this request.", qSend: "Send my quote request", qDone: "Got it! Our team will reach out shortly. Need it now? Call " + PHONE + ".",
       eName: "Please enter your name.", ePhone: "Please enter a 10-digit phone number.", eOk: "Please tick the box so we may contact you about this request.",
+      bTitle: "Book a visit", bWhere: "Where?", bShop: "At the Sunrise shop", bMobile: "At my location", bSvc: "Service", bDate: "Day", bWin: "Time",
+      wins: { morning: "Morning", midday: "Midday", afternoon: "Afternoon", evening: "Evening", any: "Any time" }, bVeh: "Vehicle", vYear: "Year", vMake: "Make", vModel: "Model",
+      addr: "Street address", zip: "ZIP", bNote: "Tire size, what's wrong, anything else", bSms: "Text me about this visit", bSend: "Send booking request",
+      bDone: "Request sent! Our team will call or text to confirm the exact time. Need it sooner? Call " + PHONE + ".", bShopOnly: "This service is done at our shop.",
+      eSvc: "Please pick a service.", eDate: "Please pick a day.", eVeh: "Please enter the vehicle make and model.", eAddr: "Please enter the street address and 5-digit ZIP.",
       fine: "Prices are per wheel. Tires, mounting, balancing and tax not included. Our team confirms fitment before install.", close: "Close chat", lang: "ES" },
     es: { open: "Pregunte a un técnico", title: "Asistente Extreme Tires", sub: "Rines, gomas, lifts y reparaciones", year: "Año", make: "Marca", model: "Modelo",
       hello: "¡Hola! Pregúnteme lo que quiera sobre rines, gomas, lift kits o reparaciones. Elija su vehículo arriba y le muestro los rines que le sirven, con precios.",
-      ph: "Pregunte sobre rines, gomas, lifts, reparaciones…", send: "Enviar", chips: ["¿Qué rines le sirven a mi carro?", "¿Leveling kit o lift kit?", "¿Por qué tiembla mi carro?", "Hablar con una persona"],
-      quote: "Pedir cotización", call: "Llamar " + PHONE, book: "Reservar instalación", wheels: "Ver todos los rines", each: "c/u", stock: { in_stock: "En inventario", low: "Pocas unidades", call: "Llame para inventario" },
+      ph: "Pregunte sobre rines, gomas, lifts, reparaciones…", send: "Enviar", chips: ["¿Qué rines le sirven a mi carro?", "¿Leveling kit o lift kit?", "¿Por qué tiembla mi carro?", "Hablar con una persona", "Reservar cita"],
+      quote: "Pedir cotización", call: "Llamar " + PHONE, book: "Reservar cita", wheels: "Ver todos los rines", each: "c/u", stock: { in_stock: "En inventario", low: "Pocas unidades", call: "Llame para inventario" },
       think: "Buscando en nuestro catálogo…", err: "Disculpe, no pude conectar con el catálogo. Llámenos al " + PHONE + ".",
       qTitle: "Pedir cotización", qFor: "Para", name: "Nombre", phone: "Celular", email: "Correo (opcional)", note: "¿Algo más? (gomas, lift, cuándo…)",
       ok: "Está bien que me llamen o me envíen un correo electrónico sobre esta solicitud.", qSend: "Enviar solicitud", qDone: "¡Listo! Nuestro equipo le contactará pronto. ¿Lo necesita ya? Llame al " + PHONE + ".",
       eName: "Escriba su nombre.", ePhone: "Escriba un número de 10 dígitos.", eOk: "Marque la casilla para que podamos comunicarnos con usted sobre esta solicitud.",
+      bTitle: "Reservar cita", bWhere: "¿Dónde?", bShop: "En el taller de Sunrise", bMobile: "En mi ubicación", bSvc: "Servicio", bDate: "Día", bWin: "Hora",
+      wins: { morning: "Mañana", midday: "Mediodía", afternoon: "Tarde", evening: "Noche", any: "Cualquier hora" }, bVeh: "Vehículo", vYear: "Año", vMake: "Marca", vModel: "Modelo",
+      addr: "Dirección", zip: "Código postal", bNote: "Medida de goma, qué le pasa, algo más", bSms: "Envíenme textos sobre esta cita", bSend: "Enviar solicitud de cita",
+      bDone: "¡Solicitud enviada! Nuestro equipo le llama o le escribe para confirmar la hora. ¿Lo necesita antes? Llame al " + PHONE + ".", bShopOnly: "Este servicio se hace en el taller.",
+      eSvc: "Elija un servicio.", eDate: "Elija un día.", eVeh: "Escriba la marca y el modelo.", eAddr: "Escriba la dirección y el código postal de 5 dígitos.",
       fine: "Precio por rin. No incluye gomas, montaje, balanceo ni impuestos. Nuestro equipo confirma la medida antes de instalar.", close: "Cerrar chat", lang: "EN" }
   };
   var lang = /^es/i.test(document.documentElement.lang || "") ? "es" : "en";
@@ -81,6 +91,8 @@
       ".etc-form{background:#161618;border:1px solid #2a2a2c;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:13.5px}",
       ".etc-form b{font-style:italic;text-transform:uppercase}.etc-form input,.etc-form textarea{width:100%;background:#0d0d0e;color:#f2f2f2;border:1px solid #333;border-radius:8px;padding:10px;font-size:16px}",
       ".etc-form label.ck{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;color:#cfcfd3}.etc-form label.ck input{width:20px;height:20px;flex:none;margin:0}",
+      ".etc-form select{width:100%;background:#0d0d0e;color:#f2f2f2;border:1px solid #333;border-radius:8px;padding:10px;font-size:16px}.etc-row{display:flex;gap:6px}.etc-row>*{min-width:0;flex:1}",
+      ".etc-seg{display:flex;gap:6px}.etc-form .etc-seg button{flex:1;height:40px;background:#0d0d0e;color:#cfcfd3;border:1px solid #333;border-radius:8px;font-weight:700;font-size:13px;cursor:pointer}.etc-form .etc-seg button.on{background:#e3161b;border-color:#e3161b;color:#fff}.etc-form .etc-seg button:disabled{opacity:.4;cursor:not-allowed}",
       ".etc-form .er{color:#ff6b6b;font-size:12.5px;min-height:0}.etc-form button{height:44px;background:#e3161b;color:#fff;border:0;border-radius:10px;font-weight:800;cursor:pointer}",
       ".etc-fine{font-size:11px;color:#8b8d92;padding:0 12px 6px}",
       "@media (prefers-reduced-motion:no-preference){.etc-win{animation:etcIn .18s ease-out}}@keyframes etcIn{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}"
@@ -131,7 +143,7 @@
     ysel.addEventListener("change", function () { S.veh = { year: ysel.value, make: "", model: "" }; loadMakes(); });
     msel.addEventListener("change", function () { S.veh.make = msel.value; S.veh.model = ""; loadModels(); });
     dsel.addEventListener("change", function () { S.veh.model = dsel.value; if (S.veh.model) ask(lang === "es" ? "Mi vehículo: " + S.veh.year + " " + S.veh.make + " " + S.veh.model : "My vehicle: " + S.veh.year + " " + S.veh.make + " " + S.veh.model); });
-    t("chips").forEach(function (c, i) { var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.addEventListener("click", function () { if (i === 3) { showActs(["quote", "call"]); return; } ask(c); }); chipsEl.appendChild(b); });
+    t("chips").forEach(function (c, i) { var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.addEventListener("click", function () { if (i === 3) { showActs(["quote", "call"]); return; } if (i === 4) { bookForm({}); return; } ask(c); }); chipsEl.appendChild(b); });
     input.focus();
   }
   function opts(sel, list, label, val) { sel.innerHTML = '<option value="">' + esc(label) + '</option>' + list.map(function (x) { return '<option' + (String(x) === String(val) ? " selected" : "") + '>' + esc(x) + '</option>'; }).join(""); sel.disabled = !list.length; }
@@ -189,7 +201,7 @@
       var a;
       if (k === "quote") { a = document.createElement("button"); a.type = "button"; a.className = "pri"; a.textContent = t("quote"); a.addEventListener("click", form); }
       else if (k === "call") { a = document.createElement("a"); a.href = TEL; a.textContent = t("call"); a.addEventListener("click", function () { gtag("event", "website_chat_call"); }); }
-      else if (k === "book") { a = document.createElement("a"); a.href = BOOK; a.textContent = t("book"); }
+      else if (k === "book") { a = document.createElement("button"); a.type = "button"; a.textContent = t("book"); a.addEventListener("click", function () { bookForm(S.lastBook || {}); }); }
       else if (k === "wheels") { a = document.createElement("a"); a.href = (S.cfg && S.cfg.wheelsUrl) || "https://extremetires.com/pages/wheels"; a.textContent = t("wheels"); }
       if (a) w.appendChild(a);
     });
@@ -211,13 +223,15 @@
         if (!j || !j.reply) { say("a", (j && j.reply) || t("err"), { acts: ["call"] }); return; }
         if (j.quoteWheel) S.quoteWheel = j.quoteWheel;
         say("a", j.reply, { cards: j.cards, links: j.links, acts: j.actions });
+        if (j.form && j.form.type === "book") { S.lastBook = j.form; bookForm(j.form); }
+        else if (j.form && j.form.type === "quote") form(j.form.notes);
         gtag("event", "website_chat_message", { mode: j.mode || "" });
       })
       .catch(function () { wait.remove(); say("a", t("err"), { acts: ["call"] }); })
       .then(function () { S.busy = false; sendBtn.disabled = false; });
   }
 
-  function form() {
+  function form(pre) {
     var old = log.querySelector(".etc-form"); if (old) old.remove();
     var w = S.quoteWheel, v = S.veh;
     var f = document.createElement("form"); f.className = "etc-form"; f.noValidate = true;
@@ -229,6 +243,7 @@
       '<label class="ck"><input type="checkbox" name="ok"><span>' + esc(t("ok")) + '</span></label>' +
       '<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">' +
       '<div class="er" role="alert"></div><button type="submit">' + esc(t("qSend")) + '</button>';
+    if (typeof pre === "string" && pre) f.querySelector("[name=notes]").value = pre.slice(0, 300);
     log.appendChild(f); log.scrollTop = log.scrollHeight; f.querySelector("[name=name]").focus();
     f.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -260,6 +275,96 @@
           } catch (e2) {}
         })
         .catch(function () { er.textContent = t("err"); btn.disabled = false; });
+    });
+  }
+
+  // ---------- booking form: same booking-intake door and rules as the website's booking wizard (a request; staff confirm by phone) ----------
+  var SVC_FALLBACK = [["new_tires", "New tires / tire installation"], ["flat_repair", "Flat tire repair"], ["mount_balance", "Mount & balance / tire balancing"],
+    ["rotation_check", "Tire rotation / tire check"], ["oil_change", "Oil change"], ["brake_repair", "Brake repair", 1], ["alignment_suspension", "Alignment / suspension repair", 1],
+    ["mechanical_ac_tpms", "A/C, TPMS or general mechanical"], ["wheels_rims", "Custom wheels, rim repair or caliper painting"], ["lift_custom", "Lift kits, custom builds, lighting, horns or golf carts"],
+    ["fleet_equipment", "Fleet, semi, mower or skid steer service"], ["roadside_assist", "Vehicle lockout or battery jump start"]];
+  var SHOP_ONLY = { brake_repair: 1, alignment_suspension: 1, mechanical_ac_tpms: 1, lift_custom: 1, wheels_rims: 1 };
+  function bkCfg() {
+    if (S.bk) return S.bk;
+    S.bk = fetch(INTAKE + "?zip=33351", { credentials: "omit" }).then(function (r) { return r.json(); }).catch(function () { return {}; });
+    return S.bk;
+  }
+  function nyDate(addDays) {
+    var d = new Date(Date.now() + (addDays || 0) * 864e5);
+    try { return d.toLocaleDateString("en-CA", { timeZone: "America/New_York" }); } catch (e) { return d.toISOString().slice(0, 10); }
+  }
+  function bookForm(pre) {
+    pre = pre || {};
+    var old = log.querySelector(".etc-form"); if (old) old.remove();
+    var v = S.veh, f = document.createElement("form"); f.className = "etc-form"; f.noValidate = true;
+    var svcOpts = SVC_FALLBACK.map(function (x) { return '<option value="' + x[0] + '"' + (pre.service === x[0] ? " selected" : "") + '>' + esc(x[1]) + '</option>'; }).join("");
+    var winOpts = ["any", "morning", "midday", "afternoon", "evening"].map(function (k) { return '<option value="' + k + '"' + ((pre.window || "any") === k ? " selected" : "") + '>' + esc(t("wins")[k]) + '</option>'; }).join("");
+    var inp = function (n, ph, extra) { return '<input name="' + n + '" placeholder="' + esc(ph) + '" aria-label="' + esc(ph) + '"' + (extra || "") + '>'; };
+    f.innerHTML = '<b>' + esc(t("bTitle")) + '</b>' +
+      '<select name="svc" aria-label="' + esc(t("bSvc")) + '"><option value="">' + esc(t("bSvc")) + '…</option>' + svcOpts + '</select>' +
+      '<div class="etc-seg" role="radiogroup" aria-label="' + esc(t("bWhere")) + '"><button type="button" data-w="shop">' + esc(t("bShop")) + '</button><button type="button" data-w="mobile">' + esc(t("bMobile")) + '</button></div>' +
+      '<div class="so" style="display:none;font-size:12.5px;color:#ffd166">' + esc(t("bShopOnly")) + '</div>' +
+      '<div class="etc-row"><input name="date" type="date" aria-label="' + esc(t("bDate")) + '" min="' + nyDate(0) + '" max="' + nyDate(30) + '"' + (pre.date ? ' value="' + esc(pre.date) + '"' : "") + '>' +
+      '<select name="win" aria-label="' + esc(t("bWin")) + '">' + winOpts + '</select></div>' +
+      '<div class="etc-row">' + inp("vy", t("vYear"), ' inputmode="numeric" maxlength="4" style="max-width:80px" value="' + esc(v.year || "") + '"') + inp("vm", t("vMake"), ' value="' + esc(v.make || "") + '"') + inp("vd", t("vModel"), ' value="' + esc(v.model || "") + '"') + '</div>' +
+      '<div class="mob" style="display:none;flex-direction:column;gap:8px">' + inp("addr", t("addr"), ' autocomplete="street-address"') + inp("zip", t("zip"), ' inputmode="numeric" maxlength="5" autocomplete="postal-code"') + '</div>' +
+      inp("name", t("name"), ' autocomplete="name"') + inp("phone", t("phone"), ' type="tel" inputmode="tel" autocomplete="tel"') + inp("email", t("email"), ' type="email" autocomplete="email"') +
+      '<textarea name="notes" rows="2" maxlength="300" placeholder="' + esc(t("bNote")) + '" aria-label="' + esc(t("bNote")) + '"></textarea>' +
+      '<label class="ck"><input type="checkbox" name="ok"><span>' + esc(t("ok")) + '</span></label>' +
+      '<label class="ck sms" style="display:none"><input type="checkbox" name="sms"><span></span></label>' +
+      '<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">' +
+      '<div class="er" role="alert"></div><button type="submit">' + esc(t("bSend")) + '</button>';
+    if (pre.notes) f.querySelector("[name=notes]").value = String(pre.notes).slice(0, 300);
+    var g = function (n) { return f.querySelector("[name=" + n + "]"); }, where = pre.location === "mobile" ? "mobile" : "shop";
+    function paintWhere() {
+      var so = !!SHOP_ONLY[g("svc").value]; if (so) where = "shop";
+      [].forEach.call(f.querySelectorAll(".etc-seg button"), function (b) { var on = b.getAttribute("data-w") === where; b.className = on ? "on" : ""; b.setAttribute("aria-pressed", on ? "true" : "false"); b.disabled = so && b.getAttribute("data-w") === "mobile"; });
+      f.querySelector(".mob").style.display = where === "mobile" ? "flex" : "none";
+      f.querySelector(".so").style.display = so ? "block" : "none";
+    }
+    [].forEach.call(f.querySelectorAll(".etc-seg button"), function (b) { b.addEventListener("click", function () { where = b.getAttribute("data-w"); paintWhere(); }); });
+    g("svc").addEventListener("change", paintWhere); paintWhere();
+    bkCfg().then(function (c) {
+      if (c && c.sms_consent_text) { var l = f.querySelector(".sms"); l.querySelector("span").textContent = c.sms_consent_text; l.style.display = "flex"; }
+    });
+    log.appendChild(f); log.scrollTop = log.scrollHeight;
+    gtag("event", "website_chat_book_open");
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var er = f.querySelector(".er"), bad = function (m) { er.textContent = m; };
+      var svc = g("svc").value, date = g("date").value, name = g("name").value.trim(), email = g("email").value.trim();
+      var phone = g("phone").value.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, ""), vm = g("vm").value.trim(), vd = g("vd").value.trim(), vy = g("vy").value.trim();
+      if (!svc) return bad(t("eSvc"));
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return bad(t("eDate"));
+      if (!vm || !vd) return bad(t("eVeh"));
+      var addr = g("addr").value.trim(), zip = g("zip").value.trim();
+      if (where === "mobile" && (addr.length < 5 || !/^\d{5}$/.test(zip))) return bad(t("eAddr"));
+      if (name.length < 2) return bad(t("eName"));
+      if (!/^[2-9]\d{9}$/.test(phone)) return bad(t("ePhone"));
+      if (!g("ok").checked) return bad(t("eOk"));
+      er.textContent = "";
+      var label = (SVC_FALLBACK.filter(function (x) { return x[0] === svc; })[0] || [svc, svc])[1];
+      var bits = [where === "shop" ? "AT SHOP" : "MOBILE: service at customer location", "WEBSITE CHAT"];
+      if (g("notes").value.trim()) bits.push(g("notes").value.trim());
+      var body = { name: name, phone: phone, service_type: svc, services: label, location_type: where, pref_date: date, pref_window: g("win").value,
+        address: where === "shop" ? "7712 W Oakland Park Blvd, Sunrise, FL" : addr, zip: where === "shop" ? "33351" : zip,
+        vehicle_make: vm, vehicle_model: vd, notes: bits.join(" | ").slice(0, 500), consent: true, sms_consent: g("sms").checked, lang: lang, website: g("website").value };
+      if (/^\d{4}$/.test(vy)) body.vehicle_year = vy;
+      if (email) body.email = email;
+      var btn = f.querySelector("button[type=submit]"); btn.disabled = true;
+      fetch(INTAKE, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok && j && j.ok !== false, j: j }; }); })
+        .then(function (x) {
+          if (!x.ok) { bad((x.j && x.j.message) || t("err")); btn.disabled = false; return; }
+          f.remove(); say("a", t("bDone"), { acts: ["call"] });
+          gtag("event", "generate_lead", { form_name: "website_chat_booking" });
+          try {
+            var src = JSON.parse(localStorage.getItem("et_src_first") || sessionStorage.getItem("et_src_first") || "null") || {};
+            src.form_name = "website_chat_booking";
+            fetch(SRC, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ phone: phone, email: email || undefined, source: src }) }).catch(function () {});
+          } catch (e2) {}
+        })
+        .catch(function () { bad(t("err")); btn.disabled = false; });
     });
   }
 })();
