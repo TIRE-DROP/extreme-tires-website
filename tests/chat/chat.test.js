@@ -251,3 +251,22 @@ test('site_guide learns new pages from the Shopify sitemap', withEnv({}, async (
   const r = await readTool().run({ url: 'https://extremetires.com/pages/caliper-painting-special' }, ctx);
   assert.match(r.text, /any color/);
 }));
+
+test('start_booking opens a prefilled booking form; shop-only services stay at the shop', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  let n = 0;
+  chat._anthropic = { beta: { messages: { create: async (p) => {
+    n++;
+    if (n === 1) { assert.ok(p.tools.some(t => t.name === 'start_booking')); return { stop_reason: 'tool_use', content: [{ type: 'tool_use', id: 'b1', name: 'start_booking', input: { service: 'brake_repair', location: 'mobile', date: '2026-12-15', window: 'morning', notes: 'squeaky brakes' } }] }; }
+    return { stop_reason: 'end_turn', content: [{ type: 'text', text: 'The booking form is below.' }] };
+  } } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'can I book brakes tuesday morning' }] } })).json();
+  assert.deepStrictEqual(j.form, { type: 'book', service: 'brake_repair', location: 'shop', date: '2026-12-15', window: 'morning', notes: 'squeaky brakes' });
+  assert.ok(j.actions.includes('book'));
+}));
+
+test('guided mode still opens the booking or quote form', withEnv({ CHAT_ENABLED: '1' }, async () => {
+  const b = (await call({ body: { messages: [{ role: 'user', content: 'I want to book an appointment' }] } })).json();
+  assert.strictEqual(b.mode, 'guided'); assert.strictEqual(b.form.type, 'book');
+  const q = (await call({ body: { messages: [{ role: 'user', content: 'can I get a quote on tires' }] } })).json();
+  assert.strictEqual(q.form.type, 'quote');
+}));
