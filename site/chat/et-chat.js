@@ -18,18 +18,18 @@
   if (me && me.getAttribute("data-key")) KEY = me.getAttribute("data-key");
 
   var T = {
-    en: { open: "Wheel help", title: "Wheel Fit Assistant", sub: "Wheels that fit your ride, with real prices", year: "Year", make: "Make", model: "Model",
-      hello: "Hi! Pick your vehicle and I'll show you wheels that fit, with prices. You can also ask me about bolt patterns, offset or sizes.",
-      ph: "Ask about wheels or fitment…", send: "Send", chips: ["What wheels fit my car?", "20\" wheels under $300", "What's my bolt pattern?", "Talk to a person"],
+    en: { open: "Ask a tech", title: "Extreme Tires Assistant", sub: "Wheels, tires, lifts & repairs", year: "Year", make: "Make", model: "Model",
+      hello: "Hi! Ask me anything about wheels, tires, lift kits or car repairs. Pick your vehicle above and I can show you wheels that fit, with prices.",
+      ph: "Ask about wheels, tires, lifts, repairs…", send: "Send", chips: ["What wheels fit my car?", "Leveling kit vs lift kit?", "Why does my car shake?", "Talk to a person"],
       quote: "Get a quote", call: "Call " + PHONE, book: "Book install", wheels: "See all wheels", each: "each", stock: { in_stock: "In stock", low: "Low stock", call: "Call for stock" },
       think: "Checking our catalog…", err: "Sorry, I couldn't reach the shop's catalog. Call us at " + PHONE + ".",
       qTitle: "Get a quote", qFor: "For", name: "Name", phone: "Mobile phone", email: "E-mail (optional)", note: "Anything else? (tires, lift, timing…)",
       ok: "It is OK to call or e-mail me about this request.", qSend: "Send my quote request", qDone: "Got it! Our team will reach out shortly. Need it now? Call " + PHONE + ".",
       eName: "Please enter your name.", ePhone: "Please enter a 10-digit phone number.", eOk: "Please tick the box so we may contact you about this request.",
       fine: "Prices are per wheel. Tires, mounting, balancing and tax not included. Our team confirms fitment before install.", close: "Close chat", lang: "ES" },
-    es: { open: "Ayuda con rines", title: "Asistente de Rines", sub: "Rines que le sirven a su carro, con precios reales", year: "Año", make: "Marca", model: "Modelo",
-      hello: "¡Hola! Elija su vehículo y le muestro los rines que le sirven, con precios. También puede preguntarme por el patrón de tornillos, offset o medidas.",
-      ph: "Pregunte sobre rines o medidas…", send: "Enviar", chips: ["¿Qué rines le sirven a mi carro?", "Rines de 20\" por menos de $300", "¿Cuál es mi patrón de tornillos?", "Hablar con una persona"],
+    es: { open: "Pregunte a un técnico", title: "Asistente Extreme Tires", sub: "Rines, gomas, lifts y reparaciones", year: "Año", make: "Marca", model: "Modelo",
+      hello: "¡Hola! Pregúnteme lo que quiera sobre rines, gomas, lift kits o reparaciones. Elija su vehículo arriba y le muestro los rines que le sirven, con precios.",
+      ph: "Pregunte sobre rines, gomas, lifts, reparaciones…", send: "Enviar", chips: ["¿Qué rines le sirven a mi carro?", "¿Leveling kit o lift kit?", "¿Por qué tiembla mi carro?", "Hablar con una persona"],
       quote: "Pedir cotización", call: "Llamar " + PHONE, book: "Reservar instalación", wheels: "Ver todos los rines", each: "c/u", stock: { in_stock: "En inventario", low: "Pocas unidades", call: "Llame para inventario" },
       think: "Buscando en nuestro catálogo…", err: "Disculpe, no pude conectar con el catálogo. Llámenos al " + PHONE + ".",
       qTitle: "Pedir cotización", qFor: "Para", name: "Nombre", phone: "Celular", email: "Correo (opcional)", note: "¿Algo más? (gomas, lift, cuándo…)",
@@ -106,7 +106,7 @@
     if (win) { win.hidden = false; fab.hidden = true; input.focus(); return; }
     fab.hidden = true;
     win = document.createElement("div"); win.className = "etc-win"; win.setAttribute("role", "dialog"); win.setAttribute("aria-label", t("title"));
-    root.appendChild(win); draw(); gtag("event", "wheel_chat_open");
+    root.appendChild(win); draw(); gtag("event", "website_chat_open");
     if (!S.msgs.length) say("a", t("hello"));
     loadYears();
   }
@@ -163,7 +163,7 @@
     list.forEach(function (k) {
       var a;
       if (k === "quote") { a = document.createElement("button"); a.type = "button"; a.className = "pri"; a.textContent = t("quote"); a.addEventListener("click", form); }
-      else if (k === "call") { a = document.createElement("a"); a.href = TEL; a.textContent = t("call"); a.addEventListener("click", function () { gtag("event", "wheel_chat_call"); }); }
+      else if (k === "call") { a = document.createElement("a"); a.href = TEL; a.textContent = t("call"); a.addEventListener("click", function () { gtag("event", "website_chat_call"); }); }
       else if (k === "book") { a = document.createElement("a"); a.href = BOOK; a.textContent = t("book"); }
       else if (k === "wheels") { a = document.createElement("a"); a.href = (S.cfg && S.cfg.wheelsUrl) || "https://extremetires.com/pages/wheels"; a.textContent = t("wheels"); }
       if (a) w.appendChild(a);
@@ -186,7 +186,7 @@
         if (!j || !j.reply) { say("a", (j && j.reply) || t("err"), { acts: ["call"] }); return; }
         if (j.quoteWheel) S.quoteWheel = j.quoteWheel;
         say("a", j.reply, { cards: j.cards, acts: j.actions });
-        gtag("event", "wheel_chat_message", { mode: j.mode || "" });
+        gtag("event", "website_chat_message", { mode: j.mode || "" });
       })
       .catch(function () { wait.remove(); say("a", t("err"), { acts: ["call"] }); })
       .then(function () { S.busy = false; sendBtn.disabled = false; });
@@ -213,10 +213,11 @@
       if (!/^[2-9]\d{9}$/.test(phone)) { er.textContent = t("ePhone"); return; }
       if (!g("ok").checked) { er.textContent = t("eOk"); return; }
       er.textContent = "";
-      var bits = ["AT SHOP", "WHEEL CHAT"];
+      var bits = ["AT SHOP", "WEBSITE CHAT"], lastQ = S.msgs.filter(function (m) { return m.role === "u"; }).pop();
       if (w) bits.push("Wheel: " + [w.name, w.size, w.sku ? "SKU " + w.sku : "", w.price != null ? money(w.price) + " each" : ""].filter(Boolean).join(", "));
+      if (lastQ && !w) bits.push("Asked: " + lastQ.text.slice(0, 160));
       if (g("notes").value.trim()) bits.push(g("notes").value.trim());
-      var body = { kind: "quote", name: name, phone: phone, services: "Wheels", location_type: "shop", timing: "Just pricing for now", notes: bits.join(" | ").slice(0, 500),
+      var body = { kind: "quote", name: name, phone: phone, services: w ? "Wheels" : "Website chat question", location_type: "shop", timing: "Just pricing for now", notes: bits.join(" | ").slice(0, 500),
         consent: true, lang: lang, website: g("website").value };
       if (email) body.email = email;
       if (v.year) body.vehicle_year = String(v.year); if (v.make) body.vehicle_make = v.make; if (v.model) body.vehicle_model = v.model;
@@ -226,10 +227,10 @@
         .then(function (x) {
           if (!x.ok) { er.textContent = (x.j && x.j.message) || t("err"); btn.disabled = false; return; }
           f.remove(); say("a", t("qDone"), { acts: ["call"] });
-          gtag("event", "generate_lead", { form_name: "wheel_chat" });
+          gtag("event", "generate_lead", { form_name: "website_chat" });
           try {   /* where the visitor came from, filed on this request (same as the site's other forms) */
             var src = JSON.parse(localStorage.getItem("et_src_first") || sessionStorage.getItem("et_src_first") || "null") || {};
-            src.form_name = "wheel_chat";
+            src.form_name = "website_chat";
             fetch(SRC, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ phone: phone, email: email || undefined, source: src }) }).catch(function () {});
           } catch (e2) {}
         })

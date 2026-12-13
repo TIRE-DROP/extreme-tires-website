@@ -91,7 +91,7 @@ test('AI mode: tools run against real data and cards only carry SKUs the tools r
   assert.ok(j.quoteWheel && j.quoteWheel.sku === j.cards[0].sku);
   assert.strictEqual(sent[0].messages[0].role, 'system');
   assert.strictEqual(sent[0].messages[1].role, 'user', 'greeting is not sent as the first turn');
-  assert.match(sent[0].messages[0].content, /Never invent fitment/);
+  assert.match(sent[0].messages[0].content, /Never guess them/);
   assert.ok(!/nip|cost/i.test(r.body));
   assert.ok(!sent.some(b => /nip|dealerCost/i.test(JSON.stringify(b.messages))), 'cost reached the AI');
 }));
