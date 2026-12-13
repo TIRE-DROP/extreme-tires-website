@@ -16,7 +16,7 @@ async function call({ method = 'POST', body, origin = 'https://extremetires.com'
 }
 function withEnv(env, fn) {
   return async () => {
-    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
+    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_PROXY_SECRET', 'CLAUDE_PROXY_URL', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
     const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
     keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30' }, env);
     chat._reset(); C._resetRateLimit(); chat._fetch = null; chat._anthropic = null;
@@ -179,4 +179,23 @@ test('Claude API error or refusal falls back to guided', withEnv({ CHAT_ENABLED:
   chat._anthropic = { beta: { messages: { create: async () => ({ stop_reason: 'refusal', content: [] }) } } };
   const j = (await call({ body: { messages: [{ role: 'user', content: 'what fits' }], vehicle: VEH } })).json();
   assert.strictEqual(j.mode, 'guided'); assert.ok(j.cards.length > 0);
+}));
+
+test('shared-key proxy: real SDK request goes to the Supabase proxy with the secret and betas in the body', withEnv({ CHAT_ENABLED: '1', CLAUDE_PROXY_SECRET: 'sec', ANTHROPIC_API_KEY: 'ignored' }, async () => {
+  const calls = [];
+  chat._fetch = async (url, init) => {
+    calls.push({ url, init });
+    return new Response(JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: 'claude-opus-5-5', stop_reason: 'end_turn', content: [{ type: 'text', text: 'Hi from proxy' }], usage: { input_tokens: 1, output_tokens: 1 } }), { status: 200, headers: { 'content-type': 'application/json' } });
+  };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'leveling kit vs lift kit?' }] } })).json();
+  assert.strictEqual(j.mode, 'ai'); assert.strictEqual(j.reply, 'Hi from proxy');
+  assert.strictEqual(calls.length, 1);
+  assert.match(calls[0].url, /functions\/v1\/claude\?act=proxy$/);
+  assert.strictEqual(calls[0].init.headers['x-ai-secret'], 'sec');
+  const b = JSON.parse(calls[0].init.body);
+  assert.strictEqual(b.model, 'claude-opus-5-5'); assert.deepStrictEqual(b.betas, ['server-side-fallback-2026-07-01']); assert.strictEqual(b.fallbacks, 'default');
+  // proxy says off / cap -> guided
+  chat._fetch = async () => new Response(JSON.stringify({ error: 'cap' }), { status: 503, headers: { 'content-type': 'application/json' } });
+  const g = (await call({ body: { messages: [{ role: 'user', content: 'hi' }] } })).json();
+  assert.strictEqual(g.mode, 'guided');
 }));

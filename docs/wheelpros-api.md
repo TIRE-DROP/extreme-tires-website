@@ -139,6 +139,6 @@ Code: `lib/chat/chat.js` (server), `site/chat/et-chat.js` (widget, served at `/c
 - Limits: 20 messages a minute per IP per instance, 16 turns of history, 600 characters a message, 4 tool rounds a turn.
 
 ### Claude API (Dec 13 2026)
-- With `ANTHROPIC_API_KEY` set (Vercel env, production + preview), the assistant calls the Claude API through `@anthropic-ai/sdk` (model `CHAT_MODEL`, default `claude-opus-5-5`, effort low, server-side refusal fallback on). Without it, it falls back to Vercel AI Gateway, then to guided (no-AI) mode.
+- With `CLAUDE_PROXY_SECRET` set, requests go through the Supabase `claude?act=proxy` function (one shared key from the ops app, daily cap, on/off switch, spend log `web_chat`). Else with `ANTHROPIC_API_KEY` set (Vercel env), the assistant calls the Claude API through `@anthropic-ai/sdk` (model `CHAT_MODEL`, default `claude-opus-5-5`, effort low, server-side refusal fallback on). Without it, it falls back to Vercel AI Gateway, then to guided (no-AI) mode.
 - The site now has a `package.json` (only that SDK) and installs with `npm ci`.
 - Site knowledge: `lib/chat/site-guide.json` (80 extremetires.com pages, tools and blog guides). Re-pull from Shopify when pages or guides are added.
