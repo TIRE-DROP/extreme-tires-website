@@ -127,3 +127,12 @@ Required: `type=wheel|tire`.
 - `GET /products/v1/search/{wheel|tire}`, `GET /products/v1/details/{sku}`, `GET /products/v1/brands?type=`
 - `GET /vehicles/v1/years[/{y}/makes[/{make}/models[/{model}/submodels]]]?type=wheel|tire`
 - `POST /pricings/v1/search` `{filters:{sku[],company,customer,currency},limit,priceType:["msrp"]}`. This is only called when the product data comes back without prices.
+
+## Wheel fit chat (`/api/chat/`, Dec 13 2026)
+Code: `lib/chat/chat.js` (server), `site/chat/et-chat.js` (widget, served at `/chat/et-chat.js`), `site/chat/index.html` (preview page at `/chat/`). Tests: `node --test tests/chat/*.test.js`.
+- **Off switch:** nothing answers unless `CHAT_ENABLED=1`. While off, a page opened with `?etchat=<CHAT_PREVIEW_KEY>` still shows it (preview). To turn on for everyone: set `CHAT_ENABLED=1` and redeploy. To turn off: remove it (or `0`) and redeploy.
+- **Data only from our tools:** Wheel Pros vehicle search (`/search/`), product details (`/product/`) and Wheel-Size factory sizes (`/sizes/?factoryOnly=1`), run in-process. Wheel cards are built server-side from tool results only. ATD stays hidden (same `ATD_WHEELS` switch). No cost ever leaves the proxy.
+- **AI:** Vercel AI Gateway, OpenAI-compatible Chat Completions, model `CHAT_MODEL` (default `anthropic/claude-haiku-5.5`). Auth = the function's OIDC token (`x-vercel-oidc-token`), or `AI_GATEWAY_API_KEY`. `CHAT_AI_OFF=1` or any AI failure = guided mode (fixed wording, same real data, quote/call buttons).
+- **Leads:** the widget's quote form posts to Supabase `booking-intake` (`kind: "quote"`, `services: "Wheels"`, notes start `AT SHOP | WHEEL CHAT | Wheel: ...`), then `lead-source` with `form_name: "wheel_chat"`. It lands in the ops app Website tab and sends the staff lead text like the site's quote form.
+- **Embed on Shopify:** `<script src="https://extreme-tires-website.vercel.app/chat/et-chat.js" defer></script>` before `</body>` in `layout/et-v6.liquid`. Safe while off (draws nothing). It sits above the phone `#actionbar`.
+- Limits: 20 messages a minute per IP per instance, 16 turns of history, 600 characters a message, 4 tool rounds a turn.

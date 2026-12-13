@@ -1,0 +1,239 @@
+/* et-chat.js  Extreme Tires wheel fitment chat (Dec 13 2026)
+   Embed on extremetires.com (one line, before </body>):
+     <script src="https://extreme-tires-website.vercel.app/chat/et-chat.js" defer></script>
+   It asks /api/chat/ first. The bubble shows ONLY when the chat is switched on (Vercel env CHAT_ENABLED=1) or the page was opened
+   with ?etchat=<preview key> (kept for the tab in sessionStorage). Off = nothing is drawn, no other calls are made.
+   Data: the year / make / model pick lists come from /api/wheelpros/vehicle/ (same as the wheel finder). Answers, wheel cards and
+   prices come from /api/chat/ (Wheel Pros fitment + Wheel-Size factory sizes; never made up). The quote form posts to the same
+   booking-intake door as the website's quote form (kind "quote"), so the lead shows up in the ops app like any other website quote. */
+(function () {
+  "use strict";
+  if (window.__etChat) return; window.__etChat = true;
+  var me = document.currentScript, base = (me && me.src ? me.src.replace(/\/chat\/et-chat\.js.*$/, "") : "https://extreme-tires-website.vercel.app");
+  var API = base + "/api/chat/", VEH = base + "/api/wheelpros/vehicle/";
+  var INTAKE = "https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/booking-intake", SRC = "https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/lead-source";
+  var PHONE = "(954) 773-1896", TEL = "tel:+19547731896", BOOK = "https://extremetires.com/#schedule";
+  var KEY = "";
+  try { var q = new URLSearchParams(location.search).get("etchat"); if (q) sessionStorage.setItem("et_chat_key", q); KEY = sessionStorage.getItem("et_chat_key") || ""; } catch (e) {}
+  if (me && me.getAttribute("data-key")) KEY = me.getAttribute("data-key");
+
+  var T = {
+    en: { open: "Wheel help", title: "Wheel Fit Assistant", sub: "Wheels that fit your ride, with real prices", year: "Year", make: "Make", model: "Model",
+      hello: "Hi! Pick your vehicle and I'll show you wheels that fit, with prices. You can also ask me about bolt patterns, offset or sizes.",
+      ph: "Ask about wheels or fitment…", send: "Send", chips: ["What wheels fit my car?", "20\" wheels under $300", "What's my bolt pattern?", "Talk to a person"],
+      quote: "Get a quote", call: "Call " + PHONE, book: "Book install", wheels: "See all wheels", each: "each", stock: { in_stock: "In stock", low: "Low stock", call: "Call for stock" },
+      think: "Checking our catalog…", err: "Sorry, I couldn't reach the shop's catalog. Call us at " + PHONE + ".",
+      qTitle: "Get a quote", qFor: "For", name: "Name", phone: "Mobile phone", email: "E-mail (optional)", note: "Anything else? (tires, lift, timing…)",
+      ok: "It is OK to call or e-mail me about this request.", qSend: "Send my quote request", qDone: "Got it! Our team will reach out shortly. Need it now? Call " + PHONE + ".",
+      eName: "Please enter your name.", ePhone: "Please enter a 10-digit phone number.", eOk: "Please tick the box so we may contact you about this request.",
+      fine: "Prices are per wheel. Tires, mounting, balancing and tax not included. Our team confirms fitment before install.", close: "Close chat", lang: "ES" },
+    es: { open: "Ayuda con rines", title: "Asistente de Rines", sub: "Rines que le sirven a su carro, con precios reales", year: "Año", make: "Marca", model: "Modelo",
+      hello: "¡Hola! Elija su vehículo y le muestro los rines que le sirven, con precios. También puede preguntarme por el patrón de tornillos, offset o medidas.",
+      ph: "Pregunte sobre rines o medidas…", send: "Enviar", chips: ["¿Qué rines le sirven a mi carro?", "Rines de 20\" por menos de $300", "¿Cuál es mi patrón de tornillos?", "Hablar con una persona"],
+      quote: "Pedir cotización", call: "Llamar " + PHONE, book: "Reservar instalación", wheels: "Ver todos los rines", each: "c/u", stock: { in_stock: "En inventario", low: "Pocas unidades", call: "Llame para inventario" },
+      think: "Buscando en nuestro catálogo…", err: "Disculpe, no pude conectar con el catálogo. Llámenos al " + PHONE + ".",
+      qTitle: "Pedir cotización", qFor: "Para", name: "Nombre", phone: "Celular", email: "Correo (opcional)", note: "¿Algo más? (gomas, lift, cuándo…)",
+      ok: "Está bien que me llamen o me envíen un correo electrónico sobre esta solicitud.", qSend: "Enviar solicitud", qDone: "¡Listo! Nuestro equipo le contactará pronto. ¿Lo necesita ya? Llame al " + PHONE + ".",
+      eName: "Escriba su nombre.", ePhone: "Escriba un número de 10 dígitos.", eOk: "Marque la casilla para que podamos comunicarnos con usted sobre esta solicitud.",
+      fine: "Precio por rin. No incluye gomas, montaje, balanceo ni impuestos. Nuestro equipo confirma la medida antes de instalar.", close: "Cerrar chat", lang: "EN" }
+  };
+  var lang = /^es/i.test(document.documentElement.lang || "") ? "es" : "en";
+  try { var sl = sessionStorage.getItem("et_chat_lang"); if (sl === "es" || sl === "en") lang = sl; } catch (e) {}
+  var S = { msgs: [], veh: { year: "", make: "", model: "" }, busy: false, quoteWheel: null, cfg: null };
+  function t(k) { return T[lang][k]; }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function getJSON(url) { return fetch(url, { credentials: "omit" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function money(n) { return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
+  function gtag() { try { if (window.gtag) window.gtag.apply(null, arguments); } catch (e) {} }
+
+  getJSON(API + (KEY ? "?key=" + encodeURIComponent(KEY) : "")).then(function (c) { S.cfg = c; if (c && (c.enabled || c.preview)) boot(); }).catch(function () {});
+
+  function css() {
+    var s = document.createElement("style");
+    s.textContent = [
+      ".etc,.etc *{box-sizing:border-box;font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}",
+      ".etc-fab{position:fixed;right:16px;bottom:calc(16px + var(--etc-lift,0px));z-index:2147483000;display:flex;align-items:center;gap:8px;background:#e3161b;color:#fff;border:0;border-radius:999px;padding:12px 18px 12px 14px;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase;font-style:italic;box-shadow:0 10px 28px rgba(0,0,0,.45);cursor:pointer}",
+      ".etc-fab svg{width:24px;height:24px}.etc-fab:focus-visible,.etc button:focus-visible,.etc a:focus-visible,.etc select:focus-visible,.etc input:focus-visible,.etc textarea:focus-visible{outline:2px solid #FCD12A;outline-offset:2px}",
+      ".etc-win{position:fixed;right:16px;bottom:calc(16px + var(--etc-lift,0px));z-index:2147483001;width:400px;max-width:calc(100vw - 24px);height:min(640px,calc(100dvh - 32px - var(--etc-lift,0px)));background:#0d0d0e;color:#f2f2f2;border:1px solid #2a2a2c;border-radius:16px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6)}",
+      "@media (max-width:560px){.etc-win{right:0;left:0;bottom:0;width:100%;max-width:none;height:100dvh;border-radius:0}}",
+      ".etc-hd{display:flex;align-items:center;gap:10px;padding:12px 14px;background:linear-gradient(90deg,#1a0a0b,#0d0d0e);border-bottom:2px solid #e3161b}",
+      ".etc-hd b{display:block;font-style:italic;text-transform:uppercase;font-weight:900;letter-spacing:.03em;font-size:15px}.etc-hd small{color:#a9a9ad;font-size:11.5px}",
+      ".etc-hd .sp{flex:1}.etc-ib{background:transparent;border:1px solid #3a3a3d;color:#f2f2f2;border-radius:8px;min-width:36px;height:36px;font-weight:800;cursor:pointer}",
+      ".etc-veh{display:grid;grid-template-columns:76px 1fr 1fr;gap:6px;padding:10px 12px;border-bottom:1px solid #222}",
+      ".etc-veh select{width:100%;height:40px;background:#1a1a1c;color:#f2f2f2;border:1px solid #333;border-radius:8px;padding:0 6px;font-size:14px}",
+      ".etc-log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}",
+      ".etc-m{max-width:88%;padding:10px 12px;border-radius:12px;font-size:14px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word}",
+      ".etc-m.u{align-self:flex-end;background:#e3161b;color:#fff;border-bottom-right-radius:4px}.etc-m.a{align-self:flex-start;background:#1c1c1e;border-bottom-left-radius:4px}",
+      ".etc-m.dim{color:#a9a9ad;font-style:italic}",
+      ".etc-cards{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 6px;scroll-snap-type:x mandatory}.etc-cards::-webkit-scrollbar{height:4px}.etc-cards::-webkit-scrollbar-thumb{background:#333;border-radius:2px}",
+      ".etc-card{flex:0 0 200px;scroll-snap-align:start;background:#161618;border:1px solid #2a2a2c;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}",
+      ".etc-card .im{height:130px;background:#fff center/contain no-repeat}.etc-card .bd{padding:9px 10px;display:flex;flex-direction:column;gap:4px;flex:1}",
+      ".etc-card .nm{font-weight:800;font-size:13px;line-height:1.25}.etc-card .sz{font-size:12px;color:#bdbdc1}.etc-card .pr{font-size:17px;font-weight:900;color:#FCD12A}.etc-card .pr small{font-size:11px;color:#a9a9ad;font-weight:600}",
+      ".etc-card .st{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#7bd88f}.etc-card .st.low{color:#FCD12A}.etc-card .st.call{color:#a9a9ad}",
+      ".etc-card button{margin-top:auto;background:#e3161b;color:#fff;border:0;border-radius:8px;height:36px;font-weight:800;font-size:12.5px;cursor:pointer}",
+      ".etc-acts{display:flex;flex-wrap:wrap;gap:6px}.etc-acts a,.etc-acts button{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;border-radius:999px;border:1.5px solid #e3161b;background:transparent;color:#fff;font-weight:800;font-size:12.5px;text-decoration:none;cursor:pointer}",
+      ".etc-acts .pri{background:#e3161b}",
+      ".etc-chips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px}.etc-chips button{flex:none;background:#1a1a1c;border:1px solid #333;color:#ddd;border-radius:999px;padding:7px 12px;font-size:12.5px;cursor:pointer}",
+      ".etc-in{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #222}",
+      ".etc-in input{flex:1;height:44px;background:#1a1a1c;color:#f2f2f2;border:1px solid #333;border-radius:10px;padding:0 12px;font-size:16px}",
+      ".etc-in button{height:44px;padding:0 16px;background:#e3161b;color:#fff;border:0;border-radius:10px;font-weight:800;cursor:pointer}.etc-in button:disabled{opacity:.5}",
+      ".etc-form{background:#161618;border:1px solid #2a2a2c;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:13.5px}",
+      ".etc-form b{font-style:italic;text-transform:uppercase}.etc-form input,.etc-form textarea{width:100%;background:#0d0d0e;color:#f2f2f2;border:1px solid #333;border-radius:8px;padding:10px;font-size:16px}",
+      ".etc-form label.ck{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;color:#cfcfd3}.etc-form label.ck input{width:20px;height:20px;flex:none;margin:0}",
+      ".etc-form .er{color:#ff6b6b;font-size:12.5px;min-height:0}.etc-form button{height:44px;background:#e3161b;color:#fff;border:0;border-radius:10px;font-weight:800;cursor:pointer}",
+      ".etc-fine{font-size:11px;color:#8b8d92;padding:0 12px 6px}",
+      "@media (prefers-reduced-motion:no-preference){.etc-win{animation:etcIn .18s ease-out}}@keyframes etcIn{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}"
+    ].join("");
+    document.head.appendChild(s);
+  }
+  var WHEEL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2.5v7M12 14.5v7M2.5 12h7M14.5 12h7M5.3 5.3l4.9 4.9M13.8 13.8l4.9 4.9M18.7 5.3l-4.9 4.9M10.2 13.8l-4.9 4.9"/></svg>';
+
+  var root, fab, win, log, ysel, msel, dsel, input, sendBtn, chipsEl;
+  function lift() {   /* keep clear of the site's fixed bottom bar on phones */
+    var b = document.getElementById("actionbar"), h = 0;
+    if (b) { var r = b.getBoundingClientRect(), cs = getComputedStyle(b); if (cs.display !== "none" && cs.visibility !== "hidden" && r.height && r.bottom >= window.innerHeight - 2) h = Math.round(r.height); }
+    document.documentElement.style.setProperty("--etc-lift", h + "px");
+  }
+  function boot() {
+    css();
+    root = document.createElement("div"); root.className = "etc"; document.body.appendChild(root);
+    fab = document.createElement("button"); fab.type = "button"; fab.className = "etc-fab"; fab.setAttribute("aria-haspopup", "dialog");
+    fab.addEventListener("click", open); root.appendChild(fab); paintFab();
+    lift(); window.addEventListener("resize", lift); window.addEventListener("scroll", lift, { passive: true }); setTimeout(lift, 1500);
+  }
+  function paintFab() { fab.innerHTML = WHEEL + "<span>" + esc(t("open")) + "</span>"; }
+  function open() {
+    if (win) { win.hidden = false; fab.hidden = true; input.focus(); return; }
+    fab.hidden = true;
+    win = document.createElement("div"); win.className = "etc-win"; win.setAttribute("role", "dialog"); win.setAttribute("aria-label", t("title"));
+    root.appendChild(win); draw(); gtag("event", "wheel_chat_open");
+    if (!S.msgs.length) say("a", t("hello"));
+    loadYears();
+  }
+  function close() { win.hidden = true; fab.hidden = false; fab.focus(); }
+  function draw() {
+    win.innerHTML = '<div class="etc-hd">' + WHEEL.replace("<svg", '<svg style="width:28px;height:28px;color:#e3161b;flex:none"') + '<div><b>' + esc(t("title")) + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
+      '<button type="button" class="etc-ib" data-lang aria-label="Español / English">' + t("lang") + '</button><button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
+      '<div class="etc-veh"><select aria-label="' + esc(t("year")) + '" data-y><option value="">' + esc(t("year")) + '</option></select><select aria-label="' + esc(t("make")) + '" data-mk disabled><option value="">' + esc(t("make")) + '</option></select><select aria-label="' + esc(t("model")) + '" data-md disabled><option value="">' + esc(t("model")) + '</option></select></div>' +
+      '<div class="etc-log" aria-live="polite"></div><div class="etc-fine">' + esc(t("fine")) + '</div><div class="etc-chips"></div>' +
+      '<form class="etc-in"><input type="text" maxlength="500" autocomplete="off" placeholder="' + esc(t("ph")) + '" aria-label="' + esc(t("ph")) + '"><button type="submit">' + esc(t("send")) + '</button></form>';
+    log = win.querySelector(".etc-log"); ysel = win.querySelector("[data-y]"); msel = win.querySelector("[data-mk]"); dsel = win.querySelector("[data-md]");
+    input = win.querySelector(".etc-in input"); sendBtn = win.querySelector(".etc-in button"); chipsEl = win.querySelector(".etc-chips");
+    win.querySelector("[data-x]").addEventListener("click", close);
+    win.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+    win.querySelector("[data-lang]").addEventListener("click", function () { lang = lang === "en" ? "es" : "en"; try { sessionStorage.setItem("et_chat_lang", lang); } catch (e) {} var keep = S.msgs.slice(); draw(); paintFab(); S.msgs = []; keep.forEach(function (m) { S.msgs.push(m); paint(m); }); refillVeh(); });
+    win.querySelector(".etc-in").addEventListener("submit", function (e) { e.preventDefault(); var v = input.value.trim(); if (v) { input.value = ""; ask(v); } });
+    ysel.addEventListener("change", function () { S.veh = { year: ysel.value, make: "", model: "" }; loadMakes(); });
+    msel.addEventListener("change", function () { S.veh.make = msel.value; S.veh.model = ""; loadModels(); });
+    dsel.addEventListener("change", function () { S.veh.model = dsel.value; if (S.veh.model) ask(lang === "es" ? "Mi vehículo: " + S.veh.year + " " + S.veh.make + " " + S.veh.model : "My vehicle: " + S.veh.year + " " + S.veh.make + " " + S.veh.model); });
+    t("chips").forEach(function (c, i) { var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.addEventListener("click", function () { if (i === 3) { showActs(["quote", "call"]); return; } ask(c); }); chipsEl.appendChild(b); });
+    input.focus();
+  }
+  function opts(sel, list, label, val) { sel.innerHTML = '<option value="">' + esc(label) + '</option>' + list.map(function (x) { return '<option' + (String(x) === String(val) ? " selected" : "") + '>' + esc(x) + '</option>'; }).join(""); sel.disabled = !list.length; }
+  var cache = {};
+  function veh(qs) { return cache[qs] ? Promise.resolve(cache[qs]) : getJSON(VEH + (qs ? "?" + qs : "")).then(function (j) { cache[qs] = j; return j; }); }
+  function loadYears() { veh("").then(function (j) { opts(ysel, (j.years || []).filter(function (y) { return y >= 1990; }), t("year"), S.veh.year); }).catch(function () {}); }
+  function loadMakes() { opts(msel, [], t("make")); opts(dsel, [], t("model")); if (!S.veh.year) return; veh("year=" + S.veh.year).then(function (j) { opts(msel, j.makes || [], t("make"), S.veh.make); }).catch(function () {}); }
+  function loadModels() { opts(dsel, [], t("model")); if (!S.veh.make) return; veh("year=" + S.veh.year + "&make=" + encodeURIComponent(S.veh.make)).then(function (j) { opts(dsel, j.models || [], t("model"), S.veh.model); }).catch(function () {}); }
+  function refillVeh() { loadYears(); if (S.veh.year) veh("year=" + S.veh.year).then(function (j) { opts(msel, j.makes || [], t("make"), S.veh.make); }); if (S.veh.make) veh("year=" + S.veh.year + "&make=" + encodeURIComponent(S.veh.make)).then(function (j) { opts(dsel, j.models || [], t("model"), S.veh.model); }); }
+
+  function say(role, text, extra) { var m = { role: role, text: text, cards: extra && extra.cards, acts: extra && extra.acts }; S.msgs.push(m); paint(m); return m; }
+  function paint(m) {
+    var d = document.createElement("div"); d.className = "etc-m " + (m.role === "u" ? "u" : "a"); d.textContent = m.text; log.appendChild(d);
+    if (m.cards && m.cards.length) log.appendChild(cards(m.cards));
+    if (m.acts && m.acts.length) log.appendChild(acts(m.acts));
+    log.scrollTop = log.scrollHeight;
+  }
+  function cards(list) {
+    var w = document.createElement("div"); w.className = "etc-cards";
+    list.forEach(function (c) {
+      var el = document.createElement("div"); el.className = "etc-card";
+      var st = c.stock === "in_stock" || c.stock === "low" ? c.stock : "call";
+      el.innerHTML = '<div class="im"' + (c.image ? ' style="background-image:url(' + esc(JSON.stringify(String(c.image))) + ')"' : "") + ' role="img" aria-label="' + esc(c.name) + '"></div><div class="bd"><div class="nm">' + esc(c.name) + '</div>' +
+        '<div class="sz">' + esc([c.size, c.boltPattern, c.offset != null ? (c.offset > 0 ? "+" : "") + c.offset + "mm" : "", c.finish].filter(Boolean).join(" · ")) + '</div>' +
+        '<div class="pr">' + (c.price != null ? esc(money(c.price)) + ' <small>' + esc(t("each")) + '</small>' : '<small>' + esc(c.priceLabel || "Call for price") + '</small>') + '</div>' +
+        '<div class="st ' + st + '">' + esc(t("stock")[st]) + '</div><button type="button">' + esc(t("quote")) + '</button></div>';
+      el.querySelector("button").addEventListener("click", function () { S.quoteWheel = c; form(); });
+      w.appendChild(el);
+    });
+    return w;
+  }
+  function acts(list) {
+    var w = document.createElement("div"); w.className = "etc-acts";
+    list.forEach(function (k) {
+      var a;
+      if (k === "quote") { a = document.createElement("button"); a.type = "button"; a.className = "pri"; a.textContent = t("quote"); a.addEventListener("click", form); }
+      else if (k === "call") { a = document.createElement("a"); a.href = TEL; a.textContent = t("call"); a.addEventListener("click", function () { gtag("event", "wheel_chat_call"); }); }
+      else if (k === "book") { a = document.createElement("a"); a.href = BOOK; a.textContent = t("book"); }
+      else if (k === "wheels") { a = document.createElement("a"); a.href = (S.cfg && S.cfg.wheelsUrl) || "https://extremetires.com/pages/wheels"; a.textContent = t("wheels"); }
+      if (a) w.appendChild(a);
+    });
+    return w;
+  }
+  function showActs(list) { say("a", lang === "es" ? "Con gusto. Pida una cotización y le contactamos, o llámenos." : "Happy to help. Send a quote request and our team will reach out, or give us a call.", { acts: list }); }
+
+  function ask(text) {
+    if (S.busy) return;
+    say("u", text);
+    S.busy = true; sendBtn.disabled = true;
+    var wait = document.createElement("div"); wait.className = "etc-m a dim"; wait.textContent = t("think"); log.appendChild(wait); log.scrollTop = log.scrollHeight;
+    var hist = S.msgs.filter(function (m) { return m.text && !m.form; }).slice(-14).map(function (m) { return { role: m.role === "u" ? "user" : "assistant", content: m.text }; });
+    var v = S.veh.year && S.veh.make && S.veh.model ? { year: +S.veh.year, make: S.veh.make, model: S.veh.model } : null;
+    fetch(API, { method: "POST", headers: { "content-type": "application/json" }, credentials: "omit", body: JSON.stringify({ messages: hist, vehicle: v, lang: lang, key: KEY || undefined }) })
+      .then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (j) {
+        wait.remove();
+        if (!j || !j.reply) { say("a", (j && j.reply) || t("err"), { acts: ["call"] }); return; }
+        if (j.quoteWheel) S.quoteWheel = j.quoteWheel;
+        say("a", j.reply, { cards: j.cards, acts: j.actions });
+        gtag("event", "wheel_chat_message", { mode: j.mode || "" });
+      })
+      .catch(function () { wait.remove(); say("a", t("err"), { acts: ["call"] }); })
+      .then(function () { S.busy = false; sendBtn.disabled = false; });
+  }
+
+  function form() {
+    var old = log.querySelector(".etc-form"); if (old) old.remove();
+    var w = S.quoteWheel, v = S.veh;
+    var f = document.createElement("form"); f.className = "etc-form"; f.noValidate = true;
+    f.innerHTML = '<b>' + esc(t("qTitle")) + '</b>' + (w || v.model ? '<div>' + esc(t("qFor")) + ': ' + esc([v.year, v.make, v.model].filter(Boolean).join(" ")) + (w ? (v.model ? " · " : "") + esc(w.name + (w.size ? " " + w.size : "") + (w.price != null ? " (" + money(w.price) + " " + t("each") + ")" : "")) : "") + '</div>' : "") +
+      '<input name="name" autocomplete="name" placeholder="' + esc(t("name")) + '" aria-label="' + esc(t("name")) + '">' +
+      '<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="' + esc(t("phone")) + '" aria-label="' + esc(t("phone")) + '">' +
+      '<input name="email" type="email" autocomplete="email" placeholder="' + esc(t("email")) + '" aria-label="' + esc(t("email")) + '">' +
+      '<textarea name="notes" rows="2" maxlength="300" placeholder="' + esc(t("note")) + '" aria-label="' + esc(t("note")) + '"></textarea>' +
+      '<label class="ck"><input type="checkbox" name="ok"><span>' + esc(t("ok")) + '</span></label>' +
+      '<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">' +
+      '<div class="er" role="alert"></div><button type="submit">' + esc(t("qSend")) + '</button>';
+    log.appendChild(f); log.scrollTop = log.scrollHeight; f.querySelector("[name=name]").focus();
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var g = function (n) { return f.querySelector("[name=" + n + "]"); }, er = f.querySelector(".er");
+      var name = g("name").value.trim(), phone = g("phone").value.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, ""), email = g("email").value.trim();
+      if (name.length < 2) { er.textContent = t("eName"); return; }
+      if (!/^[2-9]\d{9}$/.test(phone)) { er.textContent = t("ePhone"); return; }
+      if (!g("ok").checked) { er.textContent = t("eOk"); return; }
+      er.textContent = "";
+      var bits = ["AT SHOP", "WHEEL CHAT"];
+      if (w) bits.push("Wheel: " + [w.name, w.size, w.sku ? "SKU " + w.sku : "", w.price != null ? money(w.price) + " each" : ""].filter(Boolean).join(", "));
+      if (g("notes").value.trim()) bits.push(g("notes").value.trim());
+      var body = { kind: "quote", name: name, phone: phone, services: "Wheels", location_type: "shop", timing: "Just pricing for now", notes: bits.join(" | ").slice(0, 500),
+        consent: true, lang: lang, website: g("website").value };
+      if (email) body.email = email;
+      if (v.year) body.vehicle_year = String(v.year); if (v.make) body.vehicle_make = v.make; if (v.model) body.vehicle_model = v.model;
+      var btn = f.querySelector("button[type=submit]"); btn.disabled = true;
+      fetch(INTAKE, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok && j && j.ok !== false, j: j }; }); })
+        .then(function (x) {
+          if (!x.ok) { er.textContent = (x.j && x.j.message) || t("err"); btn.disabled = false; return; }
+          f.remove(); say("a", t("qDone"), { acts: ["call"] });
+          gtag("event", "generate_lead", { form_name: "wheel_chat" });
+          try {   /* where the visitor came from, filed on this request (same as the site's other forms) */
+            var src = JSON.parse(localStorage.getItem("et_src_first") || sessionStorage.getItem("et_src_first") || "null") || {};
+            src.form_name = "wheel_chat";
+            fetch(SRC, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ phone: phone, email: email || undefined, source: src }) }).catch(function () {});
+          } catch (e2) {}
+        })
+        .catch(function () { er.textContent = t("err"); btn.disabled = false; });
+    });
+  }
+})();

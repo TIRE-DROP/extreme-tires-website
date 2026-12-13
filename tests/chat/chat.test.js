@@ -1,0 +1,116 @@
+// Run: node --test tests/chat/
+'use strict';
+process.env.MARKET_PRICES = 'off';
+process.env.WHEEL_SIZE_OFF = '1';
+const test = require('node:test');
+const assert = require('node:assert');
+const C = require('../../lib/wheelpros/core');
+const A = require('../../lib/wheelpros/atd');
+const chat = require('../../lib/chat/chat');
+A._setData({ items: [] });
+
+function fakeRes() { return { statusCode: 200, headers: {}, body: '', setHeader(k, v) { this.headers[k.toLowerCase()] = v; }, end(b) { this.body = b || ''; }, json() { return JSON.parse(this.body); } }; }
+async function call({ method = 'POST', body, origin = 'https://extremetires.com', url = '/api/chat/', headers = {} } = {}) {
+  const req = { method, url, body, headers: { 'x-forwarded-for': '9.9.9.' + Math.floor(Math.random() * 250), ...(origin ? { origin } : {}), ...headers } };
+  const res = fakeRes(); await chat.handler(req, res); return res;
+}
+function withEnv(env, fn) {
+  return async () => {
+    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
+    const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
+    keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30' }, env);
+    chat._reset(); C._resetRateLimit(); chat._fetch = null;
+    try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; }
+  };
+}
+const VEH = { year: 2020, make: 'Ford', model: 'F-150' };
+
+test('off by default: GET says disabled, POST refused', withEnv({}, async () => {
+  const g = await call({ method: 'GET' });
+  assert.strictEqual(g.statusCode, 200); assert.strictEqual(g.json().enabled, false); assert.strictEqual(g.json().preview, false);
+  const p = await call({ body: { messages: [{ role: 'user', content: 'hi' }] } });
+  assert.strictEqual(p.statusCode, 403); assert.strictEqual(p.json().error, 'off');
+}));
+
+test('preview key opens it while off; a wrong key does not', withEnv({ CHAT_PREVIEW_KEY: 'k'.repeat(24), CHAT_AI_OFF: '1' }, async () => {
+  assert.strictEqual((await call({ method: 'GET', url: '/api/chat/?key=' + 'k'.repeat(24) })).json().preview, true);
+  assert.strictEqual((await call({ body: { key: 'x'.repeat(24), messages: [] } })).statusCode, 403);
+  const r = await call({ body: { key: 'k'.repeat(24), messages: [], vehicle: VEH } });
+  assert.strictEqual(r.statusCode, 200);
+}));
+
+test('foreign origin refused', withEnv({ CHAT_ENABLED: '1' }, async () => {
+  assert.strictEqual((await call({ origin: 'https://evil.example', body: {} })).statusCode, 403);
+}));
+
+test('guided mode (no AI): factory fitment + wheel cards from the catalog, quote/call actions, no cost', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  const r = await call({ body: { messages: [{ role: 'user', content: 'what fits?' }], vehicle: VEH, lang: 'en' } });
+  assert.strictEqual(r.statusCode, 200);
+  const j = r.json();
+  assert.strictEqual(j.mode, 'guided');
+  assert.match(j.reply, /bolt pattern 6x135/);
+  assert.ok(j.cards.length > 0 && j.cards.length <= 4);
+  for (const c of j.cards) { assert.ok(c.sku && c.name); assert.ok(c.price === null || typeof c.price === 'number'); }
+  assert.ok(j.actions.includes('quote') && j.actions.includes('call'));
+  assert.ok(!/nip|cost/i.test(r.body), 'cost leaked');
+}));
+
+test('guided mode without a vehicle asks for one (Spanish too)', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'hola' }], lang: 'es' } })).json();
+  assert.match(j.reply, /Elija su vehículo/);
+  assert.deepStrictEqual(j.cards, []);
+}));
+
+test('AI mode: tools run against real data and cards only carry SKUs the tools returned', withEnv({ CHAT_ENABLED: '1', AI_GATEWAY_API_KEY: 'test' }, async () => {
+  const sent = [];
+  let step = 0;
+  chat._fetch = async (url, init) => {
+    const body = JSON.parse(init.body); sent.push(body);
+    assert.strictEqual(url, 'https://ai-gateway.vercel.sh/v1/chat/completions');
+    assert.strictEqual(init.headers.authorization, 'Bearer test');
+    step++;
+    const msg = (m) => ({ ok: true, status: 200, json: async () => ({ choices: [{ message: m }] }) });
+    if (step === 1) return msg({ role: 'assistant', content: '', tool_calls: [
+      { id: 'a', type: 'function', function: { name: 'vehicle_fitment', arguments: JSON.stringify(VEH) } },
+      { id: 'b', type: 'function', function: { name: 'search_wheels', arguments: JSON.stringify({ ...VEH, maxPrice: 100000 }) } }] });
+    if (step === 2) {
+      const tool = body.messages.filter(m => m.role === 'tool').map(m => JSON.parse(m.content));
+      const wheels = tool[1].wheels; assert.ok(wheels.length > 0);
+      return msg({ role: 'assistant', content: '', tool_calls: [
+        { id: 'c', type: 'function', function: { name: 'show_wheels', arguments: JSON.stringify({ skus: [wheels[0].sku, 'MADE-UP-SKU'] }) } },
+        { id: 'd', type: 'function', function: { name: 'offer_contact', arguments: JSON.stringify({ options: ['quote', 'call'], wheel_sku: wheels[0].sku }) } }] });
+    }
+    return msg({ role: 'assistant', content: 'Your F-150 uses 6x135. Here is a great pick.' });
+  };
+  const r = await call({ body: { messages: [{ role: 'assistant', content: 'Hi!' }, { role: 'user', content: 'wheels for my truck' }], vehicle: VEH } });
+  const j = r.json();
+  assert.strictEqual(j.mode, 'ai');
+  assert.strictEqual(j.reply, 'Your F-150 uses 6x135. Here is a great pick.');
+  assert.strictEqual(j.cards.length, 1, 'the made-up SKU is dropped');
+  assert.deepStrictEqual(j.actions, ['quote', 'call']);
+  assert.ok(j.quoteWheel && j.quoteWheel.sku === j.cards[0].sku);
+  assert.strictEqual(sent[0].messages[0].role, 'system');
+  assert.strictEqual(sent[0].messages[1].role, 'user', 'greeting is not sent as the first turn');
+  assert.match(sent[0].messages[0].content, /Never invent fitment/);
+  assert.ok(!/nip|cost/i.test(r.body));
+  assert.ok(!sent.some(b => /nip|dealerCost/i.test(JSON.stringify(b.messages))), 'cost reached the AI');
+}));
+
+test('AI failure falls back to guided answer', withEnv({ CHAT_ENABLED: '1', AI_GATEWAY_API_KEY: 'test' }, async () => {
+  chat._fetch = async () => ({ ok: false, status: 402, json: async () => ({}) });
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'hi' }], vehicle: VEH } })).json();
+  assert.strictEqual(j.mode, 'guided'); assert.ok(j.cards.length > 0);
+}));
+
+test('OIDC header is used when no API key is set', withEnv({ CHAT_ENABLED: '1' }, async () => {
+  let auth = null;
+  chat._fetch = async (u, init) => { auth = init.headers.authorization; return { ok: true, status: 200, json: async () => ({ choices: [{ message: { role: 'assistant', content: 'Hello!' } }] }) }; };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'hi' }] }, headers: { 'x-vercel-oidc-token': 'oidc123' } })).json();
+  assert.strictEqual(auth, 'Bearer oidc123'); assert.strictEqual(j.reply, 'Hello!');
+}));
+
+test('rate limit per IP', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  let last;
+  for (let i = 0; i < 21; i++) { const req = { method: 'POST', url: '/api/chat/', body: { messages: [{ role: 'user', content: 'x' }] }, headers: { 'x-forwarded-for': '7.7.7.7', origin: 'https://extremetires.com' } }; last = fakeRes(); await chat.handler(req, last); }
+  assert.strictEqual(last.statusCode, 429);
+}));
