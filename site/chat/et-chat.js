@@ -73,6 +73,7 @@
       ".etc-card button{margin-top:auto;background:#e3161b;color:#fff;border:0;border-radius:8px;height:36px;font-weight:800;font-size:12.5px;cursor:pointer}",
       ".etc-acts{display:flex;flex-wrap:wrap;gap:6px}.etc-acts a,.etc-acts button{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;border-radius:999px;border:1.5px solid #e3161b;background:transparent;color:#fff;font-weight:800;font-size:12.5px;text-decoration:none;cursor:pointer}",
       ".etc-acts .pri{background:#e3161b}",
+      ".etc-links{display:flex;flex-direction:column;gap:6px}.etc-links a{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:#1d1d1d;border:1px solid #333;color:#fff;font-size:13px;font-weight:700;text-decoration:none;line-height:1.3}.etc-links a:after{content:'\\203A';margin-left:auto;color:#e3161b;font-size:18px}",
       ".etc-chips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px}.etc-chips button{flex:none;background:#1a1a1c;border:1px solid #333;color:#ddd;border-radius:999px;padding:7px 12px;font-size:12.5px;cursor:pointer}",
       ".etc-in{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #222}",
       ".etc-in input{flex:1;height:44px;background:#1a1a1c;color:#f2f2f2;border:1px solid #333;border-radius:10px;padding:0 12px;font-size:16px}",
@@ -137,10 +138,11 @@
   function loadModels() { opts(dsel, [], t("model")); if (!S.veh.make) return; veh("year=" + S.veh.year + "&make=" + encodeURIComponent(S.veh.make)).then(function (j) { opts(dsel, j.models || [], t("model"), S.veh.model); }).catch(function () {}); }
   function refillVeh() { loadYears(); if (S.veh.year) veh("year=" + S.veh.year).then(function (j) { opts(msel, j.makes || [], t("make"), S.veh.make); }); if (S.veh.make) veh("year=" + S.veh.year + "&make=" + encodeURIComponent(S.veh.make)).then(function (j) { opts(dsel, j.models || [], t("model"), S.veh.model); }); }
 
-  function say(role, text, extra) { var m = { role: role, text: text, cards: extra && extra.cards, acts: extra && extra.acts }; S.msgs.push(m); paint(m); return m; }
+  function say(role, text, extra) { var m = { role: role, text: text, cards: extra && extra.cards, links: extra && extra.links, acts: extra && extra.acts }; S.msgs.push(m); paint(m); return m; }
   function paint(m) {
     var d = document.createElement("div"); d.className = "etc-m " + (m.role === "u" ? "u" : "a"); d.textContent = m.text; log.appendChild(d);
     if (m.cards && m.cards.length) log.appendChild(cards(m.cards));
+    if (m.links && m.links.length) log.appendChild(links(m.links));
     if (m.acts && m.acts.length) log.appendChild(acts(m.acts));
     log.scrollTop = log.scrollHeight;
   }
@@ -155,6 +157,16 @@
         '<div class="st ' + st + '">' + esc(t("stock")[st]) + '</div><button type="button">' + esc(t("quote")) + '</button></div>';
       el.querySelector("button").addEventListener("click", function () { S.quoteWheel = c; form(); });
       w.appendChild(el);
+    });
+    return w;
+  }
+  function links(list) {
+    var w = document.createElement("div"); w.className = "etc-links";
+    list.forEach(function (l) {
+      if (!l || !/^https:\/\/(www\.)?extremetires\.com\//.test(String(l.url))) return;   // only our own site
+      var a = document.createElement("a"); a.href = l.url; a.textContent = l.title;
+      a.addEventListener("click", function () { gtag("event", "website_chat_link", { link_url: l.url }); });
+      w.appendChild(a);
     });
     return w;
   }
@@ -185,7 +197,7 @@
         wait.remove();
         if (!j || !j.reply) { say("a", (j && j.reply) || t("err"), { acts: ["call"] }); return; }
         if (j.quoteWheel) S.quoteWheel = j.quoteWheel;
-        say("a", j.reply, { cards: j.cards, acts: j.actions });
+        say("a", j.reply, { cards: j.cards, links: j.links, acts: j.actions });
         gtag("event", "website_chat_message", { mode: j.mode || "" });
       })
       .catch(function () { wait.remove(); say("a", t("err"), { acts: ["call"] }); })

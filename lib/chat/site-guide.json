@@ -1,0 +1,562 @@
+[
+{
+"t": "Book a service or install online",
+"u": "https://extremetires.com/#schedule",
+"s": "Pick a day and time for service at the shop or a mobile visit. Booked in about 60 seconds.",
+"k": "book appointment schedule booking time day install visit cita",
+"type": "page"
+},
+{
+"t": "Get a quote",
+"u": "https://extremetires.com/#quote",
+"s": "Send your vehicle and what you need; the team texts or calls back with a price. Quotes hold 2 days.",
+"k": "quote price cost estimate how much cotizacion precio",
+"type": "page"
+},
+{
+"t": "Shop wheels that fit your vehicle",
+"u": "https://extremetires.com/pages/wheels",
+"s": "Wheel finder: pick year, make and model, filter by size, finish, brand and budget, buy online or get a quote.",
+"k": "wheels rims finder custom wheels rines buy shop",
+"type": "page"
+},
+{
+"t": "Tire finder",
+"u": "https://extremetires.com/pages/tires",
+"s": "Search tires by size and get a quote for tires installed.",
+"k": "tires tire finder buy new tires gomas llantas search size",
+"type": "page"
+},
+{
+"t": "What's my tire size?",
+"u": "https://extremetires.com/pages/tire-size",
+"s": "Shows where to find your tire size on the sidewall and door sticker, with a size lookup by vehicle.",
+"k": "tire size find my size what size sidewall door sticker medida",
+"type": "page"
+},
+{
+"t": "Know Your Tires (guide hub)",
+"u": "https://extremetires.com/pages/know-your-tires",
+"s": "All the tire guides in one place: markings, tread, traction and ride.",
+"k": "guide learn tires basics know your tires",
+"type": "page"
+},
+{
+"t": "Reading tire markings",
+"u": "https://extremetires.com/pages/tire-markings",
+"s": "How to read every code on the sidewall: size, load index, speed rating, DOT date, UTQG.",
+"k": "sidewall markings load index speed rating utqg dot code read numbers",
+"type": "page"
+},
+{
+"t": "Tread features and traction",
+"u": "https://extremetires.com/pages/tire-tread-traction",
+"s": "How tread design affects grip in rain and dry.",
+"k": "tread traction grip rain wet sipes grooves",
+"type": "page"
+},
+{
+"t": "Tread patterns and ride",
+"u": "https://extremetires.com/pages/tire-tread-ride",
+"s": "How tread patterns change noise, comfort and handling.",
+"k": "tread pattern noise ride comfort handling symmetric asymmetric directional",
+"type": "page"
+},
+{
+"t": "Claim your rebate",
+"u": "https://extremetires.com/pages/rebates",
+"s": "Current tire and wheel brand rebates and how to claim them.",
+"k": "rebate rebates promo deal savings mail-in brand offer",
+"type": "page"
+},
+{
+"t": "My Account",
+"u": "https://extremetires.com/pages/my-account",
+"s": "Sign in to see work orders, receipts, vehicles, rewards and track your job.",
+"k": "account login sign in receipts work orders track status rewards my car",
+"type": "page"
+},
+{
+"t": "Military & first responder verification",
+"u": "https://extremetires.com/pages/military-first-responder-verification",
+"s": "Verify military, veteran or first responder status for the discount.",
+"k": "military veteran first responder discount police fire nurse verify",
+"type": "page"
+},
+{
+"t": "Warranty & road hazard",
+"u": "https://extremetires.com/pages/warranty",
+"s": "What manufacturer warranties and road hazard protection cover (English and Spanish).",
+"k": "warranty road hazard coverage guarantee garantia",
+"type": "page"
+},
+{
+"t": "Contact us",
+"u": "https://extremetires.com/pages/contact",
+"s": "Phone, address, hours and a contact form.",
+"k": "contact hours address location phone directions open",
+"type": "page"
+},
+{
+"t": "Mobile tire service",
+"u": "https://extremetires.com/pages/mobile-tire-shop",
+"s": "Our van comes to your home or work in Broward, Miami-Dade and Palm Beach.",
+"k": "mobile van come to me home driveway office onsite at my house",
+"type": "page"
+},
+{
+"t": "Commercial & fleet service",
+"u": "https://extremetires.com/pages/commercial-fleet",
+"s": "Tire and service programs for business vehicles, trucks, semis and equipment.",
+"k": "fleet commercial business semi truck skid steer mower company",
+"type": "page"
+},
+{
+"t": "Tire installation & balancing",
+"u": "https://extremetires.com/pages/tire-installation",
+"s": "",
+"k": "mount balance install new tires service",
+"type": "page"
+},
+{
+"t": "Flat tire repair",
+"u": "https://extremetires.com/pages/flat-tire-repair",
+"s": "",
+"k": "flat nail screw puncture repair plug patch service",
+"type": "page"
+},
+{
+"t": "Tire rotation",
+"u": "https://extremetires.com/pages/tire-rotation",
+"s": "",
+"k": "rotation rotate service",
+"type": "page"
+},
+{
+"t": "TPMS service",
+"u": "https://extremetires.com/pages/tpms-service",
+"s": "",
+"k": "tpms tire pressure light sensor service",
+"type": "page"
+},
+{
+"t": "Wheel alignment (shop only)",
+"u": "https://extremetires.com/pages/wheel-alignment",
+"s": "",
+"k": "alignment pulls crooked steering service",
+"type": "page"
+},
+{
+"t": "Brake repair (shop only)",
+"u": "https://extremetires.com/pages/brake-repair",
+"s": "",
+"k": "brakes squeal grinding pads rotors stopping service",
+"type": "page"
+},
+{
+"t": "Oil change (shop or mobile)",
+"u": "https://extremetires.com/pages/oil-change",
+"s": "",
+"k": "oil change synthetic engine service",
+"type": "page"
+},
+{
+"t": "Suspension repair",
+"u": "https://extremetires.com/pages/suspension-repair",
+"s": "",
+"k": "suspension shocks struts bumps clunk ball joint service",
+"type": "page"
+},
+{
+"t": "Lift & leveling kits",
+"u": "https://extremetires.com/pages/lift-kits",
+"s": "",
+"k": "lift kit leveling kit level raise truck jeep bigger tires service",
+"type": "page"
+},
+{
+"t": "A/C repair",
+"u": "https://extremetires.com/pages/ac-repair",
+"s": "",
+"k": "ac air conditioning cold air hot recharge service",
+"type": "page"
+},
+{
+"t": "Custom wheels, rim repair & caliper painting",
+"u": "https://extremetires.com/pages/custom-wheels-rim-repair",
+"s": "",
+"k": "rim repair curb rash bent wheel caliper paint custom wheels service",
+"type": "page"
+},
+{
+"t": "Custom lighting & train horns",
+"u": "https://extremetires.com/pages/custom-lighting-train-horns",
+"s": "",
+"k": "lights led light bar train horn service",
+"type": "page"
+},
+{
+"t": "Golf cart upgrades",
+"u": "https://extremetires.com/pages/golf-cart-upgrades",
+"s": "",
+"k": "golf cart service",
+"type": "page"
+},
+{
+"t": "Roadside help: lockouts & jump starts",
+"u": "https://extremetires.com/pages/roadside-assistance",
+"s": "",
+"k": "lockout locked keys jump start dead battery roadside service",
+"type": "page"
+},
+{
+"t": "How Often Should You Check Your Tire Pressure?",
+"u": "https://extremetires.com/blogs/news/how-often-check-tire-pressure",
+"s": "Tires lose air slowly, and you usually cannot see it happen. Here is a simple routine for checking pressure, plus the signs that something is off.",
+"k": "safety south florida tire maintenance tire pressure",
+"type": "guide"
+},
+{
+"t": "Where to Find the Right Tire Pressure for Your Car (It Is Not on the Tire)",
+"u": "https://extremetires.com/blogs/news/find-correct-tire-pressure-door-jamb-sticker",
+"s": "The big PSI number on your tire sidewall is not the pressure to fill to. Here is where the correct number actually lives and how to use it.",
+"k": "door jamb placard owner's manual tire basics tire pressure psi",
+"type": "guide"
+},
+{
+"t": "Tire Rotation: How Often and Why It Extends Tire Life",
+"u": "https://extremetires.com/blogs/news/tire-rotation-how-often-and-why",
+"s": "Front and rear tires wear at different rates, and rotation is the cheap habit that evens it out. Here is how often to do it and what to watch for.",
+"k": "tire life tire maintenance tire rotation tread wear",
+"type": "guide"
+},
+{
+"t": "How South Florida Heat Affects Your Tires",
+"u": "https://extremetires.com/blogs/news/south-florida-heat-and-tire-wear",
+"s": "Heat does not ruin healthy tires by itself, but it punishes low pressure, worn tread, and old rubber. Here is what to check and how often.",
+"k": "florida heat maintenance tire pressure tire wear",
+"type": "guide"
+},
+{
+"t": "How to Choose New Tires: A Plain-English Buying Guide",
+"u": "https://extremetires.com/blogs/news/how-to-choose-new-tires-guide",
+"s": "Shopping for tires can feel like decoding a secret language. Here is a simple way to narrow the choices using your vehicle's placard, your driving, and the ratings on the sidewall.",
+"k": "new tires tire buying tire ratings tire size which tire best",
+"type": "guide"
+},
+{
+"t": "Plug vs Patch vs Plug-Patch: How Tire Repairs Really Work",
+"u": "https://extremetires.com/blogs/news/plug-vs-patch-vs-plug-patch-tire-repair",
+"s": "You picked up a nail and the shop says it can be fixed. Here is what the different repair methods are, and why a proper repair is done from the inside of the tire.",
+"k": "flat tire plug and patch tire repair tire safety",
+"type": "guide"
+},
+{
+"t": "The Penny Test: How to Check Your Tire Tread Depth at Home",
+"u": "https://extremetires.com/blogs/news/penny-test-tire-tread-depth",
+"s": "The penny test is a quick, free way to see whether your tread is getting low. Here is how to do it and what to do with the result.",
+"k": "penny test tire maintenance tire safety tire tread tread depth",
+"type": "guide"
+},
+{
+"t": "Tire Rotation Patterns for Front, Rear and All-Wheel Drive",
+"u": "https://extremetires.com/blogs/news/tire-rotation-patterns-fwd-rwd-awd",
+"s": "The right rotation pattern depends on how your car is driven and what kind of tires it wears. Here is how the common patterns work.",
+"k": "awd directional tires fwd rwd tire rotation",
+"type": "guide"
+},
+{
+"t": "Hydroplaning: How to Prevent It in Florida Downpours",
+"u": "https://extremetires.com/blogs/news/hydroplaning-prevention-florida-rain",
+"s": "Hydroplaning happens when tires cannot clear water fast enough. Good tread, correct pressure and slower speeds go a long way in Florida rain.",
+"k": "florida hydroplaning rain tire safety tread depth",
+"type": "guide"
+},
+{
+"t": "Replace Two Tires or All Four? How to Decide",
+"u": "https://extremetires.com/blogs/news/replace-two-tires-or-four",
+"s": "Replacing all four tires is ideal, but it is not always necessary. Here is how tread depth, drivetrain and your owner's manual help you decide.",
+"k": "awd tire replacement tire rotation tread depth",
+"type": "guide"
+},
+{
+"t": "Choosing Tires for South Florida's Rainy Season",
+"u": "https://extremetires.com/blogs/news/tires-for-rainy-season-south-florida",
+"s": "Rainy-season confidence comes from decent tread, healthy age, and the right type for how you drive. Here is how to choose.",
+"k": "all-season tires florida rainy season tire buying wet traction",
+"type": "guide"
+},
+{
+"t": "Tire Brand Tiers: Budget, Mid-Range and Premium Explained",
+"u": "https://extremetires.com/blogs/news/tire-brands-tiers-budget-mid-premium",
+"s": "Tire tiers are not official categories, but they help explain price differences. Here is what to compare so you buy on facts, not hype.",
+"k": "tire brands tire buying tire ratings tire warranty cheap tires",
+"type": "guide"
+},
+{
+"t": "Uneven Tire Wear Patterns and What They Tell You",
+"u": "https://extremetires.com/blogs/news/uneven-tire-wear-patterns-what-they-mean",
+"s": "Your tires keep a record of how your car has been treated. Here is how to read the most common wear patterns and what usually causes them.",
+"k": "alignment tire inspection tire pressure uneven tire wear",
+"type": "guide"
+},
+{
+"t": "When to Replace Your Tires: Tread Wear Indicators Explained",
+"u": "https://extremetires.com/blogs/news/when-to-replace-tires-tread-wear-indicators",
+"s": "Your tires have built-in wear indicators that tell you when tread is gone. Here is where to look and what other signs mean it is time to replace.",
+"k": "tire inspection tire replacement tire safety tread wear",
+"type": "guide"
+},
+{
+"t": "How to Read the Numbers on Your Tire Sidewall",
+"u": "https://extremetires.com/blogs/news/how-to-read-tire-sidewall-numbers",
+"s": "The code on your tire sidewall tells you its size, load capacity and speed rating. Here is a plain-English decoder.",
+"k": "sidewall tire basics tire shopping tire size",
+"type": "guide"
+},
+{
+"t": "Wheel Alignment: Signs You Need One",
+"u": "https://extremetires.com/blogs/news/wheel-alignment-signs-you-need-one",
+"s": "A bad alignment quietly eats tires and makes the car harder to drive. These are the signs worth acting on.",
+"k": "hunter alignment steering tire wear wheel alignment",
+"type": "guide"
+},
+{
+"t": "Hurricane Season: Tire and Vehicle Prep Checklist",
+"u": "https://extremetires.com/blogs/news/hurricane-season-tire-and-car-prep",
+"s": "A calm, early check of your tires, spare, fuel and battery makes storm season far less stressful. Here is a practical Florida checklist.",
+"k": "checklist florida hurricane season tire safety vehicle prep",
+"type": "guide"
+},
+{
+"t": "Flooded Roads: What Standing Water Does to Your Tires and Car",
+"u": "https://extremetires.com/blogs/news/driving-through-flooded-roads-tire-safety",
+"s": "Driving through floodwater is riskier than it looks. Know the warning signs and what to have checked afterward.",
+"k": "flooding florida rainy season tire safety vehicle inspection flood",
+"type": "guide"
+},
+{
+"t": "Wheel Alignment vs Wheel Balancing: What Is the Difference?",
+"u": "https://extremetires.com/blogs/news/wheel-alignment-vs-wheel-balancing",
+"s": "Alignment adjusts angles. Balancing evens out weight. Mixing them up can mean paying for the wrong fix.",
+"k": "tire care vibration wheel alignment wheel balancing",
+"type": "guide"
+},
+{
+"t": "Can My Flat Tire Be Repaired? When Repair Is Safe and When It Is Not",
+"u": "https://extremetires.com/blogs/news/can-my-flat-tire-be-repaired",
+"s": "Some flats can be repaired and some cannot. Location, size and how far you drove all decide it.",
+"k": "flat tire tire repair tire replacement tire safety",
+"type": "guide"
+},
+{
+"t": "Why Your Tire Keeps Losing Air: Common Slow Leak Causes",
+"u": "https://extremetires.com/blogs/news/why-tires-lose-air-slow-leaks",
+"s": "If one tire keeps going soft, something is leaking or the weather is playing tricks. Here is how to tell which.",
+"k": "slow leak tire maintenance tire pressure tpms losing air",
+"type": "guide"
+},
+{
+"t": "Nail or Screw in Your Tire: What to Do Right Away",
+"u": "https://extremetires.com/blogs/news/nail-in-tire-what-to-do",
+"s": "Found something sharp in your tread? Stay calm, check the pressure, and follow these steps before you drive any farther.",
+"k": "flat tire nail in tire tire repair tire safety screw",
+"type": "guide"
+},
+{
+"t": "Tire Bubbles and Sidewall Bulges: Why You Should Not Drive on Them",
+"u": "https://extremetires.com/blogs/news/tire-bubble-bulge-sidewall-damage",
+"s": "A bubble on the side of a tire is a warning sign, not a cosmetic flaw. Here is what it means and how to respond.",
+"k": "sidewall damage tire bulge tire replacement tire safety bubble",
+"type": "guide"
+},
+{
+"t": "SUV and Truck Tires: Light Truck vs Passenger Explained",
+"u": "https://extremetires.com/blogs/news/suv-and-truck-tires-light-truck-vs-passenger",
+"s": "LT and passenger tires can look alike but are built for different jobs. Here is how to pick the right type for your truck or SUV.",
+"k": "light truck tires load range suv tires truck tires lt",
+"type": "guide"
+},
+{
+"t": "What a Mobile Tire Service Does and When It Saves You Time",
+"u": "https://extremetires.com/blogs/news/what-mobile-tire-service-does-and-benefits",
+"s": "Mobile tire service brings the shop to your driveway or parking lot. Here is what it can handle and when to head to the shop instead.",
+"k": "convenience flat tire repair mobile tire service tire installation",
+"type": "guide"
+},
+{
+"t": "Tire Installation: What Mounting and Balancing Really Involve",
+"u": "https://extremetires.com/blogs/news/tire-installation-what-to-expect-mount-balance",
+"s": "A tire install is more than swapping rubber. Here is what a careful mounting and balancing job includes, and what to double-check afterward.",
+"k": "lug nuts tire balancing tire installation tpms",
+"type": "guide"
+},
+{
+"t": "How Old Is Too Old? Finding and Reading Your Tire's DOT Date Code",
+"u": "https://extremetires.com/blogs/news/tire-age-how-old-is-too-old-dot-date-code",
+"s": "Tire tread can look fine while the rubber is aging. Here is how to read the DOT date code and what to do with older tires.",
+"k": "dot code tire age tire inspection tire safety old tires",
+"type": "guide"
+},
+{
+"t": "Underinflated Tires: Safety Risks and Wasted Fuel",
+"u": "https://extremetires.com/blogs/news/underinflated-tires-risks-and-fuel-economy",
+"s": "Driving on low tires costs you in safety, tire life and fuel. Here is how to spot underinflation and what to do about it.",
+"k": "fuel economy tire pressure tire safety underinflated tires low pressure",
+"type": "guide"
+},
+{
+"t": "Why Your Steering Wheel Shakes at Highway Speed",
+"u": "https://extremetires.com/blogs/news/steering-wheel-vibration-causes",
+"s": "A steering wheel shimmy at highway speed is your car asking for attention. Here are the usual causes, from easy fixes to ones that need a closer look.",
+"k": "steering wheel vibration suspension tire damage wheel balancing shake shaking",
+"type": "guide"
+},
+{
+"t": "Road Trip Tire Checklist Before You Leave South Florida",
+"u": "https://extremetires.com/blogs/news/road-trip-tire-checklist-before-you-go",
+"s": "A 15-minute tire check before a long drive can save you a roadside headache. Here is exactly what to look at.",
+"k": "florida road trip tire checklist tire pressure tread depth",
+"type": "guide"
+},
+{
+"t": "Summer Tire Blowouts: Causes and Prevention",
+"u": "https://extremetires.com/blogs/news/summer-tire-blowouts-causes-prevention",
+"s": "Blowouts usually have a cause you can catch early, and South Florida summer heat makes the basics matter more.",
+"k": "blowouts florida summer tire pressure tire safety blowout",
+"type": "guide"
+},
+{
+"t": "Why Your Car Pulls to One Side",
+"u": "https://extremetires.com/blogs/news/car-pulls-to-one-side-causes",
+"s": "A car that drifts is annoying and can be a safety issue. The cause is often simple, but it is worth checking in the right order.",
+"k": "brakes car pulls tire pressure wheel alignment pulling",
+"type": "guide"
+},
+{
+"t": "New Tires: What to Expect in the First 500 Miles",
+"u": "https://extremetires.com/blogs/news/new-tire-break-in-first-500-miles",
+"s": "New tires may feel a little different at first. Here is what is normal during the first few hundred miles and what deserves a call.",
+"k": "break-in driving tips new tires tire pressure",
+"type": "guide"
+},
+{
+"t": "Fleet Tire Maintenance Checklist for Small Businesses",
+"u": "https://extremetires.com/blogs/news/fleet-tire-maintenance-checklist-small-business",
+"s": "A flat tire on a work van costs more than the tire. This simple checklist helps small fleets catch problems before they stop a job.",
+"k": "checklist commercial tires fleet tire maintenance",
+"type": "guide"
+},
+{
+"t": "Cupping, Feathering and Edge Wear Explained",
+"u": "https://extremetires.com/blogs/news/cupping-feathering-edge-wear-explained",
+"s": "Three of the most common wear patterns each have a different usual cause. Here is how to spot them and what to do next.",
+"k": "edge wear feathering tire cupping tire wear",
+"type": "guide"
+},
+{
+"t": "Overinflated Tires: What Happens and Why It Matters",
+"u": "https://extremetires.com/blogs/news/overinflated-tires-what-happens",
+"s": "More air is not better. Overinflated tires wear unevenly, grip less and take hits harder. Here is what to look for.",
+"k": "overinflated tires tire pressure tire safety tire wear",
+"type": "guide"
+},
+{
+"t": "Your TPMS Light Came On: What to Do Next",
+"u": "https://extremetires.com/blogs/news/tpms-light-came-on-what-to-do",
+"s": "That tire-shaped warning light is telling you something. Here is how to read it and what to do in the next few minutes.",
+"k": "tire pressure tire pressure light tire safety tpms warning light",
+"type": "guide"
+},
+{
+"t": "Cold vs Hot Tire Pressure: When to Check for an Accurate Reading",
+"u": "https://extremetires.com/blogs/news/cold-vs-hot-tire-pressure-check",
+"s": "Check pressure after a drive and you get a different number than in the morning. Here is why, and when to check for a true reading.",
+"k": "cold tire pressure south florida tire maintenance tire pressure",
+"type": "guide"
+},
+{
+"t": "How Potholes Damage Tires, Wheels and Alignment",
+"u": "https://extremetires.com/blogs/news/how-potholes-damage-tires-and-alignment",
+"s": "One bad pothole can cost you a tire, a wheel or your alignment. Here is what to check afterward and how to lower the odds.",
+"k": "potholes suspension tire damage wheel alignment pothole",
+"type": "guide"
+},
+{
+"t": "Tire Warranties and Road Hazard Protection: What Is Covered",
+"u": "https://extremetires.com/blogs/news/tire-warranties-and-road-hazard-protection",
+"s": "Tire warranties come in a few different types, and each covers something different. Here is how to read them and what to keep on file.",
+"k": "maintenance records road hazard tire buying tire warranty",
+"type": "guide"
+},
+{
+"t": "Car Sitting Parked? Flat Spots, Dry Rot and Storage Tips",
+"u": "https://extremetires.com/blogs/news/car-sitting-parked-flat-spots-dry-rot",
+"s": "Tires are made to roll. Here is how to protect them when a car sits, and what to inspect when you get back in it.",
+"k": "dry rot flat spots parked car storage tire care",
+"type": "guide"
+},
+{
+"t": "A Simple Tire Maintenance Schedule: Monthly, Seasonal, Yearly",
+"u": "https://extremetires.com/blogs/news/tire-maintenance-schedule-monthly-seasonal-yearly",
+"s": "Good tire care does not take much time. Here is an easy schedule you can follow, from monthly checks to a yearly inspection.",
+"k": "alignment tire maintenance tire pressure tire rotation schedule",
+"type": "guide"
+},
+{
+"t": "Sun Damage on Tires: Sidewall Cracking and Dry Rot",
+"u": "https://extremetires.com/blogs/news/uv-sun-damage-tire-cracking-dry-rot",
+"s": "Cracks and fading on the sidewall are signs of aging rubber. Here is what to look for and how to slow it down.",
+"k": "dry rot florida sidewall cracking tire age uv damage cracks",
+"type": "guide"
+},
+{
+"t": "All-Season vs Summer Tires for South Florida Drivers",
+"u": "https://extremetires.com/blogs/news/all-season-vs-summer-tires-south-florida",
+"s": "The right choice depends on how you drive more than on the weather. Here is a plain comparison for South Florida.",
+"k": "all-season tires florida summer tires tire buying wet traction",
+"type": "guide"
+},
+{
+"t": "Run-Flat Tires Explained: Benefits, Limits and Repair Rules",
+"u": "https://extremetires.com/blogs/news/run-flat-tires-explained",
+"s": "Run-flats can get you off the road safely, but they come with limits and tighter repair rules.",
+"k": "flat tire run-flat tires tire repair tpms runflat",
+"type": "guide"
+},
+{
+"t": "How to Change a Flat Tire Safely",
+"u": "https://extremetires.com/blogs/news/how-to-change-a-flat-tire-safely",
+"s": "Changing a tire is not hard, but doing it safely takes the right order. Here is the process, plus when to call for help instead.",
+"k": "flat tire roadside safety spare tire tire change",
+"type": "guide"
+},
+{
+"t": "Spare Tires: Donut vs Full-Size and Why to Check Yours",
+"u": "https://extremetires.com/blogs/news/spare-tire-types-donut-full-size-check",
+"s": "Most spares sit untouched for years until the day they are needed. Here is what yours is, and how to make sure it is ready.",
+"k": "donut spare flat tire spare tire tire maintenance",
+"type": "guide"
+},
+{
+"t": "Valve Stems and Caps: The Small Part That Causes Big Leaks",
+"u": "https://extremetires.com/blogs/news/valve-stem-and-valve-cap-problems",
+"s": "The valve stem is a tiny part with a big job. Here is how to spot trouble and keep it from leaking.",
+"k": "slow leak tire maintenance tpms valve stem",
+"type": "guide"
+},
+{
+"t": "Curb Damage and Bent Wheels: What to Check After a Hit",
+"u": "https://extremetires.com/blogs/news/curb-damage-and-bent-wheels",
+"s": "A hard hit can leave damage you cannot see right away. Use this checklist after a curb strike or pothole.",
+"k": "bent wheel curb damage pothole tire inspection rim",
+"type": "guide"
+},
+{
+"t": "Worn Suspension Parts That Quietly Destroy Tires",
+"u": "https://extremetires.com/blogs/news/suspension-problems-that-wear-out-tires",
+"s": "Sometimes it is not the tires or the alignment. Worn suspension parts can quietly shred a good set of tires. Here is what to watch for.",
+"k": "ball joints shocks and struts suspension tire wear",
+"type": "guide"
+}
+]

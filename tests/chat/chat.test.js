@@ -114,3 +114,44 @@ test('rate limit per IP', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async
   for (let i = 0; i < 21; i++) { const req = { method: 'POST', url: '/api/chat/', body: { messages: [{ role: 'user', content: 'x' }] }, headers: { 'x-forwarded-for': '7.7.7.7', origin: 'https://extremetires.com' } }; last = fakeRes(); await chat.handler(req, last); }
   assert.strictEqual(last.statusCode, 429);
 }));
+
+test('site guide: finds the right page or blog guide, English and Spanish', () => {
+  const t = q => chat.searchGuide(q).map(g => g.u);
+  assert.match(t('why does my steering wheel shake')[0], /blogs\/news\/steering-wheel-vibration-causes$/);
+  assert.match(t("what's my tire size")[0], /pages\/tire-size$/);
+  assert.match(t('tengo un clavo en la goma')[0], /nail-in-tire-what-to-do$/);
+  assert.match(t('how do I claim a rebate')[0], /pages\/rebates$/);
+  assert.deepStrictEqual(t('hello'), []);
+  for (const g of require('../../lib/chat/site-guide.json')) assert.match(g.u, /^https:\/\/extremetires\.com\//);
+});
+
+test('guided mode answers a care question with guide links (no AI)', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'my TPMS light came on' }], lang: 'en' } })).json();
+  assert.strictEqual(j.mode, 'guided');
+  assert.ok(j.links.length >= 1 && j.links.length <= 2);
+  assert.match(j.links[0].url, /tpms-light-came-on/);
+  assert.ok(j.actions.includes('call'));
+  // a wheel question with a vehicle still gets wheel cards, not links
+  const w = (await call({ body: { messages: [{ role: 'user', content: 'show me 20 inch wheels' }], vehicle: VEH } })).json();
+  assert.ok(w.cards.length > 0); assert.strictEqual(w.links.length, 0);
+}));
+
+test('AI mode: show_links only shows URLs site_guide returned', withEnv({ CHAT_ENABLED: '1', AI_GATEWAY_API_KEY: 'test' }, async () => {
+  let n = 0;
+  chat._fetch = async (url, opts) => {
+    const b = JSON.parse(opts.body); n++;
+    assert.ok(b.tools.some(t => t.function.name === 'site_guide'));
+    const msg = n === 1 ? { role: 'assistant', content: '', tool_calls: [{ id: 'a', type: 'function', function: { name: 'site_guide', arguments: '{"query":"tpms light"}' } }] }
+      : n === 2 ? { role: 'assistant', content: '', tool_calls: [{ id: 'b', type: 'function', function: { name: 'show_links', arguments: JSON.stringify({ urls: ['https://extremetires.com/blogs/news/tpms-light-came-on-what-to-do', 'https://evil.example/x'] }) } }] }
+      : { role: 'assistant', content: 'That light means a tire is low. Check pressures first.' };
+    return { ok: true, json: async () => ({ choices: [{ message: msg }] }) };
+  };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'tpms light on' }] } })).json();
+  assert.strictEqual(j.mode, 'ai');
+  assert.deepStrictEqual(j.links.map(l => l.url), ['https://extremetires.com/blogs/news/tpms-light-came-on-what-to-do']);
+}));
+
+test('blank (undrilled) wheels say custom drilled, not BLANK', () => {
+  const w = chat.slimWheel({ sku: 'X', name: 'N', size: { diameter: 20, width: 10, boltPattern: 'BLANK', offset: -18 }, price: { display: 1 } }, '');
+  assert.strictEqual(w.boltPattern, 'Custom drilled to fit');
+});
