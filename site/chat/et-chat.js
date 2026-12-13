@@ -117,7 +117,7 @@
   }
   function close() { win.hidden = true; fab.hidden = false; fab.focus(); }
   function draw() {
-    win.innerHTML = '<div class="etc-hd">' + WHEEL.replace("<svg", '<svg style="width:28px;height:28px;color:#e3161b;flex:none"') + '<div><b>' + esc(t("title")) + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
+    win.innerHTML = '<div class="etc-hd">' + '<img src="' + base + '/chat/et-rim.webp" alt="" width="36" height="36" style="width:36px;height:36px;flex:none;border-radius:50%">' + '<div><b>' + esc(t("title")) + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
       '<button type="button" class="etc-ib" data-lang aria-label="Español / English">' + t("lang") + '</button><button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
       '<div class="etc-veh"><select aria-label="' + esc(t("year")) + '" data-y><option value="">' + esc(t("year")) + '</option></select><select aria-label="' + esc(t("make")) + '" data-mk disabled><option value="">' + esc(t("make")) + '</option></select><select aria-label="' + esc(t("model")) + '" data-md disabled><option value="">' + esc(t("model")) + '</option></select></div>' +
       '<div class="etc-log" aria-live="polite"></div><div class="etc-fine">' + esc(t("fine")) + '</div><div class="etc-chips"></div>' +
