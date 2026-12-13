@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "echo no-install",
-  "buildCommand": "mkdir -p out && cp site/index.html out/index.html && cp -r site/media out/media && node seo/build-seo.js out",
+  "buildCommand": "mkdir -p out && cp site/index.html out/index.html && cp -r site/media out/media && cp -r site/chat out/chat && node seo/build-seo.js out",
   "outputDirectory": "out",
   "headers": [
     {
