@@ -16,11 +16,11 @@ async function call({ method = 'POST', body, origin = 'https://extremetires.com'
 }
 function withEnv(env, fn) {
   return async () => {
-    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
+    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_PROXY_SECRET', 'CLAUDE_PROXY_URL', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
     const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
     keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30' }, env);
-    chat._reset(); C._resetRateLimit(); chat._fetch = null;
-    try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; }
+    chat._reset(); C._resetRateLimit(); chat._fetch = null; chat._anthropic = null;
+    try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; chat._anthropic = null; }
   };
 }
 const VEH = { year: 2020, make: 'Ford', model: 'F-150' };
@@ -113,4 +113,89 @@ test('rate limit per IP', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async
   let last;
   for (let i = 0; i < 21; i++) { const req = { method: 'POST', url: '/api/chat/', body: { messages: [{ role: 'user', content: 'x' }] }, headers: { 'x-forwarded-for': '7.7.7.7', origin: 'https://extremetires.com' } }; last = fakeRes(); await chat.handler(req, last); }
   assert.strictEqual(last.statusCode, 429);
+}));
+
+test('site guide: finds the right page or blog guide, English and Spanish', () => {
+  const t = q => chat.searchGuide(q).map(g => g.u);
+  assert.match(t('why does my steering wheel shake')[0], /blogs\/news\/steering-wheel-vibration-causes$/);
+  assert.match(t("what's my tire size")[0], /pages\/tire-size$/);
+  assert.match(t('tengo un clavo en la goma')[0], /nail-in-tire-what-to-do$/);
+  assert.match(t('how do I claim a rebate')[0], /pages\/rebates$/);
+  assert.deepStrictEqual(t('hello'), []);
+  for (const g of require('../../lib/chat/site-guide.json')) assert.match(g.u, /^https:\/\/extremetires\.com\//);
+});
+
+test('guided mode answers a care question with guide links (no AI)', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'my TPMS light came on' }], lang: 'en' } })).json();
+  assert.strictEqual(j.mode, 'guided');
+  assert.ok(j.links.length >= 1 && j.links.length <= 2);
+  assert.match(j.links[0].url, /tpms-light-came-on/);
+  assert.ok(j.actions.includes('call'));
+  // a wheel question with a vehicle still gets wheel cards, not links
+  const w = (await call({ body: { messages: [{ role: 'user', content: 'show me 20 inch wheels' }], vehicle: VEH } })).json();
+  assert.ok(w.cards.length > 0); assert.strictEqual(w.links.length, 0);
+}));
+
+test('AI mode: show_links only shows URLs site_guide returned', withEnv({ CHAT_ENABLED: '1', AI_GATEWAY_API_KEY: 'test' }, async () => {
+  let n = 0;
+  chat._fetch = async (url, opts) => {
+    const b = JSON.parse(opts.body); n++;
+    assert.ok(b.tools.some(t => t.function.name === 'site_guide'));
+    const msg = n === 1 ? { role: 'assistant', content: '', tool_calls: [{ id: 'a', type: 'function', function: { name: 'site_guide', arguments: '{"query":"tpms light"}' } }] }
+      : n === 2 ? { role: 'assistant', content: '', tool_calls: [{ id: 'b', type: 'function', function: { name: 'show_links', arguments: JSON.stringify({ urls: ['https://extremetires.com/blogs/news/tpms-light-came-on-what-to-do', 'https://evil.example/x'] }) } }] }
+      : { role: 'assistant', content: 'That light means a tire is low. Check pressures first.' };
+    return { ok: true, json: async () => ({ choices: [{ message: msg }] }) };
+  };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'tpms light on' }] } })).json();
+  assert.strictEqual(j.mode, 'ai');
+  assert.deepStrictEqual(j.links.map(l => l.url), ['https://extremetires.com/blogs/news/tpms-light-came-on-what-to-do']);
+}));
+
+test('blank (undrilled) wheels say custom drilled, not BLANK', () => {
+  const w = chat.slimWheel({ sku: 'X', name: 'N', size: { diameter: 20, width: 10, boltPattern: 'BLANK', offset: -18 }, price: { display: 1 } }, '');
+  assert.strictEqual(w.boltPattern, 'Custom drilled to fit');
+});
+
+test('Claude API path: Opus 5.5 at low effort, tools run, results go back, fallback on', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  const seen = [];
+  chat._anthropic = { beta: { messages: { create: async (p) => {
+    seen.push(JSON.parse(JSON.stringify(p)));
+    assert.strictEqual(p.model, 'claude-opus-5-5'); assert.strictEqual(p.output_config.effort, 'low');
+    assert.strictEqual(p.temperature, undefined); assert.strictEqual(p.fallbacks, 'default');
+    assert.ok(p.tools.some(t => t.name === 'search_wheels' && t.input_schema));
+    if (seen.length === 1) return { stop_reason: 'tool_use', content: [{ type: 'thinking', thinking: '', signature: 's' }, { type: 'tool_use', id: 't1', name: 'search_wheels', input: { year: 2020, make: 'Ford', model: 'F-150' } }] };
+    const res = p.messages[p.messages.length - 1].content[0];
+    assert.strictEqual(res.type, 'tool_result'); assert.strictEqual(res.tool_use_id, seen.length === 2 ? 't1' : 't2');
+    if (seen.length === 2) { const sku = JSON.parse(res.content).wheels[0].sku; return { stop_reason: 'tool_use', content: [{ type: 'tool_use', id: 't2', name: 'show_wheels', input: { skus: [sku, 'MADE-UP'] } }] }; }
+    return { stop_reason: 'end_turn', content: [{ type: 'text', text: 'Here are two good picks.' }] };
+  } } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'wheels for my truck' }], vehicle: VEH } })).json();
+  assert.strictEqual(j.mode, 'ai'); assert.strictEqual(j.reply, 'Here are two good picks.');
+  assert.strictEqual(j.cards.length, 1);
+  assert.strictEqual(seen[1].messages[1].content[0].type, 'thinking', 'assistant content passed back unchanged');
+}));
+
+test('Claude API error or refusal falls back to guided', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  chat._anthropic = { beta: { messages: { create: async () => ({ stop_reason: 'refusal', content: [] }) } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'what fits' }], vehicle: VEH } })).json();
+  assert.strictEqual(j.mode, 'guided'); assert.ok(j.cards.length > 0);
+}));
+
+test('shared-key proxy: real SDK request goes to the Supabase proxy with the secret and betas in the body', withEnv({ CHAT_ENABLED: '1', CLAUDE_PROXY_SECRET: 'sec', ANTHROPIC_API_KEY: 'ignored' }, async () => {
+  const calls = [];
+  chat._fetch = async (url, init) => {
+    calls.push({ url, init });
+    return new Response(JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: 'claude-opus-5-5', stop_reason: 'end_turn', content: [{ type: 'text', text: 'Hi from proxy' }], usage: { input_tokens: 1, output_tokens: 1 } }), { status: 200, headers: { 'content-type': 'application/json' } });
+  };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'leveling kit vs lift kit?' }] } })).json();
+  assert.strictEqual(j.mode, 'ai'); assert.strictEqual(j.reply, 'Hi from proxy');
+  assert.strictEqual(calls.length, 1);
+  assert.match(calls[0].url, /functions\/v1\/claude\?act=proxy$/);
+  assert.strictEqual(calls[0].init.headers['x-ai-secret'], 'sec');
+  const b = JSON.parse(calls[0].init.body);
+  assert.strictEqual(b.model, 'claude-opus-5-5'); assert.deepStrictEqual(b.betas, ['server-side-fallback-2026-07-01']); assert.strictEqual(b.fallbacks, 'default');
+  // proxy says off / cap -> guided
+  chat._fetch = async () => new Response(JSON.stringify({ error: 'cap' }), { status: 503, headers: { 'content-type': 'application/json' } });
+  const g = (await call({ body: { messages: [{ role: 'user', content: 'hi' }] } })).json();
+  assert.strictEqual(g.mode, 'guided');
 }));

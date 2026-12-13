@@ -1,0 +1,9 @@
+{
+  "name": "extreme-tires-website",
+  "private": true,
+  "description": "extremetires.com proxy functions (Vercel). Only runtime dependency: the Anthropic SDK for the website assistant chat.",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  }
+}
