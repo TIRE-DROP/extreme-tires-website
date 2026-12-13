@@ -142,9 +142,18 @@
   function loadModels() { opts(dsel, [], t("model")); if (!S.veh.make) return; veh("year=" + S.veh.year + "&make=" + encodeURIComponent(S.veh.make)).then(function (j) { opts(dsel, j.models || [], t("model"), S.veh.model); }).catch(function () {}); }
   function refillVeh() { loadYears(); if (S.veh.year) veh("year=" + S.veh.year).then(function (j) { opts(msel, j.makes || [], t("make"), S.veh.make); }); if (S.veh.make) veh("year=" + S.veh.year + "&make=" + encodeURIComponent(S.veh.make)).then(function (j) { opts(dsel, j.models || [], t("model"), S.veh.model); }); }
 
+  // Assistant text: escape first, then light markdown only (bold, bullets, headings). No links or raw HTML.
+  function fmt(text) {
+    return esc(text).split("\n").map(function (ln) {
+      ln = ln.replace(/^\s*#{1,6}\s+/, "").replace(/^\s*[-*\u2022]\s+/, "\u2022 ");
+      return ln.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/__(.+?)__/g, "<b>$1</b>").replace(/\*\*/g, "");
+    }).join("\n");
+  }
   function say(role, text, extra) { var m = { role: role, text: text, cards: extra && extra.cards, links: extra && extra.links, acts: extra && extra.acts }; S.msgs.push(m); paint(m); return m; }
   function paint(m) {
-    var d = document.createElement("div"); d.className = "etc-m " + (m.role === "u" ? "u" : "a"); d.textContent = m.text; log.appendChild(d);
+    var d = document.createElement("div"); d.className = "etc-m " + (m.role === "u" ? "u" : "a");
+    if (m.role === "u") d.textContent = m.text; else d.innerHTML = fmt(m.text);
+    log.appendChild(d);
     if (m.cards && m.cards.length) log.appendChild(cards(m.cards));
     if (m.links && m.links.length) log.appendChild(links(m.links));
     if (m.acts && m.acts.length) log.appendChild(acts(m.acts));
