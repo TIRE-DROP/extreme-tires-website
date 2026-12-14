@@ -75,8 +75,9 @@ test('search: cost never leaks (upstream returns nip + cost-ish spec fields)', w
   assert.strictEqual(res.statusCode, 200, res.body);
   assertNoCost(res.body);
   const j = res.json();
-  assert.strictEqual(j.items[0].price.display, 398); // wheels show the list price
-  assert.strictEqual(j.items[1].price.display, 1035); // 900*1.15 > MAP
+  assert.strictEqual(j.items[0].price.display, 270); // Dec 14 2026 size rule: cost + $110 (22") is under MAP, so MAP
+  assert.strictEqual(j.items[1].price.display, 1010); // 900 + $110 (22") > MAP
+  assert.strictEqual(j.items[0].price.label, 'each, installation included with a set of 4');
   assert.strictEqual(j.items[0].stock.status, 'in_stock');
   assert.ok(j.facets.brand.length && j.facets.diameter.length);
   assert.match(res.headers['cache-control'], /s-maxage=600, stale-while-revalidate=86400/);
@@ -92,7 +93,7 @@ test('product: cost never leaks from details + pricing', withEnv({ WHEELPROS_USE
   });
   const res = await call(H.product, '/api/wheelpros/product/?sku=S1');
   assert.strictEqual(res.statusCode, 200, res.body); assertNoCost(res.body);
-  assert.strictEqual(res.json().item.price.display, 254);
+  assert.strictEqual(res.json().item.price.display, Math.round((NIP + 110) * 100) / 100); // no MAP, 22" wheel: cost + $110
   assert.ok(res.json().item.specs.model);
 }));
 
@@ -102,14 +103,29 @@ test('mock mode: search returns sample wheels/tires without cost and without cre
     const res = await call(H.search, '/api/wheelpros/search/?type=' + t + '&mock=1');
     assert.strictEqual(res.statusCode, 200, res.body); assertNoCost(res.body);
     const j = res.json(); assert.ok(j.items.length >= 6 && j.items.length <= 12, t + ' count'); assert.strictEqual(j.items[0].image, null);
-    for (const i of j.items) { assert.ok(['in_stock', 'low', 'call'].includes(i.stock.status)); assert.ok(['each', 'Call for price'].includes(i.price.label)); }
+    for (const i of j.items) { assert.ok(['in_stock', 'low', 'call'].includes(i.stock.status)); assert.ok(['each', 'each, installation included with a set of 4', 'Call for price'].includes(i.price.label)); }
   }
   const prod = await call(H.product, '/api/wheelpros/product/?sku=MOCK-W-FU1&mock=1'); assert.strictEqual(prod.statusCode, 200); assertNoCost(prod.body);
 }));
+test('wheel size rule (Dec 14 2026): cost + $60/$80/$110/$150 by rim, never under MAP, off switch', () => {
+  const W = (pr, rim) => C.computePrice(pr, null, true, { wheel: true, rim });
+  assert.strictEqual(W(P('500', '300', null), 18).display, 360);
+  assert.strictEqual(W(P('500', '300', null), 20).display, 380);
+  assert.strictEqual(W(P('500', '300', null), 22).display, 410);
+  assert.strictEqual(W(P('500', '300', null), 24).display, 450);
+  assert.strictEqual(W(P('500', '300', null), null).display, 450);
+  assert.strictEqual(W(P('500', '300', '480'), 18).display, 480); // MAP floor
+  assert.strictEqual(W(P('500', null, '480'), 18).display, 480); // no cost: MAP
+  assert.strictEqual(W(P('500', null, null), 18).display, 500); // no cost, no MAP: list
+  assert.strictEqual(W(P(null, null, null), 18).label, 'Call for price');
+  assert.strictEqual(W(P('500', '300', null), 18).label, 'each, installation included with a set of 4');
+  process.env.WHEELPROS_WHEEL_RULE = 'off';
+  try { assert.strictEqual(W(P('500', '300', null), 18).display, 500); } finally { delete process.env.WHEELPROS_WHEEL_RULE; }
+});
 test('mock mode via env WHEELPROS_MOCK=1 with markup still hides cost', withEnv({ WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '40' }, async () => {
   const res = await call(H.search, '/api/wheelpros/search/?type=wheel&pageSize=24');
   assert.strictEqual(res.statusCode, 200); assert.ok(!/nip|cost/i.test(res.body));
-  const kmc = res.json().items.find(i => i.sku === 'MOCK-W-KM1'); assert.strictEqual(kmc.price.display, 224); // 160*1.4, no MAP
+  const kmc = res.json().items.find(i => i.sku === 'MOCK-W-KM1'); assert.strictEqual(kmc.price.display, 220); // Dec 14 2026 size rule: 160 + $60 (18"), no MAP
 }));
 
 // ---------- validation ----------
