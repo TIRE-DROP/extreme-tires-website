@@ -79,7 +79,7 @@ test('search: cost never leaks (upstream returns nip + cost-ish spec fields)', w
   assert.strictEqual(j.items[1].price.display, 1035); // 900*1.15 > MAP
   assert.strictEqual(j.items[0].stock.status, 'in_stock');
   assert.ok(j.facets.brand.length && j.facets.diameter.length);
-  assert.match(res.headers['cache-control'], /s-maxage=300, stale-while-revalidate=3600/);
+  assert.match(res.headers['cache-control'], /s-maxage=600, stale-while-revalidate=86400/);
   const up = calls.find(u => u.includes('/products/v1/search/wheel'));
   assert.match(up, /company=1000/); assert.match(up, /diameter=22/); assert.match(up, /boltPattern=5X112/);
 }));
@@ -365,10 +365,10 @@ test('search by vehicle: a trim Wheel Pros does not know is dropped, not refused
   let r = await call(H.search, '/x?type=tire&vehicleYear=2024&vehicleMake=Jeep&vehicleModel=Gladiator&vehicleSubModel=Not%20sure%20%2F%20any%20trim&pageSize=24');
   assert.strictEqual(r.statusCode, 200); assert.strictEqual(r.json().items[0].sku, 'T1');
   assert.deepStrictEqual(asked, ['Gladiator|-|24'], 'the generic trim never reaches Wheel Pros');
-  asked.length = 0;
+  asked.length = 0; C._resetMemo(); // count real upstream calls, not memo hits
   r = await call(H.search, '/x?type=tire&vehicleYear=2024&vehicleMake=Jeep&vehicleModel=Gladiator&vehicleSubModel=Sport%20S%204dr&pageSize=24');
   assert.strictEqual(r.statusCode, 200); assert.deepStrictEqual(asked, ['Gladiator|Sport S 4dr|1', 'Gladiator|-|24']);
-  asked.length = 0;
+  asked.length = 0; C._resetMemo(); // count real upstream calls, not memo hits
   r = await call(H.search, '/x?type=tire&vehicleYear=2024&vehicleMake=Jeep&vehicleModel=Gladiator&vehicleSubModel=Rubicon&pageSize=24');
   assert.strictEqual(r.statusCode, 200); assert.deepStrictEqual(asked, ['Gladiator|Rubicon|1', 'Gladiator|Rubicon|24'], 'a trim Wheel Pros knows is kept');
 }));
@@ -535,3 +535,27 @@ test('stock wording: 11 or more is in stock, 1 to 10 is low stock, none is call'
   const s = (n) => C.stockOf({ type: 'ST', localStock: 0, globalStock: n }).status;
   assert.strictEqual(s(11), 'in_stock'); assert.strictEqual(s(10), 'low'); assert.strictEqual(s(1), 'low'); assert.strictEqual(s(0), 'call');
 });
+
+test('upstream memo: the same call twice reaches Wheel Pros once; callers get their own copy', withEnv(CREDS, async () => {
+  let n = 0;
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    n++; return jsonResp(200, { a: 1 });
+  });
+  const cfg = C.config();
+  const [x, y] = await Promise.all([C.upstream(cfg, '/products/v1/details/X1'), C.upstream(cfg, '/products/v1/details/X1')]);
+  x.a = 2; const z = await C.upstream(cfg, '/products/v1/details/X1');
+  assert.strictEqual(n, 1); assert.strictEqual(y.a, 1); assert.strictEqual(z.a, 1);
+  await C.upstream(cfg, '/products/v1/details/X2'); assert.strictEqual(n, 2);
+}));
+
+test('upstream memo: a failed call is not kept', withEnv(CREDS, async () => {
+  let n = 0;
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    n++; return n === 1 ? jsonResp(503, {}) : jsonResp(200, { ok: 1 });
+  });
+  const cfg = C.config();
+  await assert.rejects(C.upstream(cfg, '/products/v1/details/F1'));
+  assert.deepStrictEqual(await C.upstream(cfg, '/products/v1/details/F1'), { ok: 1 }); assert.strictEqual(n, 2);
+}));

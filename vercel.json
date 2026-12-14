@@ -20,6 +20,10 @@
     {
       "path": "/api/sync-review-photos/",
       "schedule": "17 8 * * *"
+    },
+    {
+      "path": "/api/wheelpros/warm/",
+      "schedule": "*/10 * * * *"
     }
   ]
 }
