@@ -103,8 +103,8 @@
 
   var root, fab, win, log, ysel, msel, dsel, input, sendBtn, chipsEl;
   function lift() {   /* keep clear of the site's fixed bottom bar on phones */
-    var h = 0;   /* phone quick-actions bar (#actionbar) and desktop sticky CTA bar (.etdc) */
-    ["#actionbar", ".etdc"].forEach(function (sel) {
+    var h = 0;   /* phone quick-actions bar (#actionbar, .xbar on et-seo pages) and desktop sticky CTA bar (.etdc) */
+    ["#actionbar", ".etdc", ".xbar"].forEach(function (sel) {
       var b = document.querySelector(sel); if (!b) return;
       var r = b.getBoundingClientRect(), cs = getComputedStyle(b);
       if (cs.display !== "none" && cs.visibility !== "hidden" && r.height && r.bottom >= window.innerHeight - 2) h = Math.max(h, Math.round(r.height));
