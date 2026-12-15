@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "npm ci --omit=dev --no-audit --no-fund",
-  "buildCommand": "mkdir -p out && cp site/index.html out/index.html && cp -r site/media out/media && cp -r site/chat out/chat && cp -r site/scan out/scan && node seo/build-seo.js out",
+  "buildCommand": "mkdir -p out && cp site/index.html out/index.html && cp -r site/media out/media && cp -r site/chat out/chat && cp -r site/scan out/scan && cp -r site/pay out/pay && mkdir -p out/.well-known && (cp site/.well-known/* out/.well-known/ 2>/dev/null || true) && node seo/build-seo.js out",
   "outputDirectory": "out",
   "headers": [
     {
@@ -11,6 +11,19 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/pay/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
         }
       ]
     }
@@ -24,6 +37,18 @@
     {
       "path": "/api/wheelpros/warm/",
       "schedule": "*/10 * * * *"
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "pay.extremetires.com"
+        }
+      ],
+      "destination": "/pay/"
     }
   ]
 }

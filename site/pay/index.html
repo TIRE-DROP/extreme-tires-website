@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Secure payment · Extreme Tires</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+<!-- pay.extremetires.com (Dec 15 2026): the same card form as extremetires.com/pages/checkout, on a host where we own
+     /.well-known/apple-developer-merchantid-domain-association, so Clover's Apple Pay button can run. Opened with ?t=<pay link token>. -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f9;color:#16171a;font:16px/1.5 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+header{background:#0b0b0c;padding:14px 18px;text-align:center}
+header a{color:#fff;text-decoration:none;font:900 20px/1 Montserrat,Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+header a span{color:#e3161b}
+main{max-width:1060px;margin:0 auto;padding:22px 18px 60px}
+h1,h2{font-family:Montserrat,Arial,sans-serif;text-transform:uppercase}
+.etc-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:22px}
+@media(max-width:820px){.etc-grid{grid-template-columns:1fr}}
+.etc-box{border:1px solid #d9dce1;border-radius:10px;padding:18px;background:#fff;margin-bottom:18px}
+.etc-ph{width:72px;height:72px;object-fit:contain;border-radius:8px;background:#f3f4f6;flex:none}
+.etc-two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+@media(max-width:600px){.etc-two{grid-template-columns:1fr}}
+.etc-tr{display:flex;justify-content:space-between;gap:12px;padding:7px 0;color:#16171a}.etc-tr b{font-weight:600}
+.etc-total{border-top:2px solid #16171a;margin-top:8px;padding-top:12px;font-size:20px}.etc-total b{font-weight:800}
+.etc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;background:#e3161b;color:#fff!important;border:2px solid #e3161b;border-radius:14px;font:800 15px/1 Montserrat,'Helvetica Neue',Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.etc-btn:hover{background:#b80f13;border-color:#b80f13}.etc-btn:disabled{background:#9aa0a8;border-color:#9aa0a8;cursor:default}
+.etc-msg{background:#fff4f4;border:1px solid #e3161b;border-radius:10px;padding:12px 14px;color:#7a0d11;margin:0 0 16px}.etc-msg a{color:#7a0d11!important;font-weight:700}
+.etc-fine{font-size:13px;color:#4a515b;margin:12px 0 0}
+.etc-sticky{position:sticky;top:16px}
+#pay-wait{text-align:center;padding:60px 10px;color:#4a515b}
+#pay-err[hidden],#pay-wait[hidden]{display:none}
+footer{text-align:center;font-size:12px;color:#6b7280;padding:0 18px 30px}
+footer a{color:#4a515b}
+</style>
+</head>
+<body>
+<header><a href="https://extremetires.com/">Extreme <span>Tires</span></a></header>
+<main>
+  <div id="pay-wait">Loading secure payment…</div>
+  <div id="pay-err" class="etc-box" hidden>
+    <h2 style="margin-top:0">We couldn't open this payment</h2>
+    <p>This payment link may have expired or already been paid. Please call or text us at
+      <a href="tel:+19547731896">(954) 773-1896</a> and we'll help right away.</p>
+    <p><a class="etc-btn" href="https://extremetires.com/pages/checkout">Back to checkout</a></p>
+  </div>
+  <div id="pay-root"></div>
+</main>
+<footer>Extreme Tires-N-Accessories LLC · Sunrise, FL · <a href="https://extremetires.com/policies/privacy-policy">Privacy</a> · <a href="https://extremetires.com/policies/terms-of-service">Terms</a></footer>
+<script>window.ETCPAY_BACK='https://extremetires.com/pages/checkout';</script>
+<script src="et-cardpay.js"></script>
+<script>
+(function(){
+  var m=location.search.match(/[?&]t=([A-Za-z0-9_-]{16,40})/),wait=document.getElementById('pay-wait'),err=document.getElementById('pay-err');
+  function fail(){wait.hidden=true;err.hidden=false}
+  if(!m||!window.ETCPAY)return fail();
+  // pay_url is only used to read the token and for the "pay on the Clover page instead" fallback link
+  var order={pay_url:'https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/clover-pay?t='+m[1]};
+  window.ETCPAY.start(order,document.getElementById('pay-root')).then(function(ok){if(ok){wait.hidden=true}else fail()},fail);
+})();
+</script>
+</body>
+</html>
