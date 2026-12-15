@@ -48,6 +48,7 @@ $('cp-club').addEventListener('submit',function(e){
   e.preventDefault();
   var p=$('cp-club-phone').value.trim(), m=$('cp-club-email').value.trim(), msg=$('cp-club-msg');
   var pd=p.replace(/\D/g,''), pOk=pd.length===10||(pd.length===11&&pd.charAt(0)==='1'), mOk=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m);
+  if($('cp-club-name').value.trim().length<2){msg.textContent='Please enter your name.';$('cp-club-name').focus();return}
   if(!p&&!m){msg.textContent='Enter a mobile number or an email to join.';return}
   if(p&&!pOk){msg.textContent='Enter a 10-digit mobile number, like (954) 555-0123.';$('cp-club-phone').focus();return}
   if(m&&!mOk){msg.textContent='Enter an email like name@example.com';$('cp-club-email').focus();return}
@@ -133,7 +134,7 @@ $('ct-form').addEventListener('submit',function(e){
   function set(id,msg,el){var s=f.querySelector('.err[data-for="'+id+'"]');if(s)s.textContent=msg;if(msg&&!bad)bad=el||$(id)}
   var name=$('ct-name').value.trim(), phone=$('ct-phone').value.trim(), email=$('ct-email').value.trim(), pd=phone.replace(/\D/g,'');
   var pref=f.querySelector('input[name="ct-pref"]:checked').value;
-  set('ct-name',name?'':'Please enter your name.');
+  set('ct-name',name.length>=2?'':'Please enter your name.');
   var pOk=pd.length===10||(pd.length===11&&pd.charAt(0)==='1'), eOk=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email);
   set('ct-phone',phone&&!pOk?'Enter a 10-digit phone number.':(!phone&&!email?'Enter a phone number or an email.':(!phone&&pref!=='Email'?'Add a phone number so we can reach you by '+pref.toLowerCase()+'.':'')));
   set('ct-email',email&&!eOk?'Enter an email like name@example.com':(!email&&pref==='Email'?'Add an email so we can reach you.':''));
