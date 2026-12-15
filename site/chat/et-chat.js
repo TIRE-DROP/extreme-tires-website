@@ -324,6 +324,15 @@
     }
     [].forEach.call(f.querySelectorAll(".etc-seg button"), function (b) { b.addEventListener("click", function () { where = b.getAttribute("data-w"); paintWhere(); }); });
     g("svc").addEventListener("change", paintWhere); paintWhere();
+    // Dec 15 2026: Google address suggestions on the street box (Places API New; pick = street + ZIP filled). The page's own ETAddrAC is used when it
+    // has one (theme checkout), else ./et-addr-ac.js is loaded once from this host. Any failure = plain boxes, the form works as before.
+    (function () {
+      var a = g("addr"), z = g("zip"), go = function () { if (window.ETAddrAC) window.ETAddrAC.attach(a, { zip: z }); };
+      if (window.ETAddrAC) return go();
+      var s = document.getElementById("et-addr-ac-js");
+      if (!s) { s = document.createElement("script"); s.id = "et-addr-ac-js"; s.src = base + "/chat/et-addr-ac.js"; s.async = true; document.head.appendChild(s); }
+      s.addEventListener("load", go);
+    })();
     bkCfg().then(function (c) {
       if (c && c.sms_consent_text) { var l = f.querySelector(".sms"); l.querySelector("span").textContent = c.sms_consent_text; l.style.display = "flex"; }
     });
