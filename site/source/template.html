@@ -1039,6 +1039,7 @@ header.nav.scrolled .logo img{height:42px}
     <div class="wrap">
       <div><h2 id="club-h">Get tire deals first</h2><p>Coupons, rebates and new wheel drops by text or email. About two a month.</p></div>
       <form id="club-form" novalidate>
+        <label class="f" for="c-name" style="color:#fff;grid-column:1/-1">Name<input id="c-name" placeholder="First and last name" autocomplete="name" required></label>
         <label class="f" for="c-phone" style="color:#fff">Mobile number<input id="c-phone" type="tel" placeholder="(954) 555-0123" autocomplete="tel"></label>
         <label class="f" for="c-email" style="color:#fff">Email<input id="c-email" type="email" placeholder="you@email.com" autocomplete="email"></label>
         <button class="btn btn-dark" type="submit" style="align-self:end">Join</button>
@@ -1775,6 +1776,7 @@ header.nav.scrolled .logo img{height:42px}
     e.preventDefault();
     var p=document.getElementById('c-phone').value.trim(), m=document.getElementById('c-email').value.trim();
     var msg=document.getElementById('club-msg');
+    if(document.getElementById('c-name').value.trim().length<2){msg.textContent='Please enter your name.';document.getElementById('c-name').focus();return}
     msg.textContent=(p||m)?'Prototype only, nothing was sent. On the live site this subscribes you in Omnisend.':'Enter a mobile number or an email to join.';
   });
 
