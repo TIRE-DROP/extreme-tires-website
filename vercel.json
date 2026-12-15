@@ -39,7 +39,7 @@
       "schedule": "*/10 * * * *"
     }
   ],
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
       "has": [
@@ -48,7 +48,8 @@
           "value": "pay.extremetires.com"
         }
       ],
-      "destination": "/pay/"
+      "destination": "/pay/",
+      "permanent": false
     }
   ]
 }
