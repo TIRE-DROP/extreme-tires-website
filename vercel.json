@@ -51,5 +51,11 @@
       "destination": "/pay/",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/sitemaps/:name.xml",
+      "destination": "https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/seo-index?act=sitemap&name=:name"
+    }
   ]
 }
