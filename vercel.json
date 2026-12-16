@@ -26,6 +26,23 @@
           "value": "no-referrer"
         }
       ]
+    },
+    {
+      "source": "/sitemaps/(.*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=900, s-maxage=3600, stale-while-revalidate=86400"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ],
   "trailingSlash": true,
@@ -50,6 +67,12 @@
       ],
       "destination": "/pay/",
       "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/sitemaps/:name.xml",
+      "destination": "https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/seo-index?act=sitemap&name=:name"
     }
   ]
 }
