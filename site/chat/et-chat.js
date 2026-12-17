@@ -16,6 +16,29 @@
   var KEY = "";
   try { var q = new URLSearchParams(location.search).get("etchat"); if (q) sessionStorage.setItem("et_chat_key", q); KEY = sessionStorage.getItem("et_chat_key") || ""; } catch (e) {}
   if (me && me.getAttribute("data-key")) KEY = me.getAttribute("data-key");
+  /* Dec 17 2026 (Justin): the staff app's "Chatbot" tab shows this same assistant full screen in a frame (/chat/staff/, data-staff="1").
+     No customer sign-in there: the staff app hands its own staff sign-in to the frame (postMessage), and the server checks it is a
+     real staff login (my_profile) before it answers. Quote / booking forms still go to the team, marked STAFF CHAT. */
+  var STAFF = !!(me && me.getAttribute("data-staff")), STAFF_TOK = "", tokWait = [];
+  var STAFF_ORIGINS = /^https:\/\/extreme-tires-staff(-[a-z0-9-]+)?\.vercel\.app$/i;
+  if (STAFF) {
+    window.addEventListener("message", function (e) {
+      if (!e || !STAFF_ORIGINS.test(String(e.origin)) || !e.data || e.data.type !== "et-staff-token") return;
+      STAFF_TOK = typeof e.data.token === "string" ? e.data.token : "";
+      if (e.data.lang === "es" || e.data.lang === "en") { try { if (!sessionStorage.getItem("et_chat_lang")) lang = e.data.lang; } catch (x) {} }
+      var w = tokWait; tokWait = []; w.forEach(function (f) { f(); });
+    });
+    try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: "et-chat-ready" }, "*"); } catch (e) {}
+  }
+  /* a fresh staff token right before each question (the staff app refreshes it every hour); 1.5 s at most */
+  function staffTok() {
+    if (!STAFF) return Promise.resolve("");
+    return new Promise(function (res) {
+      var done = false, fin = function () { if (!done) { done = true; res(STAFF_TOK); } };
+      tokWait.push(fin); setTimeout(fin, 1500);
+      try { window.parent.postMessage({ type: "et-chat-need-token" }, "*"); } catch (e) { fin(); }
+    });
+  }
 
   var T = {
     en: { open: "Ask a tech", title: "Extreme Tires Assistant", sub: "Wheels, tires, lifts & repairs", year: "Year", make: "Make", model: "Model",
@@ -59,13 +82,13 @@
      its session in localStorage "et-acct-s" (same check as the members-only coupons). The server checks it too (401 sign_in). */
   var ACCT = "/pages/my-account";
   function sess() { try { var v = localStorage.getItem("et-acct-s") || ""; return v.length >= 32 && v !== sessionStorage.getItem("et_chat_dead") ? v : ""; } catch (e) { return ""; } }
-  function needSignIn() { return !!(S.cfg && S.cfg.signin) && !KEY && !sess(); }
+  function needSignIn() { return !STAFF && !!(S.cfg && S.cfg.signin) && !KEY && !sess(); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function getJSON(url) { return fetch(url, { credentials: "omit" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function money(n) { return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
-  function gtag() { try { if (window.gtag) window.gtag.apply(null, arguments); } catch (e) {} }
+  function gtag() { if (STAFF) return; try { if (window.gtag) window.gtag.apply(null, arguments); } catch (e) {} }
 
-  getJSON(API + (KEY ? "?key=" + encodeURIComponent(KEY) : "")).then(function (c) { S.cfg = c; if (c && (c.enabled || c.preview)) boot(); }).catch(function () {});
+  getJSON(API + (KEY ? "?key=" + encodeURIComponent(KEY) : "")).then(function (c) { S.cfg = c; if (c && (c.enabled || c.preview || STAFF)) boot(); }).catch(function () {});
 
   function css() {
     var s = document.createElement("style");
@@ -109,6 +132,8 @@
       ".etc-gate .lk{display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none;text-transform:uppercase;letter-spacing:.03em}",
       ".etc-gate .up{background:#e3161b;color:#fff}.etc-gate .in{border:1.5px solid #e3161b;color:#fff}.etc-gate .tel{color:#a9a9ad;font-size:13px;text-decoration:underline}",
       ".etc-gate svg{width:44px;height:44px;margin:0 auto;color:#e3161b}",
+      ".etc-win.full{position:fixed;inset:0;right:0;bottom:0;width:100%;max-width:none;height:100dvh;border:0;border-radius:0;animation:none}.etc-win.full [data-x]{display:none}",
+      ".etc-staff{display:inline-block;margin-left:6px;background:#FCD12A;color:#0d0d0e;font-style:normal;font-size:10px;font-weight:900;letter-spacing:.06em;padding:2px 6px;border-radius:4px;vertical-align:2px}",
       "@media (prefers-reduced-motion:no-preference){.etc-win{animation:etcIn .18s ease-out}}@keyframes etcIn{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}"
     ].join("");
     document.head.appendChild(s);
@@ -130,6 +155,7 @@
     root = document.createElement("div"); root.className = "etc"; document.body.appendChild(root);
     fab = document.createElement("button"); fab.type = "button"; fab.className = "etc-fab"; fab.setAttribute("aria-haspopup", "dialog");
     fab.addEventListener("click", open); root.appendChild(fab); paintFab();
+    if (STAFF) { fab.hidden = true; open(); return; }
     watchSignIn();
     lift(); window.addEventListener("resize", lift); window.addEventListener("scroll", lift, { passive: true }); setTimeout(lift, 1500);
   }
@@ -166,14 +192,14 @@
       win = document.createElement("div"); win.className = "etc-win"; win.setAttribute("role", "dialog"); win.setAttribute("aria-label", t("title")); win.setAttribute("data-gate", "1");
       root.appendChild(win); gate(); return;
     }
-    win = document.createElement("div"); win.className = "etc-win"; win.setAttribute("role", "dialog"); win.setAttribute("aria-label", t("title"));
+    win = document.createElement("div"); win.className = "etc-win" + (STAFF ? " full" : ""); win.setAttribute("role", "dialog"); win.setAttribute("aria-label", t("title"));
     root.appendChild(win); draw(); gtag("event", "website_chat_open");
     if (!S.msgs.length) say("a", t("hello"));
     loadYears();
   }
-  function close() { win.hidden = true; fab.hidden = false; fab.focus(); if (win.getAttribute("data-gate")) { win.remove(); win = null; } }
+  function close() { if (STAFF) return; win.hidden = true; fab.hidden = false; fab.focus(); if (win.getAttribute("data-gate")) { win.remove(); win = null; } }
   function draw() {
-    win.innerHTML = '<div class="etc-hd">' + '<img src="' + base + '/chat/et-rim.webp" alt="" width="36" height="36" style="width:36px;height:36px;flex:none;border-radius:50%">' + '<div><b>' + esc(t("title")) + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
+    win.innerHTML = '<div class="etc-hd">' + '<img src="' + base + '/chat/et-rim.webp" alt="" width="36" height="36" style="width:36px;height:36px;flex:none;border-radius:50%">' + '<div><b>' + esc(t("title")) + (STAFF ? ' <span class="etc-staff">STAFF</span>' : '') + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
       '<button type="button" class="etc-ib" data-lang aria-label="Español / English">' + t("lang") + '</button><button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
       '<div class="etc-veh"><select aria-label="' + esc(t("year")) + '" data-y><option value="">' + esc(t("year")) + '</option></select><select aria-label="' + esc(t("make")) + '" data-mk disabled><option value="">' + esc(t("make")) + '</option></select><select aria-label="' + esc(t("model")) + '" data-md disabled><option value="">' + esc(t("model")) + '</option></select></div>' +
       '<div class="etc-log" aria-live="polite"></div><div class="etc-fine">' + esc(t("fine")) + '</div><div class="etc-chips"></div>' +
@@ -188,7 +214,7 @@
     msel.addEventListener("change", function () { S.veh.make = msel.value; S.veh.model = ""; loadModels(); });
     dsel.addEventListener("change", function () { S.veh.model = dsel.value; if (S.veh.model) ask(lang === "es" ? "Mi vehículo: " + S.veh.year + " " + S.veh.make + " " + S.veh.model : "My vehicle: " + S.veh.year + " " + S.veh.make + " " + S.veh.model); });
     t("chips").forEach(function (c, i) { var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.addEventListener("click", function () { if (i === 3) { showActs(["quote", "call"]); return; } if (i === 4) { bookForm({}); return; } ask(c); }); chipsEl.appendChild(b); });
-    input.focus();
+    if (!STAFF || !matchMedia("(pointer:coarse)").matches) input.focus();
   }
   function opts(sel, list, label, val) { sel.innerHTML = '<option value="">' + esc(label) + '</option>' + list.map(function (x) { return '<option' + (String(x) === String(val) ? " selected" : "") + '>' + esc(x) + '</option>'; }).join(""); sel.disabled = !list.length; }
   var cache = {};
@@ -233,7 +259,7 @@
     var w = document.createElement("div"); w.className = "etc-links";
     list.forEach(function (l) {
       if (!l || !/^https:\/\/(www\.)?extremetires\.com\//.test(String(l.url))) return;   // only our own site
-      var a = document.createElement("a"); a.href = l.url; a.textContent = l.title;
+      var a = document.createElement("a"); a.href = l.url; a.textContent = l.title; if (STAFF) { a.target = "_blank"; a.rel = "noopener"; }
       a.addEventListener("click", function () { gtag("event", "website_chat_link", { link_url: l.url }); });
       w.appendChild(a);
     });
@@ -246,7 +272,7 @@
       if (k === "quote") { a = document.createElement("button"); a.type = "button"; a.className = "pri"; a.textContent = t("quote"); a.addEventListener("click", form); }
       else if (k === "call") { a = document.createElement("a"); a.href = TEL; a.textContent = t("call"); a.addEventListener("click", function () { gtag("event", "website_chat_call"); }); }
       else if (k === "book") { a = document.createElement("button"); a.type = "button"; a.textContent = t("book"); a.addEventListener("click", function () { bookForm(S.lastBook || {}); }); }
-      else if (k === "wheels") { a = document.createElement("a"); a.href = (S.cfg && S.cfg.wheelsUrl) || "https://extremetires.com/pages/wheels"; a.textContent = t("wheels"); }
+      else if (k === "wheels") { a = document.createElement("a"); a.href = (S.cfg && S.cfg.wheelsUrl) || "https://extremetires.com/pages/wheels"; a.textContent = t("wheels"); if (STAFF) { a.target = "_blank"; a.rel = "noopener"; } }
       if (a) w.appendChild(a);
     });
     return w;
@@ -260,10 +286,11 @@
     var wait = document.createElement("div"); wait.className = "etc-m a dim"; wait.textContent = t("think"); log.appendChild(wait); log.scrollTop = log.scrollHeight;
     var hist = S.msgs.filter(function (m) { return m.text && !m.form; }).slice(-14).map(function (m) { return { role: m.role === "u" ? "user" : "assistant", content: m.text }; });
     var v = S.veh.year && S.veh.make && S.veh.model ? { year: +S.veh.year, make: S.veh.make, model: S.veh.model } : null;
-    fetch(API, { method: "POST", headers: { "content-type": "application/json" }, credentials: "omit", body: JSON.stringify({ messages: hist, vehicle: v, lang: lang, key: KEY || undefined, s: sess() || undefined }) })
+    staffTok().then(function (tok) { return fetch(API, { method: "POST", headers: { "content-type": "application/json" }, credentials: "omit", body: JSON.stringify({ messages: hist, vehicle: v, lang: lang, key: KEY || undefined, s: STAFF ? undefined : sess() || undefined, staff: tok || undefined }) }); })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (r.status === 401 && j && j.error === "sign_in") j.signin = true; return j; }); })
       .then(function (j) {
         wait.remove();
+        if (STAFF && j && j.error === "staff") { say("a", lang === "es" ? "Tu sesión del app de personal terminó. Vuelve a entrar al app y abre Chatbot otra vez." : "Your staff app sign-in ended. Sign in to the staff app again, then open Chatbot."); return; }
         if (j && j.signin) { try { sessionStorage.setItem("et_chat_dead", sess()); } catch (e) {} win.innerHTML = ""; win.setAttribute("data-gate", "1"); gate(); return; }   /* session ended: back to the sign-in card */
         if (!j || !j.reply) { say("a", (j && j.reply) || t("err"), { acts: ["call"] }); return; }
         if (j.quoteWheel) S.quoteWheel = j.quoteWheel;
@@ -302,7 +329,7 @@
       if (w) bits.push("Wheel: " + [w.name, w.size, w.sku ? "SKU " + w.sku : "", w.price != null ? money(w.price) + " each" : ""].filter(Boolean).join(", "));
       if (lastQ && !w) bits.push("Asked: " + lastQ.text.slice(0, 160));
       if (g("notes").value.trim()) bits.push(g("notes").value.trim());
-      var body = { kind: "quote", name: name, phone: phone, services: w ? "Wheels" : "Website chat question", location_type: "shop", timing: "Just pricing for now", notes: bits.join(" | ").slice(0, 500),
+      var body = { kind: "quote", name: name, phone: phone, services: w ? "Wheels" : "Website chat question", location_type: "shop", timing: "Just pricing for now", notes: ((STAFF ? "STAFF CHAT | " : "") + bits.join(" | ")).slice(0, 500),
         consent: true, lang: lang, website: g("website").value };
       if (email) body.email = email;
       if (v.year) body.vehicle_year = String(v.year); if (v.make) body.vehicle_make = v.make; if (v.model) body.vehicle_model = v.model;
@@ -315,7 +342,7 @@
           gtag("event", "generate_lead", { form_name: "website_chat" });
           try {   /* where the visitor came from, filed on this request (same as the site's other forms) */
             var src = JSON.parse(localStorage.getItem("et_src_first") || sessionStorage.getItem("et_src_first") || "null") || {};
-            src.form_name = "website_chat";
+            src.form_name = STAFF ? "staff_chat" : "website_chat";
             fetch(SRC, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ phone: phone, email: email || undefined, source: src }) }).catch(function () {});
           } catch (e2) {}
         })
@@ -402,7 +429,7 @@
       if (g("notes").value.trim()) bits.push(g("notes").value.trim());
       var body = { name: name, phone: phone, service_type: svc, services: label, location_type: where, pref_date: date, pref_window: g("win").value,
         address: where === "shop" ? "7712 W Oakland Park Blvd, Sunrise, FL" : addr, zip: where === "shop" ? "33351" : zip,
-        vehicle_make: vm, vehicle_model: vd, notes: bits.join(" | ").slice(0, 500), consent: true, sms_consent: g("sms").checked, lang: lang, website: g("website").value };
+        vehicle_make: vm, vehicle_model: vd, notes: ((STAFF ? "STAFF CHAT | " : "") + bits.join(" | ")).slice(0, 500), consent: true, sms_consent: g("sms").checked, lang: lang, website: g("website").value };
       if (/^\d{4}$/.test(vy)) body.vehicle_year = vy;
       if (email) body.email = email;
       var btn = f.querySelector("button[type=submit]"); btn.disabled = true;
@@ -414,7 +441,7 @@
           gtag("event", "generate_lead", { form_name: "website_chat_booking" });
           try {
             var src = JSON.parse(localStorage.getItem("et_src_first") || sessionStorage.getItem("et_src_first") || "null") || {};
-            src.form_name = "website_chat_booking";
+            src.form_name = STAFF ? "staff_chat" : "website_chat_booking";
             fetch(SRC, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ phone: phone, email: email || undefined, source: src }) }).catch(function () {});
           } catch (e2) {}
         })

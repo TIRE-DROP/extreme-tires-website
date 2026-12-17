@@ -43,6 +43,23 @@
           "value": "noindex"
         }
       ]
+    },
+    {
+      "source": "/chat/staff(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self' https://extreme-tires-staff.vercel.app"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
     }
   ],
   "trailingSlash": true,
