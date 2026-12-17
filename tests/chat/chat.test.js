@@ -303,3 +303,44 @@ test('guided mode still opens the booking or quote form', withEnv({ CHAT_ENABLED
   const q = (await call({ body: { messages: [{ role: 'user', content: 'can I get a quote on tires' }] } })).json();
   assert.strictEqual(q.form.type, 'quote');
 }));
+
+// ---------- Dec 17 2026: "2020 Ford Bronco" (not built that year) and two-pattern bolt strings ----------
+test('boltPatterns reads every pattern in a Wheel-Size bolt string', () => {
+  assert.deepStrictEqual(chat.boltPatterns('6x139.7 / 6x135'), ['6X139.7', '6X135']);
+  assert.deepStrictEqual(chat.boltPatterns('5x114.3'), ['5X114.3']);
+  assert.deepStrictEqual(chat.boltPatterns(''), []);
+});
+
+test('a year the model was not built: guided reply names the nearby years instead of "no fitment"', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  const H = require('../../lib/wheelpros/handlers'), real = H.vehicle, realSizes = H.sizes;
+  H.sizes = async (req, res) => res.end(JSON.stringify({ found: false, factory: null, sizes: [] }));
+  H.vehicle = async (req, res) => {   // Bronco listed 1981-1996 and 2021+ (like NHTSA)
+    const y = Number(new URL(req.url, 'http://x').searchParams.get('year'));
+    res.end(JSON.stringify({ models: y >= 2021 || y <= 1996 ? ['Bronco', 'F-150'] : ['F-150'] }));
+  };
+  try {
+    const j = (await call({ body: { messages: [{ role: 'user', content: '2020' }], vehicle: { year: 2020, make: 'Ford', model: 'Bronco' }, lang: 'en' } })).json();
+    assert.match(j.reply, /no 2020 Ford Bronco/);
+    assert.match(j.reply, /2021, 2022, 2023/);
+    assert.deepStrictEqual(j.cards, []);
+    // a model the lists don't know at all is not called "not built"
+    const k = (await call({ body: { messages: [{ role: 'user', content: 'what fits?' }], vehicle: { year: 2020, make: 'Ford', model: 'Bronko' }, lang: 'en' } })).json();
+    assert.doesNotMatch(k.reply, /wasn't built/);
+  } finally { H.vehicle = real; H.sizes = realSizes; }
+}));
+
+test('Claude ends with an empty turn after its tools: asked once more, and the words are used', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'test' }, async () => {
+  let n = 0; const seen = [];
+  chat._anthropic = { beta: { messages: { create: async (body) => {
+    seen.push(JSON.parse(JSON.stringify(body.messages))); n++;
+    if (n === 1) return { stop_reason: 'tool_use', content: [{ type: 'tool_use', id: 't1', name: 'vehicle_fitment', input: { year: 2020, make: 'Ford', model: 'F-150' } }] };
+    if (n === 2) return { stop_reason: 'end_turn', content: [] };
+    return { stop_reason: 'end_turn', content: [{ type: 'text', text: 'Your F-150 uses a 6x135 bolt pattern.' }] };
+  } } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'bolt pattern?' }], vehicle: VEH } })).json();
+  assert.strictEqual(j.mode, 'ai');
+  assert.match(j.reply, /6x135/);
+  assert.strictEqual(n, 3);
+  const last = seen[2][seen[2].length - 1];
+  assert.ok(last.content.some(b => b.type === 'text' && /write your short reply/.test(b.text)));
+}));
