@@ -418,3 +418,33 @@ test('fullFit shapes trims, center bore, widths and offset range from the wheel-
     assert.strictEqual(f.trims[0].factory[0].front.load, 116);
   } finally { chat._fetch = null; if (old === undefined) delete process.env.WHEEL_SIZE_OFF; else process.env.WHEEL_SIZE_OFF = old; }
 });
+
+// ---------- Dec 17 2026: 2016 BMW 328i -> Wheel-Size "3 Series" ----------
+test('wheelSizeName maps NHTSA names Wheel-Size files differently', () => {
+  const V = require('../../lib/wheelpros/vehicles'), w = (a, b) => V.wheelSizeName(a, b).make + ' ' + V.wheelSizeName(a, b).model;
+  assert.strictEqual(w('BMW', '328i'), 'BMW 3 Series');
+  assert.strictEqual(w('BMW', 'M340i'), 'BMW 3 Series');
+  assert.strictEqual(w('BMW', '650i, B6'), 'BMW 6 Series');
+  assert.strictEqual(w('BMW', 'M3'), 'BMW M3');
+  assert.strictEqual(w('BMW', 'X5'), 'BMW X5');
+  assert.strictEqual(w('Mercedes-Benz', 'C300'), 'Mercedes-Benz C-Class');
+  assert.strictEqual(w('Mercedes-Benz', 'Sprinter 2500'), 'Mercedes-Benz Sprinter 2500');
+  assert.strictEqual(w('Infiniti', 'G37'), 'Infiniti G');
+  assert.strictEqual(w('Ford', 'E-350'), 'Ford E-350 Econoline');
+  assert.strictEqual(w('Ford', 'F-150'), 'Ford F-150');
+  assert.strictEqual(w('Toyota', 'Scion tC'), 'Scion tC');
+});
+
+test('fullFit asks Wheel-Size for "3 Series" and keeps the 328i trims', async () => {
+  const old = process.env.WHEEL_SIZE_OFF; delete process.env.WHEEL_SIZE_OFF; chat._reset();
+  const t = (trim, tire) => ({ trim, years: '2016', engine: '', bolt: '5x120', hub: '72.6', lug: 'M14 x 1.25 lug bolts', oe: [{ front: { tire, rim: '7.5Jx17 ET37' }, rear: null }], options: [] });
+  chat._fetch = async (url) => {
+    assert.match(url, /model=3\+Series/);
+    return { ok: true, json: async () => ({ ok: true, found: true, hub: '72.6', lug: 'M14 x 1.25 lug bolts', trims: [t('328i', '225/50R17'), t('340i', '225/50ZR17'), t('328i xDrive', '225/50R17')] }) };
+  };
+  try {
+    const f = await chat.fullFit({ year: 2016, make: 'BMW', model: '328i' });
+    assert.deepStrictEqual(f.trims.map(x => x.trim), ['328i', '328i xDrive']);
+    assert.strictEqual(f.centerBore, '72.6');
+  } finally { chat._fetch = null; if (old === undefined) delete process.env.WHEEL_SIZE_OFF; else process.env.WHEEL_SIZE_OFF = old; }
+});
