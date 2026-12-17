@@ -1,4 +1,5 @@
 process.env.MARKET_PRICES = 'off'; // no live other-site price lookups in unit tests
+process.env.WHEELPROS_SHOW_PRICES = '1'; // these tests check the price rules; the Dec 16 2026 call-for-price default has its own tests at the end
 // Run: node --test tests/wheelpros/
 'use strict';
 const test = require('node:test');
@@ -574,4 +575,26 @@ test('upstream memo: a failed call is not kept', withEnv(CREDS, async () => {
   const cfg = C.config();
   await assert.rejects(C.upstream(cfg, '/products/v1/details/F1'));
   assert.deepStrictEqual(await C.upstream(cfg, '/products/v1/details/F1'), { ok: 1 }); assert.strictEqual(n, 2);
+}));
+
+// ---------- Dec 16 2026: every Wheel Pros item = "Call for price" unless WHEELPROS_SHOW_PRICES=1 ----------
+test('call for price (Dec 16 2026): search + product go out with no price by default; ATD skus untouched; switch brings prices back', withEnv({ WHEELPROS_USERNAME: 'u', WHEELPROS_PASSWORD: 'p' }, async () => {
+  const saved = process.env.WHEELPROS_SHOW_PRICES; delete process.env.WHEELPROS_SHOW_PRICES;
+  try {
+    C._setFetch(async u => String(u).includes('/auth/') ? jsonResp(200, { accessToken: 't', expiresIn: 3600 })
+      : String(u).includes('/details/') ? jsonResp(200, rawWheel('W1', P(300, 200, 250)))
+      : jsonResp(200, { results: [rawWheel('W1', P(300, 200, 250)), rawWheel('W2', P(400, 250, 320))], totalCount: 2, aggregates: {} }));
+    const s = await call(H.search, '/api/wheelpros/search/?type=wheel');
+    assert.strictEqual(s.statusCode, 200, s.body);
+    const j = s.json(); assert.ok(j.items.length >= 1);
+    for (const i of j.items) { assert.strictEqual(i.price.display, null); assert.strictEqual(i.price.label, 'Call for price'); assert.strictEqual(i.compare, undefined); }
+    const p = await call(H.product, '/api/wheelpros/product/?sku=W1');
+    assert.strictEqual(p.statusCode, 200, p.body); assert.strictEqual(p.json().item.price.display, null); assert.strictEqual(p.json().item.price.label, 'Call for price');
+    assertNoCost(s.body); assertNoCost(p.body);
+    const atd = C.hidePrices({ items: [{ sku: 'A123456', price: { display: 99, label: 'each' } }, { sku: 'X1', price: { display: 50, label: 'each' } }] });
+    assert.strictEqual(atd.items[0].price.display, 99); assert.strictEqual(atd.items[1].price.display, null);
+    process.env.WHEELPROS_SHOW_PRICES = '1'; C._resetMemo && C._resetMemo();
+    const back = await call(H.product, '/api/wheelpros/product/?sku=W1');
+    assert.strictEqual(back.statusCode, 200, back.body); assert.ok(typeof back.json().item.price.display === 'number', back.body);
+  } finally { if (saved === undefined) delete process.env.WHEELPROS_SHOW_PRICES; else process.env.WHEELPROS_SHOW_PRICES = saved; }
 }));

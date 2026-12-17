@@ -2,6 +2,7 @@
 'use strict';
 process.env.MARKET_PRICES = 'off';
 process.env.WHEEL_SIZE_OFF = '1';
+process.env.WHEELPROS_SHOW_PRICES = '1'; // chat tests use priced items; the call-for-price default is tested in tests/wheelpros
 const test = require('node:test');
 const assert = require('node:assert');
 const C = require('../../lib/wheelpros/core');
