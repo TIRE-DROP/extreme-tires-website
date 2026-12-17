@@ -16,11 +16,14 @@ Code: `lib/wheelpros/core.js` (config, CORS, validation, token cache, price rule
 | `WHEELPROS_CUSTOMER` | no | Only for service accounts: the customer number to price against |
 | `WHEELPROS_MARKUP_PCT` | no | For example `25`. When set, display price = max(MAP, cost x (1 + markup/100)) |
 | `WHEELPROS_ALLOWED_ORIGINS` | no | Extra CORS origins, comma separated (for example `https://staging.example.com`) |
+| `WHEELPROS_SHOW_PRICES` | no | `1` = show Wheel Pros prices. Unset (default since Dec 16 2026) = every Wheel Pros item says "Call for price" |
 | `WHEELPROS_MOCK` | no | `1` = every endpoint returns sample data (useful before the credentials exist) |
 
 If the username or password is missing, every data endpoint returns `503 {"error":"not_configured"}` (mock mode still works).
 
 ## Price rules (enforced server-side)
+
+**Dec 16 2026 (owner): every Wheel Pros item goes out as `"Call for price"` (`display: null`).** `send()` in `lib/wheelpros/core.js` blanks the price on every item in every 200 answer (search, product, catalog, family, tires-for-wheel, the chat). ATD items (sku `A123456`) are untouched. Checkout refuses a wheel with no price, so Wheel Pros items are sold by phone. Set env `WHEELPROS_SHOW_PRICES=1` and redeploy to bring the rules below back.
 
 1. Markup set and cost known: `display = max(MAP, cost x (1 + markup))`.
 2. Otherwise MAP if present, else MSRP.
