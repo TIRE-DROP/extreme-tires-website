@@ -377,3 +377,44 @@ test('Claude ends with an empty turn after its tools: asked once more, and the w
   const last = seen[2][seen[2].length - 1];
   assert.ok(last.content.some(b => b.type === 'text' && /write your short reply/.test(b.text)));
 }));
+
+// ---------- Dec 17 2026: fitment expert (full Wheel-Size specs + exact tire/offset math) ----------
+test('tire_size_math: metric vs flotation, % change and speedometer', () => {
+  const r = chat.toolTireMath({ sizes: ['275/55R20', '35x12.50R20', 'LT285/70R17'] });
+  assert.strictEqual(r.sizes[0].diameterIn, 31.91);
+  assert.strictEqual(r.sizes[1].diameterIn, 35);
+  assert.strictEqual(r.sizes[1].diameterDiffPct, 9.7);
+  assert.strictEqual(r.sizes[1].speedoAt60, 65.8);
+  assert.strictEqual(r.sizes[2].diameterIn, 32.71);
+  assert.strictEqual(chat.toolTireMath({ sizes: ['banana'] }).error, 'bad_size');
+});
+
+test('wheel_offset_math: wider + lower offset pokes out', () => {
+  const r = chat.toolOffsetMath({ currentWidth: 8, currentOffset: 44, newWidth: 9, newOffset: 0 });
+  assert.strictEqual(r.innerChangeMm, -31);      // 12.7 - 44
+  assert.strictEqual(r.outerPokeChangeMm, 57);   // 12.7 + 44
+  assert.strictEqual(chat.toolOffsetMath({ currentWidth: 8 }).error, 'bad_input');
+});
+
+test('rimOf reads Wheel-Size wheel strings', () => {
+  assert.deepStrictEqual(chat.rimOf('8Jx17 ET44'), { width: 8, diameter: 17, offset: 44 });
+  assert.deepStrictEqual(chat.rimOf('7.5Jx18 ET-12'), { width: 7.5, diameter: 18, offset: -12 });
+});
+
+test('fullFit shapes trims, center bore, widths and offset range from the wheel-size function', async () => {
+  const old = process.env.WHEEL_SIZE_OFF; delete process.env.WHEEL_SIZE_OFF; chat._reset();
+  chat._fetch = async (url) => {
+    assert.match(url, /a=fit&year=2021&make=Ford&model=Bronco/);
+    return { ok: true, json: async () => ({ ok: true, found: true, hub: '93.1', lug: 'M14 x 1.5 lug nut', bolt: '6x139.7', trims: [
+      { trim: 'Badlands', years: '2021-2025', engine: '2.7L V6', bolt: '6x139.7', hub: '93.1', lug: 'M14 x 1.5 lug nut',
+        oe: [{ front: { tire: '285/70R17', rim: '8.5Jx17 ET30', psi: 35, load: 116, speed: 'T' }, rear: null }],
+        options: [{ front: { tire: '315/70R17', rim: '8.5Jx17 ET30', psi: 35, load: 121, speed: 'Q' }, rear: null }] }] }) };
+  };
+  try {
+    const f = await chat.fullFit({ year: 2021, make: 'Ford', model: 'Bronco' });
+    assert.strictEqual(f.centerBore, '93.1');
+    assert.deepStrictEqual(f.factoryWheelWidths, [8.5]);
+    assert.deepStrictEqual(f.factoryOffsetRange, [30, 30]);
+    assert.strictEqual(f.trims[0].factory[0].front.load, 116);
+  } finally { chat._fetch = null; if (old === undefined) delete process.env.WHEEL_SIZE_OFF; else process.env.WHEEL_SIZE_OFF = old; }
+});
