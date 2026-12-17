@@ -17,7 +17,7 @@ async function call({ method = 'POST', body, origin = 'https://extremetires.com'
 }
 function withEnv(env, fn) {
   return async () => {
-    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_PROXY_SECRET', 'CLAUDE_PROXY_URL', 'CHAT_AI_OFF', 'CHAT_SIGNIN_OFF', 'CHAT_ACCOUNT_URL', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
+    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_PROXY_SECRET', 'CLAUDE_PROXY_URL', 'CHAT_AI_OFF', 'CHAT_SIGNIN_OFF', 'CHAT_ACCOUNT_URL', 'CHAT_STAFF_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
     const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
     keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30', CHAT_SIGNIN_OFF: '1' }, env);   // sign-in has its own tests below
     chat._reset(); C._resetRateLimit(); chat._fetch = null; chat._anthropic = null; chat._pageFetch = async () => ({ ok: false, status: 404 });
@@ -168,6 +168,39 @@ test('sign-in: account service down = 503 with a call line (not a sign-in wall);
   assert.strictEqual(r.statusCode, 503); assert.match(r.json().reply, /954/);
   assert.strictEqual((await call({ body: { key: 'k'.repeat(24), messages: [], vehicle: VEH } })).statusCode, 200);
 }));
+
+const TOK = 'eyJhbGciOiJIUzI1NiJ9.' + 'x'.repeat(60) + '.sig_' + 'y'.repeat(20);
+function staffFetch(seen, prof) { return async (url, init) => { seen.push({ url, auth: init.headers.authorization, apikey: init.headers.apikey }); if (init.headers.authorization !== 'Bearer ' + TOK) return new Response('{"message":"JWT"}', { status: 401 }); return new Response(JSON.stringify(prof), { status: 200 }); }; }
+test('staff app Chatbot: a staff login answers with no customer sign-in, even with the chat switched off', withEnv({ CHAT_AI_OFF: '1', CHAT_SIGNIN_OFF: '' }, async () => {
+  const seen = []; chat._fetch = staffFetch(seen, { role: 'office', active: true });
+  const r = await call({ origin: 'https://extreme-tires-website.vercel.app', body: { staff: TOK, messages: [{ role: 'user', content: 'hi' }], vehicle: VEH } });
+  assert.strictEqual(r.statusCode, 200); assert.ok(r.json().reply);
+  assert.strictEqual(seen.length, 1); assert.match(seen[0].url, /rest\/v1\/rpc\/my_profile$/); assert.match(seen[0].apikey, /^sb_publishable_/);
+  assert.strictEqual((await call({ body: { staff: TOK, messages: [{ role: 'user', content: 'hi' }] } })).statusCode, 200);
+  assert.strictEqual(seen.length, 1, 'second message uses the remembered check');
+}));
+test('staff app Chatbot: bad token, customer, inactive or missing role = 401 staff; service down = 503; junk never reaches Supabase', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1', CHAT_SIGNIN_OFF: '' }, async () => {
+  let seen = []; chat._fetch = staffFetch(seen, { role: 'office', active: true });
+  const bad = TOK.replace('sig_', 'bad_');
+  let r = await call({ body: { staff: bad, messages: [{ role: 'user', content: 'hi' }] } });
+  assert.strictEqual(r.statusCode, 401); assert.strictEqual(r.json().error, 'staff');
+  for (const junk of ['', 'short', 'not a jwt at all but long enough to pass the length check ok', 42]) {
+    const n = seen.length; r = await call({ body: { staff: junk, messages: [{ role: 'user', content: 'hi' }] } });
+    assert.strictEqual(r.statusCode, 401); assert.strictEqual(seen.length, n);
+  }
+  for (const prof of [{ role: 'customer' }, { role: 'office', active: false }, {}, null, { role: 'marketing' }]) {
+    chat._reset(); seen = []; chat._fetch = staffFetch(seen, prof);
+    assert.strictEqual((await call({ body: { staff: TOK, messages: [{ role: 'user', content: 'hi' }] } })).statusCode, 401);
+  }
+  chat._reset(); chat._fetch = async () => new Response('{}', { status: 502 });
+  r = await call({ body: { staff: TOK, messages: [{ role: 'user', content: 'hi' }] } });
+  assert.strictEqual(r.statusCode, 503); assert.strictEqual(r.json().error, 'staff_check');
+}));
+test('staff mode tells the AI it is talking to a coworker; the customer prompt does not', () => {
+  assert.match(chat.systemPrompt({ staff: true, lang: 'en' }), /STAFF MODE/);
+  assert.doesNotMatch(chat.systemPrompt({ staff: false, lang: 'en' }), /STAFF MODE/);
+  assert.match(chat.systemPrompt({ staff: true, lang: 'en' }), /NO REPAIR ADVICE/);
+});
 
 test('AI mode: show_links only shows URLs site_guide returned', withEnv({ CHAT_ENABLED: '1', AI_GATEWAY_API_KEY: 'test' }, async () => {
   let n = 0;
