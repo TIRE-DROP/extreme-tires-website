@@ -16,9 +16,9 @@ async function call({ method = 'POST', body, origin = 'https://extremetires.com'
 }
 function withEnv(env, fn) {
   return async () => {
-    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_PROXY_SECRET', 'CLAUDE_PROXY_URL', 'CHAT_AI_OFF', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
+    const keys = ['CHAT_ENABLED', 'CHAT_PREVIEW_KEY', 'CHAT_MODEL', 'AI_GATEWAY_API_KEY', 'ANTHROPIC_API_KEY', 'CLAUDE_PROXY_SECRET', 'CLAUDE_PROXY_URL', 'CHAT_AI_OFF', 'CHAT_SIGNIN_OFF', 'CHAT_ACCOUNT_URL', 'WHEELPROS_MOCK', 'WHEELPROS_USERNAME', 'WHEELPROS_PASSWORD', 'WHEELPROS_MARKUP_PCT', 'VERCEL_OIDC_TOKEN'];
     const old = Object.fromEntries(keys.map(k => [k, process.env[k]]));
-    keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30' }, env);
+    keys.forEach(k => delete process.env[k]); Object.assign(process.env, { WHEELPROS_MOCK: '1', WHEELPROS_MARKUP_PCT: '30', CHAT_SIGNIN_OFF: '1' }, env);   // sign-in has its own tests below
     chat._reset(); C._resetRateLimit(); chat._fetch = null; chat._anthropic = null; chat._pageFetch = async () => ({ ok: false, status: 404 });
     try { await fn(); } finally { keys.forEach(k => { if (old[k] === undefined) delete process.env[k]; else process.env[k] = old[k]; }); chat._fetch = null; chat._anthropic = null; chat._pageFetch = null; }
   };
@@ -125,15 +125,47 @@ test('site guide: finds the right page or blog guide, English and Spanish', () =
   for (const g of require('../../lib/chat/site-guide.json')) assert.match(g.u, /^https:\/\/extremetires\.com\//);
 });
 
-test('guided mode answers a care question with guide links (no AI)', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
-  const j = (await call({ body: { messages: [{ role: 'user', content: 'my TPMS light came on' }], lang: 'en' } })).json();
-  assert.strictEqual(j.mode, 'guided');
-  assert.ok(j.links.length >= 1 && j.links.length <= 2);
-  assert.match(j.links[0].url, /tpms-light-came-on/);
-  assert.ok(j.actions.includes('call'));
+test('guided mode answers a tire question with guide links, but a car problem gets call/book and no how-to', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  const p = (await call({ body: { messages: [{ role: 'user', content: 'my TPMS light came on' }], lang: 'en' } })).json();
+  assert.strictEqual(p.mode, 'guided'); assert.strictEqual(p.links.length, 0);
+  assert.match(p.reply, /techs will check/); assert.ok(p.actions.includes('call') && p.actions.includes('book'));
+  const es = (await call({ body: { messages: [{ role: 'user', content: 'mi carro hace un ruido al frenar' }], lang: 'es' } })).json();
+  assert.match(es.reply, /técnicos/); assert.strictEqual(es.links.length, 0);
   // a wheel question with a vehicle still gets wheel cards, not links
   const w = (await call({ body: { messages: [{ role: 'user', content: 'show me 20 inch wheels' }], vehicle: VEH } })).json();
   assert.ok(w.cards.length > 0); assert.strictEqual(w.links.length, 0);
+}));
+
+test('system prompt forbids repair advice and sends car problems to a call or booking', () => {
+  const p = chat.systemPrompt({ lang: 'en', vehicle: null });
+  assert.match(p, /NO REPAIR ADVICE/); assert.match(p, /never name likely causes/);
+  assert.doesNotMatch(p, /what symptoms usually mean/);
+});
+
+const SESS = 'a'.repeat(64);
+test('sign-in: no session = 401 sign_in, nothing else runs', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1', CHAT_SIGNIN_OFF: '' }, async () => {
+  let hit = 0; chat._fetch = async () => { hit++; return new Response('{}', { status: 500 }); };
+  const r = await call({ body: { messages: [{ role: 'user', content: 'hi' }] } });
+  assert.strictEqual(r.statusCode, 401); assert.strictEqual(r.json().error, 'sign_in'); assert.strictEqual(hit, 0);
+  assert.strictEqual((await call({ method: 'GET' })).json().signin, true);
+}));
+
+test('sign-in: good session answers (checked once, then remembered); ended session = 401', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1', CHAT_SIGNIN_OFF: '' }, async () => {
+  const seen = [];
+  chat._fetch = async (url, init) => { seen.push({ url, body: JSON.parse(init.body) }); return new Response(JSON.parse(init.body).s === SESS ? '{"ok":true}' : '{"ok":false,"error":"signed_out"}', { status: JSON.parse(init.body).s === SESS ? 200 : 401 }); };
+  const a = await call({ body: { s: SESS, messages: [{ role: 'user', content: 'hi' }], vehicle: VEH } });
+  assert.strictEqual(a.statusCode, 200);
+  assert.strictEqual(seen.length, 1); assert.match(seen[0].url, /functions\/v1\/account$/); assert.deepStrictEqual(seen[0].body, { a: 'check', s: SESS });
+  assert.strictEqual((await call({ body: { s: SESS, messages: [{ role: 'user', content: 'hi' }] } })).statusCode, 200);
+  assert.strictEqual(seen.length, 1, 'second message uses the remembered check');
+  assert.strictEqual((await call({ body: { s: 'b'.repeat(64), messages: [{ role: 'user', content: 'hi' }] } })).statusCode, 401);
+}));
+
+test('sign-in: account service down = 503 with a call line (not a sign-in wall); preview key skips sign-in', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1', CHAT_SIGNIN_OFF: '', CHAT_PREVIEW_KEY: 'k'.repeat(24) }, async () => {
+  chat._fetch = async () => new Response('{}', { status: 502 });
+  const r = await call({ body: { s: SESS, messages: [{ role: 'user', content: 'hi' }] } });
+  assert.strictEqual(r.statusCode, 503); assert.match(r.json().reply, /954/);
+  assert.strictEqual((await call({ body: { key: 'k'.repeat(24), messages: [], vehicle: VEH } })).statusCode, 200);
 }));
 
 test('AI mode: show_links only shows URLs site_guide returned', withEnv({ CHAT_ENABLED: '1', AI_GATEWAY_API_KEY: 'test' }, async () => {
