@@ -169,7 +169,10 @@ hub(); COUNTIES.forEach(countyPage); CITIES.forEach(cityPage);
 const today=new Date().toISOString().slice(0,10);
 const urls=['/','/mobile-tire-service/',...COUNTIES.map(co=>`/mobile-tire-service/${cslug(co)}/`),...CITIES.map(c=>`/mobile-tire-service/${c.slug}/`)];
 fs.writeFileSync(path.join(out,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`+urls.map(u=>`<url><loc>${url(u)}</loc><lastmod>${today}</lastmod></url>`).join('\n')+`\n</urlset>\n`);
-fs.writeFileSync(path.join(out,'robots.txt'),INDEX?`User-agent: *\nAllow: /\nSitemap: ${DOMAIN}/sitemap.xml\n`:`User-agent: *\nDisallow: /\n`);
+// Dec 18 2026: while not indexable, still let crawlers read /sitemaps/ (the tire + wheel item sitemaps that the ops backend's
+// seo-index publishes at pay.extremetires.com/sitemaps/items.xml for extremetires.com). Everything else stays blocked, and the
+// pages keep their noindex meta. Google uses the longest matching rule, so Allow: /sitemaps/ wins over Disallow: /.
+fs.writeFileSync(path.join(out,'robots.txt'),INDEX?`User-agent: *\nAllow: /\nSitemap: ${DOMAIN}/sitemap.xml\n`:`User-agent: *\nAllow: /sitemaps/\nDisallow: /\n`);
 
 /* ---- app shell: robots meta + canonical + crawlable link into the city pages ---- */
 const ip=path.join(out,'index.html');
