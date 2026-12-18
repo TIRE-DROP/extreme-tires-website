@@ -320,7 +320,8 @@ test('sizes: factory (OE) sizes from Wheel-Size are marked; factory sizes not in
   let wsUp = true, wsCalls = 0;
   C._setFetch(async (url) => {
     if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
-    if (url.includes('/functions/v1/wheel-size')) { wsCalls++; const q = new URL(url).searchParams; assert.strictEqual(q.get('a'), 'fit'); assert.strictEqual(q.get('model'), 'Model 3');
+    if (url.includes('/functions/v1/wheel-size')) { if (new URL(url).searchParams.get('a') === 'models') return jsonResp(200, { ok: false });   // model list unreadable: asks by name
+      wsCalls++; const q = new URL(url).searchParams; assert.strictEqual(q.get('a'), 'fit'); assert.strictEqual(q.get('model'), 'Model 3');
       return wsUp ? jsonResp(200, { ok: true, found: true, oeSizes: ['235/45ZR18', '235/40ZR19', '235/35ZR20'], optionSizes: [], bolt: '5x114.3', staggered: false, trims: [{ secret: 'x' }] }) : jsonResp(502, { ok: false }); }
     const q = new URL(url).searchParams;
     if (q.get('vehicleModel') !== '3') return jsonResp(400, { message: 'unknown model' });
@@ -430,7 +431,8 @@ function rimUpstream(rows, seen) {
   return async (url) => {
     if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
     if (url.includes('/pricings/v1/search')) return jsonResp(200, []);
-    if (url.includes('/functions/v1/wheel-size')) { if (seen) seen.ws++;
+    if (url.includes('/functions/v1/wheel-size')) { if (new URL(url).searchParams.get('a') === 'models') return jsonResp(200, { ok: false });   // model list unreadable: asks by name
+      if (seen) seen.ws++;
       return jsonResp(200, { ok: true, found: true, oeSizes: ['205/65R16', '215/55R17', '235/45R18', '235/40ZR19'], optionSizes: [], bolt: '5x114.3', staggered: false }); }
     const q = new URL(url).searchParams; if (seen) seen.search.push(url);
     assert.ok(url.includes('/products/v1/search/tire')); assert.strictEqual(q.get('wheelDiameter'), '17.0'); assert.strictEqual(q.get('width'), null);

@@ -428,7 +428,7 @@ test('wheelSizeName maps NHTSA names Wheel-Size files differently', () => {
   assert.strictEqual(w('BMW', 'M3'), 'BMW M3');
   assert.strictEqual(w('BMW', 'X5'), 'BMW X5');
   assert.strictEqual(w('Mercedes-Benz', 'C300'), 'Mercedes-Benz C-Class');
-  assert.strictEqual(w('Mercedes-Benz', 'Sprinter 2500'), 'Mercedes-Benz Sprinter 2500');
+  assert.strictEqual(w('Mercedes-Benz', 'Sprinter 2500'), 'Mercedes-Benz Sprinter');
   assert.strictEqual(w('Infiniti', 'G37'), 'Infiniti G');
   assert.strictEqual(w('Ford', 'E-350'), 'Ford E-350 Econoline');
   assert.strictEqual(w('Ford', 'F-150'), 'Ford F-150');
@@ -439,6 +439,7 @@ test('fullFit asks Wheel-Size for "3 Series" and keeps the 328i trims', async ()
   const old = process.env.WHEEL_SIZE_OFF; delete process.env.WHEEL_SIZE_OFF; chat._reset();
   const t = (trim, tire) => ({ trim, years: '2016', engine: '', bolt: '5x120', hub: '72.6', lug: 'M14 x 1.25 lug bolts', oe: [{ front: { tire, rim: '7.5Jx17 ET37' }, rear: null }], options: [] });
   chat._fetch = async (url) => {
+    if (/a=models/.test(url)) return { ok: true, json: async () => ({ ok: true, models: [{ name: '3 Series', slug: '3-series', years: ['1977-2027'] }, { name: '4 Series', slug: '4-series', years: ['2014-2026'] }] }) };
     assert.match(url, /model=3\+Series/);
     return { ok: true, json: async () => ({ ok: true, found: true, hub: '72.6', lug: 'M14 x 1.25 lug bolts', trims: [t('328i', '225/50R17'), t('340i', '225/50ZR17'), t('328i xDrive', '225/50R17')] }) };
   };
@@ -447,4 +448,101 @@ test('fullFit asks Wheel-Size for "3 Series" and keeps the 328i trims', async ()
     assert.deepStrictEqual(f.trims.map(x => x.trim), ['328i', '328i xDrive']);
     assert.strictEqual(f.centerBore, '72.6');
   } finally { chat._fetch = null; if (old === undefined) delete process.env.WHEEL_SIZE_OFF; else process.env.WHEEL_SIZE_OFF = old; }
+});
+
+// ---------- Dec 17 2026: "info for every vehicle" (sweep of every make, model and year on the pick lists) ----------
+test('wsMatch picks the Wheel-Size model that covers the year', () => {
+  const V = require('../../lib/wheelpros/vehicles');
+  const L = [{ name: 'Suburban', years: ['2015-2026'] }, { name: 'Suburban 1500', years: ['1992-2014'] }, { name: 'Suburban 2500', years: ['2000-2013'] },
+    { name: 'CX-9', years: ['2007-2022'] }, { name: 'CX-90', years: ['2023-2026'] }, { name: 'CX-5', years: ['2013-2027'] }, { name: 'CX-50', years: ['2022-2026'] },
+    { name: 'S6', years: ['2006-2018', '2020-2025'] }, { name: 'S6 e-tron', years: ['2025-2027'] }, { name: 'Discovery 2', years: ['1998-2004'] }, { name: 'Discovery 5', years: ['2017-2026'] },
+    { name: 'Discovery Sport', years: ['2014-2026'] }, { name: 'Discovery 1', slug: 'discovery', years: ['1994-1998'] }, { name: 'F-250', years: ['1973-2027'] }, { name: '300M', years: ['1998-2004'] }, { name: 'Grand Cherokee', years: ['1992-2026'] }];
+  const m = (w, y) => { const r = V.wsMatch(L, w, y); return r ? r.model + ' ' + r.year : null; };
+  assert.strictEqual(m('Suburban', 2008), 'Suburban 1500 2008');
+  assert.strictEqual(m('Suburban', 2014), 'Suburban 1500 2014');
+  assert.strictEqual(m('Suburban', 2020), 'Suburban 2020');
+  assert.strictEqual(m('Suburban', 2027), 'Suburban 2026');        // not published yet: last year's sheet
+  assert.strictEqual(m('CX-9', 2023), 'CX-9 2022');                // never the CX-90
+  assert.strictEqual(m('CX-9', 2025), null);
+  assert.strictEqual(m('CX-50', 2027), 'CX-50 2026');              // never the CX-5
+  assert.strictEqual(m('S6', 2019), 'S6 2018');                    // a skipped year: the year before
+  assert.strictEqual(m('S6', 2027), null);                         // never the S6 e-tron
+  assert.strictEqual(m('Discovery', 2003), 'Discovery 2 2003');
+  assert.strictEqual(m('Discovery', 2020), 'Discovery 5 2020');
+  assert.strictEqual(m('Discovery', 1996), 'Discovery 1 1996');
+  assert.strictEqual(m('Discovery', 2027), 'Discovery 5 2026');
+  assert.strictEqual(m('F-250 Super Duty', 2022), 'F-250 2022');
+  assert.strictEqual(m('300', 2001), '300M 2001');
+  assert.strictEqual(m('Cherokee', 2005), null);                   // never the Grand Cherokee
+});
+
+test('wheelSizeName: the names found by the every-vehicle sweep', () => {
+  const V = require('../../lib/wheelpros/vehicles'), w = (a, b, y) => { const n = V.wheelSizeName(a, b, y); return n.make + ' ' + n.model; };
+  assert.strictEqual(w('Saturn', 'SL2', 1999), 'Saturn S-Series');
+  assert.strictEqual(w('Saturn', 'LW300', 2003), 'Saturn L-Series');
+  assert.strictEqual(w('Saturn', 'Vue', 2005), 'Saturn Vue');
+  assert.strictEqual(w('Oldsmobile', 'Eighty Eight', 1995), 'Oldsmobile 88');
+  assert.strictEqual(w('Jaguar', 'XJ8', 2000), 'Jaguar XJ');
+  assert.strictEqual(w('Infiniti', 'FX35', 2008), 'Infiniti FX');
+  assert.strictEqual(w('Infiniti', 'QX56', 2008), 'Infiniti QX56');
+  assert.strictEqual(w('MINI', 'Cooper', 2010), 'MINI Hardtop');
+  assert.strictEqual(w('MINI', 'Cooper', 2023), 'MINI Cooper');
+  assert.strictEqual(w('Dodge', 'Ram', 2011), 'Ram 1500');
+  assert.strictEqual(w('Dodge', 'Ram', 2005), 'Dodge Ram');
+  assert.strictEqual(w('Land Rover', '110" WB', 2025), 'Land Rover Defender');
+  assert.strictEqual(w('Volkswagen', 'Beetle', 2004), 'Volkswagen New Beetle');
+  assert.strictEqual(w('Volkswagen', 'Beetle', 2014), 'Volkswagen Beetle');
+  assert.strictEqual(w('Volkswagen', 'GTI', 2019), 'Volkswagen Golf GTI');
+  assert.strictEqual(w('Mazda', 'MX-5', 2019), 'Mazda MX-5 Miata');
+  assert.strictEqual(w('Toyota', 'Camry Solara', 2005), 'Toyota Solara');
+  assert.strictEqual(w('Volvo', 'V60CC', 2020), 'Volvo V60 Cross Country');
+  assert.strictEqual(w('Mercedes-Benz', 'EQS-Class SUV', 2024), 'Mercedes-Benz EQS SUV');
+  assert.strictEqual(w('Mercedes-Benz', 'ML-Class', 2013), 'Mercedes-Benz M-Class');
+});
+
+test('wsResolve: sister brands, alias fallback, unreadable list', async () => {
+  const V = require('../../lib/wheelpros/vehicles');
+  const lists = { chrysler: [{ name: '300', years: ['2004-2024'] }], dodge: [{ name: 'Intrepid', years: ['1993-2004'] }], volvo: [{ name: 'EX30', years: ['2025-2027'] }] };
+  const get = async mk => lists[String(mk).toLowerCase()] || null;
+  assert.deepStrictEqual(await V.wsResolve(1998, 'Chrysler', 'Intrepid', get), { make: 'Dodge', model: 'Intrepid', year: 1998, listed: true });
+  assert.deepStrictEqual(await V.wsResolve(2026, 'Volvo', 'EX30 CC', get), { make: 'Volvo', model: 'EX30', year: 2026, listed: true });
+  assert.strictEqual((await V.wsResolve(1998, 'Chrysler', 'Cirrus', get)).listed, false);
+  assert.deepStrictEqual(await V.wsResolve(2016, 'BMW', '328i', get), { make: 'BMW', model: '3 Series', year: 2016, listed: null });   // list down: ask by name
+});
+
+test('pick lists drop heavy-truck model codes', () => {
+  const V = require('../../lib/wheelpros/vehicles');
+  assert.deepStrictEqual(V.displayModels('Ford', ['F-150', 'LTS9000', 'A8513', 'GT', 'E-350', 'F-800', 'Mustang']), ['E-350', 'F-150', 'GT', 'Mustang']);
+  assert.deepStrictEqual(V.displayModels('Volvo', ['XC90', 'WHEB', 'S60', 'V60CC', 'NE64']), ['S60', 'V60CC', 'XC90']);
+  assert.deepStrictEqual(V.displayModels('GMC', ['Sierra', 'WCA', 'Yukon', 'Hi-Cube']), ['Sierra 1500', 'Sierra 2500 HD', 'Sierra 3500 HD', 'Yukon']);
+  assert.deepStrictEqual(V.displayModels('Mitsubishi', ['FE639', 'Outlander', '3000GT']), ['3000GT', 'Outlander']);
+});
+
+test('Scion and 2011-2012 Ram pick lists (NHTSA files them under Toyota and Dodge)', async () => {
+  const V = require('../../lib/wheelpros/vehicles'); V._reset();
+  const fj = async u => ({ Results: /make\/Toyota\//.test(u) && /\/car\?/.test(u) ? [{ Model_Name: 'Camry' }, { Model_Name: 'Scion tC' }, { Model_Name: 'Scion xB' }] : [] });
+  assert.deepStrictEqual(await V.models(2012, 'Scion', fj), ['tC', 'xB']);
+  assert.deepStrictEqual(await V.models(2011, 'Ram', fj), ['1500', '2500', '3500']);
+  V._reset();
+});
+
+test('fullFit: a model year Wheel-Size has not published uses the year before and says so', async () => {
+  const old = process.env.WHEEL_SIZE_OFF; delete process.env.WHEEL_SIZE_OFF; chat._reset(); require('../../lib/wheelpros/vehicles')._reset();
+  const asked = [];
+  chat._fetch = async (url) => {
+    asked.push(url);
+    if (/a=models/.test(url)) return { ok: true, json: async () => ({ ok: true, models: [{ name: 'Suburban', slug: 'suburban', years: ['2015-2026'] }, { name: 'Suburban 1500', slug: 'suburban-1500', years: ['1992-2014'] }] }) };
+    return { ok: true, json: async () => ({ ok: true, found: true, hub: '78.1', lug: 'M14 x 1.5 nut', trims: [{ trim: 'LT', years: '2021-2026', bolt: '6x139.7', hub: '78.1', lug: 'M14 x 1.5 nut', oe: [{ front: { tire: '275/60R20', rim: '9Jx20 ET28' }, rear: null }], options: [] }] }) };
+  };
+  try {
+    const f = await chat.fullFit({ year: 2027, make: 'Chevrolet', model: 'Suburban' });
+    assert.strictEqual(f.specsFromModelYear, 2026);
+    assert.match(asked[asked.length - 1], /year=2026/);
+    const g = await chat.fullFit({ year: 2008, make: 'Chevrolet', model: 'Suburban' });
+    assert.strictEqual(g.specsFromModelYear, undefined);
+    assert.match(asked[asked.length - 1], /model=Suburban\+1500/);
+    const n = asked.filter(u => /a=fit/.test(u)).length;
+    assert.strictEqual(await chat.fullFit({ year: 2008, make: 'Chevrolet', model: 'Corvair' }), null);   // not on the list: no fitment call
+    assert.strictEqual(asked.filter(u => /a=fit/.test(u)).length, n);
+  } finally { chat._fetch = null; require('../../lib/wheelpros/vehicles')._reset(); if (old === undefined) delete process.env.WHEEL_SIZE_OFF; else process.env.WHEEL_SIZE_OFF = old; }
 });
