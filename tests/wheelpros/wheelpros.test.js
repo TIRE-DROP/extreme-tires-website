@@ -600,3 +600,20 @@ test('call for price (Dec 16 2026): search + product go out with no price by def
     assert.strictEqual(back.statusCode, 200, back.body); assert.ok(typeof back.json().item.price.display === 'number', back.body);
   } finally { if (saved === undefined) delete process.env.WHEELPROS_SHOW_PRICES; else process.env.WHEELPROS_SHOW_PRICES = saved; }
 }));
+
+test('brands (Dec 19 2026): page 1 then the remaining pages in parallel; same list as one-by-one', withEnv({ WHEELPROS_USERNAME: 'u', WHEELPROS_PASSWORD: 'p' }, async () => {
+  const pages = [];
+  C._setFetch(async (url) => {
+    if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+    const page = Number(new URL(url).searchParams.get('page'));
+    pages.push(page);
+    const n = page < 3 ? 100 : 50;   // 250 brands over 3 pages
+    const results = Array.from({ length: n }, (_, i) => ({ brandCode: `B${page}-${i}`, brand: `Brand ${page}-${String(i).padStart(3, '0')}`, isWheel: true }));
+    return jsonResp(200, { results, totalCount: 250 });
+  });
+  const res = await call(H.brands, '/api/wheelpros/brands/?type=wheel');
+  assert.strictEqual(res.statusCode, 200, res.body);
+  assert.strictEqual(res.json().brands.length, 250);
+  assert.deepStrictEqual([...pages].sort(), [1, 2, 3]);   // never asks for page 4/5
+  assert.strictEqual(pages[0], 1);
+}));

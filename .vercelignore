@@ -1,0 +1,7 @@
+# Not needed to build or run the live site/APIs. Vercel skips uploading these on every deploy.
+# NEVER list api/, lib/, site/, seo/, scripts/, review-sync/ or vercel.json here: the build and functions need them.
+archive/
+tools/
+docs/
+tests/
+site/source/

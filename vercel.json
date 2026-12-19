@@ -15,6 +15,15 @@
       ]
     },
     {
+      "source": "/media/(.*)\\.(webp|jpg|jpeg|png|svg|gif|mp4|webm)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
       "source": "/pay/(.*)",
       "headers": [
         {
