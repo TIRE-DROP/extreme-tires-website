@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds lib/wheelpros/atdWheels.json: the ATD wheels from TireDrop's wheel catalog snapshot (parent site).
 
-  python3 scripts/build-atd-wheels.py /path/to/tiredroponline-/api/_lib/wheelCatalog.generated.json
+  python3 tools/build-atd-wheels.py /path/to/tiredroponline-/api/_lib/wheelCatalog.generated.json
 
 Source: api/_lib/wheelCatalog.generated.json in the TireDrop repo (customer prices on its build date, no dealer cost in it).
 Kept: every row whose sku is not a Wheel Pros one ("TDW-..."): those come live from the Wheel Pros API already.
