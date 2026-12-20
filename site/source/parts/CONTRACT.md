@@ -35,7 +35,7 @@ Escape any dynamic text with ET.esc. No external network calls. No external imag
 5. Legal pages: outline/draft only, with a visible banner: "Draft structure for attorney review. Not final legal text."
 
 ## FACTS you may use
-- Business: **Extreme Tires** (also "Extreme Mobile Tires"). Tire shop + **mobile tire service**. 7712 West Oakland Park Blvd, Sunrise, FL 33351. Phone (954) 773-1896. Hours Mon–Fri 8:00 AM–6:30 PM, Sat 8:00 AM–4:00 PM, Sun closed. Copyright 2007–2026. Service area: Broward, Miami-Dade and Palm Beach counties. Coordinates 26.0928,-80.238.
+- Business: **Extreme Tires** (also "Extreme Mobile Tires"). Tire shop + **mobile tire service**. 7712 West Oakland Park Blvd, Sunrise, FL 33351. Phone (954) 281-4200. Hours Mon–Fri 8:00 AM–6:30 PM, Sat 8:00 AM–4:00 PM, Sun closed. Copyright 2007–2026. Service area: Broward, Miami-Dade and Palm Beach counties. Coordinates 26.0928,-80.238.
 - Socials: facebook.com/Extremetires · instagram.com/extremetires · youtube.com/@extremetires2010 (also Threads, TikTok — no URLs known).
 - Equipment: Hunter Engineering alignment (Hawkeye). Mobile van does: tire installation, high-speed balancing, repairs/roadside flat repair, oil changes. Shop does everything incl. alignment, brakes, suspension, TPMS, lifts/leveling kits, custom wheel sourcing. Also fleet/commercial work (RVs, semis, boat trailers, golf carts, a bus appear in their work gallery).
 - Tire brands: Michelin, BFGoodrich, Uniroyal, Cooper, Firestone, Bridgestone, Hankook, Hercules, Kumho, General, Continental, Pirelli, Nexen, Nitto, Toyo, Falken, Yokohama, Ironman, OHTSU (+ Goodyear, Mastercraft, Kelly, Dunlop logos on old site). 27 wheel brands incl. Mickey Thompson, Advanti, Worx.

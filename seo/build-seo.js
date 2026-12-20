@@ -18,7 +18,7 @@ const COUNTIES=['Broward','Miami-Dade','Palm Beach'];
 const cslug=co=>co.toLowerCase().replace(/ /g,'-')+'-county';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const SHOP=[26.1675,-80.259]; // 7712 W Oakland Park Blvd, Sunrise (approx.; verify)
-const PHONE='(954) 773-1896', TEL='+19547731896';
+const PHONE='(954) 281-4200', TEL='+19542814200';
 const url=p=>DOMAIN+p;
 const w=(p,body)=>{const f=path.join(out,p,'index.html');fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,body)};
 
@@ -53,7 +53,7 @@ const shell=({title,desc,path:p,h,schema,body})=>`<!doctype html>
 <main>${body}</main>
 <footer><div class="w"><b>Extreme Tires</b> &middot; 7712 West Oakland Park Blvd, Sunrise, FL 33351 &middot; <a href="tel:${TEL}">${PHONE}</a><br>Mon&ndash;Fri 8:00 AM&ndash;6:30 PM &middot; Sat 8:00 AM&ndash;4:00 PM &middot; Sun closed<br><a href="/">Home</a> &middot; <a href="/mobile-tire-service/">All service areas</a> &middot; <a href="/#quote">Request a quote</a> &middot; <a href="/#privacy">Privacy</a></div></footer></body></html>`;
 
-const business={"@type":["TireShop","AutoRepair"],"@id":DOMAIN+"/#business","name":"Extreme Tires","url":DOMAIN+"/","telephone":"+1-954-773-1896","priceRange":"$$",
+const business={"@type":["TireShop","AutoRepair"],"@id":DOMAIN+"/#business","name":"Extreme Tires","url":DOMAIN+"/","telephone":"+1-954-281-4200","priceRange":"$$",
  "image":DOMAIN+"/media/logo-extreme-tires.png",
  "address":{"@type":"PostalAddress","streetAddress":"7712 West Oakland Park Blvd","addressLocality":"Sunrise","addressRegion":"FL","postalCode":"33351","addressCountry":"US"},
  "geo":{"@type":"GeoCoordinates","latitude":SHOP[0],"longitude":SHOP[1]},

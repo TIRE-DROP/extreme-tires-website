@@ -6,7 +6,7 @@
    Switch: settings.web_checkout.card_form (off | test | on). In "test" only a checkout opened with ?card=1 uses this form. */
 (function(){
   if(window.ETCPAY)return;
-  var API='https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/clover-card',PHONE='(954) 773-1896',TEL='+19547731896';
+  var API='https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/clover-card',PHONE='(954) 281-4200',TEL='+19542814200';
   function ls(k){try{return window.sessionStorage.getItem(k)}catch(_){return null}}
   function lsSet(k,v){try{window.sessionStorage.setItem(k,v)}catch(_){}}
   if(/[?&]card=1\b/.test(location.search))lsSet('et_card_test','1');
