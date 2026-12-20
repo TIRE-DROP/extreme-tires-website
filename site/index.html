@@ -3632,7 +3632,7 @@ body{overflow-x:clip}
       <div class="btns">
         <a class="btn btn-red" href="tel:+19542814200">Call (954) 281-4200</a>
         <a class="btn btn-ghost" href="sms:+19542814200">Text us</a>
-        <a class="btn btn-ghost" href="https://wa.me/19542814200" target="_blank" rel="noopener">WhatsApp<span class="fn-vh"> (opens in a new tab)</span></a>
+        <a class="btn btn-ghost et-wa" href="https://wa.me/19542814200" target="_blank" rel="noopener" hidden>WhatsApp<span class="fn-vh"> (after hours, opens in a new tab)</span></a>
       </div>
     </div>
   </div>
@@ -7088,6 +7088,31 @@ $('cy-root').addEventListener('submit',function(e){
   idle(boot);
 })();
 
+</script>
+<!-- WhatsApp after hours only (Justin, Dec 20 2026): links with class "et-wa" show only while the shop is closed (America/New_York Mon-Fri 8-6:30, Sat 8-4, Sun + holidays closed). Same code as the Shopify theme snippet et-wa-hours. -->
+<style>.et-wa[hidden]{display:none!important}</style>
+<script>
+(function(){
+  if(window.__etWa)return;window.__etWa=1;
+  function closedNow(){
+    var p={};
+    new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'numeric',day:'numeric',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+    var y=+p.year,mo=+p.month,da=+p.day,m=(+p.hour%24)*60+(+p.minute);
+    var wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+    function nth(n,dow,mon){var f=new Date(y,mon-1,1).getDay();return 1+((dow-f+7)%7)+(n-1)*7}
+    function last(dow,mon){var l=new Date(y,mon,0);return l.getDate()-((l.getDay()-dow+7)%7)}
+    var hol=(mo===1&&da===1)||(mo===7&&da===4)||(mo===12&&da===25)||
+            (mo===5&&da===last(1,5))||(mo===9&&da===nth(1,1,9))||(mo===11&&da===nth(4,4,11));
+    var h=[null,[480,1110],[480,1110],[480,1110],[480,1110],[480,1110],[480,960]][wd];
+    return hol||!h||m<h[0]||m>=h[1];
+  }
+  function run(){
+    var c=false;try{c=closedNow()}catch(e){if(window.console)console.warn('et-wa hours',e)}
+    [].forEach.call(document.querySelectorAll('.et-wa'),function(a){a.hidden=!c});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+  setInterval(run,60000);
+})();
 </script>
 </body>
 </html>
