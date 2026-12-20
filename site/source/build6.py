@@ -38,7 +38,7 @@ tail='''
   document.querySelectorAll('[data-view]').forEach(function(el){
     if(skip[el.dataset.view]||el.querySelector(':scope > .cta-band'))return;
     var s=document.createElement('section');s.className='cta-band';s.setAttribute('aria-label','Book or contact us');
-    s.innerHTML='<div class="wrap"><div><h2>Ready when you are</h2><p>Book in 60 seconds, or call and talk to a real person. Mon\u2013Fri 8\u20136:30 \u00b7 Sat 8\u20134.</p></div><div class="cta-actions"><a class="btn btn-red" href="#start" data-go="home">Book in 60 seconds</a><a class="btn btn-ghost" href="#quote" data-view-link="quote">Request a quote</a><a class="btn btn-ghost" href="tel:+19547731896">Call (954) 773-1896</a></div></div>';
+    s.innerHTML='<div class="wrap"><div><h2>Ready when you are</h2><p>Book in 60 seconds, or call and talk to a real person. Mon\u2013Fri 8\u20136:30 \u00b7 Sat 8\u20134.</p></div><div class="cta-actions"><a class="btn btn-red" href="#start" data-go="home">Book in 60 seconds</a><a class="btn btn-ghost" href="#quote" data-view-link="quote">Request a quote</a><a class="btn btn-ghost" href="tel:+19542814200">Call (954) 281-4200</a></div></div>';
     el.appendChild(s);
   });
   ET.start();

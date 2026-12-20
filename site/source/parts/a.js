@@ -150,7 +150,7 @@ function renderService(param){
        '<a class="btn btn-red" href="#quote" data-view-link="quote" data-svc="'+h(s.label)+'">Request a quote</a>'+
        '<a class="btn btn-ghost" href="#schedule" data-view-link="schedule" data-sched="'+param+'">Schedule a repair</a>'+
        '<p class="sp-trust"><b>4.7★ from 1,319 Birdeye reviews</b><br>Hunter alignment · Mobile + shop</p>'+
-       '<p class="sp-call">Questions? Call <a href="tel:+19547731896">(954) 773-1896</a></p>'+
+       '<p class="sp-call">Questions? Call <a href="tel:+19542814200">(954) 281-4200</a></p>'+
      '</div></aside>'+
    '</div>'+
    '<div class="wrap"><nav class="sp-pn" aria-label="More services"><a '+link(ps)+'><small>&larr; Previous</small><b>'+h(prev.name)+'</b></a><a class="nx" '+link(ns)+'><small>Next &rarr;</small><b>'+h(next.name)+'</b></a></nav></div>'+
@@ -312,7 +312,7 @@ $('sc-wins').addEventListener('click',function(e){var b=e.target.closest('button
   renderDays();updateSummary();$('sc-err-when').textContent=''});
 $('sc-zip').addEventListener('input',function(){var z=this.value.trim(),c=ET.county(z),r=$('sc-zipres');
   r.className='zipres '+(c?'ok':(z.length===5?'no':''));
-  r.textContent=c?'Yes, we cover '+z+' in '+c+' County.':(z.length===5?'That ZIP is outside our regular route. Call (954) 773-1896 and we will see what we can do.':'')});
+  r.textContent=c?'Yes, we cover '+z+' in '+c+' County.':(z.length===5?'That ZIP is outside our regular route. Call (954) 281-4200 and we will see what we can do.':'')});
 function radio(name){var r=document.querySelector('input[name="'+name+'"]:checked');return r?r.value:''}
 document.querySelectorAll('input[name="sc-contact"]').forEach(function(r){r.addEventListener('change',function(){
   $('sc-email-opt').textContent=radio('sc-contact')==='email'?'(required)':'(optional)'})});
@@ -328,7 +328,7 @@ $('sc-form').addEventListener('submit',function(e){
   set('sc-err-year',/^(19|20)\d\d$/.test(y)&&+y<=yr+1?'':'Enter a 4-digit year.',$('sc-year'));
   set('sc-err-make',g('sc-make')?'':'Please enter the make.',$('sc-make'));
   set('sc-err-model',g('sc-model')?'':'Please enter the model.',$('sc-model'));
-  if(sc.where==='mobile'){var c=ET.county(g('sc-zip'));if(!c){if(!bad)bad=$('sc-zip');var r=$('sc-zipres');r.className='zipres no';r.textContent=g('sc-zip').length===5?'That ZIP is outside our regular route. Call (954) 773-1896 or pick the shop.':'Enter a 5-digit ZIP code.'}}
+  if(sc.where==='mobile'){var c=ET.county(g('sc-zip'));if(!c){if(!bad)bad=$('sc-zip');var r=$('sc-zipres');r.className='zipres no';r.textContent=g('sc-zip').length===5?'That ZIP is outside our regular route. Call (954) 281-4200 or pick the shop.':'Enter a 5-digit ZIP code.'}}
   set('sc-err-when',sc.wins.length?'':'Pick at least one arrival window.',$('sc-wins').querySelector('button'));
   set('sc-err-name',g('sc-name')?'':'Please enter your name.',$('sc-name'));
   set('sc-err-phone',g('sc-phone').replace(/\D/g,'').length>=10?'':'Enter a 10-digit phone number.',$('sc-phone'));

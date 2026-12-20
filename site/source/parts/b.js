@@ -44,7 +44,7 @@ var FAQ=[
   ['Do you offer fleet invoicing or net terms?','Simon to confirm: invoicing terms and account setup are not decided in this prototype.'],
   ['Is there volume pricing?','Simon to confirm: volume pricing and any fleet discounts. Pricing is always confirmed by our team.'],
   ['Which vehicles can you service?','Work vans, box trucks, trailers, RVs, semis, boat trailers, golf carts and buses all appear in our work gallery. Tell us your vehicle and tire size and we will confirm what we can do.'],
-  ['Can you handle emergency flats?','Call (954) 773-1896 for flat repair and roadside help. Response times depend on location and schedule, so ask when you call.'],
+  ['Can you handle emergency flats?','Call (954) 281-4200 for flat repair and roadside help. Response times depend on location and schedule, so ask when you call.'],
   ['Can we set up recurring service?','Simon to confirm: recurring schedules, reminders and service records for fleet accounts.']
 ];
 $('cm-faq').innerHTML=FAQ.map(function(q){
@@ -56,7 +56,7 @@ function cmZip(){
   out.className='zipres';
   if(z.length<5){out.textContent='';return c}
   if(c){out.textContent='We cover '+z+' in '+c+' County.';out.classList.add('ok')}
-  else if(c===''){out.textContent='Outside our regular route. Call (954) 773-1896 and we will see what we can do.';out.classList.add('no')}
+  else if(c===''){out.textContent='Outside our regular route. Call (954) 281-4200 and we will see what we can do.';out.classList.add('no')}
   else {out.textContent=''}
   return c;
 }

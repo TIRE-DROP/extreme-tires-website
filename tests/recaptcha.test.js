@@ -61,7 +61,7 @@ async function submitMobile(p) {
   await p.fill('#mq-first', 'Test'); await p.fill('#mq-last', 'Person'); await p.fill('#mq-phone', '(954) 555-0123'); await p.fill('#mq-email', 'a@b.co'); await p.check('#mq-consent');
   await setVeh(p, 'mq-v'); await p.click('#mq-submit');
 }
-const MSG = 'We couldn’t verify this request. Please call or text (954) 773-1896.';
+const MSG = 'We couldn’t verify this request. Please call or text (954) 281-4200.';
 
 (async () => {
   const browser = await chromium.launch();
@@ -89,7 +89,7 @@ const MSG = 'We couldn’t verify this request. Please call or text (954) 773-18
     { const { p, st } = await setup(browser, 'blocked', GOOD); await submitQuote(p, kind); await p.waitForTimeout(1200);
       ok(st.posts.length === 1 && st.posts[0].recaptcha_token === '', kind + ' blocked script still submits (token "")'); }
     { const { p, st } = await setup(browser, 'ok', VERIFY); await submitQuote(p, kind); await p.waitForTimeout(1200);
-      const t = await p.evaluate(() => document.body.innerText); ok(t.includes('We couldn’t verify this request. Please call or text (954) 773-1896.'), kind + ' 400 verification error shown'); }
+      const t = await p.evaluate(() => document.body.innerText); ok(t.includes('We couldn’t verify this request. Please call or text (954) 281-4200.'), kind + ' 400 verification error shown'); }
   }
 
   for (const [name, fnc, action, errSel] of [['schedule', submitSchedule, 'schedule', '#sw-live-err'], ['mobile', submitMobile, 'mobile', '#mq-live-err']]) {

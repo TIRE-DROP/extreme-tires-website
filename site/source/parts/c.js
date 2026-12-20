@@ -124,7 +124,7 @@ $('lc-zip-form').addEventListener('submit',function(e){
   out.className='zipres';
   if(c===null){out.textContent='Enter a 5-digit ZIP code.';out.classList.add('no');return}
   if(c){out.textContent='Yes, we cover '+z+' in '+c+' County. Request a quote to book the van.';out.classList.add('ok')}
-  else{out.textContent='That ZIP is outside our regular route. Call (954) 773-1896 and we will see what we can do.';out.classList.add('no')}
+  else{out.textContent='That ZIP is outside our regular route. Call (954) 281-4200 and we will see what we can do.';out.classList.add('no')}
 });
 
 /* ---------- CONTACT FORM ---------- */
