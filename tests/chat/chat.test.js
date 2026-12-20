@@ -546,3 +546,82 @@ test('fullFit: a model year Wheel-Size has not published uses the year before an
     assert.strictEqual(asked.filter(u => /a=fit/.test(u)).length, n);
   } finally { chat._fetch = null; require('../../lib/wheelpros/vehicles')._reset(); if (old === undefined) delete process.env.WHEEL_SIZE_OFF; else process.env.WHEEL_SIZE_OFF = old; }
 });
+
+// ---------- staff tire options (Dec 20 2026: "i need 3 options for 18560r15 tires") ----------
+const ATD_ITEMS = [
+  { sku: 'A1', brand: 'Ironman', name: 'iMOVE PT PLUS', size: { width: 185, aspectRatio: 60, diameter: 15 }, price: { display: 106.25 }, stock: { status: 'in_stock', label: 'Ready in 1-2 days' } },
+  { sku: 'A2', brand: 'Nokian', name: 'Nordman North 9', size: { width: 185, aspectRatio: 60, diameter: 15 }, price: { display: 90 }, stock: { status: 'low', label: 'Ships in 3-5 days' } },
+  { sku: 'A3', brand: 'Hankook', name: 'Kinergy PT H737', size: { width: 185, aspectRatio: 60, diameter: 15 }, price: { display: 149.43 }, stock: { status: 'in_stock', label: 'Ready in 1-2 days' } },
+  { sku: 'A4', brand: 'Michelin', name: 'Defender2', size: { width: 185, aspectRatio: 60, diameter: 15 }, price: { display: 210 }, stock: { status: 'in_stock', label: 'In stock today' } },
+  { sku: 'A5', brand: 'Continental', name: 'VancoFourSeason', size: { width: 185, aspectRatio: 60, diameter: 15 }, price: { display: 150 }, stock: { status: 'in_stock', label: 'In stock today' } },
+];
+function tireFetch(seen, { shelf = true } = {}) {
+  return async (url, init = {}) => {
+    seen.push(url);
+    if (/rpc\/my_profile/.test(url)) return new Response(JSON.stringify({ role: 'office', active: true }), { status: 200 });
+    if (/rpc\/web_tire_price_rule/.test(url)) return new Response('{"upto20":35,"over20":45,"install":25}', { status: 200 });
+    if (/rpc\/tire_lookup/.test(url)) {
+      assert.strictEqual(init.headers.authorization, 'Bearer ' + TOK, 'shelf lookup uses the staff login');
+      assert.strictEqual(JSON.parse(init.body).p_size, '185/60R15');
+      return shelf ? new Response(JSON.stringify({ ok: true, stock: [{ brand: 'Zeta', model: 'Verdant', size: '185/60R15', load_speed: '82H', on_hand: 6, price_cents: 7695, item_no: 'ZV18560' }] }), { status: 200 })
+        : new Response('{"message":"not allowed"}', { status: 403 });
+    }
+    if (/tire-public\/search/.test(url)) { assert.match(url, /width=185&aspectRatio=60&diameter=15/); return new Response(JSON.stringify({ items: ATD_ITEMS, atd_env: 'production' }), { status: 200 }); }
+    return new Response('{}', { status: 404 });
+  };
+}
+test('parseTireSize reads typed sizes', () => {
+  assert.strictEqual(chat.parseTireSize('i need 3 options for 18560r15 tires').text, '185/60R15');
+  assert.strictEqual(chat.parseTireSize('LT265/70R17').text, 'LT265/70R17');
+  assert.strictEqual(chat.parseTireSize('P225/65-17').text, '225/65R17');
+  assert.strictEqual(chat.parseTireSize('hello'), null);
+});
+test('tire_options is staff only; staff mode has no quote form tool', () => {
+  assert.ok(!chat.toolsFor({ staff: false }).some(t => t.name === 'tire_options'));
+  assert.ok(chat.toolsFor({ staff: false }).some(t => t.name === 'start_quote'));
+  assert.ok(chat.toolsFor({ staff: true }).some(t => t.name === 'tire_options'));
+  assert.ok(!chat.toolsFor({ staff: true }).some(t => t.name === 'start_quote'));
+});
+test('staff tire options (AI): shelf + ATD, Good/Better/Best, prices from the lookups, no winter/van tires, no quote form, reply once', withEnv({ ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  const seen = []; chat._fetch = tireFetch(seen); let n = 0, toolOut = null;
+  chat._anthropic = { beta: { messages: { create: async (p) => {
+    n++;
+    if (n === 1) {
+      assert.ok(p.tools.some(t => t.name === 'tire_options')); assert.ok(!p.tools.some(t => t.name === 'start_quote'));
+      return { stop_reason: 'tool_use', content: [{ type: 'text', text: 'Pulling 185/60R15 now.' }, { type: 'tool_use', id: 't1', name: 'tire_options', input: { size: '18560r15', qty: 4 } }] };
+    }
+    toolOut = JSON.parse(p.messages[p.messages.length - 1].content[0].content);
+    return { stop_reason: 'end_turn', content: [{ type: 'text', text: 'Lead with the Zeta: it is on our shelf, so it goes on today.' }] };
+  } } } };
+  const r = await call({ origin: 'https://extreme-tires-website.vercel.app', body: { staff: TOK, messages: [{ role: 'user', content: 'i need 3 options for 18560r15 tires' }] } });
+  const j = r.json();
+  assert.strictEqual(r.statusCode, 200); assert.strictEqual(j.mode, 'ai');
+  assert.deepStrictEqual(toolOut.options.map(o => [o.tier, o.brand, o.priceEach, o.from]),
+    [['Good', 'Zeta', 76.95, 'our shelf'], ['Better', 'Ironman', 81.25, 'ATD (supplier)'], ['Best', 'Michelin', 185, 'ATD (supplier)']]);
+  assert.match(j.reply, /^Lead with the Zeta/); assert.ok(!/Pulling 185/.test(j.reply), 'only the last text is the answer');
+  assert.match(j.reply, /\*\*Good: Zeta Verdant\*\* 185\/60R15 82H - \$76\.95 each, \$307\.80 for 4 .*Our shelf: 4\+ on the shelf now, item ZV18560/);
+  assert.match(j.reply, /\*\*Best: Michelin Defender2\*\*.*\$185\.00 each.*website price \$210\.00 installed.*Supplier \(ATD\): In stock today/);
+  assert.ok(!/Nordman|Vanco/.test(j.reply), 'no winter or van tires');
+  assert.ok(!j.actions.includes('quote')); assert.strictEqual(j.form, null);
+  assert.ok(!/cost_cents|"cost"/.test(r.body));
+}));
+test('staff tire options without the AI (guided) still lists real options; shelf blocked = ATD only with a note', withEnv({ CHAT_AI_OFF: '1' }, async () => {
+  const seen = []; chat._fetch = tireFetch(seen, { shelf: false });
+  const j = (await call({ body: { staff: TOK, messages: [{ role: 'user', content: '4 tires 185/60R15 please' }] } })).json();
+  assert.strictEqual(j.mode, 'guided');
+  assert.match(j.reply, /185\/60R15, 3 options for 4 tires/);
+  assert.match(j.reply, /Good: Ironman/); assert.match(j.reply, /Shelf stock did not load/);
+}));
+test('customer mode never looks tires up', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  const seen = []; chat._fetch = tireFetch(seen);
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'price for 185/60R15' }] } })).json();
+  assert.ok(!seen.some(u => /tire_lookup|tire-public/.test(u))); assert.ok(!/each, \$/.test(j.reply));
+}));
+test('Claude API: text before a tool and after it is not shown twice', withEnv({ CHAT_ENABLED: '1', ANTHROPIC_API_KEY: 'sk-test' }, async () => {
+  let n = 0;
+  chat._anthropic = { beta: { messages: { create: async () => (++n === 1
+    ? { stop_reason: 'tool_use', content: [{ type: 'text', text: 'Same answer.' }, { type: 'tool_use', id: 't1', name: 'site_guide', input: { query: 'oil change' } }] }
+    : { stop_reason: 'end_turn', content: [{ type: 'text', text: 'Same answer, final.' }] }) } } };
+  const j = (await call({ body: { messages: [{ role: 'user', content: 'oil change?' }] } })).json();
+  assert.strictEqual(j.reply, 'Same answer, final.');
+}));
