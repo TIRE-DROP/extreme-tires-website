@@ -13,7 +13,7 @@
   if(/[?&]card=0\b/.test(location.search))lsSet('et_card_test','');
   var es=(function(){var l='';try{l=localStorage.getItem('et_cart_lang')||localStorage.getItem('et_lang')||''}catch(_){}l=l||document.documentElement.lang||navigator.language||'en';return /^"?es/i.test(l)})();
   var ES={'Secure payment':'Pago seguro','Back to cart':'Volver al carrito','Order':'Pedido','Card details':'Datos de la tarjeta','Name on card':'Nombre en la tarjeta','Card number':'Número de tarjeta',
-    'Expiration':'Vencimiento','Security code':'Código de seguridad','Billing ZIP code':'Código postal de facturación','Pay':'Pagar','Processing…':'Procesando…','Checking with your bank…':'Verificando con tu banco…',
+    'Expiration':'Vencimiento','Security code':'Código de seguridad','Billing ZIP code':'Código postal de facturación','Pay':'Pagar','Processing…':'Procesando…','Paying with':'Pagando con','Checking with your bank…':'Verificando con tu banco…',
     'Encrypted and processed by Clover':'Cifrado y procesado por Clover','Your card details go straight to Clover, our payment processor. Extreme Tires never sees or stores your card number.':'Los datos de tu tarjeta van directo a Clover, nuestro procesador de pagos. Extreme Tires nunca ve ni guarda el número de tu tarjeta.',
     'Your bank may ask you to confirm it is you. That is normal and keeps your card safe.':'Tu banco puede pedirte confirmar que eres tú. Es normal y protege tu tarjeta.',
     'Having trouble? Pay on the Clover secure page instead':'¿Problemas? Paga en la página segura de Clover','Order summary':'Resumen del pedido','Items':'Artículos','Installation':'Instalación','Included':'Incluida',
@@ -41,7 +41,7 @@
     '.etp-lock{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#1d6b35;font-weight:700;background:#eaf6ee;border-radius:999px;padding:6px 12px}'+
     '.etp-f{height:52px;border:1px solid #8a9099;border-radius:10px;background:#fff;overflow:hidden;transition:border-color .15s,box-shadow .15s}.etp-f iframe{width:100%!important;height:100%!important;border:0}'+
     '.etp-f.is-bad{border-color:#e3161b;box-shadow:0 0 0 2px rgba(227,22,27,.18)}.etp-err{display:block;min-height:18px;font-size:13px;color:#b80f13;margin-top:4px}'+
-    '.etp-brands{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 6px}.etp-brands span{font:800 11px/1 Montserrat,Arial,sans-serif;letter-spacing:.04em;border:1px solid #d9dce1;border-radius:6px;padding:6px 8px;color:#16171a;background:#f7f8fa}'+
+    '.etp-brands{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 6px}.etp-brands span{font:800 11px/1 Montserrat,Arial,sans-serif;letter-spacing:.04em;border:1px solid #d9dce1;border-radius:6px;padding:6px 8px;color:#16171a;background:#f7f8fa}.etp-brands span{transition:opacity .2s,background .2s,color .2s}.etp-brands.has-on span{opacity:.35}.etp-brands.has-on span.on{opacity:1;background:#16171a;color:#fff;border-color:#16171a}.etp-chip{display:inline-block;font:800 12px/1 Montserrat,Arial,sans-serif;letter-spacing:.04em;background:#16171a;color:#fff;border-radius:6px;padding:6px 8px;vertical-align:middle}'+
     '#etp-pay{width:100%;margin-top:16px;min-height:56px;font-size:16px}.etp-hosted{display:inline-block;margin-top:12px;font-size:14px;color:#4a515b!important;text-decoration:underline}'+
     '.etp-items{list-style:none;margin:0 0 10px;padding:0}.etp-items li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #eceef1}.etp-items li:last-child{border-bottom:0}'+
     '.etp-items img,.etp-items .etc-ph{width:84px;height:84px;object-fit:contain;border-radius:10px;background:#f3f4f6;flex:none}.etp-it{flex:1;min-width:0}.etp-it b{display:block;line-height:1.25}.etp-it span{display:block;color:#4a515b;font-size:14px}'+
@@ -91,7 +91,7 @@
       '<div class="etc-grid"><div><form class="etc-box" id="etp-form" novalidate>'+
         '<div class="etp-wal" id="etp-wal" hidden><h2>'+t('Express checkout')+'</h2><div id="etp-gpay"></div><div id="etp-apay" hidden></div><div class="etp-or">'+t('or pay with card')+'</div></div>'+
         '<h2>'+t('Card details')+'</h2>'+
-        '<div class="etp-brands" aria-hidden="true"><span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>DISCOVER</span></div>'+
+        '<div class="etp-brands" id="etp-brands" aria-hidden="true"><span data-b="VISA">VISA</span><span data-b="MC">MASTERCARD</span><span data-b="AMEX">AMEX</span><span data-b="DISCOVER">DISCOVER</span></div>'+
         '<p class="etc-msg" id="etp-msg" role="alert" tabindex="-1" hidden></p>'+
         '<label for="etp-name">'+t('Name on card')+'</label><div class="etp-f" id="etp-name"></div><span class="etp-err" data-e="CARD_NAME"></span>'+
         '<label for="etp-num">'+t('Card number')+'</label><div class="etp-f" id="etp-num"></div><span class="etp-err" data-e="CARD_NUMBER"></span>'+
@@ -140,10 +140,16 @@
           clearTimeout(timer);timer=setTimeout(function(){finalize('CHALLENGE_FLOW_FAILED')},11*60000)}
       }catch(e){waiting=false;busy('');say('Something went wrong. Nothing was charged. Please try again.')}
     }
+    /* Dec 20 2026 (Justin): Clover never tells the page the brand while typing (card data stays in its iframe), but createToken hands back
+       card.brand + last4 when Pay is pressed: light that badge and show "Paying with VISA •••• 4242" while it processes. */
+    function showCard(c){try{c=c||{};var raw=String(c.brand||c.cardType||'').toUpperCase().replace(/[^A-Z]/g,''),l4=String(c.last4||'').replace(/\D/g,'').slice(-4);
+      var b=/^VISA/.test(raw)?'VISA':/^(MC|MASTER)/.test(raw)?'MC':/^(AMEX|AMERICAN)/.test(raw)?'AMEX':/^DISC/.test(raw)?'DISCOVER':'';
+      var box=root.querySelector('#etp-brands');if(box&&b){box.classList.add('has-on');[].forEach.call(box.children,function(x){x.classList.toggle('on',x.getAttribute('data-b')===b)})}
+      var name={VISA:'VISA',MC:'MASTERCARD',AMEX:'AMEX',DISCOVER:'DISCOVER'}[b]||'';if(!(name||l4))return;busy('Processing…');if(busyEl)busyEl.firstChild.innerHTML=esc(t('Paying with'))+' '+(name?'<span class="etp-chip">'+name+'</span> ':'')+(l4?'•••• '+esc(l4):'')+'…'}catch(_){}}
     form.addEventListener('submit',function(e){e.preventDefault();if(btn.disabled)return;say('');busy('Processing…');
       clover.createToken().then(function(r){
         if(!r||!r.token){busy('');var errs=(r&&r.errors)||{};Object.keys(errs).forEach(function(k){var v=errs[k],er=root.querySelector('[data-e="'+k+'"]'),box=root.querySelector(MAP[k]);if(er)er.textContent=typeof v==='string'?v:(v&&v.error)||'';if(box)box.classList.add('is-bad')});return say('Please check the card details.')}
-        var bi={};try{bi=window._3DSUtil.getBrowserInfo()||{}}catch(_){}
+        showCard(r.card);var bi={};try{bi=window._3DSUtil.getBrowserInfo()||{}}catch(_){}
         return post('card_charge',{t:token,session:session,token:r.token,browser_info:bi}).then(handle);
       }).catch(function(){busy('');say('Something went wrong. Nothing was charged. Please try again.')});
     });
