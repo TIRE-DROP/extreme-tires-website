@@ -190,6 +190,13 @@ test('upstream errors are not passed through verbatim', withEnv({ WHEELPROS_USER
   // a tire search: a wheel search that Wheel Pros refuses is answered from the parent site's catalog instead (handlers.js catalogSearch)
   const r = await call(H.search, '/x?type=tire'); assert.strictEqual(r.statusCode, 502); assert.deepStrictEqual(r.json(), { error: 'upstream_error', status: 500 });
 }));
+test('upstream 200 with a body that is not JSON -> 502 upstream_error (not 500), never cached', withEnv({ WHEELPROS_USERNAME: 'u', WHEELPROS_PASSWORD: 'p' }, async () => {
+  C._resetMemo();
+  C._setFetch(async (url) => url.endsWith('/authorize') ? jsonResp(200, { accessToken: 'T' })
+    : { ok: true, status: 200, json: async () => { throw new SyntaxError('Unexpected token < in JSON'); }, text: async () => '<html>' });
+  const r = await call(H.product, '/x?sku=ABC123');
+  assert.strictEqual(r.statusCode, 502); assert.deepStrictEqual(r.json(), { error: 'upstream_error', status: 502 }); assert.strictEqual(r.headers['cache-control'], 'no-store');
+}));
 
 // ---------- CORS ----------
 test('CORS: allowed origins get ACAO, others do not', withEnv({ WHEELPROS_MOCK: '1', WHEELPROS_ALLOWED_ORIGINS: 'https://staging.example.com, https://foo.test/' }, async () => {

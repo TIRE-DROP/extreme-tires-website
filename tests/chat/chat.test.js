@@ -625,3 +625,10 @@ test('Claude API: text before a tool and after it is not shown twice', withEnv({
   const j = (await call({ body: { messages: [{ role: 'user', content: 'oil change?' }] } })).json();
   assert.strictEqual(j.reply, 'Same answer, final.');
 }));
+test('Good/Better/Best: at the same price a shelf tire, then a fast supplier tire, comes first (whatever the input order)', () => {
+  const r = (brand, price, fast, source = 'atd') => ({ source, brand, model: 'X', price, fast });
+  const rows = [r('Michelin', 100, true), r('Toyo', 150, true), r('Nitto', 160, false), r('Dunlop', 160, true)];
+  for (const list of [rows, rows.slice().reverse()]) assert.deepStrictEqual(chat.pickGbb(list).map(x => x.brand), ['Michelin', 'Toyo', 'Dunlop']);
+  const shelf = [r('Michelin', 100, true), r('Toyo', 150, true), r('Nitto', 160, true), r('Dunlop', 160, false, 'shop')];
+  for (const list of [shelf, shelf.slice().reverse()]) assert.strictEqual(chat.pickGbb(list)[2].brand, 'Dunlop');
+});
