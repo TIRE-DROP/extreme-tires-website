@@ -26,14 +26,15 @@
     'Your bank could not verify this card. Nothing was charged. Try again or use another card.':'Tu banco no pudo verificar esta tarjeta. No se cobró nada. Intenta de nuevo o usa otra tarjeta.',
     'For your security, payments for this order are paused. Please call us to finish.':'Por tu seguridad, los pagos de este pedido están en pausa. Llámanos para terminar.',
     'This order can no longer be paid online. Please call us.':'Este pedido ya no se puede pagar en línea. Llámanos.',
-    'Something went wrong. Nothing was charged. Please try again.':'Algo salió mal. No se cobró nada. Intenta de nuevo.','Call':'Llamar','Payment received! Taking you to your order…':'¡Pago recibido! Te llevamos a tu pedido…'};
+    'Something went wrong. Nothing was charged. Please try again.':'Algo salió mal. No se cobró nada. Intenta de nuevo.','Confirming your payment. Please keep this page open…':'Confirmando tu pago. No cierres esta página…',
+    'We are still confirming this payment with your bank. Please do not pay again. Call us and we will check it for you.':'Todavía estamos confirmando este pago con tu banco. Por favor no pagues otra vez. Llámanos y lo revisamos.','Call':'Llamar','Payment received! Taking you to your order…':'¡Pago recibido! Te llevamos a tu pedido…'};
   function t(s){return es&&ES[s]||s}
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function lname(l){var b=String(l.brand||'').trim(),n=String(l.name||'').trim();if(b&&n.toLowerCase().indexOf(b.toLowerCase())===0)return n;return [b,n].filter(Boolean).join(' ')}
   function stk(v){if(v==null||v==='')return '';var s=String(v).toLowerCase(),lbl,c='';if(s==='low'){lbl=t('Low stock');c=' etp-low'}else if(s==='out'||s==='call'||s==='0'){lbl=t('We confirm availability');c=' etp-call'}else lbl=t('In stock');return '<span class="etp-stock'+c+'">'+lbl+'</span>'}
   function usd(c){return '$'+(c/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
   function post(act,body){return fetch(API+'?act='+act,{method:'POST',headers:{'content-type':'application/json',accept:'application/json'},body:JSON.stringify(body)})
-    .then(function(r){return r.json()}).catch(function(){return{ok:false,reason:'busy'}})}
+    .then(function(r){return r.json()}).then(function(j){return j&&typeof j.ok==='boolean'?j:{ok:false,reason:'busy',lost:true}}).catch(function(){return{ok:false,reason:'busy',lost:true}})}
   var loaded={};
   function load(src){if(loaded[src])return loaded[src];loaded[src]=new Promise(function(ok,no){var s=document.createElement('script');s.src=src;s.async=true;s.onload=ok;s.onerror=function(){delete loaded[src];no(new Error('load'))};document.head.appendChild(s)});return loaded[src]}
   function cart(){try{var a=JSON.parse(localStorage.getItem('et_cart_v1')||'[]');return Array.isArray(a)?a:[]}catch(_){return[]}}
@@ -57,7 +58,9 @@
     var token=((order.pay_url||'').match(/[?&]t=([A-Za-z0-9_-]{16,40})/)||[])[1];
     if(!token||!root)return Promise.resolve(false);
     var test=ls('et_card_test')==='1';
-    return post('card_init',{t:token,test:test}).then(function(init){
+    /* a payment for this order is still being confirmed (page reloaded meanwhile): ask again for a little while before giving up */
+    function init1(n){return post('card_init',{t:token,test:test}).then(function(i){return i&&i.checking&&n>0?new Promise(function(ok){setTimeout(ok,6000)}).then(function(){return init1(n-1)}):i})}
+    return init1(6).then(function(init){
       if(!init||!init.ok||!init.public_key)return false;
       var prod=init.env!=='sandbox',SDK=prod?'https://checkout.clover.com/sdk.js':'https://checkout.sandbox.dev.clover.com/sdk.js',
         TDS=prod?'https://checkout.clover.com/clover3DS/clover3DS-sdk.js':'https://checkout.sandbox.dev.clover.com/clover3DS/clover3DS-sdk.js';
@@ -120,7 +123,19 @@
       expired:'This order can no longer be paid online. Please call us.',cancelled:'This order can no longer be paid online. Please call us.',not_found:'This order can no longer be paid online. Please call us.'};
     function done(){busy('Payment received! Taking you to your order…');try{localStorage.removeItem('et_cart_v1')}catch(_){}
       setTimeout(function(){location.href=(location.hostname==='pay.extremetires.com'?'https://extremetires.com':'')+'/pages/order-received?order='+encodeURIComponent(o.order_no||order.order_no||'')},900)}
+    /* Dec 22 2026 (Justin: "fix the card charge"): when the answer to a charge is not known (dropped signal, or the server says checking) never say
+       "nothing was charged": ask the server what happened, and if it still can't tell after 3 minutes, close the form and say do not pay again. */
+    function follow(lost){waiting=false;clearTimeout(timer);busy('Confirming your payment. Please keep this page open…');var t0=Date.now();
+      (function ask(){setTimeout(function(){post('card_status',{t:token,session:session}).then(function(j){
+        if(j.ok&&j.paid)return done();
+        var age=Date.now()-t0;
+        if(j.checking||j.lost||(lost&&age<12000)){if(age<180000)return ask();return shut()}   /* the charge may still be on its way to the server */
+        if(j.reason==='session')return shut();
+        handle(j)})},4000)})()}
+    function shut(){busy('');say('We are still confirming this payment with your bank. Please do not pay again. Call us and we will check it for you.');
+      btn.disabled=true;btn.style.display='none';['#etp-hosted','#etp-wal'].forEach(function(q){var x=root.querySelector(q);if(x)x.style.display='none'})}
     function handle(j){
+      if(j&&(j.checking||j.lost))return follow(j.lost);
       if(j&&j.ok&&j.paid)return done();
       if(j&&j.reason==='paid')return done();
       if(j&&j.ok&&j.next&&j.charge)return threeDS(j);
