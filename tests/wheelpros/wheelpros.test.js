@@ -624,3 +624,23 @@ test('brands (Dec 19 2026): page 1 then the remaining pages in parallel; same li
   assert.deepStrictEqual([...pages].sort(), [1, 2, 3]);   // never asks for page 4/5
   assert.strictEqual(pages[0], 1);
 }));
+
+// Dec 22 2026: some wheels are in Wheel Pros search but its details call says "product not found"; a texted link must still open them
+test('product: details 404 falls back to the exact SKU from search; a near match, no match or a failed search stays 404', withEnv(CREDS, async () => {
+  let rows = [rawWheel('ABL18-20850015CHX', P(300, 200, 250)), rawWheel('ABL18-20850015CH', P(300, 200, 250))], status = 200, asked = [];
+  C._resetMemo();
+  C._setFetch(async u => {
+    u = String(u);
+    if (u.includes('/auth/')) return jsonResp(200, { accessToken: 't', expiresIn: 3600 });
+    if (u.includes('/details/')) return jsonResp(404, { message: 'product not found' });
+    if (u.includes('/products/v1/search/')) { asked.push(u); return jsonResp(status, u.includes('/search/wheel') ? { results: rows, totalCount: rows.length } : { results: [], totalCount: 0 }); }
+    return jsonResp(200, []);
+  });
+  const r = await call(H.product, '/x?sku=ABL18-20850015CH');
+  assert.strictEqual(r.statusCode, 200, r.body); assert.strictEqual(r.json().item.sku, 'ABL18-20850015CH'); assertNoCost(r.body);
+  assert.ok(asked.some(u => new URL(u).searchParams.get('filter') === 'ABL18-20850015CH'));
+  C._resetMemo(); rows = [rawWheel('ABL18-20850015CHX', P(300, 200, 250))];
+  assert.strictEqual((await call(H.product, '/x?sku=ABL18-20850015CH')).statusCode, 404);
+  C._resetMemo(); status = 500;
+  assert.strictEqual((await call(H.product, '/x?sku=ABL18-20850015CH')).statusCode, 404);
+}));
