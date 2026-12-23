@@ -46,7 +46,7 @@
       ph: "Ask about wheels, tires, lifts, repairs…", send: "Send", chips: ["What wheels fit my car?", "Leveling kit vs lift kit?", "What tire size do I need?", "Talk to a person", "Book a visit"],
       quote: "Get a quote", call: "Call " + PHONE, book: "Book a visit", wheels: "See all wheels", each: "each", stock: { in_stock: "In stock", low: "Low stock", call: "Call for stock" },
       think: "Checking our catalog…", err: "Sorry, I couldn't reach the shop's catalog. Call us at " + PHONE + ".",
-      qTitle: "Get a quote", qFor: "For", name: "Name", phone: "Mobile phone", email: "E-mail (optional)", note: "Anything else? (tires, lift, timing…)",
+      qTitle: "Get a quote", qFor: "For", name: "First and last name", phone: "Best phone number", email: "E-mail (optional)", note: "Anything else? (tires, lift, timing…)",
       ok: "It is OK to call or e-mail me about this request.", qSend: "Send my quote request", qDone: "Got it! Our team will reach out shortly. Need it now? Call " + PHONE + ".",
       eName: "Please enter your name.", ePhone: "Please enter a 10-digit phone number.", eOk: "Please tick the box so we may contact you about this request.",
       bTitle: "Book a visit", bWhere: "Where?", bShop: "At the Sunrise shop", bMobile: "At my location", bSvc: "Service", bDate: "Day", bWin: "Time",
@@ -62,7 +62,7 @@
       ph: "Pregunte sobre rines, gomas, lifts, reparaciones…", send: "Enviar", chips: ["¿Qué rines le sirven a mi carro?", "¿Leveling kit o lift kit?", "¿Qué medida de goma necesito?", "Hablar con una persona", "Reservar cita"],
       quote: "Pedir cotización", call: "Llamar " + PHONE, book: "Reservar cita", wheels: "Ver todos los rines", each: "c/u", stock: { in_stock: "En inventario", low: "Pocas unidades", call: "Llame para inventario" },
       think: "Buscando en nuestro catálogo…", err: "Disculpe, no pude conectar con el catálogo. Llámenos al " + PHONE + ".",
-      qTitle: "Pedir cotización", qFor: "Para", name: "Nombre", phone: "Celular", email: "Correo (opcional)", note: "¿Algo más? (gomas, lift, cuándo…)",
+      qTitle: "Pedir cotización", qFor: "Para", name: "Nombre y apellido", phone: "Mejor teléfono", email: "Correo (opcional)", note: "¿Algo más? (gomas, lift, cuándo…)",
       ok: "Está bien que me llamen o me envíen un correo electrónico sobre esta solicitud.", qSend: "Enviar solicitud", qDone: "¡Listo! Nuestro equipo le contactará pronto. ¿Lo necesita ya? Llame al " + PHONE + ".",
       eName: "Escriba su nombre.", ePhone: "Escriba un número de 10 dígitos.", eOk: "Marque la casilla para que podamos comunicarnos con usted sobre esta solicitud.",
       bTitle: "Reservar cita", bWhere: "¿Dónde?", bShop: "En el taller de Sunrise", bMobile: "En mi ubicación", bSvc: "Servicio", bDate: "Día", bWin: "Hora",
@@ -277,7 +277,7 @@
     });
     return w;
   }
-  function showActs(list) { say("a", lang === "es" ? "Con gusto. Pida una cotización y le contactamos, o llámenos." : "Happy to help. Send a quote request and our team will reach out, or give us a call.", { acts: list }); }
+  function showActs(list) { say("a", lang === "es" ? "Con gusto. Pida una cotización con su nombre y su mejor número de teléfono y le contactamos, o llámenos." : "Happy to help. Send a quote request with your name and best phone number and our team will reach out, or give us a call.", { acts: list }); }
 
   function ask(text) {
     if (S.busy) return;
