@@ -146,7 +146,8 @@
     ["#actionbar", ".etdc", ".xbar"].forEach(function (sel) {
       var b = document.querySelector(sel); if (!b) return;
       var r = b.getBoundingClientRect(), cs = getComputedStyle(b);
-      if (cs.display !== "none" && cs.visibility !== "hidden" && r.height && r.bottom >= window.innerHeight - 2) h = Math.max(h, Math.round(r.height));
+      /* iPhone Safari floats the page over its own toolbar, so the bar can end well above innerHeight: allow for that gap */
+      if (cs.display !== "none" && cs.visibility !== "hidden" && r.height && r.top < window.innerHeight && r.bottom >= window.innerHeight - 160) h = Math.max(h, Math.round(r.height));
     });
     document.documentElement.style.setProperty("--etc-lift", h + "px");
   }
