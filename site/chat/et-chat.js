@@ -41,7 +41,7 @@
   }
 
   var T = {
-    en: { open: "Ask a tech", title: "Extreme Tires Assistant", sub: "Wheels, tires, lifts & repairs", year: "Year", make: "Make", model: "Model",
+    en: { open: "Ask a tech", dock: "Ask a tech", title: "Extreme Tires Assistant", sub: "Wheels, tires, lifts & repairs", year: "Year", make: "Make", model: "Model",
       hello: "Hi! Ask me anything about wheels, tires or lift kits. Car trouble? Our techs will check it, just call or book. Pick your vehicle above and I can show you wheels that fit, with prices.",
       ph: "Ask about wheels, tires, lifts, repairs…", send: "Send", chips: ["What wheels fit my car?", "Leveling kit vs lift kit?", "What tire size do I need?", "Talk to a person", "Book a visit"],
       quote: "Get a quote", call: "Call " + PHONE, book: "Book a visit", wheels: "See all wheels", each: "each", stock: { in_stock: "In stock", low: "Low stock", call: "Call for stock" },
@@ -57,7 +57,7 @@
       fine: "Prices are per wheel. Tires, mounting, balancing and tax not included. Our team confirms fitment before install.", close: "Close chat", lang: "ES",
       gEye: "Members only", gTitle: "Sign in to chat with a tech", gText: "The Extreme Tires Assistant is free for account members. Create your free account with your cell number, or log in, and start asking.",
       gUp: "Sign up free", gIn: "Log in", gCall: "Or call us at " + PHONE },
-    es: { open: "Pregunte a un técnico", title: "Asistente Extreme Tires", sub: "Rines, gomas, lifts y reparaciones", year: "Año", make: "Marca", model: "Modelo",
+    es: { open: "Pregunte a un técnico", dock: "Chat técnico", title: "Asistente Extreme Tires", sub: "Rines, gomas, lifts y reparaciones", year: "Año", make: "Marca", model: "Modelo",
       hello: "¡Hola! Pregúnteme lo que quiera sobre rines, gomas o lift kits. ¿Problemas con el carro? Nuestros técnicos se lo revisan, solo llame o reserve. Elija su vehículo arriba y le muestro los rines que le sirven, con precios.",
       ph: "Pregunte sobre rines, gomas, lifts, reparaciones…", send: "Enviar", chips: ["¿Qué rines le sirven a mi carro?", "¿Leveling kit o lift kit?", "¿Qué medida de goma necesito?", "Hablar con una persona", "Reservar cita"],
       quote: "Pedir cotización", call: "Llamar " + PHONE, book: "Reservar cita", wheels: "Ver todos los rines", each: "c/u", stock: { in_stock: "En inventario", low: "Pocas unidades", call: "Llame para inventario" },
@@ -134,6 +134,10 @@
       ".etc-gate svg{width:44px;height:44px;margin:0 auto;color:#e3161b}",
       ".etc-win.full{position:fixed;inset:0;right:0;bottom:0;width:100%;max-width:none;height:100dvh;border:0;border-radius:0;animation:none}.etc-win.full [data-x]{display:none}",
       ".etc-staff{display:inline-block;margin-left:6px;background:#FCD12A;color:#0d0d0e;font-style:normal;font-size:10px;font-weight:900;letter-spacing:.06em;padding:2px 6px;border-radius:4px;vertical-align:2px}",
+      /* "Ask a tech" sits inside the site's bottom bar; the floating button is only for pages with no bar */
+      ".etc-fab[hidden]{display:none}.etc-dock{cursor:pointer;gap:6px!important}.etc-dock svg{width:20px;height:20px;flex:none}",
+      ".etc-bar4{grid-template-columns:1fr 1fr 1.15fr 1.35fr!important}.etc-bar4>a{display:flex!important;align-items:center;justify-content:center;text-align:center;min-width:0;padding-left:4px!important;padding-right:4px!important;font-size:13px!important;letter-spacing:.03em!important;white-space:nowrap}.etc-bar4>.etc-dock{font-size:11px!important;line-height:1.15!important;letter-spacing:.02em!important;text-align:left!important;white-space:normal!important}",
+      "@media (max-width:374px){.etc-bar4{gap:5px!important}.etc-bar4.etc-bar4.etc-bar4>a{font-size:11px!important;letter-spacing:0!important}.etc-bar4>.etc-dock svg{display:none}.etc-bar4>.etc-dock{text-align:center!important}}",
       "@media (prefers-reduced-motion:no-preference){.etc-win{animation:etcIn .18s ease-out}}@keyframes etcIn{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}"
     ].join("");
     document.head.appendChild(s);
@@ -150,17 +154,45 @@
       if (cs.display !== "none" && cs.visibility !== "hidden" && r.height && r.top < window.innerHeight && r.bottom >= window.innerHeight - 160) h = Math.max(h, Math.round(r.height));
     });
     document.documentElement.style.setProperty("--etc-lift", h + "px");
+    place();
   }
+  /* Dec 24 2026 (Justin: the button was in the way): "Ask a tech" is a button in the bottom bar, left of Book Now,
+     so nothing floats over the page. If the site hides its bar for a moment (menu, booking steps) the button goes with it. */
+  var docks = [];
+  function dock() {
+    ["#actionbar", ".xbar", ".etdc-a"].forEach(function (sel) {
+      var bar = document.querySelector(sel); if (!bar || bar.querySelector(".etc-dock")) return;
+      var like = bar.querySelector("a"), last = bar.lastElementChild; if (!like) return;
+      var a = document.createElement("a"); a.className = like.className + " etc-dock"; a.setAttribute("role", "button"); a.tabIndex = 0; a.setAttribute("aria-haspopup", "dialog");
+      a.addEventListener("click", function (e) { e.preventDefault(); open(); });
+      a.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+      bar.insertBefore(a, last); if (sel !== ".etdc-a") bar.classList.add("etc-bar4");
+      docks.push(a);
+    });
+  }
+  function shown(a) { return a.getClientRects().length > 0; }
+  function place() { if (fab && !STAFF) fab.hidden = !!(win && !win.hidden) || docks.some(shown) || (docks.length > 0 && window.innerWidth <= 860); }
   function boot() {
     css();
     root = document.createElement("div"); root.className = "etc"; document.body.appendChild(root);
     fab = document.createElement("button"); fab.type = "button"; fab.className = "etc-fab"; fab.setAttribute("aria-haspopup", "dialog");
-    fab.addEventListener("click", open); root.appendChild(fab); paintFab();
+    fab.addEventListener("click", open); root.appendChild(fab); if (!STAFF) dock(); paintFab();
     if (STAFF) { fab.hidden = true; open(); return; }
     watchSignIn();
     lift(); window.addEventListener("resize", lift); window.addEventListener("scroll", lift, { passive: true }); setTimeout(lift, 1500);
   }
-  function paintFab() { fab.innerHTML = WHEEL + "<span>" + esc(t("open")) + "</span>"; }
+  function siteEs() {   /* the site's saved EN/ES choice, else the chat's own language */
+    try { if (window.ETLang && window.ETLang.get) return window.ETLang.get() === "es"; } catch (e) {}
+    try { var v = JSON.parse(localStorage.getItem("et_lang")); if (v === "es" || v === "en") return v === "es"; } catch (e) {}
+    return lang === "es";
+  }
+  function paintFab() {
+    fab.innerHTML = WHEEL + "<span>" + esc(t("open")) + "</span>";
+    docks.forEach(function (a) {
+      a.innerHTML = WHEEL + '<span data-es="' + esc(T.es.dock) + '">' + esc(siteEs() ? T.es.dock : T.en.dock) + "</span>";
+      a.lastChild.__en = T.en.dock;   /* the site's EN/ES switch reads data-es and __en */
+    });
+  }
   function gate() {
     win.innerHTML = '<div class="etc-hd">' + '<img src="' + base + '/chat/et-rim.webp" alt="" width="36" height="36" style="width:36px;height:36px;flex:none;border-radius:50%">' + '<div><b>' + esc(t("title")) + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
       '<button type="button" class="etc-ib" data-lang aria-label="Español / English">' + t("lang") + '</button><button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
@@ -198,7 +230,7 @@
     if (!S.msgs.length) say("a", t("hello"));
     loadYears();
   }
-  function close() { if (STAFF) return; win.hidden = true; fab.hidden = false; fab.focus(); if (win.getAttribute("data-gate")) { win.remove(); win = null; } }
+  function close() { if (STAFF) return; win.hidden = true; place(); (docks.filter(shown)[0] || fab).focus({ preventScroll: true }); if (win.getAttribute("data-gate")) { win.remove(); win = null; } }
   function draw() {
     win.innerHTML = '<div class="etc-hd">' + '<img src="' + base + '/chat/et-rim.webp" alt="" width="36" height="36" style="width:36px;height:36px;flex:none;border-radius:50%">' + '<div><b>' + esc(t("title")) + (STAFF ? ' <span class="etc-staff">STAFF</span>' : '') + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
       '<button type="button" class="etc-ib" data-lang aria-label="Español / English">' + t("lang") + '</button><button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
