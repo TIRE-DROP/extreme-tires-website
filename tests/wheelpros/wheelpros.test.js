@@ -547,6 +547,18 @@ test('sizes factoryOnly=1: factory + option sizes from Wheel-Size only, no Wheel
   assert.strictEqual(k.statusCode, 200); assert.deepStrictEqual(k.json(), { vehicle: { year: 2018, make: 'Honda', model: 'Nope' }, factoryOnly: true, found: false, sizes: [], factory: null });
 }));
 
+test('sizes factoryOnly=1: fit details (bolts, hubs, rims, tires by axle) for the "Fits your vehicle" box', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const sz = (tire, rim, load) => ({ tire, rim, psi: null, load, speed: 'W' });
+  C._setFetch(async (url) => (url.includes('/functions/v1/wheel-size') ? jsonResp(200, { ok: true, found: true, oeSizes: ['255/40ZR19', '285/40ZR19'], optionSizes: ['235/50R18'], bolt: '5x114.3', staggered: true, trims: [
+    { trim: 'GT', bolt: '5x114.3', hub: '70.5', oe: [{ front: sz('255/40ZR19', '9Jx19 ET45', 96), rear: sz('285/40ZR19', '9.5JJx19 ET52.5', 100) }], options: [] },
+    { trim: 'Base', bolt: '5x114.3', hub: '70.5', oe: [], options: [{ front: sz('235/50R18', '8Jx18', 97), rear: null }] }, { trim: 'Odd', bolt: '', hub: '', oe: [{ front: sz('', '', null), rear: null }] }] }) : jsonResp(500, {})));
+  const f = (await call(H.sizes, '/x?year=2018&make=Honda&model=CR-V&factoryOnly=1')).json().factory;
+  assert.deepStrictEqual(f.bolts, ['5x114.3']); assert.deepStrictEqual(f.hubs, [70.5]);
+  assert.deepStrictEqual(f.rims, [{ d: 19, w: 9, et: 45 }, { d: 19, w: 9.5, et: 52.5 }, { d: 18, w: 8, et: null }]);
+  assert.deepStrictEqual(f.tires, [{ size: '255/40R19', axles: ['front'], oe: true, load: 96 }, { size: '285/40R19', axles: ['rear'], oe: true, load: 100 }, { size: '235/50R18', axles: ['all'], oe: false, load: 97 }]);
+}));
+
 // ---------- Dec 25 2026: ATD wheels from the live list ("use our rim rule pricing") ----------
 const rim = (n, o) => ({ sku: 'A' + (500000 + n), brand: 'TIS', model: '5' + n, d: 20, w: 9, off: 0, bolts: ['6X139.7'], finish: 'Gloss Black', price: 300 + n, imgs: ['https://images.atdonline.com/x.jpg'], st: 'ship', ...o });
 test('atd wheels: shown with price; ATD_WHEELS=off hides them; unknown number is 404', withEnv(CREDS, async () => {
