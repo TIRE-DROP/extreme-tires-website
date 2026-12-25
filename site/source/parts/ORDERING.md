@@ -20,5 +20,5 @@ Goal: on EVERY page a customer finds what they need fast and the next step to bo
 
 ## Deliver
 1. Re-order/trim your pages; remove duplicated or redundant blocks (say what you removed).
-2. Test with: `cd /tmp/claude-0/-home-user-swarm-hq/5b315b9d-531a-53d8-9091-103f4a3c4fbc/scratchpad/proto && python3 build6.py --parts <letter> --out parts/test-<letter>.html` then Playwright screenshots at 1440 and 400, READ them. Also confirm no overflow, no console errors, one h1 per page.
+2. Test with: `cd site/source && python3 build6.py --parts <letter> --out parts/test-<letter>.html` then Playwright screenshots at 1440 and 400, READ them. Also confirm no overflow, no console errors, one h1 per page.
 3. Reply in ≤150 words: for each page, the new section order (comma-separated) and anything removed/moved. No code.

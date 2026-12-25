@@ -12,7 +12,7 @@
   var me = document.currentScript, base = (me && me.src ? me.src.replace(/\/chat\/et-chat\.js.*$/, "") : "https://extreme-tires-website.vercel.app");
   var API = base + "/api/chat/", VEH = base + "/api/wheelpros/vehicle/";
   var INTAKE = "https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/booking-intake", SRC = "https://qaxxwpojwpqkwqlpzrck.supabase.co/functions/v1/lead-source";
-  var PHONE = "(954) 281-4200", TEL = "tel:+19542814200", BOOK = "https://extremetires.com/#schedule";
+  var PHONE = "(954) 281-4200", TEL = "tel:+19542814200";
   var KEY = "";
   try { var q = new URLSearchParams(location.search).get("etchat"); if (q) sessionStorage.setItem("et_chat_key", q); KEY = sessionStorage.getItem("et_chat_key") || ""; } catch (e) {}
   if (me && me.getAttribute("data-key")) KEY = me.getAttribute("data-key");

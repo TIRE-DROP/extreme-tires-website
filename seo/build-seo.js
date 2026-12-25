@@ -13,7 +13,6 @@ const html=fs.readFileSync(path.join(root,'site','index.html'),'utf8');
 /* ---- pull CITIES out of the app so there is one source of truth ---- */
 const m=html.match(/var CITIES=\[([\s\S]*?)\n\];/); if(!m) throw new Error('CITIES not found');
 const CITIES=eval('['+m[1]+']').map((c,i)=>({slug:c[0],name:c[1],county:c[2],near:c[3],i}));
-const BY=Object.fromEntries(CITIES.map(c=>[c.slug,c]));
 const COUNTIES=['Broward','Miami-Dade','Palm Beach'];
 const cslug=co=>co.toLowerCase().replace(/ /g,'-')+'-county';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -86,7 +85,7 @@ function distPhrase(c){const d=details[c.slug];if(!d||d.lat==null)return '';cons
 const nearest=c=>{const d=details[c.slug];return CITIES.filter(x=>x.slug!==c.slug&&details[x.slug]).map(x=>({x,m:miles([d.lat,d.lon],[details[x.slug].lat,details[x.slug].lon])})).sort((a,b)=>a.m-b.m).slice(0,5).map(o=>o.x)};
 const TITLES=n=>[`Mobile Tire Service in ${n}, FL | Extreme Tires`,`Mobile Tires in ${n}, FL | Extreme Tires`,`${n} Mobile Tire Service | Extreme Tires`,`${n} Mobile Tires | Extreme Tires`];
 const fit=(arr,max)=>arr.find(t=>t.length<=max)||arr[arr.length-1].slice(0,max);
-function localParas(c){const d=details[c.slug],n=c.name,co=c.county+' County',i=c.i;const P=[];
+function localParas(c){const d=details[c.slug],n=c.name,i=c.i;const P=[];
   P.push(distPhrase(c)+' '+d.note);
   const A=d.areas||[],R=d.roads||[];
   if(A.length){const t=[`Around ${n} we work near ${list(A)}.`,`Typical stops in ${n} include ${list(A)}.`,`Customers in ${n} book us at homes, offices and parking lots near ${list(A)}.`];P.push(pick(t,i))}
