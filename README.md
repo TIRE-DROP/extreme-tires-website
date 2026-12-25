@@ -8,7 +8,7 @@ Merging to `main` deploys (about 1 minute).
 |---|---|---|
 | `api/` | Serverless functions. File path = public URL (`api/wheelpros/search.js` → `/api/wheelpros/search/`). Keep these thin; logic goes in `lib/`. Never rename: Shopify calls them | Yes |
 | `lib/` | Function logic: `wheelpros/` (catalog, prices, ATD sheet), `chat/` (assistant + site guide), `google/` (rating) | Yes |
-| `site/` | Static files copied to `out/` by `scripts/build-site.sh`: `index.html`, `media/`, `chat/et-chat.js` (embedded by Shopify), `scan/`, `i18n/` (site languages, embedded by Shopify; built by `tools/i18n`), `pay/` (pay.extremetires.com), `.well-known/` (Apple Pay). `source/` = the old prototype builder, not deployed. Never rebuild `index.html` from it: the live file has newer sections | Yes (except `source/`) |
+| `site/` | Static files copied to `out/` by `scripts/build-site.sh`: `index.html`, `media/`, `chat/et-chat.js` (embedded by Shopify), `scan/`, `i18n/` (site languages, embedded by Shopify; built by `tools/i18n`), `fit/et-fit.js` ("Fits your vehicle" and Good/Better/Best tires on the product pages, embedded by Shopify), `pay/` (pay.extremetires.com), `.well-known/` (Apple Pay). `source/` = the old prototype builder, not deployed. Never rebuild `index.html` from it: the live file has newer sections | Yes (except `source/`) |
 | `seo/` | `build-seo.js` + config: city/service SEO pages built into `out/` | Yes |
 | `scripts/build-site.sh` | The Vercel build command (`vercel.json` → `buildCommand`) | Yes |
 | `review-sync/` | `skip.json` is read/written by the `/api/sync-review-photos` cron through GitHub; harvest scripts for the review gallery | Cron only |

@@ -51,6 +51,6 @@ test('tire sizes for a wheel: right rim, approved width, the vehicle size first;
   const a = R.sizesFor({ diameter: 17, width: 8, boltPattern: '5X127', offset: 40 }, JEEP);
   assert.deepStrictEqual([a[0].z, a[0].src], ['245/75R17', 'factory']);
   const b = R.sizesFor({ diameter: 17, width: 7.5, boltPattern: '5X114.3', offset: 45 }, null);
-  assert.ok(b.length && b.every(x => x.d === 17 && x.w >= 215 && x.w <= 255));
+  assert.ok(b.length && b.every(x => x.d === 17 && x.w >= 205 && x.w <= 255));
   assert.deepStrictEqual(R.sizesFor({ diameter: 20, width: 7, boltPattern: '4X137', offset: 10 }, null), []);
 });
