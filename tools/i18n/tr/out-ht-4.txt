@@ -1,0 +1,953 @@
+2449|Sèvis ki fèt sèlman nan garaj nou an nan Sunrise
+2450|Paske garaj nou an nan mitan Broward, pifò kote nan konte a pa lwen an machin. Vini pou sèvis ki fèt sèlman nan garaj la: <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c>, <d>èkondisyone</d>, <e>kit elevasyon</e>, <f>jant espesyal</f>, <g>limyè ak klaksòn</g> ak <h>amelyorasyon pou cha gòlf</h>.
+2451|Konbyen sèvis mobil la koute nan Broward?
+2452|Frè deplasman pou sèvis mobil nan Konte Broward se ${0}. Nou ba ou yon estimasyon pou kawotchou, pyès ak mendèv selon veyikil ou.
+2453|Ki sèvis ekip mobil nou an ka fè nan Konte Broward?
+2454|Gid pa vil:
+2455|Kawotchou ak sèvis kawotchou mobil nan Konte Miami-Dade
+2456|Kawotchou ak sèvis kawotchou mobil nan Konte Miami-Dade
+2457|Extreme Tires pote sèvis kawotchou mobil nan Konte Miami-Dade. Ekip nou an vin lakay ou, nan biwo ou, nan pakin bilding ou oswa nan lakou flòt ou pou enstale ak ranplase kawotchou, repare kawotchou kreve, fè wotasyon, sèvis TPMS, chanjman lwil mobil, ede ou lè kle ou fèmen anndan veyikil la epi demare batri. Frè deplasman nenpòt kote nan Miami-Dade se ${0}.
+2458|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle ou fèmen anndan veyikil la ak demaraj batri</g> nenpòt kote nan Konte Miami-Dade. Frè deplasman nan Konte Miami-Dade se ${0}. Nou ba ou yon estimasyon pou kawotchou ak mendèv selon veyikil ou: voye ane, mak, modèl ak gwosè kawotchou ou ban nou, epi n ap ba ou yon estimasyon. Aliyman ak reparasyon fren fèt sèlman nan garaj la.
+2459|Poukisa sèvis mobil la pratik nan Miami-Dade
+2460|Travèse Miami-Dade ka pran yon bon pati nan jounen ou, ant I-{0}, Palmetto, Dolphin ak Turnpike. Lè travay kawotchou a fèt kote machin nan deja ye a, ou pa bezwen fè deplasman sa a. Gwo lapli ete ak lari ki ba nan Miami-Dade fè pwofondè desen kawotchou a yon vrè kesyon sekirite tou: kawotchou ki fin ize pa ka retire dlo, epi yo gen plis chans glise sou dlo. Si li lè pou ou chanje yo, gade <a>zouti pou chwazi kawotchou</a> nou an epi n ap <b>enstale</b> yo sou plas. Achte kat kawotchou nan men nou, epi wotasyon yo gratis pandan tout lavi kawotchou sa yo.
+2461|Gen travay ki dwe fèt nan garaj la: <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c>, <d>èkondisyone</d> ak <e>kit elevasyon</e> fèt nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, Konte Broward. Ou ka soti Miami-Dade pou rive la sou I-{1}, I-{2} oswa Turnpike.
+2462|Konbyen frè deplasman an ye nan Miami-Dade?
+2463|${0} nenpòt kote nan Konte Miami-Dade. Nou ba ou yon estimasyon pou kawotchou, pyès ak mendèv selon veyikil ou.
+2464|Ki sèvis ekip mobil nou an ka fè nan Konte Miami-Dade?
+2465|Kawotchou ak sèvis kawotchou mobil nan Konte Palm Beach
+2466|Kawotchou ak sèvis kawotchou mobil nan Konte Palm Beach
+2467|Ekip mobil Extreme Tires sèvi Konte Palm Beach. Nou vin lakay ou, nan biwo ou, nan kominote ou oswa nan lakou flòt ou pou enstale ak ranplase kawotchou, repare kawotchou kreve, fè wotasyon, sèvis TPMS, chanjman lwil mobil, ede ou lè kle ou fèmen anndan veyikil la epi demare batri. Frè deplasman nan Konte Palm Beach se ${0}.
+2468|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle ou fèmen anndan veyikil la ak demaraj batri</g> nenpòt kote nan Konte Palm Beach. Frè deplasman nan Konte Palm Beach se ${0}. Nou ba ou yon estimasyon pou kawotchou ak mendèv selon veyikil ou: voye ane, mak, modèl ak gwosè kawotchou ou ban nou, epi n ap ba ou yon estimasyon. Aliyman ak reparasyon fren fèt sèlman nan garaj la.
+2469|Kondwi ak swen kawotchou nan Konte Palm Beach
+2470|Konte Palm Beach gwo, epi moun fè anpil nan wout yo ak vitès otowout sou I-{0} ak Turnpike. Anpil fanmi gen tou yon dezyèm veyikil oswa yon veyikil sezonye ki rete kanpe pandan plizyè mwa. Kawotchou vyeyi menm lè yo pa woule: solèy ak chalè seche kawotchou a, epi presyon an desann pandan machin nan kanpe. Anvan ou rekòmanse sèvi chak jou ak yon veyikil ki te kanpe, fè tcheke kawotchou yo pou fant, kote ki plati ak presyon. Ekip nou an ka fè sa sou plas, ansanm ak <a>sèvis TPMS</a> si limyè presyon an limen. W ap chèche yon nouvo seri? Sèvi ak <b>zouti pou chwazi kawotchou</b> nou an; achte kat kawotchou nan men nou, epi wotasyon yo gratis pandan tout lavi kawotchou sa yo.
+2471|Travay ki fèt sèlman nan garaj la — <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c>, <d>èkondisyone</d>, <e>kit elevasyon</e> ak <f>amelyorasyon pou cha gòlf</f> — fèt nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, Konte Broward. Ou ka soti nan sid Konte Palm Beach pou rive la sou Turnpike oswa Sawgrass Expressway.
+2472|Konbyen frè deplasman an ye nan Konte Palm Beach?
+2473|${0}. Nou ba ou yon estimasyon pou kawotchou, pyès ak mendèv selon veyikil ou.
+2474|Ki sèvis ekip mobil nou an ka fè nan Konte Palm Beach?
+2475|Chanjman lwil 100% sentetik: pran randevou epi peye sou entènèt
+2476|Peye sou entènèt, chwazi yon jou ak yon tranch lè, epi fè travay la nan garaj nou an nan Sunrise oswa devan lakay ou.
+2477|Gade pri epi pran randevou
+2478|Achte epi rezève
+2479|Chwazi sèvis ou epi peye sou entènèt. Apre sa, chwazi jou ak tranch lè ou nan peman an.
+2480|Chanjman lwil 100% sentetik
+2481|Pri sou entènèt
+2482|${0} nan garaj la
+2483|Gratis lè ou rezève sou entènèt: tchèk presyon kawotchou gratis
+2484|Nan garaj nou an nan Sunrise, {0} W Oakland Park Blvd
+2485|Mobil: nou vin jwenn ou nan Broward, Miami-Dade oswa Palm Beach <a>(frè deplasman: +${0} Broward, +${1} Miami-Dade ak Palm Beach)</a>
+2486|Achte epi rezève · ${0}
+2487|Apre sa: chwazi garaj nou an oswa sèvis mobil, chwazi yon jou ak yon tranch lè, epi peye. Nou konfime lè a pa telefòn oswa mesaj tèks.
+2488|Sa kliyan nou yo di sou Google
+2489|Li tout evalyasyon yo sou Google
+2490|Sa ki ladan l
+2491|Nou vide ansyen lwil la epi nou ranplase filt lwil la.
+2492|Nou mete lwil motè 100% sentetik nan kalite konstriktè veyikil ou a mande.
+2493|Gen veyikil ki pran plis lwil, yon lwil espesyal oswa yon filt katouch. Si ou pa sèten pou veyikil pa ou, rele nou nan <a>({0}) {1}-{2}</a> anvan ou pran randevou.
+2494|Nan garaj nou an oswa lakay ou
+2495|Vini nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, oswa chwazi sèvis mobil nan peman an epi nou vin lakay ou oswa nan travay ou nan Konte Broward, Miami-Dade oswa Palm Beach. Sèvis mobil la ajoute yon frè deplasman pou konte ou, ki parèt anvan ou peye.
+2496|Kijan pou pran randevou
+2497|Peze <a>Achte epi rezève</a> anwo a.
+2498|Nan peman an, chwazi garaj nou an oswa sèvis mobil, chwazi yon jou ak yon tranch lè, epi peye an sekirite.
+2499|Nou rele ou oswa voye yon mesaj tèks ba ou pou konfime lè egzak la.
+2500|Èske nou ka chanje lwil mwen lakay mwen oswa nan travay mwen?
+2501|Wi. Chanjman lwil disponib kòm sèvis mobil nan konte Broward, Miami-Dade ak Palm Beach. Chwazi mobil nan peman an; frè deplasman pou konte ou parèt anvan ou peye.
+2502|Èske lè mwen an konfime lè mwen peye?
+2503|Ou chwazi yon jou ak yon tranch lè nan peman an. Se yon demann: nou rele ou oswa voye yon mesaj tèks ba ou pou konfime lè egzak la.
+2504|Èske tout veyikil pran menm lwil la?
+2505|Non. Nou sèvi ak kalite lwil 100% sentetik konstriktè veyikil ou a mande. Gen veyikil ki bezwen plis lwil oswa yon filt espesyal, donk rele nou si ou pa sèten.
+2506|Èske nou pale panyòl?
+2507|Wi. Se habla español. Ekip nou an ka ede ou an angle oswa an panyòl.
+2508|Plis enfòmasyon sou <a>sèvis chanjman lwil</a> nou an, oswa gade <b>tout sèvis ou ka rezève sou entènèt</b>.
+2509|Aliyman: pran randevou epi peye sou entènèt
+2510|Chwazi gwosè veyikil ou, peye sou entènèt epi chwazi yon lè nan garaj nou an nan Sunrise. Aliyman fèt sèlman nan garaj la.
+2511|Ekri veyikil ou epi nou chwazi bon pri a.
+2512|Gwosè veyikil
+2513|Aliyman: machin oswa SUV
+2514|Aliyman: pickup oswa gwo SUV
+2515|Aliyman: kamyon lou oswa dually
+2516|Machin oswa SUV: Civic, Camry, CR-V, RAV{0}. Pickup oswa gwo SUV: F-{1}, Silverado {2}, Tahoe, Wrangler. Kamyon lou: F-{3}, {4}, {5}, dually.
+2517|Gratis lè ou rezève sou entènèt: wotasyon kawotchou gratis
+2518|W ap achte {0} kawotchou? Aliyman sa a koute ${1} ak nenpòt seri {2} kawotchou. <a>Achte kawotchou</a>
+2519|Nan garaj la sèlman. Li pa disponib kòm sèvis mobil.
+2520|Apre sa: chwazi yon jou ak yon tranch lè nan garaj nou an nan Sunrise, epi peye. Nou konfime lè a pa telefòn oswa mesaj tèks.
+2521|Nou mezire ang aliyman ou yo (camber, caster ak toe) sou ekipman Hunter Engineering epi nou konpare yo ak espesifikasyon konstriktè veyikil ou a.
+2522|Nou ajiste sa ki pa nan limit yo epi nou montre ou mezi anvan ak apre yo.
+2523|Si yon pyès koube oswa fin ize epi nou pa ka ajiste l selon espesifikasyon yo, nou di ou sa nou jwenn.
+2524|Ki gwosè veyikil mwen an ye?
+2525|Ekri veyikil ou epi nou chwazi gwosè a pou ou. <a>Machin oswa SUV</a> (${0} sou entènèt) kouvri sedan, koupe, hatchback, crossover ak pifò SUV; <b>pickup oswa gwo SUV</b> (${1} sou entènèt) kouvri pickup demi-tòn (F-{2}, Silverado {3}, Ram {4}), Tahoe, Suburban, Expedition ak Wrangler; epi <c>kamyon lou oswa dually</c> (${5} sou entènèt) kouvri kamyon lou ak kamyon ki gen de kawotchou sou chak bò dèyè. Ou pa sèten? Rele nou nan <d>({6}) {7}-{8}</d>.
+2526|Aliyman mande yon platfòm ki nivo ak ekipman mezi presi, donk li fèt sèlman nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise. Chofè soti toupatou nan Broward, Miami-Dade ak Palm Beach pou vin jwenn nou.
+2527|W ap achte kawotchou tou?
+2528|Aliyman koute mwens ak nenpòt seri {0} kawotchou (gade pri a anwo a). <a>Achte kawotchou</a> epi ajoute aliyman an lè ou pran randevou.
+2529|Ekri veyikil ou (oswa chwazi yon gwosè) anwo a epi peze <a>Achte epi rezève</a>.
+2530|Nan peman an, chwazi yon jou ak yon tranch lè nan garaj nou an nan Sunrise, epi peye an sekirite.
+2531|Non. Aliyman fèt sèlman nan garaj nou an nan Sunrise, sou ekipman Hunter Engineering.
+2532|Se yon bon lide si ansyen kawotchou ou yo ize yon jan ki pa egal, si veyikil la rale sou yon bò, oswa si gen lontan depi dènye aliyman an.
+2533|Plis enfòmasyon sou <a>sèvis aliyman</a> nou an, oswa gade <b>tout sèvis ou ka rezève sou entènèt</b>.
+2534|Wotasyon kawotchou: pran randevou epi peye sou entènèt
+2535|Fè kawotchou yo ize pi egal. Peye sou entènèt epi fè travay la nan garaj nou an nan Sunrise, lakay ou oswa nan travay ou.
+2536|Nou chanje plas kawotchou ou yo sou veyikil la pou yo ize pi egal.
+2537|Nou sere ekwou wou yo selon espesifikasyon veyikil ou.
+2538|Kawotchou devan ak kawotchou dèyè pa ize menm jan. Lè ou fè wotasyon yo regilyèman (manyèl veyikil ou bay entèval la), sa ede tout seri a ize egal.
+2539|Ou te achte yon seri {0} kawotchou nan men nou? Wotasyon yo gratis pandan tout lavi nenpòt seri kat kawotchou, donk rele nou nan <a>({1}) {2}-{3}</a> pou pran randevou sa a pito.
+2540|Vini nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, oswa chwazi sèvis mobil nan peman an epi nou vin jwenn ou nan Konte Broward, Miami-Dade oswa Palm Beach. Sèvis mobil la ajoute yon frè deplasman pou konte ou, ki parèt anvan ou peye.
+2541|Èske nou ka fè wotasyon kawotchou mwen lakay mwen oswa nan travay mwen?
+2542|Wi. Wotasyon kawotchou disponib kòm sèvis mobil nan konte Broward, Miami-Dade ak Palm Beach. Chwazi mobil nan peman an; frè deplasman pou konte ou parèt anvan ou peye.
+2543|Swiv entèval ki nan manyèl veyikil ou. Si ou pa sèten, mande nou lè n ap konfime lè randevou ou.
+2544|Plis enfòmasyon sou <a>sèvis wotasyon kawotchou</a> nou an, oswa gade <b>tout sèvis ou ka rezève sou entènèt</b>.
+2545|Montaj ak balansman kawotchou ou: rezève sou entènèt
+2546|Ou te achte kawotchou ou sou entènèt oswa yon lòt kote? Nou monte yo epi balanse yo. Pri a se pa kawotchou, selon gwosè jant lan.
+2547|Montaj ak balansman kawotchou ou
+2548|Gwosè jant
+2549|Montaj ak balansman kawotchou ou, {0}-{1} pous
+2550|${0} pa kawotchou
+2551|Konbyen kawotchou?
+2552|pa kawotchou
+2553|Gratis lè ou rezève sou entènèt: reyajisteman limyè presyon kawotchou gratis
+2554|Nou retire ansyen kawotchou yo epi nou monte nouvo kawotchou ou yo sou jant ou yo.
+2555|Nou balanse chak jant ak kawotchou sou yon machin balansman.
+2556|Nou remete wou yo epi nou sere ekwou yo selon espesifikasyon veyikil ou.
+2557|Jwenn gwosè jant ou
+2558|Gade gwosè kawotchou a sou bò kawotchou a. Nimewo ki vini apre R la se gwosè jant lan. Pa egzanp, {0}R{1} ale sou yon jant {2} pous. Chwazi gwosè sa a anwo a epi chwazi konbyen kawotchou.
+2559|Pote kawotchou ou nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, oswa chwazi sèvis mobil nan peman an epi nou vin jwenn ou nan Konte Broward, Miami-Dade oswa Palm Beach, kote ou gen kawotchou yo. Sèvis mobil la ajoute yon frè deplasman pou konte ou, ki parèt anvan ou peye.
+2560|Ou bezwen kawotchou? <a>Achte kawotchou</a> ak enstalasyon ki deja ladan l.
+2561|Chwazi gwosè jant ou ak kantite kawotchou anwo a epi peze <a>Achte epi rezève</a>.
+2562|Èske nou ka monte kawotchou mwen te achte sou entènèt?
+2563|Wi. Sèvis sa a se pou kawotchou ou deja genyen. Se pou ou gen yo avèk ou nan garaj la oswa nan adrès sèvis mobil la.
+2564|Èske nou ka fè l lakay mwen oswa nan travay mwen?
+2565|Wi. Montaj ak balansman disponib kòm sèvis mobil nan konte Broward, Miami-Dade ak Palm Beach. Chwazi mobil nan peman an; frè deplasman pou konte ou parèt anvan ou peye.
+2566|Plis enfòmasyon sou <a>enstalasyon ak balansman kawotchou</a>, oswa gade <b>tout sèvis ou ka rezève sou entènèt</b>.
+2567|Reparasyon kawotchou kreve: pran randevou epi peye sou entènèt
+2568|Gen yon klou oswa yon vis nan kawotchou ou? Rezève reparasyon an sou entènèt nan garaj nou an nan Sunrise oswa ak sèvis mobil.
+2569|Reparasyon kawotchou kreve (patch): machin / SUV
+2570|Reparasyon kawotchou kreve (patch): gwo kamyon
+2571|Nou jwenn twou a epi nou tcheke kawotchou a anndan ak deyò.
+2572|Si kawotchou a ka repare san danje, nou mete yon patch sou anndan l, nou remete l epi nou regle presyon lè a.
+2573|Chwazi <a>machin</a> oswa <b>gwo kamyon</b> anwo a epi chwazi konbyen kawotchou ki bezwen reparasyon.
+2574|Lè yon kawotchou pa ka repare
+2575|Anjeneral, nou pa ka repare san danje yon kawotchou ki gen domaj sou bò a oswa zepòl la, yon gwo koupi, oswa yon kawotchou ki te woule plat sou yon long distans. Si se ka a, nou montre ou poukisa epi nou pale sou opsyon ou yo, tankou yon <a>kawotchou ranplasman</a>.
+2576|Vini nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, oswa chwazi sèvis mobil nan peman an epi nou vin jwenn ou nan Konte Broward, Miami-Dade oswa Palm Beach. Sèvis mobil la ajoute yon frè deplasman pou konte ou, ki parèt anvan ou peye. Rezèvasyon sou entènèt fèt pa jou ak tranch lè; si ou bloke kounye a, rele nou nan <a>({1}) {2}-{3}</a>.
+2577|Chwazi veyikil ou ak kantite kawotchou anwo a epi peze <a>Achte epi rezève</a>.
+2578|Èske nou ka repare kawotchou kreve mwen lakay mwen oswa nan travay mwen?
+2579|Wi. Reparasyon kawotchou kreve disponib kòm sèvis mobil nan konte Broward, Miami-Dade ak Palm Beach. Chwazi mobil nan peman an; frè deplasman pou konte ou parèt anvan ou peye.
+2580|E si kawotchou mwen an pa ka repare?
+2581|Nou montre ou domaj la epi nou pale sou opsyon ou yo, tankou yon kawotchou ranplasman.
+2582|Plis enfòmasyon sou <a>sèvis reparasyon kawotchou kreve</a> nou an, oswa gade <b>tout sèvis ou ka rezève sou entènèt</b>.
+2583|Kalibraj TPMS: pran randevou epi peye sou entènèt
+2584|Limyè presyon kawotchou a toujou limen? Rezève yon kalibraj TPMS sou entènèt nan garaj nou an nan Sunrise.
+2585|Kalibraj TPMS
+2586|Nou tcheke si chak kaptè presyon kawotchou ap voye siyal.
+2587|Nou fè pwosedi reaprantisaj (kalibraj) pou veyikil ou a pou li konnen ki kaptè ki sou ki wou.
+2588|Kaptè ranplasman pa ladan l. Si yon kaptè pa mache ankò, nou ba ou yon pri anvan nou ranplase anyen.
+2589|Kilè ou bezwen l
+2590|Anpil veyikil bezwen yon reaprantisaj TPMS apre yon wotasyon kawotchou, nouvo kawotchou, nouvo jant oswa nouvo kaptè. Si limyè presyon kawotchou a rete limen oswa ap klete apre kawotchou ou yo gen bon presyon an, pwochen etap la se yon kalibraj oswa yon tchèk kaptè.
+2591|Kalibraj TPMS fèt nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, pou chofè ki soti Broward, Miami-Dade ak Palm Beach.
+2592|Èske nou ka kalibre TPMS lakay mwen?
+2593|Non. Kalibraj TPMS fèt sèlman nan garaj nou an nan Sunrise.
+2594|Èske pri a gen ladan l nouvo kaptè?
+2595|Non. Pri a kouvri tchèk ak kalibraj kaptè yo. Si gen yon kaptè pou ranplase, nou ba ou yon pri anvan.
+2596|Plis enfòmasyon sou <a>sèvis TPMS</a> nou an, oswa gade <b>tout sèvis ou ka rezève sou entènèt</b>.
+2597|Dyagnostik limyè Check Engine: rezève sou entènèt
+2598|Chèche konnen poukisa limyè Check Engine ou an limen. Rezève dyagnostik la sou entènèt nan garaj nou an nan Sunrise.
+2599|Dyagnostik limyè Check Engine
+2600|Nou li kòd pwoblèm ki anrejistre nan òdinatè veyikil ou.
+2601|Nou fè tès pou jwenn sa ki lakòz limyè a, pa sèlman ki kòd ki parèt.
+2602|Nou eksplike sa nou jwenn epi nou ba ou yon estimasyon pou reparasyon an.
+2603|Pri dyagnostik la kouvri jwenn pwoblèm nan. Reparasyon yo apa, epi se ou ki deside si ou vle kontinye.
+2604|Èske li san danje pou kondwi?
+2605|Yon limyè Check Engine ki rete limen vle di anjeneral pou fè tcheke l byento. Yon limyè k ap klete ka siyal yon gwo pwoblèm alimaj nan motè a: ralanti epi rele nou nan <a>({0}) {1}-{2}</a>.
+2606|Dyagnostik fèt nan garaj nou an nan {0} West Oakland Park Blvd nan Sunrise, pou chofè ki soti Broward, Miami-Dade ak Palm Beach.
+2607|Èske dyagnostik la gen reparasyon an ladan l?
+2608|Non. Li kouvri jwenn sa ki lakòz limyè a. Nou ba ou yon estimasyon pou reparasyon an, epi se ou ki deside.
+2609|Èske nou ka fè dyagnostik la lakay mwen?
+2610|Non. Dyagnostik Check Engine fèt sèlman nan garaj nou an nan Sunrise.
+2611|Gade <a>tout sèvis ou ka rezève sou entènèt</a>.
+2612|Nou bezwen verifye koneksyon ou anvan ou ka kontinye
+2613|Ekstansyon navigatè oswa konfigirasyon rezo ki pa konpatib
+2614|Ekstansyon navigatè ou oswa paramèt rezo ou bloke verifikasyon sekirite extremetires.com mande. Pou rezoud sa, eseye etap sa yo:
+2615|Dezaktive ekstansyon navigatè yo pou yon ti tan:
+2616|Ale nan paramèt navigatè ou.
+2617|Jwenn ekstansyon navigatè ou yo epi dezaktive yo pou yon ti tan.
+2618|Lè ekstansyon navigatè yo fin dezaktive, <a>rechaje paj sa a</a>.
+2619|Tcheke paramèt rezo ou:
+2620|Verifye si paramèt entènèt ou oswa pare-fe ou bloke aparèy ou pou l pa rive sou “challenges.cloudflare.com”. Ou ka bezwen gade dokiman èd sistèm operasyon ou oswa mande administratè rezo ou kijan pou ajiste paramèt pare-fe a.
+2621|Si ou pa gen pèmisyon pou ajiste paramèt rezo a, eseye konekte sou yon lòt rezo.
+2622|Si etap sa yo pa rezoud pwoblèm nan, gade <a>dokiman depanaj</a> Cloudflare la pou plis èd. Pou konnen an detay kijan pou dezaktive ekstansyon navigatè ou oswa tcheke paramèt rezo ou, gade dokiman navigatè ou oswa aparèy ou.
+2623|Verifikasyon an reyisi. N ap tann repons extremetires.com
+2624|Rezève sèvis oto sou entènèt
+2625|Chwazi yon sèvis, peye sou entènèt, epi chwazi jou ak lè ou. Nan garaj nou an nan Sunrise, epi anpil sèvis ka vin jwenn ou tou.
+2626|Chwazi yon sèvis
+2627|Gade pri a anvan ou peye
+2628|Peman pa kat an sekirite
+2629|Chwazi lè ou
+2630|Nan garaj nou an oswa nou vin jwenn ou
+2631|Pran yon randevou
+2632|Gade pri sou entènèt
+2633|Ale dirèk nan yon sèvis
+2634|Aliyman
+2635|Montaj ak balansman
+2638|Pran randevou ou
+2639|Di nou sa ou bezwen epi chwazi yon jou ak yon tranch lè. Pa gen peman kounye a. Nou rele ou pou konfime lè a.
+2640|Fòmilè randevou a ap chaje...
+2641|Ou pito peye kounye a?
+2642|Plakèt fren
+2643|Pri plakèt fren depann de veyikil ou ak plakèt li pran, donk nou fè yon estimasyon pou chak travay. Rele nou oswa voye yon demann estimasyon epi n ap reponn ou.
+2644|Rele pou pri a ({0}) {1}-{2}
+2645|Garaj oswa mobil: kote chak sèvis fèt
+2646|Mobil (nou vin jwenn ou)
+2647|<a>Plakèt fren</a> (rele pou pri a)
+2648|Sèvis mobil la kouvri konte Broward, Miami-Dade ak Palm Beach epi li ajoute yon frè deplasman pou konte ou, ki parèt anvan ou peye.
+2649|Chwazi yon sèvis anwo a epi peze <a>Achte epi rezève</a>.
+2650|Nan peman an, chwazi garaj nou an oswa sèvis mobil (kote li disponib), chwazi yon jou ak yon tranch lè, epi peye an sekirite.
+2651|Ki sèvis ki ka vin lakay mwen oswa nan travay mwen?
+2652|Chanjman lwil, wotasyon kawotchou, montaj ak balansman, ak reparasyon kawotchou kreve disponib kòm sèvis mobil nan Broward, Miami-Dade ak Palm Beach. Aliyman, kalibraj TPMS, dyagnostik ak fren fèt nan garaj nou an nan Sunrise.
+2653|Rezilta pou <a>“kawotchou”</a>
+2654|Chèche ankò
+2655|Rezilta rechèch
+2656|Paj <a>{0}</a>
+2657|Sèvis ak enfòmasyon
+2658|Gade paj la →
+2659|Gid <a>{0}</a>
+2660|Gid
+2662|Li gid la →
+2663|Ou bezwen èd
+2664|Chèche gid kawotchou
+2665|Gid
+2666|Dènye gid
+2667|Jant ak elevasyon
+2668|Li gid la
+2669|· {0} min lekti
+2670|Tout gid yo
+2671|N ap montre {0} gid
+2672|Filtre gid yo pa sijè
+2673|Tout<a>{0}</a>
+2674|Swen machin<a>{0}</a>
+2675|Jant ak elevasyon<a>{0}</a>
+2676|Desen kawotchou ak izaj<a>{0}</a>
+2677|Aliyman ak sispansyon<a>{0}</a>
+2678|Kawotchou kreve ak reparasyon<a>{0}</a>
+2679|Klima Florid<a>{0}</a>
+2680|Sèvis mobil ak flòt<a>{0}</a>
+2681|Swen machin
+2682|Limyè TPMS ou limen: sa pou ou fè apre sa
+2683|Izaj an vag, izaj an plim ak izaj sou bor yo: eksplikasyon
+2684|Poukisa machin ou rale sou yon bò
+2685|Aliyman: siy ki montre ou bezwen youn
+2686|Pa gen gid ki koresponn ak rechèch sa a
+2687|Eseye yon lòt mo, oswa gade tout sijè yo.
+2688|Montre tout gid yo
+2689|Sid Florid
+2690|Kamyonèt mobil
+2691|Ou bezwen kawotchou oswa repare yon kawotchou kreve?
+2692|Padon, lyen sa a pa mache oswa paj la chanje plas. Men kote pifò moun ap chèche:
+2693|Akèy: achte kawotchou, jant ak sèvis mobil
+2694|Konsèy ak gid sou kawotchou
+2700|sèvis Google bay
+2701|sijesyon adrès
+2704|Ekip nou an ap ba ou pri a epi konfime ke li bon pou veyikil ou.
+2707|Nou konfime si li disponib
+2708|Maten
+2709|Midi
+2710|Apremidi
+2711|bonis sou entènèt
+2712|Enstalasyon mobil: nou vin jwenn ou
+2713|Voye lakay ou
+2714|Enstale nan garaj nou an nan Sunrise
+2715|Lè ou mande a
+2716|Atik
+2717|Rabè
+2718|Livrezon lakay ou
+2719|Enstalasyon
+2720|Ladan l
+2721|Frè sèvis mobil
+2722|Taks sou lavant
+2723|Frè Florid pou kawotchou nèf
+2724|Ekip nou an konfime ke yo bon pou veyikil la anvan nou enstale yo.
+2725|Tounen nan panye a
+2726|Clover chifre epi trete peman an
+2727|Peman an sekirite
+2728|Kòmand
+2729|Peman rapid
+2730|oswa peye pa kat
+2731|Enfòmasyon kat la
+2732|Non sou kat la
+2733|Nimewo kat la
+2734|Dat ekspirasyon
+2735|Kòd sekirite
+2736|Enfòmasyon kat ou ale dirèkteman jwenn Clover, konpayi ki trete peman nou yo. Extreme Tires pa janm wè ni sere nimewo kat ou.
+2737|Bank ou ka mande ou konfime se ou menm. Sa nòmal epi li pwoteje kat ou.
+2738|Ou gen pwoblèm? Peye sou paj sekirize Clover la pito
+2740|N ap trete l…
+2741|Yo refize kat ou. Nou pa pran okenn lajan. Eseye yon lòt kat oswa rele nou.
+2742|Kòd sekirite a (CVV) pa t koresponn, donk peman an anile. Verifye l epi eseye ankò.
+2743|Kòd ZIP faktirasyon an pa t koresponn ak kat ou, donk peman an anile. Verifye l epi eseye ankò.
+2744|Bank ou pa t ka verifye kat sa a. Nou pa pran okenn lajan. Eseye ankò oswa sèvi ak yon lòt kat.
+2745|Pou sekirite ou, peman pou kòmand sa a sou poz. Tanpri rele nou pou fini.
+2746|Ou pa ka peye kòmand sa a sou entènèt ankò. Tanpri rele nou.
+2747|Nou resevwa peman an! N ap mennen ou nan kòmand ou…
+2748|N ap konfime peman ou. Tanpri kite paj sa a louvri…
+2749|Nou toujou ap konfime peman sa a ak bank ou. Tanpri pa peye ankò. Rele nou epi n ap verifye l pou ou.
+2750|Gen yon bagay ki pa mache. Nou pa pran okenn lajan. Tanpri eseye ankò.
+2751|N ap verifye ak bank ou…
+2752|W ap peye ak
+2753|Tanpri verifye enfòmasyon kat la.
+2754|Peye ak Apple Pay
+2755|Peye ak
+2763|Peman
+2764|Ajoute
+2765|Peman sou entènèt poko louvri. Rele nou oswa mande yon estimasyon epi n ap okipe ou.
+2766|Atik sa a pa disponib ankò. Retire l pou kontinye:
+2767|Atik sa a bezwen yon estimasyon pa telefòn:
+2768|Yon pri chanje pandan ou t ap peye. Tanpri verifye nouvo total ou.
+2769|Nou pa t ka jwenn pri aktyèl yo kounye a. Tanpri eseye ankò nan yon minit oswa rele nou.
+2770|Twòp kòmand soti sou aparèy sa a. Tanpri rele nou pou fini.
+2771|Tanpri antre non konplè ou.
+2772|Tanpri antre yon nimewo selilè {0} chif.
+2773|Tanpri antre yon imèl ki valab.
+2774|Tanpri antre kòd ZIP faktirasyon ou, {0} chif.
+2775|Tanpri antre adrès kote sèvis la ap fèt.
+2776|Tanpri chwazi konte ou.
+2777|Lè sa a fèk ranpli. Tanpri chwazi yon lòt.
+2778|Rezèvasyon sèvis sou entènèt ap disponib byento. Rele nou pou rezève l:
+2779|Rezèvasyon sèvis sou entènèt ap disponib byento, donk sèvis ki nan panye ou pa nan total sa a. Rele nou pou rezève yo:
+2780|Sèvis sa a fèt sèlman nan garaj la, donk nou chanje ou pou garaj nou an nan Sunrise.
+2781|Sèvis sa a disponib sèlman kòm sèvis mobil:
+2782|Yon sèl aliyman pa kòmand. Retire youn pou kontinye:
+2783|Kantite sa a pa disponib pou atik sa a:
+2784|Sa a deja fè pati yon pakè nan panye ou. Retire youn pou kontinye:
+2785|Care Club la poko louvri sou entènèt. Retire l pou kontinye:
+2786|Ou deja manm Extreme Care Club, donk pri manm ou yo sou kòmand sa a.
+2787|Tanpri tcheke kare a pou dakò ak frè chak mwa Care Club la.
+2788|Pou kounye a nou voye sèlman nan Florid. Tanpri antre yon kòd ZIP Florid.
+2789|Tanpri antre adrès lakay ou ak vil ou.
+2790|Nou pa ka voye kawotchou sa a nan yon kay sou entènèt. Tanpri rele nou, oswa chwazi enstalasyon nan garaj la oswa mobil.
+2791|Livrezon lakay se pou kawotchou sèlman. Jant ak sèvis fèt nan garaj nou an oswa ak ekip mobil nou an.
+2792|Konekte oswa kreye yon kont pou itilize rekonpans yo.
+2793|Konekte ak nimewo selilè ou pou itilize rekonpans yo.
+2794|Kont ou deja itilize kòd yon zanmi. Li mache yon sèl fwa pa kont.
+2795|Rekonpans sa a se pou yon lòt kont.
+2796|Ou pa gen rekonpans ki pare pou itilize.
+2797|Ou pa ka itilize pwòp kòd referans ou.
+2798|Kòd referans mache sèlman sou premye kòmand kawotchou ou sou entènèt.
+2799|Nou pa rekonèt kòd sa a.
+2800|Kòd sa a ekspire.
+2801|Kòd sa a poko aktif.
+2802|Kòd sa a rive nan limit itilizasyon li.
+2803|Kòd sa a te deja itilize ak nimewo telefòn sa a.
+2804|Kòmand ou pa rive nan minimòm pou kòd sa a.
+2805|Kòd sa a pa mache sou atik ki nan panye ou.
+2806|Kòd sa a mache sou yon seri {0} kawotchou.
+2807|Ou pa ka konbine kòd sa a ak pwen rekonpans oswa lòt òf. Pou itilize l, retire òf aliyman an nan panye ou.
+2808|Kòd sa a mache sou yon seri {0} jant.
+2809|Kòd sa a pa mache sou jant sa yo. Tanpri rele nou.
+2810|Nou pa t ka verifye kòd yo kounye a. Eseye ankò nan yon minit.
+2811|Chanjman lwil + wotasyon kawotchou
+2812|Pakè swen kawotchou (jiska {0} pous)
+2813|Pakè swen kawotchou ({0}-{1} pous)
+2814|Aliyman: machin / ti SUV
+2815|Aliyman: kamyonèt / SUV mwayen
+2816|Aliyman: dually / gwo kamyon
+2817|Montaj ak balansman, {0}-{1} pous
+2818|Reparasyon kawotchou kreve (patch)
+2819|Dyagnostik Check Engine
+2820|Òf plakèt fren
+2821|Gen ladan l
+2822|Konplè
+2823|Retire
+2824|Abònman chak mwa
+2825|Pri manm sou kòmand sa a
+2826|Byento sou entènèt · rele pou rezève
+2827|Pri Care Club
+2828|Ki kote ou vle kòmand ou?
+2829|Nou voye l nan {0}-{1} jou.
+2830|N ap kontakte ou pou ba ou dat livrezon an.
+2831|Sèvis sa a fèt sèlman nan garaj la
+2832|Ou gen rekonpans referans?
+2833|Itilize yo sou kòmand sa a
+2834|Ou gen
+2835|nan rekonpans referans.
+2836|Jiska
+2837|pa kòmand. Rès la rete nan kont ou.
+2838|Panye ou ak kòd ou ap la lè ou tounen.
+2839|Kreye yon kont
+2840|Minimòm
+2841|Ajoute yon aliyman apati de
+2842|Ak {0} kawotchou ou yo. Li fèt nan garaj nou an nan Sunrise. Chwazi gwosè veyikil ou:
+2843|fè l vin
+2844|Chanjman lwil ou vin
+2845|Pase nan
+2846|Yon sèl klik ajoute l nan kòmand sa a.
+2847|Bonis gratis
+2848|Ajoute nan kòmand
+2849|wotasyon kawotchou gratis
+2850|rabè sou chanjman lwil
+2851|rabè sou lòt sèvis
+2852|Manm yo jwenn
+2853|sou kòmand sa a
+2854|Enskri epi ekonomize
+2855|Gen yon bagay ki pa mache. Tanpri eseye ankò oswa rele nou.
+2856|aplike sou kòmand sa a
+2857|rete nan kont ou pou yon lòt kòmand pita.
+2858|Kòd
+2859|Ekonomi Care Club
+2860|Livrezon ladan l
+2861|Taks ak frè kawotchou
+2862|Pri aliyman an regle pou veyikil ou
+2863|N ap voye ou nan peman an…
+2864|N ap louvri peman an sekirite…
+2865|Gwosè mwen pa la
+2866|Gwosè faktori
+2867|pou veyikil sa a:
+2868|Pa disponib sou entènèt kounye a. Konpare l ak sa ki ekri sou bò kawotchou ou.
+2869|epi n ap ba ou pri a.
+2870|Nou pa t ka jwenn gwosè kawotchou pou veyikil sa a. Antre gwosè ki ekri sou bò kawotchou ou, oswa
+2871|epi n ap jwenn li pou ou.
+2872|Antre gwosè kawotchou mwen
+2873|Tout gwosè distribitè nou an bay, ak chanjman gwosè yo ladan l
+2874|N ap montre gwosè faktori ou
+2875|pou veyikil sa a
+2876|Gwosè kawotchou faktori
+2877|Yon lòt gwosè faktori:
+2878|Pa disponib sou entènèt kounye a.
+2879|epi n ap ba ou pri a.
+2880|Gwosè ki pa make faktori se chanjman gwosè. Ekip nou an konfime ke yo bon pou veyikil la anvan nou enstale yo.
+2881|Montre lòt gwosè pou veyikil sa a (chanjman gwosè, nou konfime ke yo bon)
+2882|Gwosè faktori yo soti nan Wheel-Size.com. Toujou verifye ke yo menm ak gwosè ki sou bò kawotchou ou.
+2883|Chwazi gwosè ki ekri sou bò kawotchou ou
+2884|Ki gwosè jant ki sou li?
+2885|Kounye a chwazi gwosè ki ekri sou bò kawotchou ou
+2886|Nou pa t ka konfime gwosè faktori pou veyikil sa a. Sa yo se gwosè distribitè nou an bay pou li, ak gwosè ki pi gwo yo ladan l. Toujou verifye ke yo menm ak gwosè ki sou bò kawotchou ou.
+2887|N ap chèche gwosè kawotchou pou
+2888|Nou pa t ka chèche gwosè kawotchou kounye a. Antre gwosè ki ekri sou bò kawotchou ou anba Pa gwosè, oswa
+2889|kawotchou disponib sou entènèt kounye a, donk men tout sa nou genyen.
+2890|epi n ap ba ou pri pou gwosè ou.
+2891|Lòt sit:
+2892|Seri {0}:
+2893|N ap montre sa ki disponib ak livrezon toupre
+2894|Pou kounye a nou voye sèlman nan Florid. Rele nou pou kòmand ki deyò eta a.
+2895|Antre yon kòd ZIP {0} chif.
+2896|pa paj
+2897|Chèche fini jant
+2898|Chwazi
+2899|N ap chaje…
+2900|Pa gen sou-modèl
+2901|Chwazi yon ane, yon mak ak yon modèl pou wè
+2902|ki bon pou li.
+2903|N ap chèche…
+2904|Eseye ankò
+2905|Envantè aktyèl la ap chaje
+2906|Envantè aktyèl
+2907|nou an pa disponib kounye a. Rele
+2908|oswa mande yon estimasyon epi n ap ba ou pri a.
+2909|W ap chèche
+2910|chak jant
+2911|pou tout {0} yo, enstalasyon ladan l
+2912|Chwazi gwosè ak fini
+2913|Mande pri pou modèl sa a
+2914|Demann estimasyon:
+2915|Gwosè
+2916|Dispozisyon twou ak offset
+2917|pou tout {0} yo
+2918|Demann estimasyon, seri {0}:
+2919|Demann estimasyon, {0}
+2921|Bon
+2922|Bon pri
+2923|Mak rekonèt
+2924|Pi gwo mak
+2925|Bon · Pi bon · Pi bon nèt
+2926|chak kawotchou
+2927|N ap montre
+2928|modèl (
+2929|Pri kawotchou sou estimasyon
+2930|Ekip nou an ba ou pri kawotchou ou yo epi konfime ke yo bon pou veyikil ou. Rele
+2931|oswa mande yon estimasyon.
+2932|W ap chèche kawotchou pou
+2933|Retire yon filt pou wè plis, oswa
+2934|nou ka toujou jwenn li. Rele
+2935|Retire filt yo
+2937|Montre mwens
+2938|Montre tout
+2939|Ajoute nan panye
+2940|Lajè seksyon
+2941|Espesifikasyon
+2942|pou
+2943|sèlman. Ekip nou an ba ou estimasyon pou enstalasyon, frè ak taks.
+2944|Nou bay pri atik sa a pa telefòn oswa sou estimasyon.
+2945|Menm pri.
+2946|Montre nou yon pri ki pi ba yon gwo machann sou entènèt afiche pou menm atik sa a egzakteman, epi n ap ba ou menm pri a.
+2947|Enstalasyon:
+2948|Ajoute kawotchou ki ale avè l
+2949|Fè l yon pakè jant + kawotchou: monte, balanse epi enstale nan yon sèl vizit.
+2950|Montre kawotchou ki ale avè l
+2951|Ou bezwen jant tou?
+2952|Mete kawotchou sa yo ak nouvo jant nan yon sèl pakè ki monte epi balanse.
+2953|N ap chèche kawotchou…
+2954|Mande pri pakè a
+2955|Pakè jant + kawotchou:
+2956|Pa gen kawotchou nan lis la ki ale ak
+2957|jant sa a
+2958|kounye a. Mande nou epi n ap jwenn sa ki ale avè l.
+2959|Envantè kawotchou aktyèl la ap chaje. Rele
+2960|pou jwenn kawotchou ki ale ak jant sa a.
+2961|Karakteristik
+2962|Bò kawotchou
+2964|Sètifye pou gwo nèj ({0}PMSF)
+2965|Sètifye pou gwo nèj
+2966|K+ mil
+2967|Kamyon lejè (LT)
+2968|Trelè (ST)
+2969|Kategori chaj
+2970|Nenpòt pri
+2971|Nenpòt garanti
+2972|Sètifye pou nèj
+2973|Pri
+2974|Filtre pa
+2988|Lang / Idioma
+2989|Kare tèks pwomosyon:
+2990|pa tcheke
+2991|Padon, nou pa t ka voye fòmilè sa a. Tanpri rele oswa voye yon mesaj tèks nan
+2992|N ap voye l...
+2993|Selilè:
+2994|N ap enskri ou...
+2995|Ou enskri.
+2996|Tanpri verifye sa ou antre a epi eseye ankò.
+2997|Yon dènye etap: ajoute non ou.
+2998|Enskripsyon pou òf (paj akèy)
+2999|Tanpri ajoute m nan lis òf kawotchou yo. Selilè:
+3000|Imèl:
+3001|Ou enskri. Òf ou yo nan wout.
+3002|Enskripsyon pou òf (paj koupon)
+3003|Tanpri ajoute m nan lis òf yo. Selilè:
+3004|Ou enskri. Òf ou yo nan wout.
+3005|Mesaj paj kontak
+3006|Sijè:
+3007|Pi bon fason pou jwenn ou:
+3008|Dakò pou mesaj tèks:
+3009|Mèsi, mesaj ou a ale nan garaj la. N ap kontakte ou pa
+3010|pandan lè travay. Ou bezwen repons pi vit? Rele
+3011|N ap voye mesaj ou...
+3012|Rapò sou yon lyen ki pa mache
+3013|Paj oswa lyen:
+3014|Sa ou t ap tann:
+3015|Mèsi, rapò ou a ale jwenn ekip la.
+3016|Padon, sa pa pase. Tanpri eseye ankò, oswa rele oswa voye yon mesaj tèks nan
+3018|Ou se yon manm
+3019|Ou enskri
+3020|Modpas My Extreme Tires ou a anrejistre. Konekte pou wè òf, koupon ak vizit ou yo.
+3021|Ou konekte nan My Extreme Tires. Òf ak koupon ou yo nan kont ou.
+3022|Kont My Extreme Tires gratis ou a pare. Kreye modpas ou pou wè òf, koupon ak vizit ou yo.
+3023|Louvri kont mwen
+3024|Kreye modpas mwen
+3026|Yon dènye etap
+3027|Di nou non ou pou fini enskri. Kont gratis ou a ba ou aksè ak koupon manm nou yo.
+3028|Fini enskripsyon an
+3029|Enskripsyon an pa fini. Peze Enskri pou eseye ankò.
+3030|Pa kounye a
+3031|Tanpri antre prenon ou.
+3032|Tanpri antre siyati ou.
+3034|Sa pa pase. Tanpri eseye ankò oswa rele ({0}) {1}-{2}.
+3035|Fòmilè estimasyon an pa disponib kounye a. Rele
+3036|oswa voye yon imèl nan
+3037|Ranbousman manifakti ki louvri jodi a
+3038|Tanpri antre non ou.
+3039|Pou enskri pou mesaj tèks, tanpri tcheke kare mesaj tèks sèvis la.
+3040|Adrès imèl sa a pa sanble bon.
+3041|Nou pa t ka konekte ak sistèm garaj la. Tanpri eseye ankò oswa rele ({0}) {1}-{2}.
+3042|Gen yon bagay ki pa mache. Tanpri eseye ankò nan yon ti moman.
+3043|Ou enskri pou mesaj tèks Extreme Tires. Reponn STOP pou anile oswa HELP pou èd.
+3044|Evalyasyon Google chofè nan Sid Florid
+3045|Nòt
+3046|sou {0} sou Google selon
+3047|Bay evalyasyon sou Google
+3048|sou {0} zetwal
+3050|Fèmen jou Nwèl.
+3051|Fèmen pou Nwèl.
+3052|Fèmen jou Nouvèl Ane.
+3053|Fèmen pou jou Nouvèl Ane.
+3054|Fèmen ·
+3055|Orè jou ferye jodi a:
+3056|nou te fèmen a
+3057|Nou louvri ankò
+3058|Louvri jiska
+3059|Louvri kounye a
+3061|louvri jodi a
+3062|Louvri kounye a · vrè moun reponn jiska
+3063|Fèmen · louvri jodi a
+3064|Louvri kounye a. Ap fèmen a
+3065|Fèmen kounye a. Jodi a ap louvri a
+3069|Ajoute {0} nan panye
+3070|Dyamèt twou santral
+3071|Pwofondè rebò
+3072|Kapasite chaj
+3073|Pwa
+3074|Chaj maksimòm
+3075|Konpatib ak TPMS
+3077|Garanti estrikti
+3078|Garanti fini
+3079|Garanti sou mil
+3080|Pwofondè desen
+3081|Dyamèt total
+3082|Endis chaj
+3083|Kantite pli
+3084|Teren
+3085|Materyèl
+3086|Konstriksyon
+3087|Kantite ekwou
+3088|Endis chaj ak vitès
+3089|Nimewo pyès
+3090|Lajè jant ki apwouve
+3091|Enfòmasyon kle
+3092|Chwazi pou
+3093|Peman an montre taks, frè kawotchou ak nenpòt frè deplasman mobil anvan ou peye.
+3094|Ekip nou an konfime taks ak frè anvan ou peye.
+3095|Ekip nou an verifye ke li bon pou veyikil ou anvan nou kòmande anyen.
+3096|Finansman ak opsyon lwaye-achte disponib atravè Kafene.
+3097|Gade finansman
+3098|N ap chaje pri aktyèl ak sa ki disponib…
+3099|Kawotchou ki ale avè l
+3100|Plis kawotchou nan gwosè sa a
+3101|Konpare pri ak sa ki disponib anvan ou deside.
+3102|Gade tout
+3103|dispozisyon twou
+3104|pou yon seri {0}
+3105|Pwodui
+3106|Òf
+3107|Atik sa a pa disponib kounye a
+3108|Rele nou oswa mande yon estimasyon epi n ap jwenn li oswa yon ekivalan.
+3109|nimewo pyès
+3110|Tounen nan
+3111|oswa eseye ankò.
+3113|Pa gen kawotchou ki ale avè l nan lis la kounye a. Mande nou epi n ap jwenn sa ki ale avè l.
+3114|N ap chaje an dirèk
+3115|Zanmi oswa fanmi
+3118|Pati ou a sou poz.
+3119|Sikilasyon an kenbe ou.
+3120|Pil la tonbe.
+3121|Pi bon nòt
+3122|Evite sikilasyon an. Double machin pou fè pwen.
+3123|Lage chak kawotchou sou pil la.
+3124|JWE ANKÒ
+3125|KÒMANSE JWÈT LA
+3126|Peze bò gòch oswa bò dwat pou chanje liy. Sou yon klavye, sèvi ak A ak D oswa touch flèch yo. Double chak machin pou {0} pwen. Yon sèl aksidan fini pati ou a.
+3127|Peze Lage oswa touch Espas lè kawotchou a ap pase sou pil la. Kenbe chak kawotchou toupre sa ki anba l la epi kenbe pil la sou baz la. Chak kawotchou ki tonbe byen bay yon pwen.
+3128|Espas
+3129|DWAT ❯
+3130|KIJAN POU JWE
+3131|Peze H pou wè kòmand yo oswa Esc pou mete sou poz.
+3132|TOUNEN NAN JWÈT LA
+3133|Achte kawotchou sou entènèt kounye a
+3134|Chwazi gwosè kawotchou ou epi kòmande sou entènèt. Nou voye nenpòt kote nan Florid.
+3135|Jwenn aksè ak koupon nou yo
+3136|Kreye kont Extreme Tires gratis ou ak nimewo selilè ou pou wè tout koupon yo.
+3137|Kreye yon kont gratis
+3144|nan panye
+3145|seri {0}
+3146|Demann estimasyon,
+3147|Estimasyon
+3148|Achte anvan oswa jou {0} des {1}
+3149|{0} janvye {1}
+3152|Achte anvan oswa jou {0} jan {1}
+3153|{0} fevriye {1}
+3156|Efase rechèch la
+3157|Rechèch popilè
+3158|Dènye rechèch
+3159|Efase dènye rechèch yo
+3160|Rakousi
+3161|Paj
+3162|Pwodui
+3163|Paj
+3164|Garaj oswa sèvis mobil, apeprè {0} segonn
+3165|Len–Ven {0}–{1} · Sam {2}–{3}
+3166|Pa gen rezilta rapid pou
+3167|Eseye yon lòt mo, oswa kite ekip nou an ede ou.
+3168|Gade tout rezilta pou
+3169|N ap montre rezilta pou
+3170|Rechèch popilè ak aksyon rapid disponib. Sèvi ak touch flèch yo pou navige.
+3171|Pa gen sijesyon. Opsyon pou pran randevou oswa rele disponib.
+3172|sijesyon disponib. Sèvi ak flèch anwo ak anba pou navige.
+3173|sijesyon disponib. Sèvi ak flèch anwo ak anba pou navige.
+3174|Kawotchou nan gwosè
+3175|Gade gwosè sa a epi jwenn yon pri
+3176|Rele oswa mande yon estimasyon pou gwosè sa a
+3177|Jant:
+3178|Gade jant ki koresponn
+3184|Presyon kawotchou
+3185|presyon kawotchou
+3187|reparasyon kawotchou kreve
+3188|aliyman
+3189|sèvis kawotchou mobil
+3190|Preparasyon pou siklòn
+3191|preparasyon pou siklòn
+3192|Laj kawotchou
+3193|laj kawotchou
+3194|Detay sèvis ak randevou
+3195|Jwenn gwosè ou epi jwenn yon pri
+3198|Achte pa dyamèt, lajè ak dispozisyon twou
+3199|Nou vin jwenn ou nan Broward, Miami-Dade ak Palm Beach
+3206|Demaraj batri
+3207|Komèsyal ak flòt
+3208|Kawotchou ak sèvis pou veyikil travay
+3209|Tout sa ekip nou an fè
+3211|Broward, Miami-Dade ak Palm Beach
+3219|Peye pandan plizyè tan
+3224|Ekip nou an nan Sunrise, FL
+3228|Len–Ven {0}–{1} · Sam {2}–{3} · Dim fèmen
+3230|Direksyon pou rive nan garaj la
+3232|Ekip nou an konfime pri ou
+3235|Atik ekip nou an ekri
+3237|Tout mak yo
+3238|Paj mak la
+3239|pa aks
+3240|frè deplasman
+3241|Mobil: nou vin jwenn ou nan Broward, Miami-Dade oswa Palm Beach
+3242|Rele pou pri a
+3243|Rele pou rezève
+3244|Mande yon randevou
+3245|Gwosè nou chwazi pou
+3246|Se pa sa? Chwazi yon lòt gwosè anba a.
+3247|N ap chaje pri yo…
+3248|Rezève sèvis sa a pa telefòn oswa ak fòmilè randevou nou an. Nou konfime lè ak pri ou anvan vizit ou.
+3250|Konbyen aks?
+3251|Nan garaj la
+3252|Total pou
+3253|Gratis lè ou rezève sou entènèt:
+3254|W ap achte
+3255|kawotchou? Aliyman sa a koute
+3256|ak nenpòt seri
+3257|Achte epi rezève
+3259|N ap louvri peman an…
+3260|Nou pa t ka verifye demann sa a. Tanpri rele oswa voye yon mesaj tèks nan ({0}) {1}-{2}.
+3261|Apre sa: Sèvis
+3262|Apre sa: Kilè
+3263|Apre sa: Enfòmasyon ou
+3264|Tanpri chwazi yon jou ak yon lè.
+3265|Ou dwe ranpli chan sa a
+3266|Antre yon ZIP oswa yon adrès pou kamyonèt la konnen ki kote pou l ale.
+3267|Antre yon imèl tankou name@example.com
+3268|Lè ou chwazi a:
+3269|Aswè ({0} a {1} pm)
+3270|Nenpòt lè jou sa a
+3271|Pa gen lè ki rete jou sa a. Tanpri chwazi yon lòt jou.
+3272|Bon nouvèl, nou ale nan ZIP sa a.
+3274|ZIP sa a deyò zòn sèvis nou an. Rele
+3275|epi n ap gade sa nou ka fè.
+3277|Antre adrès la, oswa yon lari ki kwaze / yon bòn mil.
+3278|Yon segonn, n ap verifye ZIP ou. Peze ankò.
+3279|Chwazi mak ak modèl veyikil ou pou nou pote bon kawotchou yo.
+3280|Chwazi sa ou bezwen pou nou voye bon sèvis la.
+3281|Tanpri chwazi yon jou ak yon tranch lè.
+3282|Antre yon nimewo telefòn ameriken {0} chif.
+3283|Tanpri tcheke kare a pou nou ka kontakte ou sou demann sa a.
+3284|Pou resevwa mesaj tèks pwomosyon, tanpri tcheke kare mesaj tèks sèvis ki anwo a tou. Oswa detcheke kare sa a pou kontinye san mesaj tèks.
+3285|Vèsyon:
+3286|Nou resevwa demann nan — n ap konfime pa telefòn
+3287|ZIP sa a deyò zòn sèvis nou an.
+3288|Jou oswa lè sa a pa disponib. Tanpri chwazi yon lòt.
+3289|Nou fèk resevwa anpil demann. Tanpri eseye ankò nan yon ti moman, oswa rele
+3290|Rezèvasyon sou entènèt sou poz kounye a. Tanpri rele
+3291|Tanpri verifye sa epi eseye ankò.
+3292|Nou pa t ka voye sa kounye a. Tanpri eseye ankò, oswa rele
+3293|Nou pa t ka voye sa kounye a. Tanpri verifye koneksyon ou epi eseye ankò, oswa rele
+3299|Chif Google yo soti an dirèk nan Google. Lòt sit yo soti nan lis piblik, Okt {0}.
+3308|Chwazi ane ak mak
+3309|N ap chaje modèl yo…
+3310|N ap chaje
+3311|Frè deplasman mobil pou zòn ou: $
+3312|Wi, nou kouvri
+3313|(konte).
+3314|Frè deplasman mobil: $
+3315|Chwazi yon jou ak yon lè nan fòmilè randevou ki anwo a.
+3316|ZIP sa a deyò wout nòmal nou, men mande nou, petèt nou ka ede ou kanmenm.
+3317|Janvye
+3318|Fevriye
+3319|Mas
+3320|Avril
+3321|Jen
+3322|Jiyè
+3323|Out
+3324|Septanm
+3325|Oktòb
+3326|Novanm
+3327|Desanm
+3328|Len&ndash;Ven {0}&ndash;{1} &middot; Sam {2}&ndash;{3} &middot; Fèmen dimanch. Ou bezwen sèvis jodi a? Rele ({4}) {5}-{6}.
+3329|Lè mobil ou mande a:
+3330|Kilè
+3331|Antretyen flòt
+3332|Mekanik jeneral
+3333|Reparasyon kawotchou / asistans sou wout
+3334|Enstalasyon sou plas
+3335|Sispansyon
+3336|Wotasyon / enspeksyon pwograme
+3337|Mesaj tèks
+3338|oswa chwazi garaj la.
+3339|Nou kouvri
+3340|Deyò wout nòmal nou. Rele epi n ap eseye.
+3341|Etap
+3342|sou {0}
+3343|Voye
+3344|Rezève
+3345|Nou resevwa demann nan
+3346|Mande estimasyon mwen
+3347|Ki kote ou gen
+3348|Ki kote pou nou fè
+3349|Nan pakin oswa lakou nou an
+3350|Nou vin jwenn flòt ou
+3351|Pri pou flòt: rele
+3352|pou yon estimasyon.
+3353|Pale nou de
+3354|Gwosè flòt
+3355|Chwazi yon kantite
+3356|Kalite veyikil (chwazi tout sa ki aplike)
+3357|Veyikil ki pi komen (opsyonèl)
+3358|Pale nou de veyikil la
+3359|Ki sa flòt la
+3360|Chwazi youn oswa plizyè.
+3361|Nan garaj la sèlman. Peze pou chanje pou garaj la.
+3362|Mobil sèlman. Peze pou chanje pou mobil.
+3363|Ki sa ou bezwen?
+3364|Mobil oswa nan garaj la
+3365|Mobil sèlman (nou vin jwenn ou)
+3366|Ou chwazi
+3367|kote mwen ye a
+3368|Chanje pou garaj la pou debloke yo
+3369|garaj Sunrise la
+3370|Chanje pou mobil
+3371|Pa gen jou ki lib kounye a. Tanpri rele
+3372|Chwazi jou ak tranch lè ou prefere. Se yon demann: nou konfime lè egzak la pa telefòn.
+3373|Non konpayi
+3374|Non moun pou kontakte
+3375|Fason ou prefere nou kontakte ou
+3376|Èske gen lòt bagay nou ta dwe konnen? (opsyonèl)
+3377|Gwosè kawotchou, mak ou genyen kounye a, orè, nenpòt bagay ki ka ede
+3378|Sentòm, gwosè kawotchou, kòd baryè, elatriye
+3379|Nou resevwa demann nan,
+3380|Mobil nan
+3381|Sa a se yon demann, se pa yon randevou ki konfime. N ap kontakte ou pou konfime.
+3382|Ou bezwen l pi vit? Rele
+3383|Kòmanse yon lòt demann
+3384|Chwazi garaj la oswa adrès ou pou nou planifye vizit la.
+3385|Yon segonn, n ap verifye ZIP ou. Peze Apre sa ankò.
+3386|Chwazi gwosè flòt ou.
+3387|Chwazi omwen yon kalite veyikil.
+3388|Chwazi ane, mak ak modèl veyikil ou pou nou gen bon pyès yo.
+3389|Chwazi omwen yon sèvis flòt ou bezwen.
+3390|Chwazi omwen yon sèvis.
+3391|Chwazi kilè ou bezwen sèvis la.
+3392|Tanpri antre non konpayi ou.
+3393|Tanpri antre yon imèl pou nou ka voye estimasyon ou.
+3394|MOBIL: sèvis kote kliyan an ye a
+3395|NAN GARAJ LA
+3396|DEMANN ESTIMASYON, kilè:
+3397|Rezèvasyon sou entènèt pa louvri kounye a, donk anyen pa voye. Tanpri rele
+3398|epi n ap pran randevou a pou ou.
+3399|Sa a se yon demann, se pa yon randevou ki konfime. N ap kontakte ou pou konfime jou ak lè a.
+3400|Estimasyon pou
+3401|Ekip nou an ap gade sa epi kontakte ou ak pri yo. Sa a se yon demann estimasyon, se pa yon randevou ki konfime.
+3402|Ekip nou an ap gade enfòmasyon flòt ou epi kontakte ou ak pri ak opsyon sèvis. Sa a se yon demann estimasyon, se pa yon randevou ki konfime.
+3403|Reel · {0} Nov · gade sou Instagram
+3404|Kamyonèt mobil sou bò wout la · foto Pressure People LLC sou Google
+3405|Kawotchou kamyon komèsyal ki eklate · foto Pressure People LLC sou Google
+3406|Jant komèsyal apre yon kawotchou eklate · foto Pressure People LLC sou Google
+3407|Jant komèsyal, bò anndan · foto Pressure People LLC sou Google
+3408|Foto kliyan sou Google
+3409|Elevasyon
+3410|Travay nan garaj la
+3411|Poko gen piblikasyon nan kategori sa a.
+3412|Jwe videyo garaj la
+3413|Peze pou jwe videyo a
+3414|Lekti otomatik fèmen sou telefòn sa a
+3415|Fèmen son videyo a
+3416|Mete son videyo a
+3417|Son an limen
+3418|Peze pou gen son
+3419|Peze pou koupe son
+3420|Koute mizik la · peze pou mete son
+3421|Jwe videyo fon an
+3422|Pou enskri pa mesaj tèks, tcheke kare mesaj tèks la. Oswa kite telefòn nan vid epi enskri pa imèl.
+3423|Mèsi, nou resevwa l. N ap kontakte ou byento.
+3424|Antre yon nimewo selilè oswa yon imèl pou enskri.
+3425|Tanpri chwazi kilè ou bezwen sèvis la.
+3426|Mèsi, nou resevwa l. N ap kontakte ou byento
+3427|Se pa veyikil ou? Efase
+3428|Fòs fren yo se pa yon bagay pou devine. Nou enspekte fren ou yo epi nou di ou sa ki bezwen atansyon.
+3429|Enspeksyon vizyèl plakèt, disk, etriye ak tiyo fren
+3430|Mezi epesè plakèt yo ak eta disk yo
+3431|Ranplasman plakèt oswa disk lè yo fin ize
+3432|Tchèk nivo ak eta likid fren an
+3433|Yon tchèk pou asire veyikil la kanpe dwat epi li mache byen apre travay la
+3434|Bri k ap kriye, k ap grate oswa k ap grense lè ou frennen
+3435|Yon pedal fren ki mou, ki tankou eponj oswa ki ba
+3436|Veyikil la rale sou yon bò lè ou frennen
+3437|Vibrasyon oswa batman nan pedal la oswa volan an
+3438|Yon limyè avètisman fren sou tablo a
+3439|Li pran plis tan pou kanpe pase anvan
+3440|Kijan pou m konnen si fren mwen yo fin ize?
+3441|Bri, vibrasyon, yon chanjman nan pedal la ak limyè avètisman se siy ki komen. Sèl fason pou konnen pou sèten se fè mezire plakèt ak disk yo.
+3442|Èske yo toujou ranplase plakèt ak disk ansanm?
+3443|Pa toujou. Sa depann de konbyen plakèt yo ize ak nan ki eta disk yo ye. Yon teknisyen mezire toude anvan li rekòmande anyen.
+3444|Èske li san danje pou kontinye kondwi ak fren k ap grense?
+3445|Grensman souvan vle di materyèl plakèt la fini epi metal ap fwote sou metal. Sa ka domaje disk yo epi diminye kapasite pou kanpe, donk fè enspekte yo pi vit ou kapab.
+3446|Garaj nou an fè aliyman sou ekipman Hunter Engineering pou veyikil ou woule dwat epi kawotchou ou yo ize egal.
+3447|Mezi ang camber, caster ak toe
+3448|Aliyman sou ekipman Hunter Engineering
+3449|Ajisteman pou pwoche espesifikasyon veyikil la, kote veyikil la pèmèt sa
+3450|Gade jan kawotchou yo ize pou wè siy pwoblèm aliyman
+3451|Tchèk pyès sispansyon ak direksyon ki ka deranje yon aliyman
+3452|Veyikil la devye oswa rale sou yon bò
+3453|Volan an pa nan mitan lè w ap kondwi dwat
+3454|Kawotchou yo pa ize egal oswa yo ize vit
+3455|Ou frape yon rebò twotwa oswa yon gwo twou
+3456|Ou fèk mete nouvo kawotchou, fè travay sispansyon oswa enstale yon elevasyon
+3457|Ki sa yon aliyman fè egzakteman?
+3458|Li regle ang wou yo parapò ak veyikil la ak wout la, pou kawotchou yo touche asfalt la jan manifakti a te prevwa l.
+3459|Yo souvan rekòmande l. Si aliyman an pa bon, nouvo kawotchou ka pa ize egal. Yon tchèk lè w ap enstale yo ede pwoteje kawotchou yo.
+3460|Chak konbyen tan pou m tcheke aliyman an?
+3461|Anpil garaj sijere yon tchèk apeprè yon fwa pa ane, oswa nenpòt lè ou remake sentòm oswa ou fè travay sispansyon. Manyèl veyikil ou ak kondisyon w ap kondwi yo konte tou.
+3462|Kawotchou nèf oswa dezyèm men enstale selon orè ou, swa nan garaj nou an nan Sunrise, swa ak ekip mobil nou an kote ou ye a.
+3463|Retire ansyen kawotchou yo epi monte nouvo yo
+3464|Balanse chak ansanm jant ak kawotchou
+3465|Nouvo valv oswa bouchon valv si sa nesesè
+3466|Ekwou wou yo sere selon fòs seraj veyikil la mande
+3467|Tchèk ak reyajisteman TPMS si veyikil la genyen l
+3468|Jete ansyen kawotchou yo
+3469|Desen kawotchou a ize rive nan ba endikatè yo, oswa apeprè {0} pous
+3470|Fant, boul oswa anpoul sou bò kawotchou a
+3471|Yon kawotchou ki toujou ap pèdi lè oswa ki repare plis pase yon fwa
+3472|Kawotchou ki gen sizan oswa plis ak siy vyeyisman ki parèt (tcheke kòd dat DOT la)
+3473|Vibrasyon balansman pa rezoud
+3474|Kijan pou m li gwosè kawotchou mwen?
+3475|Yon gwosè tankou {0}R{1} vle di {2} milimèt lajè, yon wotè bò ki se {3} pousan lajè a, konstriksyon radyal ak yon jant {4} pous. Gwosè a ekri sou bò kawotchou a ak sou yon etikèt nan ankadreman pòt la.
+3476|Èske mwen bezwen ranplase tout kat kawotchou yo?
+3477|Pa toujou, men kawotchou ki sou menm aks la ta dwe menm jan. Gen veyikil ki gen traksyon sou kat wou ki bezwen tout kat gen pwofondè desen ki prèske menm, donk tcheke manyèl veyikil ou.
+3478|Kijan pou m konnen laj kawotchou mwen yo?
+3479|Chèche kòd DOT la sou bò kawotchou a. Kat dènye chif yo se semèn ak ane yo te fabrike l. Pa egzanp, {0} vle di semèn {1} nan ane {2}.
+3480|Yon klou oswa yon ti flit pa toujou vle di yon nouvo kawotchou. Nou tcheke domaj la epi nou di ou si li ka repare.
+3481|Jwenn kote l ap flite a
+3482|Enspekte kawotchou a anndan ak deyò pou wè si li ka repare
+3483|Reparasyon sou anndan kawotchou a lè domaj la pèmèt sa
+3484|Remete bon presyon lè a epi tcheke valv la
+3485|Balanse l ankò si sa nesesè
+3486|Reparasyon kawotchou kreve sou bò wout la ak ekip mobil nou an, kote nou ka rive jwenn ou
+3487|Yon kawotchou ki pèdi presyon jou apre jou
+3488|Yon klou oswa yon vis ki kole nan desen kawotchou a
+3489|Yon bri siflèt oswa yon kawotchou ki plat nan maten
+3490|Limyè TPMS la limen
+3491|Ou te kondwi sou yon kawotchou plat epi ou pa sèten ki domaj ki fèt
+3492|Èske tout twou ka repare?
+3493|Non. Anjeneral, se sèlman ti twou nan zòn desen kawotchou a ki ka repare. Domaj sou bò a oswa zepòl la, oswa yon kawotchou ki te woule plat, anjeneral vle di ranplasman. Se teknisyen an ki pran desizyon sa a.
+3494|Èske yon bouchon sifi?
+3495|Anpil manifakti kawotchou rekòmande yon reparasyon sou anndan kawotchou a, ki fèt ak kawotchou a retire sou jant lan, olye yon bouchon ki mete sou deyò sèlman.
+3496|Èske mwen ka kondwi sou yon kawotchou plat pou vin jwenn nou?
+3497|Eseye pa fè sa. Menm yon ti distans sou yon kawotchou plat ka kraze l nèt epi fè reparasyon enposib. Mete kawotchou sekou a oswa rele pou èd.
+3498|Balansman egalize pwa a otou yon jant ak kawotchou pou machin nan woule dous. Kamyonèt nou an gen yon machin balansman gwo vitès, epi garaj la gen youn tou.
+3499|Monte ansanm jant ak kawotchou a sou machin balansman an
+3500|Mezire ki kote ansanm nan pa balanse
+3501|Ajoute ti pwa pou egalize l
+3502|Yon tchèk kawotchou a ak jant lan pou domaj oswa defòmasyon nou ka wè
+3503|Mobil oswa nan garaj, menm pwosesis la
+3504|Vibrasyon nan volan an lè w ap kondwi ak vitès otowout
+3505|Yon tranbleman ou santi nan chèz la oswa planche a
+3506|Kawotchou ki pa ize egal oswa ki ize an vag
+3507|Ou gen nouvo kawotchou, yon reparasyon oswa yon jant ki pèdi yon pwa
+3508|Yon tranbleman ou remake apre ou frape yon twou
+3509|Ki diferans ki genyen ant balansman ak aliyman?
+3510|Balansman egalize pwa a otou chak jant ak kawotchou. Aliyman regle ang wou yo. Yo rezoud pwoblèm diferan, menm si toude ka parèt kòm vibrasyon oswa izaj ki pa egal.

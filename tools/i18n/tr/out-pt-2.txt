@@ -1,0 +1,913 @@
+1073|Fale conosco
+1074|Ligue, envie um SMS ou uma mensagem. Para preços de pneus e agendamentos do serviço móvel, pedir um orçamento é o caminho mais rápido.
+1075|WhatsApp<a> (fora do horário comercial, abre em uma nova aba)</a>
+1076|Visite
+1077|Rotas e mapa
+1078|Horário (ET)
+1079|Seg
+1080|Ter
+1081|Qua
+1082|Qui
+1083|Sex
+1084|Sáb
+1085|Dom
+1086|Siga-nos
+1087|Facebook<a> (abre em uma nova aba)</a>
+1088|Instagram<a> (abre em uma nova aba)</a>
+1089|YouTube<a> (abre em uma nova aba)</a>
+1090|Envie uma mensagem
+1091|Sua mensagem é enviada por e-mail para a loja. Respondemos durante o horário comercial. Para algo urgente, ligue para ({0}) {1}-{2}.
+1092|Seu nome
+1093|Assunto
+1094|Escolha um assunto
+1095|Pneus ou preços
+1096|Rodas ou kits de elevação
+1097|Serviço ou reparo
+1098|Cupons ou reembolsos
+1099|Outro assunto
+1100|Mensagem
+1101|Veículo, medida do pneu, o que está acontecendo ou sua pergunta
+1102|Ligação telefônica
+1103|Enviar mensagem
+1104|Envio seguro pela nossa loja Shopify. Usamos seus dados somente para responder a você.
+1105|Respostas rápidas
+1106|Antes de entrar em contato
+1107|Qual é o horário de funcionamento?
+1108|Segunda a sexta, das {0} AM às {1} PM; sábado, das {2} AM às {3} PM; fechado no domingo. Horário do Leste dos EUA.
+1109|Vocês atendem na minha região?
+1110|A van atende os condados de Broward, Miami-Dade e Palm Beach. <a>Consulte seu ZIP (código postal)</a> ou pergunte para nós.
+1111|Posso levar meus próprios pneus?
+1112|Pergunte para nós. Ligue ou envie um SMS para a loja antes de comprar, para que possamos dizer o que podemos fazer.
+1113|Qual é a forma mais rápida de saber o preço?
+1114|Envie um <a>pedido de orçamento</a> com seu veículo e a medida do pneu, ou ligue para a loja durante o horário de funcionamento.
+1115|Fliperama Extreme Tires
+1116|Jogue grátis no celular ou no computador. Não precisa fazer login.
+1117|Jogar Drift King
+1119|Faça drift por Miami durante {0} segundos.
+1120|Jogar
+1121|Jogar Pit Stop {0}
+1123|Complete {0} toques em {1} segundos.
+1124|Jogar {0} Traffic Rush
+1126|Desvie do trânsito na ponte de Miami.
+1127|Jogar Tire Stack
+1129|Acerte o tempo de cada queda para montar uma pilha mais alta.
+1130|Jogo da Extreme Tires
+1131|Projetos da loja de Sunrise e da van móvel, além de novidades escritas pela equipe Extreme.
+1132|Siga @extremetires
+1133|<a>★★★★★</a> <b><c>{0}★ · {1} avaliações no Google</c></b> · Loja + van móvel · Sunrise, FL · <d>Ligue ({2}) {3}-{4}</d>
+1134|Notícias e galeria
+1135|Notícias
+1136|Filtrar galeria por categoria
+1137|Foto de cliente · Supreme Entertainment no Google
+1138|<a>Últimos reels de @extremetires</a> · toque em um para assistir no Instagram · as fotos de clientes são compartilhadas com as avaliações deles no Google
+1139|Direto da loja
+1140|Dicas de cuidados com os pneus, guias práticos e novidades da loja, pela equipe da Extreme Tires.
+1141|Picape cinza com elevação moderada e pneus all-terrain estacionada em frente a uma loja
+1142|{0} de dez. de {1}
+1143|Kit de nivelamento ou kit de elevação: qual é o certo para a sua picape?
+1144|O kit de nivelamento levanta a dianteira para a picape ficar nivelada. O kit de elevação levanta o veículo inteiro. Veja como eles...
+1145|Ler artigo →
+1146|Bateria no compartimento do motor com corrosão branca em um dos terminais
+1147|Quanto tempo dura a bateria do carro na Flórida?
+1148|Muitas baterias duram cerca de três anos no clima quente do sul, contra cinco ou mais no norte. Conheça os sinais de alerta,...
+1149|Disco e pinça de freio em um carro erguido no elevador da oficina, sem a roda
+1150|Por que meus freios chiam ou rangem? O que cada ruído significa
+1151|Um chiado curto pela manhã muitas vezes é só umidade. Um chiado constante ou um som de atrito metálico é um alerta. Veja...
+1152|Ler o blog
+1153|Envie seu projeto
+1154|Marque <a>#extremetires</a> no Instagram e poderemos publicar seu projeto. Pedimos sua permissão antes de publicar qualquer foto de cliente.
+1155|Marque a gente no Instagram
+1156|Foto da galeria
+1157|Foto anterior
+1158|Próxima foto
+1159|Ver no Instagram
+1160|Onde levamos a loja até você
+1161|Serviço móvel de pneus nos condados de Broward, Miami-Dade e Palm Beach, com o apoio da nossa loja em Sunrise.
+1162|Consulte seu ZIP
+1163|Digite seu ZIP (código postal) para ver se o seu endereço está na nossa área regular de serviço móvel.
+1164|<a>★★★★★</a> <b><c>{0}★ · {1} avaliações no Google</c></b> · Dúvidas? <d>Ligue ({2}) {3}-{4}</d>
+1165|Condado de Broward <a>{0} cidades</a>
+1166|Condado de Palm Beach <a>{0} cidades</a>
+1167|Condado de Miami-Dade <a>{0} cidades</a>
+1168|Dúvidas? Ligue <a><b>({0}) {1}-{2}</b></a>
+1169|<a>Como obter ajuda.</a> Responda <b>HELP</b> a qualquer mensagem ou ligue para <c>({0}) {1}-{2}</c>.
+1170|Nosso compromisso com um site que funcione para todos.
+1171|{0}. Nosso compromisso
+1172|{0}. Padrões e meta
+1173|{0}. O que estamos fazendo
+1174|{0}. Problemas conhecidos
+1175|{0}. Precisa de ajuda ou quer relatar uma barreira?
+1176|{0}. Última revisão
+1177|Data de vigência: {0} de novembro de {1} · Última revisão: {2} de novembro de {3}
+1178|A Extreme Tires quer que todos possam encontrar informações sobre pneus, rodas e serviços e pedir um orçamento ou agendamento. Estamos trabalhando para que este site possa ser usado por pessoas com diversas habilidades e tecnologias assistivas.
+1179|Nossa <a>meta</a> é atender às Diretrizes de Acessibilidade para Conteúdo Web (WCAG) {0} Nível AA. Este é um objetivo que buscamos, não uma certificação.
+1180|Navegação, formulários e caixas de diálogo que funcionam pelo teclado, com foco visível.
+1181|Títulos, regiões e rótulos para leitores de tela.
+1182|Contraste de texto legível, texto redimensionável e animações que respeitam as configurações de movimento reduzido.
+1183|Texto alternativo para imagens relevantes.
+1184|Ainda não concluímos uma auditoria independente de acessibilidade. Algumas páginas ou recursos podem não atender totalmente à nossa meta. Se encontrar uma barreira, avise-nos para que possamos corrigi-la.
+1185|Ligue para <a><b>({0}) {1}-{2}</b></a> durante o horário da loja (Seg–Sex {3} AM–{4} PM, Sáb {5} AM–{6} PM, Dom fechado), envie um e-mail para <c>info@extrememobiletires.com</c> ou use a <d><e>página de contato</e></d>. Informe a página e o problema que encontrou, e ajudaremos você a obter a informação ou o serviço de que precisa.
+1186|Esta declaração foi revisada pela última vez em {0} de novembro de {1}.
+1187|Todas as páginas do site, em um só lugar.
+1188|Pneus e rodas
+1189|Pneus comerciais
+1190|Serviços
+1191|Serviços automotivos
+1192|Consultor de pneus
+1193|Serviço móvel e regiões
+1194|Recursos
+1195|Dicas e guias
+1196|Sobre nós e suporte
+1197|Informações legais
+1199|Página não encontrada
+1200|Não conseguimos encontrar essa página
+1201|O link pode ser antigo ou ter sido digitado errado. Veja o que a maioria das pessoas procura.
+1202|Páginas populares
+1203|Serviços automotivos
+1204|Localização e horário
+1205|Voltar ao início
+1206|<a>Nota de desenvolvimento:</a> esta página com a nossa marca substitui o texto simples “Page not found” do site antigo, que aparecia em páginas publicadas.
+1207|Informar um link quebrado
+1208|Diga onde você encontrou o link e nós o corrigiremos.
+1209|Página ou link que não funcionou
+1210|Onde você clicou?
+1211|O que você esperava ver? (opcional)
+1212|Informar link
+1213|Responda a algumas perguntas para que nossa equipe entenda o que você precisa e entre em contato.
+1214|<a>HORÁRIO DA LOJA</a>Seg–Sex: {0} AM–{1} PM<b/>Sáb: {2} AM–{3} PM<c/>Dom: Fechado
+1215|Close da banda de rodagem e da lateral de um pneu all-terrain
+1217|Conte alguns detalhes sobre seu veículo e o serviço de que precisa, para que nossa equipe possa fazer um orçamento mais preciso com menos idas e vindas.
+1218|Escolha uma ou mais opções. Não tem certeza? Pule esta parte e descreva os sintomas abaixo.
+1219|Instalação de pneus<a>Móvel ou na loja</a>
+1220|Reparo de pneus<a>Móvel ou na loja</a>
+1221|Balanceamento de pneus<a>Móvel ou na loja</a>
+1222|Rodízio de pneus<a>Móvel ou na loja</a>
+1223|Serviço de TPMS<a>Móvel ou na loja</a>
+1224|Troca de óleo<a>Móvel ou na loja</a>
+1225|Abertura de veículo trancado<a>Somente móvel</a>
+1226|Partida auxiliar de bateria<a>Somente móvel</a>
+1227|Reparo de freios<a>Somente na loja</a>
+1228|Alinhamento de rodas<a>Somente na loja</a>
+1229|Reparo de suspensão<a>Somente na loja</a>
+1230|Serviço de rodas personalizadas<a>Somente na loja</a>
+1231|Kits de elevação<a>Somente na loja</a>
+1232|Reparo de ar-condicionado<a>Somente na loja</a>
+1233|Mecânica geral<a>Somente na loja</a>
+1234|Reparo de rodas<a>Somente na loja</a>
+1235|Pintura de pinças de freio<a>Somente na loja</a>
+1236|Projetos personalizados<a>Somente na loja</a>
+1237|Iluminação personalizada<a>Somente na loja</a>
+1238|Buzinas de trem<a>Somente na loja</a>
+1239|Melhorias para carrinhos de golfe<a>Somente na loja</a>
+1240|Manutenção de frotas<a>Móvel ou na loja</a>
+1241|Serviço para caminhões semirreboque<a>Móvel ou na loja</a>
+1242|Serviço para cortadores de grama<a>Móvel ou na loja</a>
+1243|Serviço para minicarregadeiras<a>Móvel ou na loja</a>
+1244|Local ou área de atendimento
+1245|Cidade, ZIP ou comece a digitar um endereço
+1246|Quando você precisa do serviço?
+1247|Escolha o prazo
+1248|Hoje / o quanto antes
+1249|Esta semana
+1250|Próxima semana
+1251|Só quero saber o preço por enquanto
+1252|O que está acontecendo com o veículo?
+1253|Freios, alinhamento, suspensão ou outro serviço
+1254|Pedir meu orçamento
+1255|Marcas de pneus que vendemos
+1256|Todas as {0} marcas →
+1257|Serviço móvel de pneus Extreme Tires
+1258|Pneus, rodas e serviços na nossa loja em Sunrise ou na sua porta, em Broward, Miami-Dade e Palm Beach.
+1259|Extreme Tires no Instagram
+1260|Marcas
+1261|Dicas e guias de pneus
+1262|Conheça seus pneus
+1263|Com que frequência fazer o rodízio dos pneus
+1264|Troca de óleo sintético
+1265|Agende serviços online
+1266|Reparo de freios
+1267|Abertura de veículo trancado
+1268|Partida auxiliar de bateria
+1269|Comercial e frotas
+1270|Áreas de atendimento
+1271|Todas as cidades
+1272|Empresa
+1273|Sobre nós
+1275|Seg–Sex {0}–{1}<a/>Sáb {2}–{3}<b/>Dom fechado
+1276|O caminhão de Natal e a van de serviço da Extreme Tires passando com um rastro de brilhos natalinos
+1277|Todos os serviços e áreas de atendimento
+1278|Todos os serviços e cidades
+1279|Instalação e balanceamento de pneus
+1280|Reparo de pneu furado
+1281|Serviço de TPMS
+1282|Troca de óleo
+1283|Reparo de suspensão
+1284|Kits de elevação e nivelamento
+1285|Reparo de ar-condicionado
+1286|Rodas personalizadas e reparo de rodas
+1287|Iluminação personalizada e buzinas de trem
+1288|Melhorias para carrinhos de golfe
+1289|Veículo trancado e partida auxiliar
+1290|Loja de pneus perto de você
+1292|Suas opções de privacidade
+1293|Ações rápidas
+1294|Ligação, orçamento e agendamento
+1295|· Seg–Sex {0}–{1} · Sáb {2}–{3}
+1296|Orçamento grátis
+1297|Feliz Natal da Extreme Tires
+1298|Feliz
+1299|Natal!
+1300|Obrigado por confiar na Extreme Tires. Desejamos a você e à sua família boas festas, com segurança e alegria.
+1301|Fechado hoje. Abrimos novamente no sábado às {0} AM.
+1302|Continuar para o site
+1304|Avaliações de motoristas do sul da Flórida
+1305|<a>★★★★★</a> <b><c>Avaliações no Google</c></b> · Alinhamento Hunter · Móvel + loja · <d>Ligue ({0}) {1}-{2}</d>
+1306|<a>★★★★★</a> <b><c>Avaliações no Google</c></b> · Alinhamento Hunter · <d>Ligue ({0}) {1}-{2}</d>
+1307|<a>Avaliações no Google</a>, ao vivo do nosso Perfil da Empresa no Google. A nota e o número de avaliações são atualizados automaticamente.
+1308|<a>★★★★★</a> <b><c>Avaliações no Google</c></b> · Loja + van móvel · Sunrise, FL · <d>Ligue ({0}) {1}-{2}</d>
+1309|<a>★★★★★</a> <b><c>Avaliações no Google</c></b> · Dúvidas? <d>Ligue ({0}) {1}-{2}</d>
+1311|{0}" · Preto
+1312|Ver detalhes ›
+1314|{0}" · Cromado
+1316|{0}" · Polido
+1319|{0}" · Preto brilhante com face usinada
+1321|{0}" · Escovado
+1323|{0}" · Preto brilhante fresado
+1325|{0}" · Grafite brilhante
+1328|cada, instalação incluída
+1329|Pronto em {0}-{1} dias
+1335|Azul
+1338|Preço sob consulta
+1339|Poucas unidades
+1342|Em estoque
+1344|{0} pneus · exibindo {1}
+1345|Pneus por página
+1346|{0} por página
+1347|Disponível mais cedo
+1348|Melhores marcas primeiro
+1349|Maior garantia
+1350|Filtrar
+1351|Preço (cada pneu)
+1352|${0} – ${1} cada
+1353|Menor preço
+1354|Maior preço
+1355|Mostrar todas as {0} medidas
+1356|Marca
+1362|Mostrar todas as {0} marcas
+1363|Tipo de pneu
+1364|Todas as estações
+1365|Alto desempenho
+1366|Picape e SUV
+1367|Inverno
+1368|Comercial
+1369|Especial
+1370|SUV
+1372|Estação
+1373|Todas as estações
+1374|Todos os climas
+1375|Verão
+1376|Disponibilidade
+1377|Em estoque hoje
+1378|Envio em {0}-{1} dias
+1379|Ligue para consultar disponibilidade
+1380|Nível de qualidade
+1381|Ótimo (melhores marcas)
+1382|Muito bom (marcas conhecidas)
+1383|Construção do pneu
+1384|Passeio / SUV
+1385|XL (carga extra)
+1386|Índice de velocidade
+1387|S · até {0} mph
+1388|T · até {0} mph
+1389|H · até {0} mph
+1390|V · até {0} mph
+1391|W · até {0} mph
+1392|Y · até {0} mph
+1393|Garantia
+1394|{0} mil milhas ou mais
+1395|Buscar marca, modelo, medida ou SKU
+1396|Filtros rápidos
+1397|Melhores marcas
+1398|Marcas conhecidas
+1400|Garantia de {0} mil milhas ou mais
+1401|Estoque para o seu ZIP
+1402|Ver estoque
+1403|Exibindo o estoque da nossa loja no sul da Flórida.
+1404|Pneu
+1405|Ótimo
+1406|{0}V · XL (carga extra) · Todas as estações · Garantia de {1} mil milhas
+1407|<a>${0}</a> por todos os {1}
+1408|Instalação incluída
+1409|Deslocamento móvel a partir de ${0} · ${1} na nossa loja em Sunrise
+1410|Quantidade
+1411|{0} pneu
+1412|{0} pneus
+1413|Jogo de {0}
+1414|Adicionar jogo de {0} ao carrinho
+1415|Orçar jogo de {0}
+1416|Orçar {0}
+1417|Muito bom
+1418|{0}V · XL (carga extra) · Alto desempenho · Garantia de {1} mil milhas
+1419|{0}V · Todas as estações · Garantia de {1} mil milhas
+1420|{0}T · XL (carga extra) · Todas as estações
+1421|{0}W · XL (carga extra) · Alto desempenho · Garantia de {1} mil milhas
+1422|{0}Y · XL (carga extra) · Alto desempenho · Garantia de {1} mil milhas
+1423|{0}H · Todas as estações · Garantia de {1} mil milhas
+1424|{0}H · Todas as estações
+1425|{0}S · Todas as estações · Garantia de {1} mil milhas
+1426|{0}V · Todas as estações
+1427|{0}W · Alto desempenho · Garantia de {1} mil milhas
+1428|{0}W · XL (carga extra) · Todas as estações · Garantia de {1} mil milhas
+1429|{0}T · Todas as estações · Garantia de {1} mil milhas
+1430|{0}H · XL (carga extra) · Todas as estações
+1431|Ligue para confirmar o estoque
+1432|Exibindo {0} de {1} pneus
+1433|{0} rodas · exibindo {1} modelos
+1434|Rodas por página
+1435|Diâmetro: do menor ao maior
+1436|Buscar furação
+1437|Mostrar todas as {0} furações
+1438|Faixa de preço (jogo de {0})
+1439|Menos de ${0}
+1440|${0} a ${1}
+1441|${0} ou mais
+1442|Preço (jogo de {0})
+1443|Jogo de {0}: ${1} – ${2}
+1444|Preto
+1445|Cromado
+1446|Prata
+1447|Grafite
+1448|Branco
+1450|Menor offset
+1451|Mín.
+1452|a
+1453|Maior offset
+1454|Máx.
+1455|Aplicar
+1519|Roda
+1521|Veja o estoque nos detalhes
+1522|Instalação incluída no jogo de {0}
+1523|{0} roda
+1524|{0} rodas
+1526|Polido
+1528|Preto brilhante com face usinada
+1529|Escovado
+1530|Preto brilhante fresado
+1531|Grafite brilhante
+1532|Grafite fosco texturizado
+1533|Vermelho candy
+1534|Preto brilhante
+1535|Preto fosco usinado
+1536|Preto fosco com verniz escuro duplo
+1537|Preto brilhante com borda cromada
+1538|Preto brilhante usinado
+1539|Preto fosco
+1540|Bronze fosco
+1541|Preto fosco com anel grafite brilhante
+1542|Exibindo {0} modelos ({1} de {2} rodas)
+1544|Pneus <a>▾</a>
+1545|Serviços <a>▾</a>
+1546|Ofertas <a>▾</a>
+1547|Mais <a>▾</a>
+1548|Dúvidas sobre pneus, rodas, serviços ou uma visita móvel? Ligue ou envie um SMS para ter a resposta mais rápida, ou envie uma mensagem e nossa equipe retornará o contato.
+1549|Enviar uma mensagem
+1550|Como podemos ajudar?
+1551|Precisa de um preço ou de um agendamento? <a>Peça um orçamento</a> ou <b>agende online</b>.
+1552|Ligue ou envie SMS
+1553|Visite a loja
+1554|Horário
+1555|Vamos até sua casa ou seu trabalho em Broward, Miami-Dade e Palm Beach.
+1556|Ligar agora
+1557|Solicitar um reembolso
+1558|Compre rodas por diâmetro, largura e furação, com estoque e preços ao vivo do nosso distribuidor. Nossa equipe verifica furação, offset e folga e depois monta, balanceia e instala na nossa loja em Sunrise.
+1559|Rodas novas? Agende o alinhamento online.
+1560|Alinhamento online por veículo: carro ou SUV ${0}, picape ou SUV grande ${1}, veículo pesado ou com rodado duplo ${2}, com rodízio de pneus grátis. Com {3} pneus novos: ${4} carro ou SUV, ${5} picape ou SUV grande. Feito somente na nossa loja em Sunrise.
+1561|Ver alinhamento online
+1562|Todos os serviços online
+1563|Pacotes de roda + pneu
+1564|Encontre seus pneus: veja todos os pneus para picapes e SUVs
+1566|Folga
+1567|Espaço para as pinças de freio, as peças da suspensão e os para-lamas com a direção totalmente virada e no curso máximo da suspensão, principalmente com pneus mais largos ou elevação.
+1568|Furo central e carga
+1569|Guia geral, não uma garantia para uma roda específica.
+1575|Use o buscador acima para ver o catálogo completo ao vivo, ou pergunte para nós sobre qualquer roda que não encontrar.
+1576|Dúvidas sobre rodas
+1577|Os preços e o estoque das rodas são ao vivo?
+1578|Os preços e o estoque no buscador de rodas vêm do nosso distribuidor e podem mudar. Algumas rodas mostram Preço sob consulta. Nossa equipe confirma com você o preço final e a compatibilidade antes de encomendar qualquer item.
+1579|O financiamento do tipo aluguel com opção de compra está disponível pela Kafene. As condições são definidas pela financeira, então pergunte para nós ao agendar.
+1580|Rodas e pneus maiores muitas vezes pedem um kit de elevação ou nivelamento. Podemos planejar os dois juntos. Ligue <a>({0}) {1}-{2}</a>.
+1581|Pneus para o seu veículo, instalados do seu jeito
+1582|Compre pneus pela medida na lateral do seu pneu, com estoque e preços ao vivo do nosso distribuidor. Instalamos na nossa loja em Sunrise ou levamos a van até sua casa em Broward, Miami-Dade e Palm Beach.
+1583|Encontrar meus pneus
+1584|Cupons e reembolsos
+1585|Como funciona a compra de pneus aqui
+1586|{0}. Encontre a medida certa
+1587|Busque pela medida na lateral do seu pneu. Cada resultado mostra a medida, a marca e o estoque atual.
+1588|{0}. Peça online
+1589|Adicione um jogo ao carrinho e pague online, ou peça um orçamento. A página de pagamento mostra o total completo antes de você pagar.
+1590|{0}. Instalados do seu jeito
+1591|Venha à loja de Sunrise ou peça para nossa van móvel instalar na sua casa ou no seu trabalho.
+1592|Renove suas rodas: veja todas as rodas para carros, picapes e SUVs
+1593|Marcas de pneus que instalamos
+1594|Não encontrou sua marca? Pergunte para nós. <a>Veja os cupons atuais e os reembolsos dos fabricantes</a>.
+1595|Dúvidas sobre pneus
+1596|Como descubro a medida do meu pneu?
+1597|Olhe a lateral do pneu que você tem hoje. Você verá um código como {0}R{1}: {2} é a largura em milímetros, {3} é a altura da lateral como porcentagem da largura e {4} é o diâmetro da roda em polegadas.
+1598|Como consigo o preço de um pneu?
+1599|Escolha a medida para ver os pneus em estoque no nosso distribuidor e os preços. Adicione-os ao carrinho e a página de pagamento mostra o total completo antes de você pagar, ou peça um orçamento. Nossa equipe confirma a compatibilidade antes de instalar.
+1600|Vocês podem instalar os pneus na minha casa ou no meu trabalho?
+1601|Sim. Nossa van móvel instala pneus na sua casa ou no seu escritório nos condados de Broward, Miami-Dade e Palm Beach, ou você pode vir à nossa loja em {0} West Oakland Park Blvd, em Sunrise.
+1602|Vocês têm cupons de pneus ou reembolsos dos fabricantes?
+1603|Sim. Veja na nossa página de cupons as ofertas atuais de pneus e os reembolsos dos fabricantes. Os programas de reembolso mudam com frequência, então pergunte à nossa equipe quais valem para os pneus que você escolher.
+1604|Quer que a gente escolha para você?
+1605|Conte como você dirige e quanto quer gastar, e recomendaremos um jogo. Ligue <a>({0}) {1}-{2}</a>.
+1606|Bom (marcas econômicas)
+1607|M · até {0} mph
+1608|Q · até {0} mph
+1609|R · até {0} mph
+1610|Marcas econômicas
+1611|Seu carrinho
+1612|Nossa equipe confirma a compatibilidade antes de instalar. Se algo não servir, ligamos para você e reembolsamos qualquer diferença.
+1613|Seu carrinho está vazio.
+1614|Onde você quer que os pneus sejam instalados?
+1615|Na nossa loja em Sunrise
+1616|Móvel: vamos até você
+1617|Enviar para minha casa
+1618|Somente na Flórida. Os pneus são enviados, não instalados.
+1619|Endereço residencial
+1620|Cidade
+1621|ZIP (código postal) da Flórida
+1622|Condado
+1625|Endereço do serviço
+1626|Quando você quer a instalação?
+1627|Isto é uma solicitação, não um agendamento confirmado. Ligamos ou enviamos um SMS para confirmar o horário.
+1628|Seus dados
+1629|Nome completo
+1630|Celular
+1631|E-mail (para o seu recibo)
+1632|ZIP (código postal) de cobrança
+1633|Veículo (ano, marca, modelo)
+1634|Digite seu veículo
+1636|Observações para nossa equipe (opcional)
+1637|Quero receber atualizações deste pedido por SMS. Podem ser cobradas tarifas de mensagens e dados. Responda STOP para cancelar.
+1638|Concordo em ser cobrado em ${0} + impostos todos os meses até eu cancelar. Cancele quando quiser na sua conta.
+1639|Site
+1640|Resumo do pedido
+1641|Atualizando o total…
+1642|Código promocional
+1643|Pagar com segurança
+1644|Você vai concluir na nossa página de pagamento segura.
+1645|Continuar comprando
+1646|🔒 Criptografado e processado pela Clover
+1647|Comprou pneus conosco? Escolha sua marca abaixo e enviaremos você ao site do próprio fabricante para solicitar o reembolso. Quem paga é o fabricante, não a loja.
+1648|Agendar instalação
+1649|Ver reembolsos abertos
+1650|Todos os cupons
+1651|Reembolsos abertos hoje
+1652|Hankook Season of Savings: receba até ${0} em um jogo de {1} pneus Dynapro ou Weatherflex elegíveis, de {2} de novembro a {3} de dezembro de {4}
+1653|Reembolso Hankook
+1655|Até ${0}
+1656|Período de compra encerrado
+1657|<a>Solicite até:</a> {0} de janeiro de {1}
+1658|Compre {0} pneus novos elegíveis Hankook Dynapro AT{1} Xtreme, Dynapro HPX, Dynapro HT{2} ou Weatherflex GT em um revendedor participante de {3} de novembro a {4} de dezembro de {5}. A solicitação deve ser recebida até {6} de janeiro de {7}. Pago em um Visa Reward Card. Limite de {8} solicitações por residência. A Hankook define os termos completos.
+1659|Solicitar no site da Hankook →
+1660|Reembolso Dunlop de ${0} em um jogo de {1} pneus Dunlop elegíveis
+1661|Reembolso Dunlop
+1662|Reembolso Dunlop de Black Friday de ${0}
+1663|Compre {0} pneus elegíveis Dunlop Blue Response A/S, Winter Maxx WM{1} ou Winter Maxx SJ{2} com instalação em um revendedor participante de {3} de novembro a {4} de dezembro de {5}. Envie online ou com carimbo postal até {6} de janeiro de {7}. Pago pelo correio em um Dunlop Tires Prepaid Card. Limite de {8} por residência. A Dunlop define os termos completos.
+1664|Solicitar no site da Dunlop →
+1665|Reembolso Continental de ${0} em um jogo de {1} pneus SecureContact AW
+1666|Reembolso Continental
+1667|Reembolso Continental de ${0} em SecureContact AW
+1668|<a>Compre até:</a> {0} de jan. de {1}
+1669|<a>Solicite até:</a> {0} de fevereiro de {1}
+1670|Compre um jogo de {0} pneus Continental SecureContact AW em uma única transação em um revendedor participante de {1} a {2}. Envie online ou com carimbo postal até {3}. Pago em um Continental Tire Prepaid Mastercard. A Continental define os termos completos.
+1671|Solicitar no site da Continental →
+1672|Reembolso Continental anterior de ${0} para um jogo de {1} pneus elegíveis comprados de {2} de novembro a {3} de dezembro de {4}
+1673|Reembolso Continental anterior
+1674|Reembolso Continental anterior de ${0} (compras de {1} de nov. a {2} de dez. de {3})
+1675|Oferta anterior, para pneus já comprados. Comprou um jogo de {0} pneus Continental elegíveis em uma única transação em um revendedor participante de {1} a {2}? Envie online ou com carimbo postal até {3}. Pago em um Continental Tire Prepaid Mastercard. A Continental define os termos completos e a lista de pneus elegíveis.
+1676|As datas e os valores vêm do site de cada marca e podem mudar. A marca define todas as regras.
+1677|Encontre seus pneus: veja todos os pneus de alto desempenho para carros
+1678|Como solicitar
+1679|Tenha sua nota em mãos.
+1680|A marca pede a nota detalhada com os pneus, a data e o nome da nossa loja. Uma foto nítida serve.
+1681|Abra o site da marca.
+1682|Use o botão do seu reembolso acima.
+1683|Preencha o formulário antes do prazo.
+1684|Cada reembolso tem sua própria data limite de solicitação.
+1685|Aguarde seu cartão.
+1686|A marca envia o cartão pré-pago por correio ou e-mail.
+1687|Precisa da sua nota ou de ajuda?
+1688|Ligue para nós. Enviaremos uma cópia da sua nota e diremos qual reembolso se aplica aos seus pneus.
+1690|Seg-Sex {0}-{1} · Sáb {2}-{3}
+1691|· Dom Fechado
+1692|Prévia com dados de exemplo. Sem informações reais de clientes.
+1693|Idioma
+1694|Conta
+1695|Entrar
+1696|Veja suas ordens de serviço, recibos, veículos e recompensas.
+1697|Continuar
+1698|ou
+1699|É novo aqui?
+1700|Criar uma conta
+1701|Não tem celular? Usar meu e-mail
+1702|O que sua conta oferece
+1703|Grátis para clientes da Extreme Tires. Use o mesmo número de celular que você nos dá no balcão.
+1704|Ordens de serviço abertas
+1705|Veja o que está na sua ordem de serviço enquanto seu veículo está conosco.
+1706|Pague online
+1707|Pague uma ordem de serviço aberta com cartão pelo celular, sem fila no balcão.
+1708|Recibos e histórico de visitas
+1709|Todas as visitas em um só lugar. Baixe qualquer recibo em PDF.
+1710|Seus veículos
+1711|Salve seus veículos, veja quais serviços estão na hora de fazer e compre pneus compatíveis.
+1712|Recompensas
+1713|Ganhe pontos em cada visita e use-os em uma ordem de serviço futura.
+1714|Todos os cupons atuais da Extreme Tires em um só lugar. Mostre no balcão ou use ao agendar.
+1715|Agende sua próxima visita
+1716|Escolha um dia para a loja ou para o nosso serviço móvel, direto na sua conta.
+1717|Acompanhamento do serviço ao vivo
+1718|Acompanhe seu veículo ou seu técnico ao vivo pelo link que enviamos por SMS.
+1719|Veja como funciona o acompanhamento ao vivo
+1720|Jogue enquanto espera
+1721|Quatro jogos grátis: Drift King, Pit Stop {0}, {1} Traffic Rush e Tire Stack.
+1722|Jogar
+1723|Status do pedido
+1724|Obrigado. Seu pagamento foi aprovado.
+1725|Recebemos seu pedido e nossa equipe vai ligar ou enviar um SMS para confirmar o horário da instalação. Fique com o celular por perto.
+1726|Dúvidas? Ligue ou envie um SMS para a Extreme Tires: <a>({0}) {1}-{2}</a>.
+1730|Obrigado por escolher a Extreme Tires. Se você acabou de pagar, seu recibo está a caminho por e-mail ou SMS. Nossa equipe vai analisar seu pedido e confirmar o horário da instalação por SMS. Itens de encomenda especial geralmente chegam em {0} a {1} dias, e avisaremos quando chegarem.
+1731|Não encontrou seu pedido ou tem alguma dúvida? Ligue para ({0}) {1}-{2} e nós o localizaremos.
+1732|Ver meu carrinho
+1733|Trabalhe conosco
+1734|Trabalhe na Extreme Tires
+1735|Estamos contratando técnicos que têm orgulho do próprio trabalho. Junte-se à nossa loja em Sunrise e à nossa equipe móvel de pneus, que atende Broward, Miami-Dade e Palm Beach. Candidate-se em cerca de {0} minutos.
+1736|Candidatar-se
+1737|Vagas abertas
+1738|Técnico mecânico
+1739|Freios, suspensão, ar-condicionado, kits de elevação e reparos gerais em carros e picapes.
+1740|Técnico de alinhamento
+1741|Alinhamento de rodas, verificação de direção e suspensão e instalação de pneus.
+1742|Técnico de troca de óleo
+1743|Troca de óleo, serviço de fluidos e filtros e inspeções rápidas na loja.
+1744|Técnico móvel
+1745|Instalação, reparo e troca de pneus na casa ou no trabalho do cliente com nossos veículos de serviço.
+1746|<a>Loja movimentada</a>Trabalho constante na nossa loja em Sunrise e na estrada pelo sul da Flórida.
+1747|<a>Aprenda e cresça</a>Treinamos os novos técnicos nos nossos equipamentos e no nosso jeito de trabalhar.
+1748|<a>Boa equipe</a>Uma equipe que trabalha duro, cuida dos clientes e se apoia.
+1749|Vaga <a>*</a>
+1750|Anos de experiência
+1751|Escolha
+1752|Iniciante / sem experiência
+1753|{0} a {1} anos
+1754|{0}+ anos
+1755|Quando você pode começar?
+1756|Imediatamente
+1757|Em até {0} semanas
+1758|Em até um mês
+1759|Ainda não sei
+1760|Sua experiência
+1761|(onde trabalhou, o que fazia, certificações)
+1762|Disponibilidade <a>(marque todas que se aplicam)</a>
+1763|Tempo integral
+1764|Meio período
+1765|Dias de semana
+1766|Sábados
+1767|Você tem carteira de motorista válida?
+1768|Sim
+1769|Não
+1770|Envie seu currículo <a>(opcional)</a>
+1771|PDF, Word ou uma foto do currículo. Até {0} MB.
+1772|Não tem currículo? Sem problema. Basta preencher sua experiência acima.
+1773|Mais alguma coisa que devemos saber?
+1774|Enviar candidatura
+1775|Usamos suas informações somente para analisar sua candidatura e entrar em contato sobre esta vaga. Não inclua seu número de Social Security, data de nascimento ou dados bancários. A Extreme Tires é um empregador que oferece igualdade de oportunidades. Não discriminamos com base em raça, cor, religião, sexo, origem nacional, idade, deficiência, condição de veterano ou qualquer outra condição protegida por lei.
+1776|Hero Pass: desconto para militares e profissionais de emergência
+1777|${0} de desconto em compras de ${1} ou mais para veteranos, militares da ativa, policiais, bombeiros, técnicos de emergência médica (EMTs) e paramédicos.
+1778|Seu último código expirou. Faça a verificação novamente para receber um novo.
+1779|Libere seu desconto
+1780|Eu sou
+1781|Militar ou veterano
+1782|Profissional de emergência
+1783|Policial, bombeiro, EMT, paramédico
+1784|Como você quer comprovar?
+1785|Enviar meu documento
+1786|Libera na hora
+1787|E-mail de trabalho
+1788|E-mail .mil ou do departamento
+1789|Mostrar na loja
+1790|Qualquer comprovante de serviço
+1792|Não envie identidade militar, CAC, cartão do VA ou qualquer outro documento federal.
+1793|A lei federal limita fotos desses documentos. Se é isso que você tem, use um e-mail .mil ou mostre o documento na loja.
+1794|Veteranos:
+1795|a frente de uma carteira de motorista ou identidade estadual com a marca de veterano
+1796|Profissionais de emergência:
+1797|sua identificação do departamento de polícia, bombeiros ou EMS, ou seu cartão estadual de EMT ou paramédico
+1798|Tirar ou escolher uma foto do meu documento
+1799|A foto do documento que você escolheu
+1800|Este documento é meu e não é um documento federal. Concordo que um serviço de IA leia a foto para verificá-la. A Extreme Tires não guarda a foto.
+1801|Liberar meu desconto
+1802|Cada código funciona uma vez e vale por {0} dias. Depois disso, você pode fazer a verificação novamente para receber um novo. Não pode ser combinado com outros descontos ou promoções. Não vale para rodas compradas online. Usamos seus dados somente para este desconto.
+1803|Verifique seu e-mail
+1804|Enviamos um código de {0} dígitos para
+1805|Ele funciona por {0} minutos. Se não encontrar, veja na pasta de spam.
+1806|Código de {0} dígitos
+1807|Confirmar
+1808|Enviar um novo código ou alterar meus dados
+1809|Você está na lista
+1810|Mostre sua identidade militar, identificação do departamento ou outro comprovante de serviço no nosso balcão. Nós olhamos, nunca copiamos, e seu Hero Pass é liberado.
+1812|Depois que virmos seu documento, seu código também aparece nesta página.
+1813|Comprovar de outra forma
+1814|Hero Pass liberado
+1815|Obrigado pelo seu serviço. Aqui está seu código de ${0} de desconto em ${1} ou mais. Ele funciona uma vez.
+1816|Válido até
+1817|Depois disso, você pode fazer a verificação novamente para receber um novo código.
+1818|Comprar pneus com meu código
+1819|Enviar meu código por e-mail
+1820|Quero receber ofertas e novidades por e-mail; posso cancelar quando quiser
+1821|Enviar meu código
+1822|Usamos este e-mail para enviar seu código. Você só recebe ofertas se marcar a caixa.
+1823|Usar outro e-mail
+1824|Vai comprar pessoalmente? Mostre esta página no balcão. Na loja, traga seu documento ou outro comprovante de serviço.
+1825|Hero Pass já utilizado
+1826|Este código já foi usado. Obrigado pelo seu serviço e por escolher a Extreme Tires. Dúvidas? Ligue para
+1827|Você pode fazer a verificação novamente para receber um novo código após
+1828|Qual é a medida do meu pneu?
+1829|Ir para o formulário de orçamento
+1830|Pedir orçamento
+1832|Pneus e serviços.
+1833|Vamos até você.
+1834|Serviço móvel de pneus na sua casa, no trabalho ou na estrada, além de cuidados automotivos completos na nossa loja em Sunrise. Receba seu orçamento em {0} segundos.
+1835|Atualizações por SMS até o técnico estar a caminho
+1836|Desde {0}
+1837|Loja em Sunrise, FL
+1838|Equipamento de alinhamento
+1839|Vamos até você, ou venha até nós
+1840|Peça seu orçamento
+1841|Grátis · sem compromisso
+1842|Tipo de orçamento
+1843|Kits de elevação
+1844|Outro / não sei
+1845|Na sua casa, no trabalho ou na estrada. Taxa de deslocamento: Broward ${0}, Miami-Dade e Palm Beach ${1}.
+1846|Pneus novos
+1847|Reparo de furo
+1848|Rodízio
+1849|Veículo trancado / partida auxiliar
+1850|Frotas e equipamentos
+1851|Na nossa loja em Sunrise. Alinhamentos com equipamento Hunter.
+1852|Freios
+1853|Alinhamento e suspensão
+1854|Ar-condicionado, TPMS e mecânica
+1855|Rodas e aros
+1856|Kit de elevação ou nivelamento para sua picape, Jeep ou SUV. Elevações de {0} a {1} polegadas incluem um alinhamento.
+1857|Kit de elevação ou nivelamento
+1858|Não sabe o que há de errado? Descreva os sintomas nas observações e diremos qual é o próximo passo.
+1859|Carregando o formulário de orçamento...
+1860|Prefere conversar? Ligue para
+1861|Solicitar uma visita da Extreme Tires
+1862|Etapa {0} de {1} · Onde
+1863|Vamos até você, ou você vem à nossa loja em Sunrise.
+1864|Onde eu estiver
+1865|Casa, trabalho ou estrada
+1867|Estou na estrada (rodovia, acostamento ou sem endereço)
+1868|Endereço aonde devemos ir
+1869|{0} Main St, Cidade
+1870|Sugestões de endereço
+1871|Buscando...
+1872|Não precisa do número. Informe a rodovia e a saída ou o marco de milha, as ruas do cruzamento ou um ponto de referência. O ZIP (código postal) pode ser o mais próximo.
+1873|Usar minha localização
+1874|Escolher no mapa
+1875|Mapa. Arraste o mapa para colocar o marcador na sua localização. As setas movem o mapa; mais e menos controlam o zoom.
+1876|Aumentar zoom
+1877|Diminuir zoom
+1878|Dados do mapa © colaboradores do OpenStreetMap
+1879|Arraste o mapa até o marcador ficar onde devemos ir.
+1880|Endereços próximos. Toque no seu.
+1881|Usar este endereço
+1882|Conte sobre o <a>veículo</a>
+1883|O ano, a marca e o modelo nos ajudam a levar as peças certas.
+1884|Ano do veículo
+1885|Medida do pneu
+1887|Do que você <a>precisa?</a>
+1888|Escolha a opção que melhor se encaixa.
+1889|Pneus novos / instalação de pneus
+1890|Montagem e balanceamento de pneus
+1891|Rodízio / verificação de pneus
+1892|Alinhamento / reparo de suspensão
+1893|Ar-condicionado, TPMS ou mecânica geral
+1894|Rodas personalizadas, reparo de rodas ou pintura de pinças de freio
+1895|Kits de elevação, projetos personalizados, iluminação, buzinas ou carrinhos de golfe
+1896|Serviço para frotas, caminhões semirreboque, cortadores de grama ou minicarregadeiras
+1897|Veículo trancado ou partida auxiliar de bateria
+1898|O reparo de freios é feito na nossa loja. O alinhamento / reparo de suspensão é feito na nossa loja.
+1899|Agendar na loja
+1900|Escolha o dia e o <a>horário</a>
+1901|Escolha um dia e depois uma faixa de horário. Confirmamos o horário exato por telefone.
+1902|Dia de preferência
+1903|Sáb, {0} de dez. (amanhã)
+1904|Amanhã
+1905|Dez
+1906|Seg, {0} de dez.
+1907|Ter, {0} de dez.
+1908|Qua, {0} de dez.
+1909|Qui, {0} de dez.
+1910|Sáb, {0} de jan.
+1912|Seg, {0} de jan.
+1913|Ter, {0} de jan.
+1914|Qua, {0} de jan.
+1915|Qui, {0} de jan.
+1916|Sex, {0} de jan.
+1917|Nenhum dia disponível
+1918|Mais dias
+1919|Horário de preferência
+1920|Escolha um dia primeiro
+1921|Com quem devemos <a>falar?</a>
+1922|Ligaremos para este número para confirmar o horário.
+1924|Alterar: Serviço
+1925|Alterar
+1926|Endereço
+1927|Alterar: Endereço
+1928|Dia e horário
+1929|Alterar: Dia e horário
+1930|Alterar: Veículo
+1931|Isto é uma solicitação, não um agendamento confirmado.
+1932|Envie e confirmaremos o horário por telefone. Nada é cobrado.
+1933|Deixe este campo vazio
+1934|Podem me ligar ou enviar e-mail sobre esta solicitação.
+1935|Este site é protegido pelo reCAPTCHA e está sujeito a:
+1936|e
+1937|Termos de Serviço
+1938|do Google.
+1939|Etapa {0} de {1}: Onde devemos fazer o serviço?
+1940|Enviar o formulário inicia uma solicitação, não um agendamento confirmado. Ligamos para você para confirmar o horário e o preço.
+1941|Ofertas de hoje
+1942|O ano todo
+1943|Até {0} quarts. Válido para veículos elegíveis; há exclusões. Não pode ser combinado com outras ofertas.
+1944|Alinhamento com {0} pneus novos
+1945|Na compra de {0} pneus, na maioria dos veículos. Há exclusões.
+1946|Nossos heróis economizam
+1947|Em compras de ${0} ou mais, com comprovante de serviço. Cada código funciona uma vez e vale por {1} dias. Não pode ser combinado com outros descontos.
+1948|Serviço móvel e loja completa
+1949|Equipe móvel: vamos até você
+1950|Pneus novos e reparo de furos
+1951|Rodízio e balanceamento
+1952|Troca de óleo móvel
+1953|Frotas, reboques e equipamentos
+1954|Alinhamentos com equipamento Hunter
+1955|Kits de elevação e rodas personalizadas
+1956|Ar-condicionado e reparos gerais
+1957|Seg–Sex {0} AM–{1} PM · Sáb {2} AM–{3} PM · Dom fechado
+1959|Orçamento grátis
+1960|Agendar online
+1961|Novo: veja preços, compre e agende online
+1962|Equipamento de alinhamento Hunter
+1963|Serviço móvel de pneus em Broward, Miami-Dade e Palm Beach
+1964|Há dias em que você simplesmente não pode perder a manhã em uma sala de espera. A Extreme Tires leva a loja de pneus até você: nossa equipe móvel vai à sua casa, ao estacionamento do escritório ou ao pátio da sua frota e faz o serviço de pneus no local. Trabalhamos com pneus no sul da Flórida desde {0}, e o serviço móvel sai da nossa loja em Sunrise, em {1} West Oakland Park Blvd.
+1965|Extreme Tires · {0} West Oakland Park Blvd, Sunrise, FL {1} · Seg–Sex {2} AM–{3} PM · Sáb {4} AM–{5} PM · Dom fechado
+1966|O que nossa equipe móvel pode fazer no seu local
+1967|O serviço móvel cobre os trabalhos que mantêm você rodando:
+1968|<a>Instalação e troca de pneus</a> — pneus novos montados e balanceados onde você estacionou.
+1969|<a>Reparo de pneu furado</a> quando o dano tem conserto.
+1970|Rodízio de pneus
+1971|<a>Serviço de TPMS</a> para aquela luz de pressão dos pneus que não apaga.
+1972|Abertura de veículo trancado e partida auxiliar de bateria
+1973|Alguns trabalhos precisam de elevador, box e equipamento de oficina, por isso são feitos na loja: <a>alinhamento de rodas</a> no nosso equipamento Hunter Engineering e <b>reparo de freios</b>.
+1974|Taxa de deslocamento por condado
+1975|As visitas móveis têm uma taxa de deslocamento fixa, conforme o local do atendimento:
+1976|Condado de Broward:
+1977|Condado de Miami-Dade:
+1978|Condado de Palm Beach:
+1979|Pneus e mão de obra são orçados separadamente para o seu veículo. Informe o ano, a marca, o modelo e a medida do pneu (ela está impressa na lateral — veja <a>como ler as marcações do pneu</a>) e enviaremos um orçamento.
+1980|Compre pneus online e instale na sua porta
+1981|Você pode ver pneus no nosso <a>buscador de pneus</a> ou renovar o visual com <b>rodas</b> novas e depois escolher a instalação móvel. Compre um jogo de quatro pneus conosco e os rodízios são grátis durante toda a vida útil desses pneus — o que faz diferença no sul da Flórida, onde o calor e as longas distâncias em rodovia desgastam os pneus de forma irregular.
+1982|Por que motoristas e frotas usam o serviço móvel
+1983|Para quem trabalha fora, os pneus novos são instalados enquanto você está no escritório. Para quem tem filhos, não é preciso levar as crianças para uma sala de espera. Para uma empresa, as vans e os caminhões continuam na rota em vez de ficar na fila. Também atendemos <a>veículos comerciais e frotas</a> nos três condados. As avaliações dos nossos clientes no Google dizem tudo, e trabalhamos para merecê-las em cada visita.
+1984|Militares e profissionais de emergência recebem ${0} de desconto em um serviço de ${1} ou mais (<a>libere com o Hero Pass</a>).
+1985|Perguntas frequentes
+1986|Quais áreas o serviço móvel atende?
+1987|Os condados de Broward, Miami-Dade e Palm Beach. A taxa de deslocamento é de ${0} em Broward e de ${1} em Miami-Dade e Palm Beach.
+1988|Vocês fazem alinhamento ou freios na minha casa?
+1989|Não. O alinhamento de rodas e o reparo de freios são feitos somente na nossa loja em Sunrise, onde temos o elevador e o equipamento de alinhamento Hunter Engineering.
+1990|Como consigo um preço?
+1991|Agende online ou ligue para ({0}) {1}-{2} informando seu veículo e a medida do pneu, e faremos o orçamento dos pneus, da mão de obra e da taxa de deslocamento.
+1992|Preciso estar presente?
+1993|Conte sobre o local ao agendar e confirmaremos os detalhes com você antes da visita.
+1994|Relacionados:
+1995|Instalação e balanceamento de pneus
+1996|Reparo de pneu furado
+1997|Ajuda na estrada: veículo trancado e partida auxiliar
+1998|Serviço comercial e para frotas
+1999|Áreas que atendemos:
+2000|Pronto para agendar?
+2001|Escolha um dia e uma faixa de horário de chegada. Confirmamos o horário exato por telefone. Dúvidas? Ligue ou envie um SMS.
+2002|Mais serviços e regiões
+2003|Instalação e balanceamento de pneus
+2004|Um bom pneu só rende o que a instalação permite. Na Extreme Tires, montamos, balanceamos e ajustamos a pressão de cada pneu novo, seja na nossa loja em Sunrise ou com nossa equipe móvel indo até você em qualquer lugar dos condados de Broward, Miami-Dade ou Palm Beach.
+2005|O que uma instalação correta inclui
+2006|Instalar pneus é mais do que trocar a borracha. Nossos técnicos:
+2007|Desmontam o pneu antigo e inspecionam a roda e o assento do talão.
+2008|Montam o pneu novo e balanceiam cada roda para que gire suavemente em velocidade de rodovia.
+2009|Verificam os sensores de pressão para que a luz do TPMS funcione corretamente — veja <a>serviço de TPMS</a>.
+2010|Ajustam a pressão conforme a especificação do seu veículo e apertam as porcas de roda com o torque correto.
+2011|Um pneu desbalanceado aparece como vibração no volante ou no banco, geralmente entre {0} e {1} mph na I-{2} ou na Turnpike. O balanceamento corrige isso e ajuda a banda de rodagem a se desgastar por igual.
+2012|Encontre o pneu certo primeiro
+2013|Não sabe o que comprar? Use nosso <a>buscador de pneus</a> para pesquisar por veículo ou medida, ou leia <b>Conheça seus pneus</b> para entender os desenhos da banda de rodagem e as classificações. No sul da Flórida, a aderência em piso molhado é importante: as pancadas de chuva da tarde e a água acumulada nas vias expressas fazem parte do dia a dia na maior parte do ano. Teremos prazer em conversar sobre as opções antes de você escolher.
+2014|Na loja ou na sua porta
+2015|Venha à loja em {0} West Oakland Park Blvd, em Sunrise, de segunda a sexta, {1} AM–{2} PM, e sábado, {3} AM–{4} PM, ou agende o <a>serviço móvel de pneus</a> e instalaremos os pneus onde você estiver. Taxa de deslocamento: ${5} em Broward, ${6} em Miami-Dade e Palm Beach.
+2016|Se os pneus novos vão para um veículo que puxa para um lado ou que tem desgaste irregular no jogo antigo, combine a instalação com um <a>alinhamento de rodas</a> na loja. Isso protege o investimento que você acabou de fazer.
+2017|Rodízios grátis com um jogo de quatro
+2018|Compre quatro pneus na Extreme Tires e seus <a>rodízios de pneus</a> são grátis durante toda a vida útil desses pneus. Vai trocar as rodas também? Veja as <b>rodas</b> e montaremos e balancearemos o conjunto completo.
+2019|Vocês balanceiam todos os pneus que instalam?
+2020|Sim. Cada pneu novo que montamos é balanceado e ajustado à pressão especificada para o seu veículo.
+2021|Vocês podem instalar pneus na minha casa ou no meu trabalho?
+2022|Sim. A instalação móvel de pneus está disponível em Broward (taxa de deslocamento de ${0}), Miami-Dade (${1}) e Palm Beach (${2}).
+2023|Quanto custa a instalação?
+2024|Depende do pneu e do veículo. Agende online ou ligue para ({0}) {1}-{2} e enviaremos um orçamento.
+2025|Ganho algo a mais ao comprar quatro pneus?
+2026|Sim. Compre quatro pneus conosco e os rodízios são grátis durante toda a vida útil desses pneus.
+2027|Um prego de uma obra, um parafuso no estacionamento, um vazamento lento que obriga você a calibrar toda semana — pneus furados fazem parte de dirigir no sul da Flórida, onde parece haver novas obras em todas as avenidas principais. A Extreme Tires repara pneus furados na nossa loja em Sunrise e pelo nosso serviço móvel em Broward, Miami-Dade e Palm Beach.
+2028|Reparar ou trocar? Verificamos antes de consertar
+2029|Nem todo furo deve ser remendado. Nossos técnicos tiram o pneu da roda e o examinam por dentro, porque um pneu que rodou vazio pode ter danos que não se veem por fora. Em geral, um furo pequeno na banda de rodagem muitas vezes pode ser reparado; danos na lateral ou no ombro, cortes grandes ou um pneu que rodou vazio geralmente exigem a troca. Mostraremos o que encontramos e explicaremos suas opções antes de fazer qualquer serviço.
+2030|Vazamentos lentos também têm causas
+2031|Nem toda perda de ar vem de um prego. Um vazamento lento pode vir de corrosão no assento do talão da roda, de uma válvula com vazamento ou de um <a>sensor de TPMS</a> danificado. Se a luz de pressão dos pneus continua voltando, encontraremos a causa em vez de só colocar ar. Rodas empenadas ou danificadas pelo meio-fio também podem vazar — pergunte sobre o <b>reparo de rodas</b>.
+2032|Parado onde está?
+2033|Se o carro está na sua casa ou no estacionamento do escritório com um pneu furado, nossa <a>equipe móvel</a> pode ir até você. O reparo de pneus é um dos serviços que fazemos no local. Taxa de deslocamento: ${0} em Broward, ${1} em Miami-Dade e Palm Beach. Precisa de partida auxiliar ou também trancou as chaves dentro do carro? Veja <b>ajuda na estrada</b>.
+2034|Não dirija com o pneu furado para chegar até nós: alguns quarteirões com o pneu vazio podem transformar um reparo simples em uma troca, além de danificar a roda.
+2035|Quando é hora de um pneu novo
+2036|Se o pneu não puder ser reparado com segurança, ajudaremos você a escolher um substituto na nossa <a>seleção de pneus</a> e cuidaremos da <b>instalação e do balanceamento</b>. Na maioria dos veículos, é melhor trocar os pneus em pares no mesmo eixo, e alguns veículos com tração integral são sensíveis a diferenças na profundidade dos sulcos — diremos o que se aplica ao seu.
+2037|Todo pneu furado pode ser reparado?
+2038|Não. Danos na lateral, cortes grandes e pneus que rodaram vazios geralmente exigem a troca. Inspecionamos o pneu antes de recomendar um reparo.
+2039|Vocês reparam pneus furados no meu local?
+2040|Sim. O reparo de pneus faz parte do nosso serviço móvel nos condados de Broward, Miami-Dade e Palm Beach.
+2041|Quanto custa o reparo de um pneu furado?
+2042|Ligue para ({0}) {1}-{2} ou agende online para receber um orçamento; confirmaremos depois de ver o pneu.
+2043|Seus pneus não se desgastam no mesmo ritmo. Na maioria dos carros, os pneus dianteiros suportam o peso do motor e fazem a maior parte do trabalho de direção e frenagem; em picapes com tração traseira, os pneus de trás recebem a potência. O rodízio muda cada pneu de posição para que o jogo se desgaste por igual e dure mais. A Extreme Tires faz rodízio de pneus na nossa loja em Sunrise e pelo nosso serviço móvel em Broward, Miami-Dade e Palm Beach.
+2044|Rodízios grátis durante toda a vida útil dos seus pneus
+2045|Compre um jogo de quatro pneus na Extreme Tires e os rodízios são grátis durante toda a vida útil desses pneus. É a nossa forma de ajudar você a aproveitar cada milha pela qual pagou. Comece pelo <a>buscador de pneus</a>.
+2046|Por que o rodízio é importante nas estradas do sul da Flórida
+2047|Dirigir aqui castiga os pneus de formas específicas: asfalto quente em boa parte do ano, longos trechos retos na I-{0}, na I-{1} e na Turnpike, e depois curvas fechadas em estacionamentos e nos acessos aos pedágios. Essa combinação tende a desgastar mais rápido os ombros dos pneus dianteiros. O rodízio regular distribui esse desgaste entre os quatro. O manual do proprietário traz o intervalo recomendado pelo fabricante do seu veículo; muitos motoristas aproveitam cada troca de óleo. Aliás, podemos fazer os dois em uma única visita — veja <a>troca de óleo</a>.
+2048|O que verificamos durante o rodízio
+2049|O rodízio é um bom momento para examinar os pneus de perto. Verificamos a profundidade dos sulcos e os padrões de desgaste e ajustamos as pressões. O desgaste irregular pode ser sinal de um problema de alinhamento; se notarmos isso, avisaremos e recomendaremos um <a>alinhamento de rodas</a> na loja. Se um pneu estiver perdendo ar, verificaremos se há um furo (<b>reparo de pneu furado</b>) ou um problema no sensor (<c>serviço de TPMS</c>).
+2050|Na loja ou onde você estiver
+2051|O rodízio é um dos serviços que nossa <a>equipe móvel</a> faz no local. Taxa de deslocamento: ${0} em Broward, ${1} em Miami-Dade e Palm Beach. Ou venha à loja em {2} West Oakland Park Blvd, em Sunrise, durante o horário comercial.
+2052|Os rodízios são mesmo grátis se eu comprar pneus com vocês?
+2053|Sim. Compre quatro pneus na Extreme Tires e os rodízios são grátis durante toda a vida útil desses pneus.
+2054|Com que frequência devo fazer o rodízio dos pneus?
+2055|Siga o intervalo do manual do proprietário. Muitos motoristas fazem o rodízio a cada troca de óleo.
+2056|Vocês podem fazer o rodízio dos pneus na minha casa?
+2057|Sim. O rodízio de pneus faz parte do nosso serviço móvel em Broward, Miami-Dade e Palm Beach.
+2058|Troca de óleo
+2059|Serviço de TPMS: diagnóstico da luz de pressão dos pneus e troca de sensores
+2060|O sistema de monitoramento da pressão dos pneus (TPMS) acompanha o ar de cada pneu e acende uma luz no painel quando algo está errado. Às vezes essa luz significa que um pneu está mesmo com pressão baixa; às vezes, que um sensor falhou. A Extreme Tires descobre qual é o caso e faz o reparo na nossa loja em Sunrise ou pelo nosso serviço móvel.
+2061|Luz fixa ou luz piscando?
+2062|Na maioria dos veículos, uma luz do TPMS <a>fixa</a> significa que um ou mais pneus estão abaixo da pressão recomendada. Verifique os pneus e calibre até a pressão indicada no adesivo na parte interna da porta do motorista. Uma luz que <b>pisca</b> por cerca de um minuto e depois fica acesa geralmente indica um problema no sistema, como um sensor com a bateria descarregada, um sensor danificado ou um sensor que o carro não reconhece. O manual do proprietário explica o comportamento exato do seu veículo.
+2063|Dica para o sul da Flórida: a pressão dos pneus muda com a temperatura. Uma manhã fresca depois da passagem de uma frente fria pode acender a luz, e ela pode apagar quando os pneus aquecerem. Se continuar voltando, leve para verificar.
+2064|O que nosso serviço de TPMS cobre
+2065|Leitura de cada sensor para ver quais respondem e o que informam.
+2066|Localização de perdas reais de ar — furos, válvulas com vazamento, vazamentos no talão — e encaminhamento para o <a>reparo de pneu furado</a>, se necessário.
+2067|Troca de sensores com falha e componentes da válvula.
+2068|Execução da reprogramação para que seu veículo reconheça os sensores em suas posições.
+2069|Fazemos o orçamento das peças para o seu veículo específico antes de trocar qualquer coisa.
+2070|Pneus novos, rodas novas e TPMS
+2071|Os sensores de TPMS ficam dentro da roda, por isso entram em cena sempre que os pneus são trocados. Nós os verificamos em toda <a>instalação de pneus</a>. Se você vai mudar para um novo jogo de <b>rodas</b> ou <c>rodas personalizadas</c>, os sensores precisam ser transferidos ou adicionados para que o sistema continue funcionando; planejaremos isso com você.
+2072|Feito na loja ou no seu local
+2073|O serviço de TPMS é um dos trabalhos que nossa <a>equipe móvel</a> faz no local em Broward (taxa de deslocamento de ${0}), Miami-Dade (${1}) e Palm Beach (${2}). Você também pode passar na loja em {3} West Oakland Park Blvd, Sunrise.
+2074|É seguro dirigir com a luz do TPMS acesa?
+2075|Verifique a pressão dos pneus assim que puder fazer isso com segurança. Se um pneu estiver baixo, coloque ar ou leve-o para inspeção. Se as pressões estiverem corretas e a luz continuar acesa, leve o sistema para verificação.
+2076|Vocês trocam sensores de TPMS na minha casa?
+2077|Sim. O serviço de TPMS está disponível com nossa equipe móvel em Broward, Miami-Dade e Palm Beach.
+2078|Quanto custa um sensor de TPMS?
+2079|Depende do seu veículo. Agende online ou ligue para ({0}) {1}-{2} para receber um orçamento.
+2080|Rodas personalizadas e reparo de rodas
+2081|Alinhamento de rodas em Sunrise, FL
+2082|Se o carro puxa para um lado, o volante fica torto em uma via reta ou os pneus estão se desgastando em uma das bordas, o alinhamento provavelmente está fora. A Extreme Tires faz alinhamento de rodas na nossa loja em Sunrise com equipamento de alinhamento Hunter Engineering. O alinhamento é um serviço feito somente na loja — ele exige uma rampa de alinhamento nivelada e equipamentos de medição de precisão que não podem ser levados em uma van.
+2083|Sinais de que você precisa de alinhamento
+2084|O veículo puxa para a esquerda ou para a direita quando você solta o volante em uma via plana.
+2085|O volante fica fora do centro quando você dirige em linha reta.
+2086|A borda interna ou externa de um pneu está se desgastando mais rápido que o resto.
+2087|Você bateu forte em um buraco ou no meio-fio recentemente, ou trocou peças da suspensão ou da direção.
+2088|Você acabou de comprar pneus novos e quer que se desgastem por igual desde o primeiro dia.
+2089|Obras, desvios de faixa e um ou outro buraco fundo depois de chuva forte tornam as vias do sul da Flórida mais duras para o alinhamento do que parecem.
+2090|Como funciona nosso alinhamento
+2091|Nosso técnico instala alvos em cada roda e o sistema Hunter Engineering mede os ângulos — cambagem, cáster e convergência — em relação às especificações do fabricante do veículo. Ajustamos o que está fora da faixa e mostramos as leituras de antes e depois. Se algo estiver empenado ou gasto e não puder ser ajustado à especificação, diremos o que encontramos; peças gastas da direção ou da suspensão são tratadas em <a>reparo de suspensão</a>.
+2092|Picapes elevadas e niveladas
+2093|Levantar ou rebaixar um veículo muda sua geometria. Se você vai instalar um <a>kit de elevação ou nivelamento</a>, o alinhamento depois faz parte de um trabalho bem-feito. Podemos fazer os dois na loja para que você saia com o veículo alinhado.
+2094|O desalinhamento desgasta os pneus de forma rápida e irregular. Combinar o alinhamento com <a>pneus novos</a> protege essa compra, e nossos <b>rodízios</b> grátis durante toda a vida útil de qualquer jogo de quatro pneus ajudam a manter o desgaste uniforme depois. Compre pneus no nosso <c>buscador de pneus</c>.
+2095|Visite-nos em {0} West Oakland Park Blvd, Sunrise, de segunda a sexta, {1} AM–{2} PM, e sábado, {3} AM–{4} PM.
+2096|Vocês podem fazer um alinhamento na minha casa?
+2097|Não. O alinhamento é feito somente na loja, na nossa unidade de Sunrise, com equipamento Hunter Engineering.
+2098|Preciso de alinhamento com pneus novos?
+2099|É uma boa ideia se os pneus antigos mostram desgaste irregular, se o veículo puxa para um lado ou se já faz tempo desde o último alinhamento.
+2100|Quanto custa um alinhamento?
+2101|Agende online ou ligue para ({0}) {1}-{2} e faremos o orçamento para o seu veículo.
+2102|Kits de elevação e nivelamento
+2103|Reparo de freios em Sunrise, FL
+2104|O anda e para na Oakland Park Blvd, na University Drive e em cada horário de pico da I-{0} exige muito dos freios no sul da Flórida. Quando os seus começarem a fazer barulho ou parecerem diferentes, traga o veículo à Extreme Tires em Sunrise. O reparo de freios é um serviço feito somente na loja: é feito no elevador, sem as rodas, onde nossos técnicos podem ver e medir tudo.
+2105|Sinais de alerta para levar a sério
+2106|<a>Chiado</a> ao frear — muitas pastilhas têm um indicador de desgaste que chia quando estão ficando finas.
+2107|<a>Rangido</a> — muitas vezes é metal contra metal, o que pode danificar os discos rapidamente.
+2108|<a>Vibração ou pulsação</a> no pedal ou no volante ao parar.
+2109|<a>Pedal mole ou baixo</a>, ou o veículo puxando para um lado ao frear.
+2110|Uma luz de alerta dos freios no painel.
+2111|Um pedal mole ou uma luz de alerta dos freios merece atenção imediata. Se não tiver certeza de que é seguro dirigir o veículo, ligue para ({0}) {1}-{2}.

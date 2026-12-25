@@ -1,0 +1,830 @@
+0|Saltar al contenido
+1|Ir a la página…
+2|Gomas
+3|Servicio móvil
+4|Pide una cotización
+5|Rines
+6|Servicio automotriz
+7|Servicio: Reparación de frenos
+8|Agenda una reparación
+9|Asesor de diagnóstico y mantenimiento
+10|Comercial y flotas
+11|Marcas de gomas
+12|Marca: Michelin
+13|Consejos para gomas y carros
+14|Consejo: Revisa la presión de las gomas
+15|Cupones y ofertas
+16|Financiamiento
+17|Reseñas
+18|Sobre nosotros
+19|Ubicaciones
+20|Contáctanos
+21|Noticias y galería
+22|Área de servicio
+23|Accesibilidad
+24|Mapa del sitio
+25|Página {0}
+26|Ciudad: Sunrise
+27|Ciudad: Davie
+29|Llama al ({0}) {1}-{2}
+32|Lun–Vie {0}–{1} · Sáb {2}–{3} · Dom cerrado
+34|Gomas ▾
+35|Comprar gomas
+36|Reembolsos en gomas
+37|Consejos y guías de gomas
+38|Servicios ▾
+39|Agenda y paga en línea
+40|Áreas de servicio
+41|Ofertas ▾
+42|Cupones
+43|Pide una cotización
+44|Inicio de Extreme Tires
+45|Extreme Tires, servicio móvil de gomas
+46|Más ▾
+47|Empleos · Contratando
+48|Juegos
+49|Mi cuenta
+50|Buscar en el sitio
+51|Carrito
+52|Mi cuenta
+53|Agenda ahora
+54|Agendar
+55|Menú
+56|Principal
+58|Buscar
+59|Sugerencias de búsqueda
+60|Agenda ahora
+61|Llamar
+62|Texto
+64|Tienda
+65|Servicio
+66|Agenda y paga en línea <a>Ahorra</a>
+67|Flotas
+68|Ahorra
+69|Reembolsos
+71|Nosotros
+72|Ubicación
+73|Contacto
+74|Empleos <a>Contratando</a>
+75|Consejos de gomas
+76|Galería
+77|¿Necesitas ayuda?
+78|Llama o envía un texto.
+80|Llámanos
+81|Envíanos un texto
+82|Envía una foto y recibe una cotización
+83|O elige un texto rápido
+84|Goma ponchada
+85|Precio de gomas
+86|Vengan a mí
+87|Ofertas de la casa: cambio de aceite totalmente sintético por ${0} y alineación por ${1} con {2} gomas. Ve las ofertas.
+88|Todo el año
+89|Ofertas<a/>de la casa
+90|Todos los días
+91|Busca gomas, servicios y consejos
+92|Enviamos gomas a todo el estado
+93|· A cualquier lugar de Florida
+94|Ver el mapa <a>→</a>
+95|Fachada de Extreme Tires en Sunrise con dos Jeeps elevados al frente
+96|Ver con sonido
+97|Abre el video completo en YouTube
+98|Pausar el video de fondo
+99|Gomas y servicio. En el taller o en tu puerta. Sunrise, FL.
+100|Encuentra gomas para tu vehículo
+101|Existencias y precios en vivo, con instalación en el taller o en tu puerta.
+102|Buscar por
+103|Por vehículo
+104|Por medida de goma
+105|Año
+106|Selecciona…
+107|Marca
+108|Otro / no está en la lista
+109|Modelo
+110|Versión
+111|No estoy seguro / cualquier versión
+112|Buscar gomas
+113|Ancho
+114|Relación de aspecto
+115|Rin (pulg.)
+116|Tu medida
+117|Elige tu medida
+118|Buscar esta medida
+119|¿No sabes tu medida? Está impresa en el costado de la goma, así: {0}R{1}.
+120|Por qué Extreme Tires
+122|{0} reseñas en Google
+124|Engineering, equipo de alineación
+125|Marcas de gomas, de Goodyear a Nitto
+126|Condados que atendemos: Broward, Miami-Dade, Palm Beach
+127|Ofertas de la casa
+128|Nueva tienda en línea
+129|Renueva tus
+130|rines
+131|Más de {0} marcas <a>★</a> Extreme Tires
+132|Hechos para <a>destacar</a>
+133|Ahora en línea
+134|Busca por vehículo o medida. Nuestro equipo confirma que te sirvan antes de pedir cualquier cosa.
+135|Comprar rines →
+136|Nuevas
+137|gomas
+138|Las mejores marcas <a>★</a> Extreme Tires
+139|Gomas para <a>todo camino</a>
+140|Busca por vehículo o medida. Enviamos gomas a cualquier lugar de Florida.
+141|Comprar gomas →
+142|Tiempo limitado
+143|Especial
+144|de primavera
+145|Termina el {0} de mayo <a>★</a> Extreme Tires
+146|<a>Rotación</a> de gomas
+147|GRATIS
+148|Con {0} gomas nuevas
+149|Gratis cuando corresponda, cada {0}–{1} millas. En las visitas móviles se aplica el cargo de servicio móvil.
+150|Obtener la oferta →
+151|Ofertas
+152|de la casa
+153|Todos los días <a>★</a> Extreme Tires
+154|<a>Cambio de aceite</a> totalmente sintético
+155|Hasta {0} cuartos
+156|Nuestro precio de la casa de todos los días. Solo vehículos elegibles; se aplican exclusiones.
+157|Agenda tu cita →
+158|<a>Alineación</a> de ruedas
+159|Con la compra de <a>{0} gomas</a>, en la mayoría de los vehículos.
+160|Agradecimiento a los héroes
+161|Oferta
+162|para héroes
+163|Militares <a>★</a> Primeros respondedores
+164|Nuestros héroes <a>ahorran</a>
+165|DE DESCUENTO
+166|Gracias
+167|En compras de ${0} o más. Actívalo con tu identificación.
+168|Activar Hero Pass →
+169|Oferta anterior
+170|Oferta siguiente
+180|Comprar gomas
+182|Mapa de Florida con los almacenes de envío de Extreme Tires en Miami, West Palm Beach, Fort Myers, Tampa, Orlando, Jacksonville, Tallahassee y Pensacola
+187|Gomas y rines en existencia
+188|Disponible ahora
+197|Cotiza y agenda
+198|Agenda en <a>{0} segundos.</a>
+199|Cinco toques rápidos. Elige un horario de llegada y confirmamos la hora por teléfono. Recibes un texto cuando tu técnico va en camino, y el precio final antes de empezar.
+200|Precio final antes de empezar, sin cargos sorpresa
+201|Avisos por texto desde la reserva hasta "el técnico va en camino"
+202|¿Traes tus propias gomas? También las instalamos
+203|Compra ahora y paga después con financiamiento de Kafene
+204|Vans de servicio de Extreme Mobile Tires estacionadas al atardecer frente al horizonte de Miami
+205|Paso {0} de {1}
+206|Dónde
+207|¿Dónde hacemos <a>el trabajo?</a>
+208|En mi ubicación<a>Casa, trabajo o carretera</a>
+209|En el taller de Sunrise<a>{0} W Oakland Park Blvd</a>
+210|← Atrás
+211|Siguiente
+212|Envía una foto de tu goma y recibe una cotización
+213|Toma una foto de la medida en el costado o del daño y envíala. Te respondemos con opciones y un precio.
+214|Nuevo: agenda y paga en línea
+215|Paga en línea. Ahorra frente al precio en el taller.
+216|Elige el servicio, el día y el horario, y paga de forma segura con tarjeta. El precio en línea es más bajo que en el mostrador, y la mayoría de los servicios incluyen un extra gratis por agendar en línea.
+217|Cambio de aceite sintético
+218|Precio en el taller ${0}
+219|+ revisión gratis de la presión de las gomas
+220|Agendar →
+221|Alineación de ruedas
+222|Desde
+223|En el taller desde ${0}
+224|+ rotación de gomas gratis · Equipo Hunter
+225|Rotación de gomas
+226|+ revisión de presión gratis · también móvil
+227|Paquete de cuidado de gomas
+228|Rotación + balanceo de las {0} + revisión de TPMS (hasta {1} pulg.)
+229|Agregar →
+230|Ver todos los servicios en línea
+231|Precios en línea por vehículo, más impuestos. La alineación se hace solo en nuestro taller de Sunrise. El servicio móvil agrega un cargo por viaje según tu condado.
+232|Servicio automotriz
+233|¿Con qué necesitas ayuda?
+234|Elige un servicio para agendarlo o pedir una cotización. ¿No sabes qué falla? Describe los síntomas y nuestro equipo te dirá el siguiente paso.
+235|Agenda una reparación
+236|Reparación de frenos
+237|Servicio de rines personalizados
+238|Kits de elevación
+239|Cambios de aceite
+240|Reparación de suspensión
+241|Alineación de ruedas
+242|ETA, sigue a tu técnico
+243|Balanceo de gomas
+244|Instalación de gomas
+245|Reparación de gomas
+246|Rotación de gomas
+247|Servicio de TPMS
+248|Ayuda con vehículo cerrado
+249|Arranque de batería
+250|Compra ahora, paga después
+251|Reservas, agenda una visita
+252|Ofertas actuales
+253|Especiales en gomas, especiales en servicios y reembolsos del fabricante. Pregunta en el taller qué ofertas están activas para tu vehículo.
+254|Rotación de gomas con {0} gomas nuevas
+255|Gratis cuando corresponda, cada {0}–{1} millas, en nuestro taller. En las visitas móviles se aplica el cargo de servicio móvil. Termina el {2} de mayo de {3}.
+256|Obtener la oferta
+257|Cambio de aceite totalmente sintético
+258|Hasta {0} cuartos. Nuestro precio de la casa de todos los días. Solo vehículos elegibles; se aplican exclusiones.
+259|Agéndalo
+260|Alineación de ruedas con {0} gomas
+261|Con la compra de {0} gomas, en la mayoría de los vehículos.
+262|${0} de descuento
+263|Militares y primeros respondedores
+264|En compras de ${0} o más. Activa tu código en línea con Hero Pass. En el taller, trae tu identificación u otra prueba de servicio. Los reembolsos del fabricante están en nuestra <a>página de reembolsos</a>.
+265|Activar Hero Pass
+266|Compra ahora, paga después
+267|Financiamiento de arrendamiento con opción a compra para gomas, rines y servicio a través de Kafene.
+269|Solicita financiamiento
+270|Servicio móvil de gomas: vive la comodidad
+271|Servicio móvil de gomas. Vive la comodidad. Olvídate de la sala de espera: nuestra van de servicio lleva las gomas, la balanceadora y el técnico a tu casa, oficina o lugar de trabajo. {0} Cuéntanos el vehículo y el problema, con una cotización en línea o una llamada al ({1}) {2}-{3}. {4} Elige la hora y el lugar: casa, trabajo o al lado de la carretera. {5} Instalamos, balanceamos y listo: instalación, balanceo, reparaciones y cambios de aceite en el lugar.
+272|Revisa mi ZIP y agenda servicio móvil
+273|Solo en Extreme
+274|Instalación móvil hoy. Alineación en el taller cuando te convenga.
+275|Las vans que solo dan servicio móvil no pueden alinear tus ruedas, y las cadenas no van a donde estás. Nosotros hacemos ambas cosas, para que las gomas nuevas se desgasten parejo desde el primer día.
+276|Agenda el combo
+277|Servicios solo móviles
+278|Instalación en tu puerta
+279|Sin alineación
+280|Alineación Hunter en Sunrise
+281|Elevación, rines y servicio completo
+285|Déjanos una reseña en Google
+286|<a>Lo que mencionan los clientes</a>Los precios, la rapidez, el personal amable, el servicio móvil y el trabajo de elevación y rines son lo que más aparece en las reseñas públicas.
+287|<a>Lee lo más reciente en Google</a>Ve las reseñas recientes y las respuestas del dueño en nuestro Perfil de Negocio de Google.
+288|<a>Deja una reseña</a>¿Te hicimos un trabajo? Cuéntales a otros conductores del sur de Florida cómo te fue.
+289|Elevación y nivelación: ármalo aquí
+290|Elevación y nivelación, ármalo aquí. Cada kit indica su tiempo de instalación por adelantado. Kit de nivelación: {0} a {1} horas. Elevación de {2} a {3} pulgadas: {4} a {5} horas. Elevación de {6} a {7} pulgadas, incluye alineación con equipo Hunter: {8} a {9} horas. Paquete de gomas y rines, montado, balanceado y con ajuste verificado: {10} a {11} horas.
+291|Cotiza mi proyecto
+292|Galería · @extremetires
+293|Recién salido del taller
+294|Los reels más nuevos de @extremetires. Toca cualquiera para verlo en Instagram.
+295|Ver la galería completa
+296|Síguenos en Instagram
+297|Filtrar la galería
+298|Todo
+300|Fotos de clientes
+301|Mira a quién encontramos debajo del papel de regalo. 🎄 Feliz Navidad de parte de todo el equipo de Extreme Tires. Gracias po
+302|Hasta Santa se hace una alineación antes de la gran noche. 🎅 Este año cambió los renos por un Porsche rojo, así q
+303|Hasta Santa tiene que hacer una visita de último minuto a Publix antes de Navidad. 😂🎅🏼 Pero antes de recorrer el
+304|¿🦆 o disco de freno? 🤣 Esta es tu señal para venir a revisar tu carro. - - - 📍{0} West Oakland Park Blvd, Sunrise,
+305|El dado de {0}mm tiene dos trabajos: apretar tornillos y desaparecer sin dejar rastro. 😂🔧 - - - 📍{1} West Oakland Park
+306|Últimos reels de @extremetires. Toca uno para verlo en Instagram.
+307|Etiqueta tu proyecto con <a>#extremetires</a> para aparecer aquí
+308|Flotas y comercial
+309|Vans, camiones de caja, remolques y RV. Servicio en el lugar según tu horario. Pregunta por las cuentas de flota.
+310|Cotiza tu flota
+311|Preguntas
+312|Preguntas frecuentes del servicio móvil de gomas
+313|¿De verdad vienen a donde estoy?
+314|Sí. Nuestro equipo móvil instala, balancea y repara gomas en tu casa, oficina o lugar de trabajo en los condados de Broward, Miami-Dade y Palm Beach. Pide una cotización y elige "servicio móvil en mi ubicación".
+315|¿Qué pueden hacer en el lugar?
+316|Instalación de gomas, balanceo, reparación de gomas y cambios de aceite. Las alineaciones, los frenos y la suspensión se hacen en el taller de Sunrise con equipo Hunter Engineering.
+317|¿Puedo pagar a plazos?
+318|Sí. El financiamiento de arrendamiento con opción a compra a través de Kafene cubre gomas, rines y servicio. Solicítalo en línea en unos minutos.
+319|¿Cuál es el horario del taller?
+320|Lunes a viernes de {0} AM a {1} PM, sábado de {2} AM a {3} PM, domingo cerrado. {4} West Oakland Park Blvd, Sunrise, FL {5}.
+321|Recibe primero las ofertas de gomas
+322|Cupones, reembolsos y rines nuevos por texto o correo electrónico.
+323|La frecuencia de los mensajes varía.
+324|Número de celular
+325|Correo electrónico
+326|tu@correo.com
+327|Unirme
+328|Términos
+329|Los correos reciben nuestro mensaje de bienvenida de inmediato. Los textos empiezan con un mensaje de confirmación. Responde STOP en cualquier momento.
+330|Ruta de navegación
+331|Gomas para tu vehículo
+332|Compra por vehículo o por la medida del costado de tu goma, con existencias y precios en vivo de nuestro distribuidor. Instalación en nuestro taller de Sunrise o con nuestra van móvil en tu casa.
+333|Cupones de gomas
+334|Reembolsos en gomas
+336|Encuentra gomas que te sirvan
+337|Escribe la medida del costado de tu goma: ancho, relación de aspecto y medida del rin, así: {0} {1} R{2}.
+338|Buscar gomas por
+339|Por medida
+340|Submodelo
+341|Cualquier submodelo
+342|Escanea tu goma o la etiqueta de la puerta
+343|Diámetro del rin
+344|Filtros
+345|Ordenar: Destacados
+346|Precio: de menor a mayor
+347|Precio: de mayor a menor
+348|Marca A–Z
+349|Borrar todo
+350|Los filtros aparecen cuando cargan los resultados.
+351|Mostrar resultados
+352|Cargando precios de gomas en vivo…
+353|Resultados de gomas
+354|Cargar más
+355|Los precios y las existencias vienen de nuestro distribuidor y pueden cambiar. En el pago ves tu precio final antes de pagar, y nuestro equipo confirma el ajuste antes de instalar.
+356|Cerrar detalles
+357|Cerrar
+358|¿Compras {0} gomas? Agrega una alineación de ruedas por ${1}.
+359|Para un carro, SUV pequeña o camioneta / SUV mediana. El precio de oferta aparece automáticamente en el pago cuando tu carrito tiene {0} gomas. La alineación se hace en nuestro taller de Sunrise con equipo Hunter.
+360|Agregar alineación: carro / SUV pequeña
+361|Agregar alineación: camioneta / SUV mediana
+362|Las rotaciones son gratis de por vida con cualquier juego de cuatro gomas que nos compres.
+363|¿Traes tus propias gomas?
+364|Montaje y balanceo en línea desde ${0} por goma
+365|Todos los servicios que puedes agendar y pagar en línea
+366|Paquetes de gomas + rines
+367|Montados, balanceados y con el ajuste verificado para tu vehículo, con kits de elevación y nivelación instalados en la misma visita.
+368|Mira primero cómo se ven
+369|Prueba acabados, medidas y estilos en nuestra vista previa de rines; luego nuestro equipo confirma el ajuste exacto para tu vehículo.
+370|Ajuste garantizado
+371|Offset, patrón de tornillos y espacio libre verificados para tu proyecto, elevado u original.
+372|Docenas de marcas de rines
+373|Fuel, KMC, XD, American Racing y más. Pregunta por lo que no veas en la lista.
+374|Cotiza un paquete
+375|Agenda o contáctanos
+376|Listos cuando tú lo estés
+377|Agenda en {0} segundos, o llama y habla con una persona real.<a/>Lun–Vie {1}–{2} · Sáb {3}–{4}.
+378|Agenda en {0} segundos
+379|Pide una cotización
+380|Extreme Tires · Servicio móvil
+381|Una mejor cotización empieza con los datos correctos.
+382|Comparte algunos datos de tu vehículo y de dónde estás para que nuestro equipo te dé una cotización más precisa con menos idas y vueltas.
+383|Gomas, rines y servicio automotriz
+384|Servicio móvil en tu ubicación
+385|Precios confirmados por nuestro equipo
+386|Compra ahora y paga después, disponible
+387|Pasos de la cotización
+388|Vehículo
+389|Cuándo
+390|Tú
+391|Paso {0} de {1}: Dónde
+392|¿A dónde debe ir la van?
+393|¿A dónde debe ir la van? (dirección)
+394|Empieza a escribir tu dirección
+395|Código postal (ZIP)
+396|ZIP de {0} dígitos
+397|Cargo por viaje móvil: Broward ${0} · Miami-Dade y Palm Beach ${1} · ${2} en nuestro taller de Sunrise
+398|Prefiero servicio móvil en mi ubicación
+399|Paso {0} de {1}: Vehículo
+400|Tu vehículo
+401|Medida de goma (opcional)
+402|Como {0}R{1}, impresa en el costado de la goma
+403|Color del vehículo (opcional)
+404|p. ej., blanco, negro, plateado
+405|Paso {0} de {1}: Servicio
+406|Elige uno o más. ¿No estás seguro? Sigue adelante y descríbelo al final.
+407|Mantenimiento de flotas
+408|Servicio para tractocamiones
+409|Servicio para cortadoras de césped
+410|Servicio para minicargadoras
+411|¿Qué está pasando?
+412|Goma ponchada, fuga o daño
+413|Necesito gomas nuevas o precios
+414|Vibración, balanceo o rotación
+415|Vehículo cerrado o batería muerta
+416|Paso {0} de {1}: Cuándo
+417|Elige un día y una hora
+418|Día
+419|Mes anterior
+420|{0} de diciembre
+421|Mes siguiente
+422|Sáb, {0} de diciembre
+423|Lun, {0} de diciembre
+424|Mar, {0} de diciembre
+425|Mié, {0} de diciembre
+426|Jue, {0} de diciembre
+427|Lun–Vie {0} am–{1} pm · Sáb {2} am–{3} pm · Dom cerrado. ¿Lo necesitas hoy? Llama al ({4}) {5}-{6}.
+428|Hora
+429|Mañana ({0} am a mediodía)
+430|Mediodía (de mediodía a {0} pm)
+431|Tarde ({0} a {1} pm)
+432|Tu horario: <a>Sáb {0} dic, mañana ({1} am a mediodía)</a>
+433|Elige el día que prefieras y un horario. Esto es una solicitud: confirmamos la hora exacta por teléfono.
+434|Paso {0} de {1}: Tus datos
+435|¿A quién debemos contactar?
+436|Nombre
+437|Escribe tu nombre
+438|Apellido
+439|Escribe tu apellido
+440|Número de teléfono
+441|Escribe tu número
+443|Escribe tu correo electrónico
+444|Datos del vehículo y del servicio
+445|Año/marca/modelo del vehículo, medida de goma, síntomas o servicio que necesitas
+446|¿Cómo supiste de nosotros? (opcional)
+447|Elige una opción
+448|Búsqueda en Google
+452|Amigo / familiar
+453|Pasé por el taller
+454|Otro
+455|Acepto que me llamen o me envíen textos sobre esta solicitud.
+456|Este sitio está protegido por reCAPTCHA y se aplican la <a>Política de privacidad</a> y los <b>Términos del servicio</b> de Google.
+457|Atrás
+458|Siguiente: Vehículo
+459|Enviar mi solicitud de cita
+460|Tu solicitud inicia una conversación sobre la cotización. Nuestro equipo confirmará los precios y las recomendaciones de servicio.
+461|Servicio móvil de gomas
+462|Nuestra van lleva las gomas, la balanceadora de alta velocidad y un técnico de Extreme a tu casa, oficina o lugar de trabajo. Tú sigues con tu día.
+463|¿Llegamos a tu zona?
+464|Tu código ZIP
+465|Revisar
+466|Lo que hacemos en el lugar
+467|Lo que hacemos en el lugar: instalación de gomas ({0} a {1} minutos), balanceo de alta velocidad ({2} a {3} minutos), reparaciones y asistencia en carretera ({4} a {5} minutos) y cambios de aceite ({6} a {7} minutos).
+468|Cómo funciona el servicio móvil
+469|Elige un día y un horario de llegada en línea, por texto o por teléfono. Confirmamos la hora exacta por teléfono.
+470|Recordatorio
+471|Un texto la tarde anterior, con lo que necesita tu lugar de estacionamiento.
+472|En camino
+473|Un texto con el nombre de tu técnico cuando la van sale hacia ti.
+474|Listo
+475|El recibo y un enlace rápido para dejar una reseña, por texto, al terminar el trabajo.
+476|Área de servicio
+477|Ciudades que cubrimos
+478|Servicio móvil en los condados de Miami-Dade, Broward y Palm Beach, desde Homestead hasta West Palm Beach y más allá. Toca tu ciudad para ver los detalles.
+479|Condado de Miami-Dade
+480|Condado de Broward
+481|Condado de Palm Beach
+482|Rines personalizados, con el ajuste correcto
+483|Busca rines en existencia en vivo por vehículo o medida, mira cómo se ven y luego nuestro equipo confirma el ajuste para tu vehículo.
+484|Cotiza un paquete de rines
+485|Comprar rines
+486|Prueba el visualizador
+487|Compra rines por medida
+488|Elige un diámetro, ancho o patrón de tornillos para ver los rines que nuestro distribuidor tiene en existencia. Nuestro equipo confirma el ajuste antes de pedir cualquier cosa.
+489|Buscar rines por
+490|Buscar rines
+491|Diámetro
+492|Cualquiera
+493|Patrón de tornillos
+495|Cargando precios de rines en vivo…
+496|Resultados de rines
+497|Los precios y las existencias vienen de nuestro distribuidor y pueden cambiar. Nuestro equipo confirma tu precio final, el ajuste y la instalación antes de pedir cualquier cosa.
+498|Visualizador de rines
+499|Míralo antes de comprarlo
+500|Elige un tipo de vehículo y prueba acabados, medidas y estilos.
+501|Rin Fuel Flux en negro brillante
+502|Negro brillante · {0}" · Rayos divididos
+503|En la imagen: Fuel Flux en negro brillante. Disponible en catálogo en {0}, {1} y {2} pulgadas. Confirmamos existencias y ajuste antes de pedir.
+504|Tipo de vehículo
+505|Camioneta
+507|Carro
+508|En una camioneta, los rines y gomas más grandes suelen ir con un kit de nivelación o de elevación. La capacidad de carga importa.
+509|Acabado
+510|Negro brillante
+511|Acabado del rin
+512|Maquinado
+513|Bronce
+514|Aspecto cromado
+515|Gris mate
+516|{0} pulgadas
+517|Diámetro del rin en pulgadas
+518|Estilo
+519|Rayos divididos
+520|Estilo del rin
+521|{0} rayos
+522|Malla
+523|Clásico
+524|Cotiza este estilo
+525|Opciones de financiamiento
+526|Marcas de rines
+527|Docenas de marcas de rines para elegir
+528|Pregunta a nuestro equipo por cualquier rin que no veas en la lista.
+529|¿Buscas otra marca?
+530|Dinos qué rin quieres y revisaremos medidas y acabados.
+531|Una visita y sales listo para rodar
+532|Un paquete combina tus rines con las gomas adecuadas para que todo se monte, se balancee y se revise junto.
+533|Elige el rin
+534|Escoge un estilo, acabado y diámetro. Nuestro equipo confirma que sea adecuado para tu vehículo.
+535|Los rines más grandes suelen llevar una goma de perfil más bajo, con una medida que mantiene el diámetro total cerca del original.
+536|Montaje y balanceo
+537|Las gomas se montan en los rines y se balancean como conjunto, y nos encargamos de los sensores TPMS.
+538|Instalación y revisión
+539|Las ruedas se montan en el vehículo, las tuercas se aprietan al torque especificado y se revisa el ajuste.
+540|Revisión de ajuste
+541|Lo que revisamos antes de montar un rin
+542|Un rin que parece correcto puede rozar, no librar los frenos o quedar torcido. Esto es lo que revisa nuestro equipo. Es una guía general, no una garantía para ningún rin en particular.
+543|{0} · Patrón de tornillos
+544|La cantidad de tornillos y el círculo en el que van, escrito así: {0}x{1}. Tiene que coincidir exactamente con el vehículo.
+545|{0} · Offset
+546|La distancia entre la cara de montaje del rin y su línea central, en milímetros. Determina cuánto sobresalen o se meten el rin y la goma.
+547|{0} · Espacio libre
+548|Espacio para los cálipers de freno, las piezas de suspensión y los guardafangos con el volante girado al tope y la suspensión en todo su recorrido, sobre todo con gomas más anchas o una elevación.
+549|{0} · Orificio central y carga
+550|El orificio central debe encajar en la maza, y el rin y la goma deben tener capacidad para el peso del vehículo.
+551|Aquí no se hace ninguna promesa hasta que el taller escriba los términos.
+552|¿Lo quieres más grande?
+553|Eleva o nivela, y luego ajusta los rines
+554|Los rines y gomas más grandes suelen ir de la mano con un kit de elevación o de nivelación. Podemos planear ambos juntos.
+555|Kits de elevación y nivelación
+556|Servicio de rines personalizados
+557|Preguntas frecuentes sobre rines
+558|¿Puedo ponerle cualquier rin a mi vehículo?
+559|No. El patrón de tornillos, el offset, el orificio central y el espacio libre tienen que ser compatibles con tu vehículo. Por eso nuestro equipo revisa el ajuste antes de pedir.
+560|¿Los rines más grandes cambian mis gomas?
+561|Sí. Un rin más grande suele llevar una goma con el costado más bajo. La meta es mantener el diámetro total de la goma cerca del original para que el velocímetro y la relación de marchas sigan siendo precisos.
+562|¿Mis sensores TPMS funcionarán con rines nuevos?
+563|Muchas veces los sensores se pueden pasar a los rines nuevos o reemplazar. Nuestro equipo te explicará las opciones cuando pidas una cotización.
+564|Hay financiamiento de arrendamiento con opción a compra a través de Kafene. Los términos los fija el proveedor; consulta la <a>página de financiamiento</a> para saber cómo solicitarlo.
+565|Servicio automotriz, en el taller o en tu casa
+566|Algunos trabajos los hacemos donde estás. Los demás se hacen en nuestro taller de Sunrise.
+567|Agenda una reparación
+568|¿No sabes qué necesitas?
+569|Móvil
+570|En tu ubicación
+571|Nuestra van va a tu casa, oficina o lugar de trabajo en los condados de Broward, Miami-Dade y Palm Beach.
+572|Revisar mi ZIP
+573|Móvil + taller
+574|Gomas nuevas o usadas, montadas y balanceadas en el taller o en tu casa.
+575|Detalles →
+576|Reparamos gomas ponchadas y fugas lentas con parche, también en la carretera.
+577|Desgaste parejo y mayor duración con la rotación regular, en el taller o en tu ubicación.
+578|Sensores de presión de las gomas escaneados, reiniciados o reemplazados.
+579|Solo móvil
+580|¿Te quedaste fuera del vehículo? Nuestro equipo móvil va a donde estás.
+581|¿Batería muerta? Vamos a donde estás y te pasamos corriente.
+582|Balanceo de alta velocidad para reducir la vibración.
+583|Cambios de aceite y filtro en tu ubicación o en el taller.
+584|En el taller de Sunrise
+585|{0} West Oakland Park Blvd. Las alineaciones se hacen con equipo Hunter Engineering. El taller también hace todos los servicios de arriba.
+586|Horario y cómo llegar
+587|Solo en el taller
+588|Alineación de ruedas
+589|Alineación Hunter Engineering para proteger tus gomas y la dirección.
+590|Pastillas, discos, cálipers y líquido, inspeccionados y explicados.
+591|Amortiguadores, struts y piezas de dirección revisados y reemplazados.
+592|Rines personalizados
+593|Búsqueda de rines, revisión de ajuste y paquetes de gomas + rines.
+594|Kits de elevación y nivelación
+595|Kits de nivelación y elevación instalados en el taller de Sunrise.
+596|La lista completa
+597|Más de lo que hacemos
+598|Desde aire acondicionado y mecánica hasta proyectos personalizados, iluminación, bocinas de tren y servicio para flotas, tractocamiones, cortadoras de césped y minicargadoras.
+599|Reparación de aire acondicionado
+600|Diagnóstico y reparación para carros, camionetas y más.
+601|Mecánica general
+602|Servicio de rutina, diagnóstico y reparaciones.
+603|Pintura de cálipers
+604|Pintura personalizada de cálipers en cualquier color.
+605|Reparación de rines
+606|Reparamos raspones de acera, dobleces y daños en la superficie.
+607|Proyectos personalizados
+608|Desde equipamiento todoterreno hasta vehículos listos para exhibición.
+609|Iluminación personalizada
+610|LED, luces bajo el chasis, rock lights y equipos completos.
+611|Bocinas de tren
+612|Sistemas de bocina potentes y duraderos con instalación a la medida.
+613|Mejoras para carritos de golf
+614|Elevación, rines, gomas, iluminación y mejoras de rendimiento.
+615|Servicio programado y reparaciones, desde carros y camionetas hasta tractocamiones.
+616|Gomas, mantenimiento y reparaciones para tractocamiones.
+617|Gomas, mantenimiento y reparación para cortadoras de césped comerciales y residenciales.
+618|Gomas, mantenimiento y reparaciones para equipo compacto.
+619|<a>Asesor de mantenimiento</a>Escribe tu millaje para ver una lista general de lo que debes preguntar.
+620|<a>Guía de luces del tablero</a>Lo que suelen significar las luces de advertencia comunes, en lenguaje sencillo.
+621|<a>Agenda una reparación</a>Elige tus servicios, el día y el horario de llegada.
+622|Móvil más taller
+623|Gomas en tu puerta. Alineación en el taller.
+624|Instala las gomas nuevas donde estás y luego trae el vehículo para una alineación, así se desgastan parejo. Dínoslo en una sola solicitud y lo coordinamos.
+625|Agenda el combo
+626|Instalación de gomas
+627|Balanceo
+628|Reparaciones y asistencia en carretera
+629|Cambios de aceite
+630|En el taller
+631|Alineación Hunter
+632|Frenos y suspensión
+633|Toda la lista del servicio móvil
+634|Preguntas frecuentes sobre servicio automotriz
+635|¿Qué servicios pueden hacer en mi ubicación?
+636|Instalación de gomas, balanceo de alta velocidad, reparación de gomas también en la carretera y cambios de aceite. Todo lo demás se hace en el taller de Sunrise.
+637|¿Necesito una cita?
+638|Puedes pedir un horario en línea o llamar al ({0}) {1}-{2}. Cuéntanos qué pasa y nuestro equipo confirmará qué funciona.
+639|¿Dónde está el taller y cuándo abre?
+640|{0} West Oakland Park Blvd, Sunrise, FL {1}. Lunes a viernes de {2} AM a {3} PM, sábado de {4} AM a {5} PM, domingo cerrado.
+641|¿Cómo sé cuánto costará una reparación?
+642|Pide una cotización con tu vehículo y los síntomas. Nuestro equipo confirma el precio antes de empezar el trabajo.
+643|Dinos dónde, qué y cuándo. Nuestro equipo confirma por teléfono. ¿Quieres un precio primero? <a>Pide una cotización</a>.
+644|Pasos para agendar
+645|¿Dónde hacemos el trabajo?
+646|Elige el taller de Sunrise o pide que nuestra van vaya a donde estás. El servicio móvil cubre los servicios de la van; todo lo demás se hace en el taller.
+647|En mi ubicación<a>Servicio con van móvil</a>
+648|En el taller, puedes
+649|Forma de entrega
+650|Voy a esperar
+651|Voy a dejar mi vehículo
+652|Si puedes esperar o debes dejarlo depende del trabajo. El taller te lo confirmará.
+653|Dirección
+654|Elige tu dirección de la lista y completamos el ZIP.
+655|Lo que necesita tu lugar
+656|Unos {0} pies libres alrededor del vehículo
+657|Suelo plano y firme (entrada, estacionamiento o garaje)
+658|Llaves disponibles y los seguros de los rines dentro del carro
+659|Para tener listas las piezas y gomas correctas.
+660|¿Qué hay que hacer?
+661|Elige uno o más. ¿No estás seguro? Elige el más parecido y descríbelo al final.
+662|¿Cuándo te conviene?
+663|Horario
+664|¿Cómo te contactamos?
+665|Tu solicitud
+666|La mejor forma de contactarte
+667|Preferencia de contacto
+668|Nombre
+669|Nombre y apellido
+670|Teléfono
+671|(opcional)
+672|tu@ejemplo.com
+673|¿Algo que debamos saber?
+674|Síntomas, ruidos, medida de goma, si está elevado o nivelado, etc.
+675|Esto es una solicitud, no una cita confirmada. Nuestro equipo confirmará contigo el día y la hora. ¿Lo necesitas antes? Llama al <a><b>({0}) {1}-{2}</b></a>.
+676|Centro de diagnóstico y asesor de mantenimiento
+677|Una lista según tu millaje y una guía en lenguaje sencillo sobre las luces del tablero. Son guías, no diagnósticos.
+678|Secciones del asesor
+679|Asesor de mantenimiento
+680|Centro de diagnóstico
+681|Millaje actual
+682|p. ej., {0}
+683|¿Cómo se maneja la mayor parte del tiempo?
+684|Sobre todo autopista
+685|Velocidad constante, viajes más largos
+686|Arranca y para
+687|Tráfico, viajes cortos, calor
+688|Remolque o todoterreno
+689|Cargas, tierra, caminos difíciles
+690|Crear mi lista
+691|Solo intervalos generales. Sigue siempre primero el manual del propietario.
+692|Escribe tu millaje y elige cómo manejas para ver una lista de lo que debes preguntar.
+693|<a>La seguridad primero.</a> Si se enciende una luz junto con humo, olor a quemado, un ruido fuerte, un pedal de freno blando o el vehículo se maneja diferente, detente donde sea seguro y pide ayuda. Esta guía no puede decirte si es seguro seguir manejando.
+694|Luces del tablero
+695|Lo que suele significar la luz
+696|Los colores varían según el vehículo, así que revisa el manual del propietario. Por regla general, rojo significa detenerte de forma segura y pedir ayuda, y ámbar o amarillo significa hacerlo revisar pronto.
+697|Luz de revisar el motor (check engine)
+698|Ámbar · hazlo revisar pronto
+699|Lo que suele significar
+700|La computadora del motor guardó una falla, por lo general relacionada con las emisiones o el rendimiento del motor. La luz por sí sola no puede decir qué pieza es el problema.
+701|Una luz fija suele significar que debes hacerlo revisar pronto. Una tapa de gasolina floja o faltante es una causa común y sencilla en algunos vehículos, así que revisa que esté bien apretada.
+702|Qué hacer
+703|Si la luz está fija y el vehículo se maneja con normalidad, planea una inspección pronto.
+704|Si la luz parpadea, o el motor funciona de forma irregular o pierde potencia, baja la velocidad, detente donde sea seguro y pide ayuda. Una luz que parpadea suele indicar algo más serio.
+705|No la ignores durante semanas. Los problemas pequeños pueden convertirse en reparaciones más grandes.
+706|<a>Pide siempre que un técnico lo inspeccione.</a> Una luz indica que algo necesita revisión, no cuál es la reparación.
+707|Agenda una inspección
+708|Luz de presión de las gomas (TPMS)
+709|Ámbar · revisa tus gomas
+710|Una o más gomas tienen poco aire, o el sistema de monitoreo de presión tiene una falla. Si la luz parpadea cerca de un minuto y luego queda fija, suele indicar que la falla está en el sistema.
+711|Revisa las cuatro gomas con un medidor cuando estén frías. Compara con la presión de la etiqueta del marco de la puerta, no con el número en la goma.
+712|Agrega aire si hace falta. La luz suele apagarse después de manejar una distancia corta.
+713|Si una goma está muy baja, se ve desinflada o sigue perdiendo aire, no sigas manejando con ella. Haz que la inspeccionen.
+714|Si la luz sigue encendida con la presión correcta, puede que un sensor necesite atención.
+715|Luz de advertencia de frenos
+716|Rojo · trátalo como urgente
+717|Esta luz puede significar que el freno de estacionamiento sigue puesto, que el líquido de frenos está bajo o que hay un problema en el sistema de frenos.
+718|Asegúrate de que el freno de estacionamiento esté completamente suelto.
+719|Si la luz sigue encendida, o el pedal se siente blando, baja demasiado o el vehículo tarda más en detenerse, no sigas manejando. Detente en un lugar seguro y pide ayuda.
+720|No sigas rellenando el líquido y manejando. El líquido de frenos bajo puede indicar una fuga o pastillas gastadas, y hay que inspeccionarlo.
+721|Luz de batería / carga
+722|Rojo · tiempo de manejo limitado
+723|El sistema de carga no mantiene la batería cargada. La causa puede ser el alternador, una correa, una conexión o la batería.
+724|El vehículo quizás solo funcione poco tiempo con la batería. Apaga los accesorios como la radio y el aire acondicionado.
+725|Ve directo a un lugar seguro o a un taller. Evita apagar el motor, porque puede que no vuelva a encender.
+726|Si también oyes un chirrido o sube la temperatura del motor, detente y pide ayuda.
+727|Luz de presión de aceite
+728|Rojo · detente de forma segura
+729|El motor no recibe suficiente presión de aceite. Puede ser aceite bajo o un problema más serio, y un motor sin presión de aceite puede arruinarse rápido.
+730|Detente donde sea seguro y apaga el motor.
+731|Espera unos minutos y revisa el nivel de aceite con la varilla.
+732|Si el aceite está bajo, agregar el aceite correcto puede ayudar, pero todavía hay que encontrar la causa. Si la luz sigue encendida, no manejes. Pide una grúa para el vehículo.
+733|Luz de ABS
+734|Ámbar · los frenos aún funcionan
+735|El sistema de frenos antibloqueo detectó un problema. Los frenos normales suelen seguir funcionando, pero la función antibloqueo quizás no.
+736|Maneja con cuidado y deja más distancia para frenar, sobre todo en calles mojadas.
+737|Si la luz de ABS está encendida junto con la luz roja de frenos, trátalo como urgente y pide ayuda.
+738|Haz inspeccionar el sistema pronto. Un sensor de velocidad de rueda dañado es una de varias causas posibles.
+739|¿Luz encendida y no sabes qué es?
+740|Haz que un técnico lo inspeccione. Una luz de advertencia es un punto de partida, y la causa solo se encuentra con pruebas en el vehículo.
+741|Bueno saberlo
+742|Antes de confiar en una guía
+743|¿Esto es un diagnóstico?
+744|No. Estas páginas explican lo que suelen significar las luces y los intervalos. Un técnico tiene que inspeccionar y probar el vehículo para encontrar la causa real.
+745|¿Qué programa de mantenimiento debo seguir?
+746|El manual del propietario. Indica los intervalos fijados por el fabricante para tu vehículo exacto. La lista de aquí es solo un punto de partida para conversar.
+747|¿Pueden revisar esto en mi ubicación?
+748|Nuestro equipo móvil puede hacer instalación de gomas, balanceo, reparaciones y cambios de aceite. Las inspecciones que necesitan un elevador o equipo de alineación se hacen en el taller de Sunrise.
+749|Servicio comercial y de flotas
+750|Gomas, reparaciones y mantenimiento completo para carros, camionetas, tractocamiones, cortadoras de césped y minicargadoras, en tu lote o en nuestro taller de Sunrise.
+751|Cotización de flota
+752|Cuéntanos sobre tu flota
+753|Comparte algunos datos y nuestro equipo te contactará. Los precios y planes de servicio los confirma nuestro equipo, no este formulario.
+754|Servicio móvil o en el taller, tú eliges
+755|Área de servicio: condados de Broward, Miami-Dade y Palm Beach
+756|O llama al <a>({0}) {1}-{2}</a>. Lun–Vie {3} AM–{4} PM, Sáb {5} AM–{6} PM.
+757|¿Dónde está tu <a>flota?</a>
+758|En nuestro lote o patio<a>Vamos a donde está tu flota</a>
+759|Servicio donde le conviene a tu flota
+760|Servicio donde le conviene a tu flota. En el lugar con la van móvil: instalación de gomas montadas en tu lote o patio, balanceo de alta velocidad integrado en la van, reparaciones de gomas ponchadas donde se detuvo el vehículo, también en la carretera, y cambios de aceite en el lugar. En el taller de Sunrise, para trabajos que necesitan un elevador, una rampa de alineación o una bahía completa: alineación de ruedas con equipo Hunter Engineering, inspección y reparación de frenos, reparación de suspensión para componentes gastados o dañados, y servicio de sensores y reinicios de TPMS.
+761|Todos los servicios
+762|Para quién es
+763|Vehículos en los que trabajamos
+764|Desde una sola van de trabajo hasta una flota mixta: carros, pickups, vans, camiones de caja, tractocamiones, remolques, cortadoras de césped, minicargadoras, carritos de golf y más.
+765|Carros y pickups
+766|Carros, SUV y pickups de flota: gomas, frenos, aire acondicionado y reparación general.
+767|Vans de trabajo
+768|Gomas, reparaciones y cambios de aceite donde está estacionada la van.
+769|Camiones de caja
+770|Camiones de reparto y mudanza que no pueden quedarse en una sala de espera.
+771|Remolques
+772|Remolques utilitarios, de carga y de equipo.
+773|RV
+774|Casas rodantes motorizadas y remolques de viaje.
+775|Tractocamiones
+776|Tractores de carretera y unidades comerciales pesadas.
+777|Remolques para botes
+778|Reparación de ponchaduras y reemplazo de gomas de remolque.
+779|Carritos de golf
+780|Gomas, rines, mejoras y servicio para carritos.
+781|Cortadoras y equipo de jardinería
+782|Mantenimiento y reparación para flotas de jardinería.
+783|Minicargadoras y equipo
+784|Servicio y mantenimiento para minicargadoras y equipo de obra.
+785|Autobuses
+786|Autobuses de traslado y de pasajeros.
+787|Ver la galería de trabajos
+788|Categorías de gomas para vehículos de trabajo
+789|Dinos la medida y el tipo de uso y te cotizamos la goma correcta.
+790|Camioneta ligera
+791|Pickups, vans y SUV con gomas de clasificación LT para carga y remolque.
+792|Camión comercial
+793|Gomas para camiones medianos y pesados en posiciones de dirección, tracción y remolque.
+794|Remolque
+795|Gomas específicas para remolques utilitarios, de carga, de botes y de RV.
+796|Agrícola
+797|Gomas para equipo de fincas y ranchos. Llámanos para verificar disponibilidad.
+798|Cómo funciona una cuenta de flota
+799|Cuatro pasos, sin sorpresas
+800|Cuéntanos de tu flota
+801|Envía los tipos de vehículo, las medidas de goma, cuántas unidades son y dónde están.
+802|Armamos un plan
+803|Nuestro equipo recomienda gomas y un programa de servicio, en el lugar o en el taller.
+804|Damos servicio a los vehículos
+805|La van va a donde estás, o dejas las unidades en Sunrise, con un horario que se ajusta a tus rutas.
+806|Guarda registros y vuelve a pedir
+807|Repite las mismas medidas y el mismo servicio sin empezar de cero cada vez.
+808|Términos de facturación, precios por volumen, requisitos para abrir la cuenta, horarios de servicio y formato de registros. Nuestro equipo los define con cada cuenta de flota.
+809|Páginas relacionadas
+810|Sigue explorando
+811|Servicio móvil de gomas
+812|Marcas de gomas
+813|Galería de trabajos
+814|Preguntas sobre flotas
+815|Preguntas frecuentes
+816|¿Van a nuestro lote o patio?
+817|Nuestra van móvil hace instalación de gomas, balanceo, reparación de ponchaduras y cambios de aceite en el lugar dentro de los condados de Broward, Miami-Dade y Palm Beach. Los trabajos más grandes pueden ser mejores en el taller. Nuestro equipo te dirá cuáles al cotizar.
+818|¿Ofrecen facturación para flotas o plazos de pago?
+819|Pregunta a nuestro equipo por los términos de facturación y la apertura de cuenta para tu flota.
+820|¿Hay precios por volumen?
+821|Los precios por volumen y los descuentos de flota se cotizan por cuenta. Nuestro equipo siempre confirma los precios.
+822|¿A qué vehículos les dan servicio?
+823|Vans de trabajo, camiones de caja, remolques, RV, tractocamiones, remolques para botes, carritos de golf y autobuses aparecen en nuestra galería de trabajos. Dinos tu vehículo y medida de goma y confirmaremos lo que podemos hacer.
+824|¿Atienden ponchaduras de emergencia?
+825|Llama al ({0}) {1}-{2} para reparación de ponchaduras y ayuda en carretera. Los tiempos de respuesta dependen de la ubicación y la agenda, así que pregunta cuando llames.
+826|¿Podemos programar servicio recurrente?
+827|Los programas recurrentes, recordatorios y registros de servicio para cuentas de flota se coordinan con nuestro equipo.
+828|Cuarenta y cinco marcas para elegir. Escoge una para ver su página, o busca por nombre.
+829|Directorio de marcas
+830|Buscar marcas
+831|Prueba con "Nitto"
+832|Filtrar por categoría
+834|Económicas
+835|Camioneta y todoterreno
+836|Mostrando {0} de {1} marcas
+837|Ver marca
+838|Ninguna marca coincide con esa búsqueda. Borra el filtro o <a>pídenos que la encarguemos</a>.
+839|<a>¿No ves tu marca?</a> Podemos pedirla. <b>Dinos la marca y la medida</b> o <c>compra gomas</c>.
+840|Nuestro equipo confirma la disponibilidad y las medidas de cada marca.
+841|Consejos
+842|Consejos para cuidar tus gomas y tu carro
+843|Guías en lenguaje sencillo para conductores del sur de Florida.
+844|Pregúntale a un técnico
+845|Artículos
+846|Filtrar por tema
+847|Cuidado de gomas
+848|Cuidado del carro
+849|{0} artículos
+850|Cómo revisar la presión de tus gomas
+851|La presión correcta es el mantenimiento de gomas más barato que existe. Toma cinco minutos y un medidor, y afecta el desgaste,…
+852|{0} min de lectura
+853|Cuándo rotar tus gomas
+854|Las gomas delanteras y traseras se desgastan de forma diferente. Al rotarlas, cada goma pasa a una nueva posición y el juego se desgasta más parejo…
+855|Profundidad del dibujo: la prueba del centavo y de los 25 centavos
+856|No necesitas herramientas especiales para tener una idea aproximada de cuánto dibujo te queda. Bastan una moneda y un minuto.
+857|Señales de que necesitas una alineación
+858|Una alineación ajusta los ángulos de las ruedas para que toquen el camino como lo planeó el fabricante. Cuando esos…
+859|Por qué importa el balanceo de las gomas
+860|Una goma y un rin nunca son perfectamente parejos en toda la vuelta. El balanceo agrega pequeños pesos para que el conjunto gire…
+861|Qué significa la luz de presión de las gomas (TPMS)
+862|El símbolo del tablero que parece una goma desinflada con un signo de exclamación es tu sistema de monitoreo de presión de las gomas…
+863|Cómo leer la medida de una goma
+864|La serie de números en el costado, como {0}R{1}, es una descripción compacta de la goma. Una vez que conoces el…
+865|La edad de la goma y el código de fecha DOT
+866|Las gomas envejecen aunque no se usen. El caucho se endurece poco a poco con el tiempo, el calor y la luz del sol, así que la fecha en que una goma fue…
+867|Lo básico del cambio de aceite
+868|El aceite lubrica, enfría y limpia las piezas móviles de tu motor. El aceite fresco y del grado correcto es una de las…
+869|Señales de advertencia de los frenos
+870|Los frenos suelen avisar antes de fallar. Saber qué significan los sonidos y las sensaciones te ayuda a actuar a tiempo.
+871|La batería de tu carro en el calor de Florida
+872|Muchos esperan que las baterías fallen en las mañanas frías, pero el calor las castiga más. Los veranos del sur de Florida acortan la vida de la batería…
+873|Lo básico de los limpiaparabrisas y el refrigerante
+874|Dos cosas pequeñas que importan mucho en Florida: poder ver en un aguacero y evitar que el motor se recaliente.

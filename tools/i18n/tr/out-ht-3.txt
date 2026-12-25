@@ -1,0 +1,337 @@
+2112|Sa nou gade lè n ap enspekte fren yo
+2113|Nou retire wou yo epi nou tcheke epesè plakèt yo, eta disk yo, etriye yo, kawotchou fren yo ak likid fren an. Apre sa, nou esplike sa nou jwenn, sa ki bezwen fèt kounye a ak sa ki ka tann, epi nou ba ou yon estimasyon anvan nou fè okenn travay. Pa gen sipriz.
+2114|Fren ak kawotchou travay ansanm: fren yo ralanti wou a, men se kawotchou yo ki kenbe wout la. Kawotchou ki fin manje bezwen plis distans pou veyikil la rete, sitou sou wout mouye pandan tanpèt ete yo. Pandan veyikil ou la pou fren, n ap gade desen kawotchou yo tou. Si ou bezwen kawotchou nèf, gade nan <a>zouti pou jwenn kawotchou</a> a epi n ap fè <b>enstalasyon</b> an nan menm vizit la. Yon veyikil ki rale sou yon bò lè ou frennen ka gen yon pwoblèm <c>sispansyon</c> oswa <d>aliyman</d> tou, e nou ka tcheke sa nan garaj la.
+2115|Vizite garaj Sunrise la
+2116|Extreme Tires nan {0} West Oakland Park Blvd, Sunrise, FL {1}. Orè: lendi–vandredi {2} AM–{3} PM, samdi {4} AM–{5} PM. Ekip mobil nou an fè sèvis kawotchou, chanjman lwil ak asistans sou wout, men fren yo fèt isit la nan garaj la. Ou anvi fè <a>penti etriye</a>? Lè n ap fè fren yo se yon bon moman pou mande.
+2117|Èske nou fè reparasyon fren kote mwen ye a?
+2118|Non. Reparasyon fren fèt sèlman nan garaj nou an nan Sunrise.
+2119|Èske n ap di m pri a anvan nou kòmanse?
+2120|Wi. Nou enspekte, nou esplike sa nou jwenn epi nou ba ou yon estimasyon anvan nou fè okenn travay.
+2121|Lè ou pran randevou sou entènèt oswa ou rele ({0}) {1}-{2}, sa ede nou planifye vizit ou.
+2122|Chanjman lwil — nan garaj nou an nan Sunrise oswa mobil
+2123|Chanjman lwil se bagay ki pi senp ou ka fè pou kenbe yon motè an bon eta, e se li ki pi fasil pou ranvwaye. Extreme Tires fè sa fasil nan de fason: vini nan garaj nou an nan Sunrise, oswa pran randevou pou yon chanjman lwil mobil epi n ap vin lakay ou, nan biwo ou oswa nan lakou flòt ou nan Konte Broward, Miami-Dade oswa Palm Beach.
+2124|Poukisa motè yo travay pi di nan Sid Florid
+2125|Chalè, imidite, rete kanpe nan trafik ak klimatizè a limen, ak anpil ti vwayaj kout, se sa anpil manyèl pwopriyetè rele kondisyon kondwi "sevè". Si sa sanble ak jan ou kondwi chak jou, manifakti veyikil ou a ka rekòmande chanje lwil la pi souvan pase entèval nòmal la. Gade seksyon antretyen nan manyèl pwopriyetè ou a, oswa mande nou epi n ap chèche enfòmasyon an pou veyikil ou a.
+2126|Sa nou fè pandan yon chanjman lwil
+2127|Nou vide ansyen lwil la epi nou chanje filt la.
+2128|Nou mete kalite ak grad lwil veyikil ou a mande.
+2129|Nou tcheke nivo a epi nou gade si gen koulaj.
+2130|Nou gade kawotchou ou yo — desen ak presyon — piske nou deja la.
+2131|Si nou remake nenpòt lòt bagay, n ap di ou sa epi n ap kite ou deside. Nou pa fè okenn travay si ou pa dakò.
+2132|Chanjman lwil mobil
+2133|Ak yon chanjman lwil mobil, nou fè antretyen machin ou pandan w ap travay oswa w ap repoze lakay ou. Frè deplasman mobil: ${0} nan Broward, ${1} nan Miami-Dade ak Palm Beach. Li mache byen ak lòt sèvis mobil: ajoute yon <a>wotasyon kawotchou</a> (gratis pandan tout lavi kawotchou ou yo lè ou achte yon seri kat nan men nou) oswa yon <b>tchèk TPMS</b> nan menm vizit la. Ou jere yon flòt? Mande sou <c>sèvis komèsyal ak flòt</c>.
+2134|Ou pito vin nan garaj la? Nou nan {0} West Oakland Park Blvd, Sunrise, lendi–vandredi {1} AM–{2} PM ak samdi {3} AM–{4} PM. Pandan ou la, nou ka gade <a>fren</a>, <b>klimatizè</b> oswa <c>aliyman</c> tou — tout sa yo se sèvis ki fèt nan garaj la.
+2135|Èske nou ofri chanjman lwil mobil?
+2136|Wi, nan Broward (frè deplasman ${0}), Miami-Dade (${1}) ak Palm Beach (${2}).
+2137|Ki lwil nou itilize?
+2138|Kalite ak grad manifakti veyikil ou a mande.
+2139|Konbyen yon chanjman lwil koute?
+2140|Pran randevou sou entènèt oswa rele ({0}) {1}-{2} pou yon estimasyon pou veyikil ou a.
+2141|Reparasyon sispansyon nan Sunrise, FL
+2142|Sispansyon ou kenbe kawotchou yo kole sou wout la, li absòbe chòk yo, epi li kenbe veyikil la estab lè w ap chanje liy sou I-{0}. Lè pyès yo fin ize, ou santi sa — epi kawotchou ou yo montre sa. Extreme Tires dyagnostike epi repare pwoblèm sispansyon ak direksyon nan garaj nou an nan Sunrise.
+2143|Siy sispansyon ki ize
+2144|Bri ki frape lè w ap pase sou bòs, ray tren oswa ralantisè.
+2145|Veyikil la kontinye sote apre yon desant, oswa devan l bese anpil lè ou frennen.
+2146|Veyikil la panche oswa li bay santiman l ap flote nan koub ak sou ranp otowout.
+2147|Direksyon ki pa rete dwat, oswa veyikil ki rekòmanse rale sou yon bò apre yon aliyman.
+2148|Kawotchou ki manje an fòm kivèt oswa an vag.
+2149|Likid k ap koule nan yon amòtisè oswa yon strut.
+2150|Sa nou enspekte ak repare
+2151|Ak veyikil la sou yon elevatè, nou tcheke amòtisè ak strut yo, resò yo, bra sispansyon ak bushing yo, wotil yo, pwent bya direksyon yo, lyen ba estabilizatè yo ak woulman wou yo. N ap montre ou sa ki ize, esplike sa li afekte, epi ba ou yon estimasyon pou reparasyon an anvan nenpòt travay kòmanse. Pami reparasyon ki pi komen yo gen chanjman amòtisè ak strut, chanjman bra sispansyon ak bushing, ak pyès lyezon direksyon.
+2152|Fini ak yon aliyman
+2153|Lè yo chanje pyès direksyon oswa sispansyon, sa souvan chanje ang aliyman yo, donk yon aliyman apre sa fè pati yon reparasyon konplè. Nou fè <a>aliyman wou</a> nan garaj nou an sou ekipman Hunter Engineering, kidonk tout bagay fèt nan menm kote a. Si kawotchou ou yo deja manje yon fason ki pa egal, gade <b>enstalasyon kawotchou</b> oswa chèche nan <c>zouti pou jwenn kawotchou</c> a.
+2154|W ap panse monte veyikil la pi wo?
+2155|Si w ap chanje pyès sispansyon ki ize sou yon kamyonèt oswa yon SUV kanmenm, sa ka yon bon moman pou konsidere yon <a>kit elevasyon oswa nivelman</a>. N ap pale avè w sou jan sa chanje konfò, gwosè kawotchou ak aliyman. Garaj nou an nan {0} West Oakland Park Blvd, Sunrise — lendi–vandredi {1} AM–{2} PM, samdi {3} AM–{4} PM.
+2156|Èske reparasyon sispansyon fèt kote mwen ye a?
+2157|Non. Travay sispansyon fèt nan garaj nou an nan Sunrise, sou yon elevatè.
+2158|Èske mwen bezwen yon aliyman apre travay sispansyon?
+2159|Anjeneral, wi. Chanje pyès direksyon oswa sispansyon souvan chanje aliyman an, e nou ka fè li nan menm vizit la.
+2160|Konbyen sa ap koute?
+2161|Sa depann de sa ki ize. Nou enspekte anvan epi nou ba ou yon estimasyon anvan nenpòt travay.
+2162|Kit elevasyon ak nivelman nan Sunrise, FL
+2163|Kit ou vle nivle devan kamyonèt ou ki pi ba depi nan faktori, kit ou vle monte yon veyikil ki kanpe wo sou gwo kawotchou, Extreme Tires enstale kit elevasyon ak nivelman nan garaj nou an nan Sunrise. Piske nou vann <a>kawotchou</a> ak <b>jant</b> tou epi nou fè <c>aliyman</c> sou ekipman Hunter Engineering, tout pwojè ou a ka planifye epi fini nan yon sèl kote.
+2164|Kit nivelman oswa kit elevasyon?
+2165|<a>Kit nivelman</a> leve devan yon kamyonèt pou li menm wotè ak dèyè a, sa ki retire pant faktori a. Yo bay yon pi bèl pozisyon ak plas pou kawotchou ki yon ti kras pi gwo, ak chanjman modere nan konfò.
+2166|<a>Kit elevasyon</a> leve tout veyikil la ak pyès sispansyon ki pi wo. Yo bay plas pou kawotchou ki pi gwo anpil epi yo chanje aparans lan nèt, men yo afekte tou konfò, jan veyikil la kondwi ak jan ou monte ak desann. N ap pale avè w sou jan ou itilize veyikil la — ale travay chak jou, travay, trennen chaj, ale nan plaj — anvan nou rekòmande yon opsyon.
+2167|Planifye jant ak kawotchou yo ansanm ak elevasyon an
+2168|Elevasyon an, gwosè jant lan, offset la ak gwosè kawotchou a dwe tout mache ansanm pou kawotchou yo pa fwote epi pou veyikil la kondwi byen. Se poutèt sa nou renmen planifye tout pakè a: kit, <a>jant</a> oswa <b>jant pèsonalize</b>, ak <c>kawotchou</c>. N ap okipe <d>detektè TPMS</d> yo tou si w ap chanje jant. Achte kat kawotchou nan men nou epi wotasyon ou yo gratis pandan tout lavi kawotchou sa yo.
+2169|Aliyman fè pati travay la
+2170|Lè yo leve yon veyikil, jeyometri sispansyon li chanje. Apre enstalasyon an, nou aliyen veyikil la pou li woule dwat epi pou kawotchou yo manje egal. Lè nou fè sa nan garaj nou an, nou verifye pwòp travay nou anvan ou ale. Ou bezwen chanje pyès sispansyon an menm tan? Gade <a>reparasyon sispansyon</a>.
+2171|Fini aparans lan
+2172|Anpil pwopriyetè kamyonèt ki leve ajoute <a>limyè pèsonalize ak klaksòn tren</a> pou konplete pwojè a. Pwopriyetè golf cart: nou leve yo tou — gade <b>amelyorasyon golf cart</b>.
+2173|Travay kit elevasyon fèt nan garaj nou an: {0} West Oakland Park Blvd, Sunrise. Pran randevou pou yon konsiltasyon sou entènèt oswa rele ({1}) {2}-{3} pou yon estimasyon.
+2174|Èske nou enstale kit elevasyon sou nenpòt kamyonèt?
+2175|Di nou ane, mak ak modèl ou ansanm ak sa ou vle reyalize, epi n ap di ou ki opsyon ki bon epi ba ou yon estimasyon pou travay la.
+2176|Èske mwen bezwen yon aliyman apre yon elevasyon?
+2177|Wi. Elevasyon chanje jeyometri sispansyon an, e nou aliyen veyikil la nan garaj nou an apre enstalasyon an.
+2178|Èske mwen ka achte jant ak kawotchou yo nan men nou tou?
+2179|Wi. Nou vann kawotchou ak jant epi nou ka planifye tout pakè a ansanm ak elevasyon an.
+2180|Limyè pèsonalize ak klaksòn tren
+2181|Reparasyon klimatizè machin nan Sunrise, FL
+2182|Nan Sid Florid, yon klimatizè machin ki mache se pa yon liks. Chita nan trafik sou Sunrise Blvd nan mwa dawout ak lè cho k ap soti nan vantilasyon an se yon mizè — e pou timoun, pasaje ki gen laj ak bèt kay, sa ka danjere. Extreme Tires dyagnostike epi repare klimatizè machin nan garaj nou an nan Sunrise.
+2183|Pwoblèm klimatizè ki komen
+2184|<a>Li soufle lè cho oswa lè ki fèk fre</a> — souvan se refrijeran ki ba akòz yon koulaj, oswa yon pwoblèm konpresè oswa vantilatè kondansè.
+2185|<a>Frèt sou otowout, cho lè machin nan kanpe</a> — souvan sa montre yon pwoblèm sikilasyon lè nan kondansè a.
+2186|<a>Lè a soti fèb</a> — sa ka yon filt kabin bouche oswa yon pwoblèm vantilatè.
+2187|<a>Odè mwazi</a> lè klimatizè a limen.
+2188|<a>Bri</a> lè klimatizè a kòmanse travay.
+2189|Dyagnostik anvan, reparasyon apre
+2190|Ajoute refrijeran san ou pa jwenn koulaj la vle di sèlman klimatizè a ap tonbe an pàn ankò. Teknisyen nou yo tcheke presyon sistèm nan epi yo chèche kòz la — koulaj, pyès ki gate, pwoblèm elektrik — apre sa yo esplike sa nou jwenn epi yo ba ou yon estimasyon anvan reparasyon an. N ap di ou klèman sa ki ijan ak sa ki pa ijan.
+2191|Poukisa sistèm klimatizè yo ize nan Sid Florid
+2192|Sistèm klimatizè nou yo travay prèske tout ane a, souvan sou maksimòm, nan chalè ak imidite. Lè sale toupre kòt la ak debri sou kondansè a, devan veyikil la, fè yo ize plis. Lè ou okipe sa bonè — lè lè a jis "pa frèt jan li te konn ye" — reparasyon an souvan pi senp.
+2193|Fè plizyè sèvis nan menm vizit la
+2194|Travay klimatizè fèt nan garaj nou an nan {0} West Oakland Park Blvd, Sunrise (lendi–vandredi {1} AM–{2} PM, samdi {3} AM–{4} PM). Pandan machin nan avèk nou, nou ka fè yon <a>chanjman lwil</a> tou, gade <b>fren</b> ou yo, oswa tcheke kawotchou ou yo — gade nan <c>zouti pou jwenn kawotchou</c> a si li lè pou yon nouvo seri.
+2195|Èske nou ka repare klimatizè mwen lakay mwen?
+2196|Non. Dyagnostik ak reparasyon klimatizè fèt nan garaj nou an nan Sunrise.
+2197|Èske nou pa ka jis rechaje li?
+2198|Si sistèm nan ba, anjeneral gen yon koulaj. Nou jwenn kòz la anvan pou reparasyon an dire.
+2199|Konbyen reparasyon klimatizè koute?
+2200|Sa depann de pwoblèm nan. Nou fè dyagnostik anvan epi nou ba ou yon estimasyon pou reparasyon an anvan nou fè okenn travay.
+2201|Jant pèsonalize, reparasyon jant ak penti etriye
+2202|Jant se fason ki pi rapid pou chanje aparans yon veyikil — e se youn nan bagay ki pi fasil pou domaje sou yon ranp pakin etwat oswa sou yon rebò twotwa ou pa t wè nan lapli. Extreme Tires vann jant pèsonalize, repare jant ki domaje epi pentire etriye fren nan garaj nou an nan Sunrise.
+2203|Jant pèsonalize
+2204|Gade <a>seleksyon jant</a> nou an pou jwenn yon estil ak yon fini ou renmen. Fason jant lan adapte enpòtan: dyamèt, lajè, offset ak dispozisyon boulon yo dwe koresponn ak veyikil ou a, epi gwosè kawotchou a dwe mache ak jant lan. N ap konfime jant lan bon pou veyikil la, monte epi balanse nouvo <b>kawotchou</b> ou yo sou jant yo, epi deplase oswa ajoute <c>detektè TPMS</c> pou sistèm presyon kawotchou ou a kontinye mache. Ou vle pi gwo sou yon kamyonèt? Planifye jant yo ansanm ak yon <d>kit elevasyon oswa nivelman</d>.
+2205|Reparasyon jant
+2206|Mak rebò twotwa, fwotman ak grafouyen fè yon bèl jant parèt vye. Yon jant ki kwochi ka lakòz vibrasyon oswa yon ti koulaj lè. Pote jant ou yo ban nou epi n ap gade domaj la epi di ou onètman si li ka repare oswa si li pi bon pou chanje li. Yon jant ki gen fant oswa gwo domaj estriktirèl dwe chanje, li pa dwe repare — n ap di ou si se ka a.
+2207|Si ou gen yon ti koulaj epi ou pa sèten si se kawotchou a oswa jant lan, kòmanse ak <a>reparasyon kawotchou kreve</a> epi n ap jwenn kote li soti.
+2208|Penti etriye fren
+2209|Etriye ki pentire dèyè yon jant ki gen reyon louvri ajoute yon dènye detay — yon touch wouj, jòn, oswa yon koulè ki matche ak detay veyikil ou a. Anpil moun ajoute sa lè y ap mete nouvo jant oswa lè y ap fè <a>travay fren</a>, piske wou yo deja retire. Mande nou ki koulè ki genyen epi n ap ba ou yon estimasyon pou veyikil ou a.
+2210|Travay jant ak penti etriye fèt nan garaj nou an nan {0} West Oakland Park Blvd, Sunrise — lendi–vandredi {1} AM–{2} PM, samdi {3} AM–{4} PM. Ou vle yon pèsonalizasyon konplè? Ajoute <a>limyè pèsonalize</a>.
+2211|Èske tout jant ki domaje ka repare?
+2212|Non. Domaj aparans ak kèk jant kwochi ka souvan repare; jant ki fann oswa ki gen domaj estriktirèl dwe chanje. N ap enspekte epi di ou kilès ki aplike.
+2213|Èske nou monte kawotchou yo sou nouvo jant?
+2214|Wi. Nou monte epi balanse kawotchou yo sou nouvo jant ou yo epi nou okipe detektè TPMS yo.
+2215|Konbyen penti etriye koute?
+2216|Sa depann de veyikil la. Pran randevou sou entènèt oswa rele ({0}) {1}-{2} pou yon estimasyon.
+2217|Enstalasyon limyè pèsonalize ak klaksòn tren
+2218|Limyè ak klaksòn se sa ki bay yon pwojè pèsonalite li. Extreme Tires enstale limyè pèsonalize ak klaksòn tren nan garaj nou an nan Sunrise, ak menm swen nou mete nan kawotchou, jant ak sispansyon. Yon enstalasyon pwòp, ak fil ki byen konekte, se sa ki fè diferans ant yon amelyorasyon ki mache pandan plizyè ane ak yon lòt ki bay pwoblèm elektrik.
+2219|Limyè pèsonalize
+2220|Pami amelyorasyon limyè ki popilè yo gen ba limyè LED, limyè pod, limyè anba chasi pou kamyonèt ak Jeep ki leve, ak limyè dekoratif. Anvan nou enstale anyen, nou pale avè w sou kote ou vle li, kijan w ap limen ak etenn li, ak jan li mache ak rès veyikil ou a. Yon bon enstalasyon itilize fizib ak relè ki kòrèk, fil ki pwoteje, ak switch ki plase kote ou ka vrèman rive jwenn yo.
+2221|Klaksòn tren
+2222|Yon klaksòn tren se youn nan amelyorasyon ki fè plis bri ou ka fè. Anjeneral, sistèm sa yo itilize yon konpresè lè ak yon tank ki alimante klaksòn nan, e yo bezwen yon bon kote pou monte chak pyès ak fil solid pou alimante konpresè a. N ap planifye enstalasyon an selon espas ki nan veyikil ou a ak jan ou vle aktive li. Tanpri itilize li yon fason responsab — li fèt pou moun tande li byen lwen.
+2223|Sa fè pati yon pi gwo pwojè?
+2224|Limyè ak klaksòn souvan mache ansanm ak yon <a>kit elevasyon oswa nivelman</a>, nouvo <b>jant</b> ak pi gwo <c>kawotchou</c>. Lè ou planifye tout bagay ansanm, fil yo, sipò yo ak espas yo mache depi premye fwa a. Nou fè <d>penti etriye</d> tou si ou vle fini aparans lan. Pwopriyetè golf cart: limyè se youn nan <e>amelyorasyon golf cart</e> nou fè pi souvan.
+2225|Chak veyikil diferan, se poutèt sa nou bay estimasyon pou limyè ak klaksòn yo youn pa youn. Di nou ki veyikil ou genyen ak sa ou gen nan tèt ou — oswa pote pyès ou deja achte yo epi n ap gade yo. Pran randevou sou entènèt oswa rele ({0}) {1}-{2}. Enstalasyon yo fèt nan garaj nou an nan {3} West Oakland Park Blvd, Sunrise.
+2226|Èske mwen ka pote pwòp limyè oswa kit klaksòn mwen?
+2227|Di nou sa ou genyen lè w ap pran randevou, epi n ap gade pyès yo epi fè ou konnen.
+2228|Èske enstalasyon an fèt kote mwen ye a?
+2229|Non. Enstalasyon limyè ak klaksòn tren fèt nan garaj nou an nan Sunrise.
+2230|Konbyen yon enstalasyon koute?
+2231|Sa depann de veyikil la ak pyès yo. Nou bay yon estimasyon apa pou chak enstalasyon.
+2232|Amelyorasyon golf cart nan Sid Florid
+2233|Golf cart nan Sid Florid fè pi plis pase jwe gòlf. Yo sikile chak jou nan kominote prive, marina, kanpis ak gwo pwopriyete. Extreme Tires amelyore golf cart nan garaj nou an nan Sunrise, ak menm eksperyans nan kawotchou, jant ak elevasyon nou itilize pou machin ak kamyonèt.
+2234|Nouvo jant ak kawotchou se amelyorasyon golf cart ki pi vizib. Jant ki pi gwo ak kawotchou lari pwofil ba bay golf cart la yon bèl aparans sou chemen ki pave; kawotchou tout-teren bon pou golf cart ki pase sou zèb, gravye oswa sab. N ap ede ou chwazi gwosè ki bon pou golf cart ou — avèk oswa san elevasyon — epi n ap monte ak balanse tout bagay. Gade <a>jant</a> ak <b>kawotchou</b> nou yo pou jwenn lide, oswa mande nou sou opsyon ki fèt espesyalman pou golf cart.
+2235|Yon kit elevasyon leve golf cart la pou li gen plis espas ak tè a ak plas pou pi gwo kawotchou. Li chanje aparans golf cart la ak jan li kondwi, donk n ap pale avè w sou jan ou itilize li anvan nou rekòmande yon konfigirasyon. Si ou te deja leve yon kamyonèt avèk nou, se menm lide a sou yon echèl ki pi piti — gade <a>kit elevasyon ak nivelman</a>.
+2236|Limyè ak akseswa
+2237|Limyè fè yon golf cart pi itil apre solèy kouche epi li ajoute estil. Nou enstale limyè devan, limyè dèyè, ba limyè ak limyè dekoratif ak fil ki pwòp epi pwoteje. Ou vle yon bagay ki fè plis bri? Mande sou <a>limyè ak klaksòn pèsonalize</a>.
+2238|Kijan sa mache
+2239|Mennen golf cart ou nan garaj nou an nan {0} West Oakland Park Blvd, Sunrise, oswa pale nou de li anvan epi n ap ba ou yon estimasyon pou amelyorasyon yo. Di nou mak ak modèl golf cart ou ansanm ak jan ou vle li parèt, epi n ap ede ou planifye li. Orè: lendi–vandredi {1} AM–{2} PM, samdi {3} AM–{4} PM.
+2240|Ou gen yon flòt golf cart pou yon kominote oswa yon biznis? Gade <a>sèvis komèsyal ak flòt</a>.
+2241|Èske nou travay sou tout mak golf cart?
+2242|Di nou mak ak modèl golf cart ou lè w ap pran randevou, epi n ap konfime sa nou ka fè epi ba ou yon estimasyon.
+2243|Èske mwen ka chanje jant yo pou pi gwo san elevasyon?
+2244|Souvan, wi, nan limit gwosè golf cart ou a ka pran. N ap rekòmande gwosè ki bon.
+2245|Èske amelyorasyon golf cart fèt lakay mwen?
+2246|Non. Amelyorasyon golf cart fèt nan garaj nou an nan Sunrise.
+2247|Sèvis kawotchou komèsyal ak flòt
+2248|Lè yon veyikil travay an pàn, travay la kanpe. Extreme Tires sipòte biznis Sid Florid yo ak sèvis kawotchou ak antretyen pou tout kalite flòt — machin, van, kamyonèt, semi-remòk, ak ekipman tankou tondèz komèsyal ak skid steer. Nou kouvri Konte Broward, Miami-Dade ak Palm Beach, depi garaj nou an nan Sunrise ak avèk ekip mobil nou an.
+2249|Sa nou okipe
+2250|<a>Machin, van ak kamyonèt</a> — flòt vant, van sèvis, veyikil livrezon.
+2251|<a>Semi-remòk</a> — travay kawotchou pou traktè ak trelè.
+2252|<a>Ekipman jaden</a> — tondèz komèsyal ak kawotchou yo.
+2253|<a>Ekipman konstriksyon</a> — skid steer ak machin menm jan yo.
+2254|Travay kawotchou pou flòt, semi-remòk ak gwo ekipman ka fèt sou plas nan lakou ou oswa nan chantye ou, oswa nan garaj nou an nan Sunrise — sa ki pi bon pou kenbe veyikil ou yo ap woule. Rele ({0}) {1}-{2} pou òganize sa.
+2255|Sèvis mobil nan lakou ou oswa nan chantye ou
+2256|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou</c>, <d>wotasyon</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>demaraj batri ak asistans lè kle rete anndan</g> kote ou ye a — konsa veyikil ou yo ka jwenn sèvis nan lakou a olye yo travèse vil la. Frè deplasman: ${0} nan Broward, ${1} nan Miami-Dade ak Palm Beach.
+2257|Sèvis nan garaj pou veyikil flòt
+2258|Gen travay ki dwe fèt nan garaj la. Nan {0} West Oakland Park Blvd nan Sunrise, nou fè <a>aliyman</a> sou ekipman Hunter Engineering, <b>reparasyon fren</b>, <c>reparasyon sispansyon</c> ak <d>reparasyon klimatizè</d>. Nan yon flòt, aliyman peye tèt li paske kawotchou yo dire plis — van ak kamyon ki fè long wout sou I-{1} ak Turnpike la manje kawotchou vit lè aliyman yo pa kòrèk.
+2259|Travay avèk Extreme Tires
+2260|N ap sèvi chofè ak biznis Sid Florid yo depi {0}. Gade sa kliyan yo di nan evalyasyon Google nou yo. Pale nou de flòt ou — konbyen veyikil, ki kalite, ki kote yo baze — epi n ap prepare yon estimasyon. Ou jere golf cart pou yon kominote oswa yon resort? Gade <a>amelyorasyon golf cart</a>.
+2261|Ki zòn nou kouvri pou flòt?
+2262|Konte Broward, Miami-Dade ak Palm Beach, depi garaj nou an nan Sunrise ak avèk ekip mobil nou an.
+2263|Èske nou ka fè sèvis pou semi-remòk ak gwo ekipman?
+2264|Wi. Nou okipe kawotchou pou semi-remòk, tondèz komèsyal ak skid steer sou plas kote ou ye a oswa nan garaj nou an nan Sunrise.
+2265|Kijan pou mwen òganize sèvis pou flòt?
+2266|Rele ({0}) {1}-{2} oswa voye yon imèl bay info@extremetires.com ak detay flòt ou epi n ap prepare yon estimasyon.
+2267|Asistans sou wout: kle ki rete anndan ak demaraj batri
+2268|Kle yo fèmen anndan. Yon batri ki pa vle demare apre machin nan fin pase yon semèn nan ayewopò a. Se moman konsa ki gate yon jounen. Ekip mobil Extreme Tires la ofri asistans lè kle rete anndan ak demaraj batri nan tout Konte Broward, Miami-Dade ak Palm Beach — rele nou pandan orè travay yo.
+2269|Asistans lè kle rete anndan
+2270|Si kle ou yo fèmen anndan veyikil la, rele nou nan ({0}) {1}-{2} epi di nou kote ou ye ak ki veyikil ou genyen. Teknisyen mobil nou an ap vin ede ou antre anndan ankò.
+2271|Si yon timoun oswa yon bèt kay fèmen nan yon machin cho, rele {0} touswit — chalè Sid Florid la fè sa yon ijans.
+2272|Chalè di pou batri machin, e Sid Florid gen anpil chalè. Si veyikil ou a pa vle demare, teknisyen nou an ap vin jwenn ou epi bay batri a yon demaraj. Si li demare men batri a sanble fèb, li bon pou fè tcheke li pou ou pa rete nan wout ankò — n ap di ou sa nou wè.
+2273|Ou gen pwoblèm kawotchou tou?
+2274|Asistans sou wout mache ansanm ak rès sèvis mobil nou yo. Si pwoblèm nan se yon kawotchou, ekip nou an fè <a>reparasyon kawotchou kreve</a> ak <b>ranplasman kawotchou</b> sou plas, ansanm ak <c>sèvis TPMS</c> pou limyè avètisman an. Gade tout sa nou fè sou wout la sou paj <d>sèvis mobil pou kawotchou</d> nou an.
+2275|Orè ak frè deplasman
+2276|Orè travay nou se lendi–vandredi {0} AM–{1} PM ak samdi {2} AM–{3} PM; nou fèmen dimanch. Frè deplasman: ${4} nan Broward, ${5} nan Miami-Dade ak Palm Beach. Si ou sou akotman yon otowout — I-{6}, I-{7}, Turnpike la oswa Sawgrass la — mete tèt ou an sekirite lwen trafik la epi rele {8} si ou an danje. Pou biznis ki gen veyikil sou wout tout jounen an, gade <a>sèvis komèsyal ak flòt</a>.
+2277|Kilè mwen ka rele pou asistans sou wout?
+2278|Rele ({0}) {1}-{2} pandan orè travay yo: lendi–vandredi {3} AM–{4} PM ak samdi {5} AM–{6} PM. Nou fèmen dimanch.
+2279|Ki zòn nou kouvri?
+2280|Broward (frè deplasman ${0}), Miami-Dade (${1}) ak Palm Beach (${2}).
+2281|Kisa pou mwen di nou lè mwen rele?
+2282|Kote ou ye, ki veyikil ou genyen ak sa ki rive, pou nou ka voye bon èd la.
+2283|Kawotchou ak sèvis mobil pou kawotchou nan Sunrise, FL
+2284|Kawotchou ak sèvis mobil pou kawotchou nan Sunrise, FL
+2285|Sunrise se lakay nou. Extreme Tires nan {0} West Oakland Park Blvd e n ap sèvi chofè isit la depi {1}. Kit ou rete toupre Sawgrass Mills, kit ou travay nan youn nan pak biwo sou Sawgrass Expressway a, kit ou jis pase sou Oakland Park Blvd pou ale travay, ou ka vini nan garaj la oswa fè ekip mobil nou an vin jwenn ou.
+2286|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Sunrise. Sunrise nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2287|Kondwi nan Sunrise: pakin, Sawgrass la ak chalè ete
+2288|Sunrise chita egzakteman kote I-{0}, I-{1} ak Sawgrass Expressway a rankontre, donk anpil kondwi lokal se gwo vitès sou otowout melanje ak gwo pakin cho — panse ak sware evènman nan arena a oswa yon wikenn nan Sawgrass Mills. Asfalt nwa nan mwa jiyè ka pi cho anpil pase lè a, e chalè sa a fè kawotchou vyeyi pi vit epi li agrave presyon ki ba. Tcheke presyon ou chak mwa lè kawotchou yo frèt, epi veye si gen fant sou flan yo. Si veyikil ou a rale sou yon bò apre ou fin frape youn nan chanjman liy nan zòn konstriksyon sou Oakland Park oswa University, yon <a>aliyman</a> nan garaj la ap korije sa.
+2289|Garaj nou an nan Sunrise
+2290|Garaj nou an sou West Oakland Park Blvd nan Sunrise, fasil pou rive depi nenpòt kote nan vil la. Vini lendi–vandredi {0} AM–{1} PM oswa samdi {2} AM–{3} PM pou travay ki fèt sèlman nan garaj la tankou <a>aliyman wou</a> sou ekipman Hunter Engineering, <b>reparasyon fren</b>, <c>sispansyon</c>, <d>klimatizè</d> ak <e>kit elevasyon</e>.
+2291|Ki kote garaj nou an ye nan Sunrise?
+2292|{0} West Oakland Park Blvd, Sunrise, FL {1}. Rele ({2}) {3}-{4}.
+2293|Kisa ekip mobil nou an ka fè nan Sunrise?
+2294|Enstalasyon ak ranplasman kawotchou, reparasyon kawotchou kreve, wotasyon kawotchou, sèvis TPMS, chanjman lwil mobil, asistans lè kle rete anndan ak demaraj batri. Aliyman ak fren fèt nan garaj nou an nan Sunrise.
+2295|Kijan pou mwen pran randevou?
+2296|Pran randevou sou entènèt nan extremetires.com oswa rele ({0}) {1}-{2}. Orè garaj la se lendi–vandredi {3} AM–{4} PM ak samdi {5} AM–{6} PM.
+2297|Zòn ki toupre:
+2298|Sèvis:
+2299|Sèvis ak zòn ki toupre
+2300|Kawotchou ak sèvis mobil pou kawotchou nan Fort Lauderdale, FL
+2301|Kawotchou ak sèvis mobil pou kawotchou nan Fort Lauderdale, FL
+2302|Soti nan kondo ki sou A{0}A yo rive nan katye toupre Las Olas ak depo toupre Port Everglades, chofè Fort Lauderdale yo gen orè chaje. Extreme Tires sèvi vil la nan de fason: ekip mobil nou an vin lakay ou, nan biwo ou oswa nan pakin marina ou, epi garaj nou an nan Sunrise — anviwon {1} mil nan lwès — okipe travay ki bezwen yon elevatè.
+2303|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Fort Lauderdale. Fort Lauderdale nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2304|Lè sale, gwo mare ak I-{0}: efè Fort Lauderdale sou kawotchou ou
+2305|Viv toupre dlo a bèl jiskaske ou wè sa li fè yon veyikil. Lè sale di pou jant, boulon wou ak pyès fren, e pandan gwo mare sezon yo, gen kèk lari ki ba toupre Intracoastal la ak New River ki pran dlo. Evite kondwi nan dlo ki chita lè ou kapab — li kache twou ak debri ki koupe kawotchou epi kwochi <a>jant</a>. Vwayaj chak jou sou I-{0}, US-{1} ak Broward Blvd fè fren yo ak zepòl kawotchou yo ize plis akòz kanpe-demare, donk <b>wotasyon</b> regilye vo lapenn. Achte kat kawotchou nan men nou epi wotasyon yo gratis pandan tout lavi kawotchou sa yo.
+2306|Vizite garaj nou an nan Sunrise depi Fort Lauderdale
+2307|Garaj nou an nan Sunrise anviwon {0} mil nan lwès sant vil Fort Lauderdale, tou dwat sou Oakland Park Blvd oswa Broward Blvd, oswa pa I-{1}. Vini pou sèvis ki fèt sèlman nan garaj la: <a>aliyman</a> sou ekipman Hunter Engineering, <b>reparasyon fren</b>, <c>sispansyon</c> ak <d>klimatizè</d>.
+2308|Èske nou ka vini nan pakin kondo mwen oswa marina mwen?
+2309|Di nou kote veyikil la ye lè w ap pran randevou. Sèvis mobil nan Fort Lauderdale gen yon frè deplasman ${0}.
+2310|Kisa ekip mobil nou an ka fè nan Fort Lauderdale?
+2311|Kawotchou ak sèvis mobil pou kawotchou nan Plantation, FL
+2312|Kawotchou ak sèvis mobil pou kawotchou nan Plantation, FL
+2313|Plantation se vwazen ki kole ak nou. Garaj nou an nan Sunrise sèlman anviwon {0} mil de sant Plantation, donk kit ou toupre Broward Blvd, Jacaranda oswa koridò Peters Road la, li fasil pou fè okipe kawotchou ou yo. Kondwi vin nan garaj la, oswa fè ekip mobil nou an vini devan lakay ou oswa nan biwo ou.
+2314|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Plantation. Plantation nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2315|Kondwi nan Plantation: lari ki gen pyebwa, kanal ak I-{0}
+2316|Ansyen katye Plantation yo gen gwo pyebwa ki bay lonbraj ak anpil kanal — sa bèl, men rasin pyebwa leve bò lari yo epi rigòl bò lari yo inonde pandan gwo lapli ete yo. Frape yon rebò ki leve oswa yon twou ki kache ka deranje <a>aliyman</a> ou oswa kwochi yon jant. An menm tan, I-{0} ak Turnpike la pote anpil moun Plantation ki pral travay nan vitès otowout, kote yon kawotchou ki pa balanse fè ou santi sa nan volan an. Si ou remake yon nouvo vibrasyon, mande sou <b>balansman</b>.
+2317|Vizite garaj nou an nan Sunrise depi Plantation
+2318|Depi Plantation, ale nan nò sou University Drive oswa Pine Island Road jiska Oakland Park Blvd epi ou rive nan garaj nou an nan Sunrise, anviwon {0} mil. Sèvis ki fèt sèlman nan garaj la gen ladan yo <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c> ak <d>klimatizè</d>.
+2319|Èske li pi bon pou vini nan garaj la oswa itilize sèvis mobil la?
+2320|Tou de bon. Garaj nou an anviwon {0} mil; sèvis mobil nan Plantation se ${1} e li kouvri travay kawotchou, wotasyon, TPMS, chanjman lwil ak asistans sou wout.
+2321|Kisa ekip mobil nou an ka fè nan Plantation?
+2322|Kawotchou ak sèvis mobil pou kawotchou nan Davie, FL
+2323|Kawotchou ak sèvis mobil pou kawotchou nan Davie, FL
+2324|Davie melanje trafik etidyan bò kanpis inivèsite yo ak pwopriyete tankou ranch, trelè cheval ak kamyonèt travay. Extreme Tires sèvi tout sa: ekip mobil nou an vin lakay ou, nan etab ou oswa nan chantye ou, epi garaj nou an nan Sunrise, anviwon {0} mil nan nò, okipe aliyman, fren ak pwojè pèsonalize.
+2325|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Davie. Davie nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2326|Kamyonèt, trelè ak wout riral nan Davie
+2327|Lwès Davie toujou gen antre kay ki pa pave, wout wòch kokiyaj ak teren zèb, e anpil rezidan trennen trelè cheval, bato oswa ekipman. Kalite itilizasyon sa a di pou kawotchou: wòch file lakòz koupi ak twou, e chaj lou mande bon kapasite chaj ak bon presyon. Si w ap trennen chaj, asire ou kawotchou ou yo koresponn ak sa veyikil ou ak trelè ou mande — nou ka ede ou chwazi nan <a>zouti pou jwenn kawotchou</a> nou an. Kamyonèt ki travay di souvan pwofite de yon <b>kit nivelman</b> ak yon <c>aliyman</c>, tou de fèt nan garaj la. Ou pran yon klou nan yon chantye? Ekip nou an fè <d>reparasyon kawotchou kreve</d> sou plas.
+2328|Vizite garaj nou an nan Sunrise depi Davie
+2329|Depi Davie, pran University Drive oswa Pine Island Road nan direksyon nò, oswa pran I-{0} nan direksyon lwès, pou rive nan garaj nou an sou West Oakland Park Blvd nan Sunrise — anviwon {1} mil. Travay ki fèt sèlman nan garaj la: <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c>, <d>kit elevasyon</d>.
+2330|Èske nou travay sou kamyonèt ak veyikil travay nan Davie?
+2331|Wi. Nou fè travay kawotchou pou machin, kamyonèt ak veyikil flòt, ak sèvis mobil nan Davie pou yon frè deplasman ${0}. Gade sèvis komèsyal ak flòt pou veyikil biznis.
+2332|Kisa ekip mobil nou an ka fè nan Davie?
+2333|Kawotchou ak sèvis mobil pou kawotchou nan Weston, FL
+2334|Kawotchou ak sèvis mobil pou kawotchou nan Weston, FL
+2335|Fanmi Weston yo fè anpil mil sou SUV ak minivan: wout lekòl, tounwa wikenn, ak vwayaj travay desann I-{0} nan direksyon Miami oswa nan lès sou I-{1}. Extreme Tires fè antretyen kawotchou fasil pou fanmi Weston ki okipe — ekip mobil nou an vini devan lakay ou, epi garaj nou an nan Sunrise anviwon {2} mil pi wo sou wout la.
+2336|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Weston. Weston nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2337|Kondwi nan Weston: mil sou otowout ak rebò Everglades la
+2338|Weston chita sou rebò lwès Broward, kole ak Everglades la. Anpil chofè isit la kòmanse jounen an sou I-{0} oswa Sawgrass Expressway a, kote vitès otowout san rete ak chalè ete fè tanperati kawotchou monte vit. Presyon ki twò ba agrave sa — yon kawotchou ki manke lè nan {1} mph pliye plis epi li vin pi cho. Tcheke presyon yo chak mwa ak anvan long vwayaj sou Alligator Alley. SUV ak crossover souvan manje kawotchou devan yo pi vit, donk <a>wotasyon</a> regilye enpòtan; achte kat kawotchou nan men nou epi wotasyon yo gratis pandan tout lavi kawotchou sa yo. Si limyè presyon kawotchou ou a limen, ekip nou an fè <b>sèvis TPMS</b> lakay ou.
+2339|Vizite garaj nou an nan Sunrise depi Weston
+2340|Garaj nou an anviwon {0} mil de Weston: pran Sawgrass Expressway a oswa I-{1} jiska University Drive oswa Pine Island Road epi ale sou West Oakland Park Blvd nan Sunrise. Vini pou <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c> oswa <d>klimatizè</d>.
+2341|Èske nou ka enstale kawotchou nèf devan lakay mwen nan Weston?
+2342|Wi. Enstalasyon kawotchou mobil disponib nan Weston ak yon frè deplasman ${0}.
+2343|Kisa ekip mobil nou an ka fè nan Weston?
+2344|Kawotchou ak sèvis mobil pou kawotchou nan Tamarac, FL
+2345|Kawotchou ak sèvis mobil pou kawotchou nan Tamarac, FL
+2346|Tamarac fè fwontyè ak Sunrise nan nò, e garaj nou an sou West Oakland Park Blvd sèlman anviwon {0} mil de pifò kote nan vil la. Sa fè Extreme Tires yon chwa natirèl pou chofè Tamarac yo, kit ou vle vin depoze machin nan, kit ou vle ekip mobil nou an vin lakay ou oswa nan kominote ou.
+2347|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Tamarac. Tamarac nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2348|Kondwi nan Tamarac: wout kominote ak Commercial Blvd
+2349|Anpil kondwi nan Tamarac se ti vwayaj kout — ale nan magazen, nan randevou, sikile nan kominote prive ki gen ralantisè ak koub sere. Ti vwayaj kout ak ti kantite mil ka kache pwoblèm kawotchou: kawotchou vyeyi menm lè yo pa manje, e yon machin ki rete nan solèy ka fè fant sou flan kawotchou yo anvan desen an vin ba. Gade kòd dat kat chif ki sou flan an (nou esplike li nan <a>kijan pou li mak sou kawotchou</a>) epi mande nou tcheke kawotchou ki gen laj. Trafik sou Commercial Blvd ak University Drive toujou ap kanpe-demare, sa ki fè <b>fren</b> yo travay; nou enspekte yo nan garaj la.
+2350|Vizite garaj nou an nan Sunrise depi Tamarac
+2351|Depi Tamarac, pran University Drive oswa Pine Island Road nan direksyon sid jiska Oakland Park Blvd — garaj nou an nan Sunrise anviwon {0} mil. Sèvis ki fèt sèlman nan garaj la gen ladan yo <a>aliyman</a> sou ekipman Hunter Engineering, <b>reparasyon fren</b>, <c>sispansyon</c> ak <d>klimatizè</d>.
+2352|Mwen pa kondwi machin mwen anpil. Èske kawotchou mwen yo toujou bezwen tcheke?
+2353|Wi. Kawotchou vyeyi ak tan ak solèy, pa sèlman ak mil. Nou ka tcheke desen an, flan yo ak kòd dat la.
+2354|Kisa ekip mobil nou an ka fè nan Tamarac?
+2355|Kawotchou ak sèvis mobil pou kawotchou nan Lauderhill, FL
+2356|Kawotchou ak sèvis mobil pou kawotchou nan Lauderhill, FL
+2357|Lauderhill tou pre nou — garaj nou an sou West Oakland Park Blvd nan Sunrise, apeprè {0} mil de yon gwo pati nan Lauderhill. Chofè isit la ka vini tou dwat sou Oakland Park Blvd jiska garaj la oswa pran randevou ak ekip mobil nou an pou travay kawotchou lakay yo oswa nan travay yo.
+2358|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Lauderhill. Lauderhill nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2359|Kondwi nan Lauderhill: State Road {0}, Turnpike la ak koridò ki chaje
+2360|Wout prensipal Lauderhill yo — Oakland Park Blvd, Commercial Blvd, Sunrise Blvd ak State Road {0} — se koridò chaje ki gen plizyè liy ak anpil limyè trafik, e Florida's Turnpike pase tou kole ak vil la. Sa vle di anpil frennen ak akselere, ak chanje liy souvan nan vitès otowout. Kawotchou ki fin manje bezwen plis distans pou veyikil la rete, sitou nan lapli apremidi. Yon ti tchèk rapid pou desen an: si desen an rive menm nivo ak ba endikatè yo ki nan fant yo, li lè pou kawotchou nèf. Chèche nan <a>zouti pou jwenn kawotchou</a> nou an epi n ap <b>enstale yo</b> nan garaj la oswa devan pòt ou.
+2361|Vizite garaj nou an nan Sunrise depi Lauderhill
+2362|Ale nan lwès sou Oakland Park Blvd depi Lauderhill epi w ap rive nan garaj nou an nan Sunrise apre anviwon {0} mil. Vini pou <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c> oswa <d>klimatizè</d>.
+2363|Kijan pou mwen konnen si mwen bezwen kawotchou nèf?
+2364|Si desen an rive menm nivo ak ba endikatè yo nan fant yo, oswa si ou wè fant oswa boul sou flan an, fè tcheke yo. Nou ka enspekte yo nan garaj la oswa pandan yon vizit mobil.
+2365|Kisa ekip mobil nou an ka fè nan Lauderhill?
+2366|Kawotchou ak sèvis mobil pou kawotchou nan Coral Springs, FL
+2367|Kawotchou ak sèvis mobil pou kawotchou nan Coral Springs, FL
+2368|Coral Springs mache sou orè — chèche timoun lekòl, antrènman, vwayaj travay sou Sawgrass Expressway a. Extreme Tires adapte ak orè sa yo: ekip mobil nou an vin lakay ou oswa nan biwo ou nan Coral Springs, epi garaj nou an nan Sunrise apeprè {0} mil nan sid pou travay ki dwe fèt nan garaj la.
+2369|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Coral Springs. Coral Springs nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2370|Kondwi nan Coral Springs: gwo boulva ak Sawgrass la
+2371|Coral Springs gen gwo boulva laj — University Drive, Sample Road, Atlantic Blvd, Wiles Road — kote trafik la mache vit ant limyè yo, ansanm ak aksè rapid nan Sawgrass Expressway a. SUV ak minivan fanmi isit la pote anpil moun ak zafè, sa ki fè bon presyon kawotchou enpòtan anpil; bon chif la sou etikèt ki anndan pòt chofè a, li pa sou kawotchou a. Si limyè presyon kawotchou ou a limen, ekip nou an fè <a>sèvis TPMS</a> lakay ou. Epi apre yon ete sou asfalt cho, yon <b>wotasyon</b> fè kawotchou yo manje pi egal — li gratis pandan tout lavi kawotchou ou yo lè ou achte yon seri kat nan men nou.
+2372|Vizite garaj nou an nan Sunrise depi Coral Springs
+2373|Depi Coral Springs, pran University Drive nan direksyon sid oswa Sawgrass Expressway a pou rive nan garaj nou an sou West Oakland Park Blvd nan Sunrise — anviwon {0} mil. Travay ki fèt sèlman nan garaj la gen ladan yo <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c> ak <d>kit elevasyon</d>.
+2374|Ki kote mwen jwenn bon presyon kawotchou a?
+2375|Sou etikèt ki nan ankadreman pòt chofè a oswa nan manyèl pwopriyetè ou a. Chif ki sou flan kawotchou a se maksimòm nan, se pa presyon yo rekòmande a.
+2376|Kisa ekip mobil nou an ka fè nan Coral Springs?
+2377|Kawotchou ak sèvis mobil pou kawotchou nan Pembroke Pines, FL
+2378|Kawotchou ak sèvis mobil pou kawotchou nan Pembroke Pines, FL
+2379|Pembroke Pines se youn nan pi gwo vil nan Broward, li soti nan Turnpike la rive nan lwès jiska Everglades la. Kèlkeswa kote ou ye nan Pines, ekip mobil Extreme Tires la ka vin jwenn ou, epi garaj nou an nan Sunrise — apeprè {0} mil nan nò — okipe aliyman, fren ak lòt travay garaj.
+2380|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Pembroke Pines. Pembroke Pines nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2381|Vwayaj travay nan Pembroke Pines: I-{0}, Turnpike la ak Pines Blvd
+2382|Anpil rezidan Pines ale travay nan sid nan Miami-Dade oswa nan nò sou I-{0} ak Turnpike la chak jou, e mil otowout yo ajoute vit. Long vwayaj vle di kawotchou yo fini pi bonè, e yo pa toujou manje egal — yon veyikil ki pa byen aliyen ka manje kote anndan yon kawotchou anvan ou remake sa. Pines Blvd ak Sheridan Street ajoute frennen kanpe-demare sou sa. Veye si volan an pa santre oswa si veyikil la rale sou yon bò, epi pran randevou pou yon <a>aliyman</a> nan garaj la si ou wè sa. Lè li lè pou kawotchou nèf, ekip mobil nou an ka <b>enstale yo</b> pandan ou lakay ou.
+2383|Vizite garaj nou an nan Sunrise depi Pembroke Pines
+2384|Garaj nou an nan Sunrise anviwon {0} mil de sant Pembroke Pines: pran I-{1} oswa Turnpike la nan direksyon nò jiska I-{2}, apre sa University Drive oswa Pine Island Road jiska West Oakland Park Blvd. Vini pou <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c> oswa <d>klimatizè</d>.
+2385|Èske Pembroke Pines nan zòn mobil ${0} nou an?
+2386|Wi. Pembroke Pines nan Konte Broward, donk frè deplasman mobil la se ${0}.
+2387|Kisa ekip mobil nou an ka fè nan Pembroke Pines?
+2388|Kawotchou ak sèvis mobil pou kawotchou nan Miramar, FL
+2389|Kawotchou ak sèvis mobil pou kawotchou nan Miramar, FL
+2390|Miramar chita sou liy ant Broward ak Miami-Dade, ak katye rezidansyèl, pak biwo ak anpil chofè ki travèse liy konte a chak jou. Piske Miramar nan Konte Broward, frè deplasman mobil nou an isit la se ${0}. Garaj nou an nan Sunrise apeprè {1} mil nan nò pou travay ki bezwen yon elevatè.
+2391|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Miramar. Miramar nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2392|Kondwi nan Miramar: vwayaj travay ant konte yo ak tanpèt ete
+2393|Depi Miramar, anpil moun ale travay nan sid nan Miami-Dade sou Turnpike la, I-{0} oswa Red Road, oswa nan nò nan rès Broward. Nan ete, tanpèt apremidi ka lage gwo lapli vit, e lari ki plat epi ba ka kenbe dlo. Kawotchou ki gen bon desen pouse dlo a ale epi ede anpeche veyikil la glise sou dlo; kawotchou ki fin manje pa kapab. Si desen ou an ap vin ba, gade nan <a>zouti pou jwenn kawotchou</a> nou an epi kite ekip mobil nou an <b>enstale</b> nouvo seri a lakay ou oswa nan biwo ou nan pak biwo ki toupre Miramar Parkway yo. Ou se responsab flòt nan youn nan pak sa yo? Gade <c>sèvis komèsyal ak flòt</c>.
+2394|Vizite garaj nou an nan Sunrise depi Miramar
+2395|Garaj nou an nan Sunrise anviwon {0} mil de Miramar: pran I-{1} oswa Turnpike la nan direksyon nò pou al jwenn I-{2} epi kontinye jiska West Oakland Park Blvd. Sèvis ki fèt sèlman nan garaj la gen ladan yo <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c> ak <d>klimatizè</d>.
+2396|Èske Miramar peye frè deplasman Broward oswa Miami-Dade?
+2397|Miramar nan Konte Broward, donk frè deplasman mobil la se ${0}.
+2398|Kisa ekip mobil nou an ka fè nan Miramar?
+2399|Kawotchou ak sèvis mobil pou kawotchou nan Hollywood, FL
+2400|Kawotchou ak sèvis mobil pou kawotchou nan Hollywood, FL
+2401|Hollywood soti nan Broadwalk la ak A{0}A, li ale nan lwès jis apre I-{1} ak Turnpike la. Kèlkeswa kote ou rete oswa travay nan Hollywood, ekip mobil Extreme Tires la ka vin jwenn ou, epi garaj nou an nan Sunrise — anviwon {2} mil nan nòdwès — okipe travay ki fèt sèlman nan garaj la.
+2402|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Hollywood. Hollywood nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2403|Kondwi nan Hollywood: sèl lanmè, US-{0} ak I-{1}
+2404|Veyikil nan lès Hollywood viv ak lè sale ak sab, ki di pou jant, boulon wou ak pyès fren, e pakin toupre plaj la souvan vle di plas sere ak rebò twotwa ki grafouyen jant. Si jant ou yo grafouyen, mande sou <a>reparasyon jant</a>. Pi lwen nan lwès, Hollywood Blvd, Sheridan Street ak I-{0} pote trafik kanpe-demare ak antre sou otowout. Machin plaj ki pa fè anpil mil ka toujou gen vye kawotchou — tcheke kòd dat la (gade <b>kijan pou li mak sou kawotchou</b>). Epi si batri ou lage ou apre machin nan rete nan chalè a, ekip nou an fè <c>demaraj batri</c>.
+2405|Vizite garaj nou an nan Sunrise depi Hollywood
+2406|Garaj nou an nan Sunrise anviwon {0} mil de Hollywood: pran I-{1} oswa Turnpike la nan direksyon nò jiska I-{2} nan direksyon lwès, apre sa soti nan direksyon University Drive oswa Pine Island Road epi ale sou West Oakland Park Blvd. Travay ki fèt sèlman nan garaj la: <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c>, <d>klimatizè</d>.
+2407|Èske nou sèvi Hollywood Beach?
+2408|Wi. Hollywood nan Konte Broward, e sèvis mobil la gen yon frè deplasman ${0}.
+2409|Kisa ekip mobil nou an ka fè nan Hollywood?
+2410|Kawotchou ak sèvis mobil pou kawotchou nan Pompano Beach, FL
+2411|Kawotchou ak sèvis mobil pou kawotchou nan Pompano Beach, FL
+2412|Pompano Beach gen tout bagay: kondo bò lanmè, zòn endistriyèl ki chaje toupre airpark la, ak katye sou toude bò I-{0}. Extreme Tires sèvi chofè ak biznis Pompano yo ak sèvis mobil kote ou ye a ak nan garaj nou an nan Sunrise, apeprè {1} mil nan sidwès.
+2413|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Pompano Beach. Pompano Beach nan Konte Broward, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2414|Kondwi nan Pompano: kamyon travay, I-{0} ak plaj la
+2415|Koridò endistriyèl Pompano yo plen kamyon travay, van ak ekipman, e chantye yo vizite yo plen vis ak klou. Yon ti koulaj ou jwenn bonè souvan mande yon <a>reparasyon</a> senp; si ou kontinye kondwi sou li jiskaske li plat, li ka pa repare ankò. Biznis ki gen plizyè veyikil ka evite anpil tan pèdi ak sèvis kawotchou sou plas — gade <b>sèvis komèsyal ak flòt</b>. Pi pre lanmè a, lè sale ak sab manje jant ak fren, e trafik sou Atlantic Blvd ak Copans Road toujou ap kanpe-demare. Yon <c>wotasyon</c> tanzantan fè kawotchou yo manje egal — li gratis pandan tout lavi kawotchou ou yo lè ou achte kat nan men nou.
+2416|Vizite garaj nou an nan Sunrise depi Pompano Beach
+2417|Depi Pompano Beach, pran Atlantic Blvd oswa Commercial Blvd nan direksyon lwès, oswa Turnpike la nan direksyon sid, pou ale Sunrise — garaj nou an sou West Oakland Park Blvd apeprè {0} mil. Sèvis ki fèt sèlman nan garaj la: <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c> ak <d>klimatizè</d>.
+2418|Èske nou fè sèvis pou veyikil biznis nan Pompano Beach?
+2419|Wi. Nou fè sèvis pou machin, kamyonèt, semi-remòk, tondèz ak skid steer pou biznis, ak sèvis mobil nan Pompano pou yon frè deplasman ${0}.
+2420|Kisa ekip mobil nou an ka fè nan Pompano Beach?
+2421|Kawotchou ak sèvis mobil pou kawotchou nan Miami, FL
+2422|Kawotchou ak sèvis mobil pou kawotchou nan Miami, FL
+2423|Trafik Miami se yon fason pou viv, e pèsonn pa vle ajoute yon vwayaj travèse konte a pou ale nan yon garaj kawotchou. Ekip mobil Extreme Tires la vin jwenn ou nan Miami — lakay ou, nan pakin biwo ou, nan pakin bilding ou — pou enstalasyon kawotchou, reparasyon kawotchou kreve, wotasyon, sèvis TPMS, chanjman lwil ak asistans sou wout. Frè deplasman mobil nan Konte Miami-Dade se ${0}.
+2424|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Miami. Miami nan Konte Miami-Dade, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2425|Kondwi nan Miami: inondasyon, otowout ak pakin an etaj
+2426|Gwo lapli ka inonde lari vit nan kèk pati Miami, soti nan Brickell rive nan kote ki ba bò otowout yo. Kondwi nan dlo ki chita kache twou ki ka koupe yon kawotchou oswa kwochi yon jant, e desen ki fin manje ogmante risk pou glise sou dlo sou I-{0}, Dolphin la ({1}) ak Palmetto a ({2}). Pakin an etaj ki sere se yon lòt danje nan Miami — jant grafouyen ak domaj sou flan kawotchou akòz rebò beton komen; nou fè <a>reparasyon jant</a> nan garaj la. Si yon kawotchou ap pèdi lè, ekip mobil nou an ka fè <b>reparasyon</b> an oswa yon <c>ranplasman</c> kote ou estasyone a.
+2427|Vizite garaj nou an nan Sunrise depi Miami
+2428|Garaj nou an nan Sunrise, anviwon {0} mil nan nò sant vil Miami pa I-{1} oswa Turnpike la jiska I-{2}. Pou pifò chofè Miami, sèvis mobil la se opsyon ki fasil. Travay ki fèt sèlman nan garaj la — <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c>, <d>klimatizè</d>, <e>kit elevasyon</e> — fèt nan {3} West Oakland Park Blvd.
+2429|Konbyen frè deplasman mobil la ye nan Miami?
+2430|Miami nan Konte Miami-Dade, kote frè deplasman mobil la se ${0}.
+2431|Kisa ekip mobil nou an ka fè nan Miami?
+2432|Kawotchou ak sèvis mobil pou kawotchou nan Boca Raton, FL
+2433|Kawotchou ak sèvis mobil pou kawotchou nan Boca Raton, FL
+2434|Chofè Boca Raton yo atann yon sèvis ki adapte ak jounen yo. Ekip mobil Extreme Tires la vin lakay ou, nan biwo ou oswa nan pakin klib ou nan Boca pou enstalasyon kawotchou, reparasyon kawotchou kreve, wotasyon, sèvis TPMS, chanjman lwil mobil, ak asistans lè kle rete anndan oswa demaraj batri. Frè deplasman mobil nan Konte Palm Beach se ${0}.
+2435|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> lakay ou, nan biwo ou oswa nan chantye ou nan Boca Raton. Boca Raton nan Konte Palm Beach, donk frè deplasman an se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2436|Kondwi nan Boca: kawotchou pèfòmans, I-{0} ak Glades Road
+2437|Boca gen anpil veyikil liks ak pèfòmans, anpil sou kawotchou pwofil ba ak gwo jant. Konfigirasyon sa yo bèl, men yo pi sansib ak twou nan wout, rebò twotwa ak presyon ki ba, e gen kèk ki itilize kawotchou run-flat oswa gwosè diferan devan ak dèyè ki bezwen bon ranplasman an. Lè li lè pou kawotchou nèf, chèche nan <a>zouti pou jwenn kawotchou</a> nou an selon veyikil epi n ap <b>enstale</b> yo kote ou ye a. Glades Road, Palmetto Park Road ak echanjè I-{0} ak Turnpike yo gen gwo trafik, e tanpèt ete yo pote dlo ki chita — bon desen ak bon presyon enpòtan. Veyikil sezon ki pa fè anpil mil ta dwe fè tcheke kawotchou yo lè yo remèt yo nan sèvis; kawotchou vyeyi menm lè machin nan estasyone.
+2438|Vizite garaj nou an nan Sunrise depi Boca Raton
+2439|Garaj nou an nan Sunrise anviwon {0} mil de Boca Raton pa Turnpike la oswa Sawgrass Expressway a. Sèvis ki fèt sèlman nan garaj la — <a>aliyman</a> sou ekipman Hunter Engineering, <b>fren</b>, <c>sispansyon</c>, <d>jant pèsonalize ak penti etriye</d> — fèt nan {1} West Oakland Park Blvd.
+2440|Konbyen frè deplasman mobil la ye nan Boca Raton?
+2441|Boca Raton nan Konte Palm Beach, kote frè deplasman mobil la se ${0}.
+2442|Kisa ekip mobil nou an ka fè nan Boca Raton?
+2443|Kawotchou ak sèvis mobil pou kawotchou nan Konte Broward
+2444|Kawotchou ak sèvis mobil pou kawotchou nan Konte Broward
+2445|Broward se konte lakay nou. Extreme Tires ap sèvi chofè Broward yo depi {0} nan garaj nou an nan {1} West Oakland Park Blvd nan Sunrise, nan mitan konte a. Soti nan Weston rive nan plaj yo ak soti nan Parkland desann jiska liy Miami-Dade la, ekip mobil nou an vin jwenn ou pou yon frè deplasman ${2}.
+2446|<a>Ekip mobil</a> nou an fè <b>enstalasyon ak ranplasman kawotchou</b>, <c>reparasyon kawotchou kreve</c>, <d>wotasyon kawotchou</d>, <e>sèvis TPMS</e>, <f>chanjman lwil mobil</f>, ak <g>asistans lè kle rete anndan ak demaraj batri</g> nenpòt kote nan Konte Broward. Frè deplasman nan Konte Broward se ${0}. Nou bay estimasyon kawotchou ak travay pou veyikil ou a: voye ane, mak, modèl ak gwosè kawotchou ou ban nou epi n ap ba ou yon estimasyon. Aliyman wou ak reparasyon fren fèt sèlman nan garaj la.
+2447|Wout Broward yo ak kawotchou ou
+2448|Kondwi nan Broward vle di I-{0}, I-{1}, I-{2}, Turnpike la ak Sawgrass Expressway a, ansanm ak long boulva lès–lwès tankou Oakland Park, Commercial ak Sunrise. Sa fè anpil vitès otowout nan chalè ki fè kawotchou vyeyi, apre sa trafik kanpe-demare ki fè fren travay, apre sa tanpèt ete ki teste desen kawotchou yo. Tcheke presyon kawotchou yo chak mwa lè yo frèt, gade pwofondè desen an, epi fè wotasyon alè — achte kat kawotchou nan men nou epi wotasyon yo gratis pandan tout lavi kawotchou sa yo. Chèche nan <a>zouti pou jwenn kawotchou</a> a oswa pase nan nouvo <b>jant</b>.

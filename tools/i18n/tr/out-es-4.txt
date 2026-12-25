@@ -1,0 +1,296 @@
+2332|¿Qué puede hacer tu equipo móvil en Davie?
+2333|Gomas y servicio móvil de gomas en Weston, FL
+2334|Gomas y servicio móvil de gomas en Weston, FL
+2335|Las familias de Weston les ponen muchas millas a sus SUV y minivans: viajes a la escuela, torneos de fin de semana y trayectos por la I-{0} hacia Miami o al este por la I-{1}. Extreme Tires les facilita el cuidado de las gomas a los hogares ocupados de Weston: nuestro equipo móvil va hasta la entrada de tu casa, y nuestro taller de Sunrise está a unas {2} millas.
+2336|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Weston. Weston está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2337|Manejar en Weston: millas de autopista y el borde de los Everglades
+2338|Weston está en el extremo oeste de Broward, justo al lado de los Everglades. Muchos conductores de aquí comienzan el día en la I-{0} o en la Sawgrass Expressway, donde la velocidad constante de autopista y el calor del verano suben rápido la temperatura de las gomas. La falta de aire lo empeora: una goma baja de aire a {1} mph se flexiona más y se calienta más. Revisa la presión cada mes y antes de viajes largos por Alligator Alley. Las SUV y los crossovers suelen gastar más rápido las gomas delanteras, así que la <a>rotación</a> regular es importante; compra cuatro gomas con nosotros y las rotaciones son gratis durante la vida útil de esas gomas. Si se enciende la luz de presión de las gomas, nuestro equipo hace el <b>servicio de TPMS</b> en tu casa.
+2339|Visita nuestro taller en Sunrise desde Weston
+2340|Nuestro taller está a unas {0} millas de Weston: toma la Sawgrass Expressway o la I-{1} hasta University Drive o Pine Island Road y sigue hacia West Oakland Park Blvd en Sunrise. Ven para <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c> o <d>aire acondicionado</d>.
+2341|¿Pueden instalar gomas nuevas en la entrada de mi casa en Weston?
+2342|Sí. La instalación móvil de gomas está disponible en Weston con un cargo por viaje de ${0}.
+2343|¿Qué puede hacer tu equipo móvil en Weston?
+2355|Gomas y servicio móvil de gomas en Lauderhill, FL
+2356|Gomas y servicio móvil de gomas en Lauderhill, FL
+2357|Lauderhill está justo al lado: nuestro taller queda en West Oakland Park Blvd en Sunrise, a unas {0} millas de gran parte de Lauderhill. Los conductores de aquí pueden venir directo al taller por Oakland Park Blvd o agendar con nuestro equipo móvil el trabajo de gomas en la casa o el trabajo.
+2358|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Lauderhill. Lauderhill está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2359|Manejar en Lauderhill: State Road {0}, el Turnpike y vías muy transitadas
+2360|Las vías principales de Lauderhill (Oakland Park Blvd, Commercial Blvd, Sunrise Blvd y State Road {0}) son muy transitadas, con varios carriles y semáforos frecuentes, y el Florida's Turnpike pasa junto a la ciudad. Eso significa frenar y acelerar mucho, y cambiar de carril con frecuencia a velocidad de autopista. Las gomas gastadas alargan la distancia de frenado, sobre todo con la lluvia de la tarde. Una revisión rápida de la banda de rodamiento: si está al mismo nivel que las barras de desgaste moldeadas en las ranuras, es hora de cambiar las gomas. Usa nuestro <a>buscador de gomas</a> y las <b>instalamos</b> en el taller o en tu puerta.
+2361|Visita nuestro taller en Sunrise desde Lauderhill
+2362|Desde Lauderhill, toma Oakland Park Blvd hacia el oeste y llegarás a nuestro taller de Sunrise en unas {0} millas. Ven para <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c> o <d>aire acondicionado</d>.
+2363|¿Cómo sé si necesito gomas nuevas?
+2364|Si la banda de rodamiento está al nivel de las barras de desgaste de las ranuras, o ves grietas o bultos en el costado, haz que las revisen. Podemos inspeccionarlas en el taller o en una visita móvil.
+2365|¿Qué puede hacer tu equipo móvil en Lauderhill?
+2366|Gomas y servicio móvil de gomas en Coral Springs, FL
+2367|Gomas y servicio móvil de gomas en Coral Springs, FL
+2368|Coral Springs vive con horarios: recoger a los niños en la escuela, prácticas y trayectos por la Sawgrass Expressway. Extreme Tires se adapta a ellos: nuestro equipo móvil va a tu casa u oficina en Coral Springs, y nuestro taller de Sunrise está a unas {0} millas al sur para los trabajos que requieren taller.
+2369|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Coral Springs. Coral Springs está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2370|Manejar en Coral Springs: bulevares anchos y la Sawgrass
+2371|Coral Springs está trazada con bulevares anchos (University Drive, Sample Road, Atlantic Blvd, Wiles Road) donde el tráfico avanza rápido entre semáforos, además de acceso rápido a la Sawgrass Expressway. Las SUV y minivans familiares de aquí cargan mucho peso de personas y equipo, así que la presión correcta de las gomas es especialmente importante; el número correcto está en la etiqueta dentro de la puerta del conductor, no en la goma. Si se enciende la luz de presión de las gomas, nuestro equipo hace el <a>servicio de TPMS</a> en tu casa. Y después de un verano de pavimento caliente, una <b>rotación</b> empareja el desgaste: es gratis durante la vida útil de tus gomas cuando nos compras un juego de cuatro.
+2372|Visita nuestro taller en Sunrise desde Coral Springs
+2373|Desde Coral Springs, toma University Drive hacia el sur o la Sawgrass Expressway para llegar a nuestro taller en West Oakland Park Blvd en Sunrise, a unas {0} millas. Los trabajos que se hacen solo en el taller incluyen <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c> y <d>kits de elevación</d>.
+2374|¿Dónde encuentro la presión correcta de las gomas?
+2375|En la etiqueta del marco de la puerta del conductor o en el manual del propietario. El número en el costado de la goma es la presión máxima, no la recomendada.
+2376|¿Qué puede hacer tu equipo móvil en Coral Springs?
+2377|Gomas y servicio móvil de gomas en Pembroke Pines, FL
+2378|Gomas y servicio móvil de gomas en Pembroke Pines, FL
+2379|Pembroke Pines es una de las ciudades más grandes de Broward y se extiende desde el Turnpike hasta los Everglades, al oeste. Donde sea que estés en Pines, el equipo móvil de Extreme Tires puede ir a ti, y en nuestro taller de Sunrise, a unas {0} millas al norte, hacemos alineaciones, frenos y otros trabajos de taller.
+2380|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Pembroke Pines. Pembroke Pines está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2381|Trayectos en Pembroke Pines: I-{0}, el Turnpike y Pines Blvd
+2382|Muchos residentes de Pines viajan todos los días al sur hacia Miami-Dade o al norte por la I-{0} y el Turnpike, y así acumulan rápido millas de autopista. Los trayectos largos hacen que las gomas se gasten antes, y el desgaste no siempre es parejo: un vehículo desalineado puede comerse el borde interior de una goma antes de que lo notes. Pines Blvd y Sheridan Street añaden el frenado constante del tráfico. Fíjate si el volante no está centrado o si el vehículo se va hacia un lado, y si lo notas, agenda una <a>alineación</a> en el taller. Cuando sea hora de cambiar las gomas, nuestro equipo móvil puede <b>instalarlas</b> mientras estás en casa.
+2383|Visita nuestro taller en Sunrise desde Pembroke Pines
+2384|Nuestro taller de Sunrise está a unas {0} millas del centro de Pembroke Pines: toma la I-{1} o el Turnpike hacia el norte hasta la I-{2}, y luego University Drive o Pine Island Road hasta West Oakland Park Blvd. Ven para <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c> o <d>aire acondicionado</d>.
+2385|¿Está Pembroke Pines en su zona móvil de ${0}?
+2386|Sí. Pembroke Pines está en el condado de Broward, así que el cargo por viaje del servicio móvil es de ${0}.
+2387|¿Qué puede hacer tu equipo móvil en Pembroke Pines?
+2388|Gomas y servicio móvil de gomas en Miramar, FL
+2389|Gomas y servicio móvil de gomas en Miramar, FL
+2390|Miramar está en el límite entre Broward y Miami-Dade, con vecindarios, parques empresariales y muchos conductores que cruzan la línea del condado todos los días. Como Miramar está en el condado de Broward, nuestro cargo por viaje del servicio móvil aquí es de ${0}. Nuestro taller de Sunrise está a unas {1} millas al norte para los trabajos que requieren un elevador.
+2391|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Miramar. Miramar está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2392|Manejar en Miramar: trayectos entre condados y tormentas de verano
+2393|Desde Miramar, muchos trayectos van al sur hacia Miami-Dade por el Turnpike, la I-{0} o Red Road, o al norte hacia el resto de Broward. En verano, las tormentas de la tarde pueden traer lluvia fuerte en poco tiempo, y las calles planas y bajas pueden acumular agua. Las gomas con buena banda de rodamiento desalojan el agua y ayudan a prevenir el hidroplaneo; las gomas gastadas no pueden. Si a tus gomas les queda poca banda de rodamiento, consulta nuestro <a>buscador de gomas</a> y deja que nuestro equipo móvil te <b>instale</b> el juego nuevo en tu casa o en tu oficina en los parques empresariales cerca de Miramar Parkway. ¿Administras una flota en uno de esos parques? Mira nuestro <c>servicio comercial y de flotas</c>.
+2394|Visita nuestro taller en Sunrise desde Miramar
+2395|Nuestro taller de Sunrise está a unas {0} millas de Miramar: toma la I-{1} o el Turnpike al norte hacia la I-{2} y continúa hasta West Oakland Park Blvd. Los servicios que se hacen solo en el taller incluyen <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c> y <d>aire acondicionado</d>.
+2396|¿En Miramar se cobra el cargo por viaje de Broward o el de Miami-Dade?
+2397|Miramar está en el condado de Broward, así que el cargo por viaje del servicio móvil es de ${0}.
+2398|¿Qué puede hacer tu equipo móvil en Miramar?
+2399|Gomas y servicio móvil de gomas en Hollywood, FL
+2400|Gomas y servicio móvil de gomas en Hollywood, FL
+2401|Hollywood va desde el Broadwalk y la A{0}A hacia el oeste, más allá de la I-{1} y el Turnpike. Donde sea que vivas o trabajes en Hollywood, el equipo móvil de Extreme Tires puede ir a ti, y en nuestro taller de Sunrise, a unas {2} millas al noroeste, hacemos los trabajos que requieren taller.
+2402|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Hollywood. Hollywood está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2403|Manejar en Hollywood: sal de playa, US-{0} e I-{1}
+2404|Los vehículos del este de Hollywood conviven con el aire salado y la arena, que castigan los rines, las tuercas de las ruedas y los componentes de los frenos, y estacionarse cerca de la playa a menudo significa espacios estrechos y bordillos que raspan los rines. Si tus rines están raspados, pregunta por la <a>reparación de rines</a>. Más al oeste, Hollywood Blvd, Sheridan Street y la I-{0} traen tráfico pesado e incorporaciones a la autopista. Los carros de playa con pocas millas también pueden tener gomas viejas: revisa el código de fecha (mira <b>cómo leer las marcas de la goma</b>). Y si tu batería se descarga después de estar parada en el calor, nuestro equipo le <c>pasa corriente</c>.
+2405|Visita nuestro taller en Sunrise desde Hollywood
+2406|Nuestro taller de Sunrise está a unas {0} millas de Hollywood: toma la I-{1} o el Turnpike al norte hasta la I-{2} oeste, sal hacia University Drive o Pine Island Road y sigue hasta West Oakland Park Blvd. Trabajos que se hacen solo en el taller: <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c>, <d>aire acondicionado</d>.
+2407|¿Dan servicio en Hollywood Beach?
+2408|Sí. Hollywood está en el condado de Broward, y el servicio móvil allí tiene un cargo por viaje de ${0}.
+2409|¿Qué puede hacer tu equipo móvil en Hollywood?
+2410|Gomas y servicio móvil de gomas en Pompano Beach, FL
+2411|Gomas y servicio móvil de gomas en Pompano Beach, FL
+2412|Pompano Beach lo tiene todo: condominios frente a la playa, zonas industriales activas cerca del aeródromo y vecindarios a ambos lados de la I-{0}. Extreme Tires atiende a los conductores y negocios de Pompano con servicio móvil donde estés y en nuestro taller de Sunrise, a unas {1} millas al suroeste.
+2413|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Pompano Beach. Pompano Beach está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2414|Manejar en Pompano: camiones de trabajo, la I-{0} y la playa
+2415|Las zonas industriales de Pompano están llenas de camiones de trabajo, vans y equipos, y las obras que visitan están llenas de tornillos y clavos. Una fuga lenta detectada a tiempo suele ser una <a>reparación</a> sencilla; si se sigue manejando hasta que la goma se vacía, puede que no lo sea. Los negocios con varios vehículos pueden ahorrar mucho tiempo de inactividad con el servicio de gomas en su local: mira nuestro <b>servicio comercial y de flotas</b>. Más cerca del mar, el aire salado y la arena desgastan los rines y los frenos, y el tráfico de Atlantic Blvd y Copans Road obliga a frenar y arrancar constantemente. Una <c>rotación</c> cada cierto tiempo mantiene parejo el desgaste: es gratis durante la vida útil de tus gomas cuando nos compras cuatro.
+2416|Visita nuestro taller en Sunrise desde Pompano Beach
+2417|Desde Pompano Beach, toma Atlantic Blvd o Commercial Blvd al oeste, o el Turnpike al sur, hacia Sunrise; nuestro taller en West Oakland Park Blvd está a unas {0} millas. Servicios que se hacen solo en el taller: <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c> y <d>aire acondicionado</d>.
+2418|¿Dan servicio a vehículos de negocios en Pompano Beach?
+2419|Sí. Damos servicio a carros, camiones, tráileres, cortadoras de césped y minicargadores para negocios, con servicio móvil en Pompano por un cargo por viaje de ${0}.
+2420|¿Qué puede hacer tu equipo móvil en Pompano Beach?
+2421|Gomas y servicio móvil de gomas en Miami, FL
+2422|Gomas y servicio móvil de gomas en Miami, FL
+2423|El tráfico de Miami es un estilo de vida, y nadie quiere sumarle un viaje al otro lado del condado para ir a un taller de gomas. El equipo móvil de Extreme Tires va a ti en Miami (tu casa, el garaje de tu oficina o el estacionamiento de tu edificio) para instalación de gomas, reparación de ponchaduras, rotaciones, servicio de TPMS, cambios de aceite y ayuda en la carretera. El cargo por viaje del servicio móvil en el condado de Miami-Dade es de ${0}.
+2424|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Miami. Miami está en el condado de Miami-Dade, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2425|Manejar en Miami: inundaciones, autopistas y garajes de estacionamiento
+2426|La lluvia fuerte puede inundar rápido las calles en partes de Miami, desde Brickell hasta las zonas bajas junto a las autopistas. El agua estancada esconde baches que pueden cortar una goma o doblar un rin, y una banda de rodamiento gastada aumenta el riesgo de hidroplaneo en la I-{0}, el Dolphin ({1}) y el Palmetto ({2}). Los garajes de estacionamiento estrechos son otro peligro en Miami: los rines raspados y los daños en el costado de la goma por bordes de concreto son comunes; hacemos <a>reparación de rines</a> en el taller. Si una goma está perdiendo aire, nuestro equipo móvil puede hacer la <b>reparación</b> o el <c>reemplazo</c> donde estés estacionado.
+2427|Visita nuestro taller en Sunrise desde Miami
+2428|Nuestro taller está en Sunrise, a unas {0} millas al norte del centro de Miami por la I-{1} o el Turnpike hasta la I-{2}. Para la mayoría de los conductores de Miami, el servicio móvil es la opción fácil. Los trabajos que requieren taller (<a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c>, <d>aire acondicionado</d>, <e>kits de elevación</e>) se hacen en {3} West Oakland Park Blvd.
+2429|¿Cuál es el cargo por viaje del servicio móvil en Miami?
+2430|Miami está en el condado de Miami-Dade, donde el cargo por viaje del servicio móvil es de ${0}.
+2431|¿Qué puede hacer tu equipo móvil en Miami?
+2432|Gomas y servicio móvil de gomas en Boca Raton, FL
+2433|Gomas y servicio móvil de gomas en Boca Raton, FL
+2434|Los conductores de Boca Raton esperan un servicio que se ajuste a su día. El equipo móvil de Extreme Tires va a tu casa, oficina o al estacionamiento de tu club en Boca para instalación de gomas, reparación de ponchaduras, rotaciones, servicio de TPMS, cambios de aceite a domicilio, y apertura de vehículos o paso de corriente. El cargo por viaje del servicio móvil en el condado de Palm Beach es de ${0}.
+2435|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en tu casa, oficina o lugar de trabajo en Boca Raton. Boca Raton está en el condado de Palm Beach, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2436|Manejar en Boca: gomas de alto rendimiento, la I-{0} y Glades Road
+2437|En Boca hay muchos vehículos de lujo y de alto rendimiento, muchos con gomas de perfil bajo y rines grandes. Esas combinaciones se ven muy bien, pero toleran menos los baches, los bordillos y la falta de aire, y algunas usan gomas run-flat o medidas distintas adelante y atrás que necesitan el reemplazo correcto. Cuando sea hora de cambiar las gomas, busca por vehículo en nuestro <a>buscador de gomas</a> y las <b>instalamos</b> donde estés. Glades Road, Palmetto Park Road y los intercambios de la I-{0} y el Turnpike tienen mucho tráfico, y las tormentas de verano dejan agua estancada: importan una buena banda de rodamiento y la presión correcta. A los vehículos de temporada con pocas millas se les deben revisar las gomas cuando vuelven a usarse; las gomas envejecen aunque el vehículo esté estacionado.
+2438|Visita nuestro taller en Sunrise desde Boca Raton
+2439|Nuestro taller de Sunrise está a unas {0} millas de Boca Raton por el Turnpike o la Sawgrass Expressway. Los servicios que se hacen solo en el taller (<a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c>, <d>rines personalizados y pintura de calipers</d>) se hacen en {1} West Oakland Park Blvd.
+2440|¿Cuál es el cargo por viaje del servicio móvil en Boca Raton?
+2441|Boca Raton está en el condado de Palm Beach, donde el cargo por viaje del servicio móvil es de ${0}.
+2442|¿Qué puede hacer tu equipo móvil en Boca Raton?
+2443|Gomas y servicio móvil de gomas en el condado de Broward
+2444|Gomas y servicio móvil de gomas en el condado de Broward
+2445|Broward es nuestro condado. Extreme Tires atiende a los conductores de Broward desde {0} en nuestro taller de {1} West Oakland Park Blvd en Sunrise, justo en el centro del condado. Desde Weston hasta las playas y desde Parkland hasta el límite con Miami-Dade, nuestro equipo móvil va a ti por un cargo por viaje de ${2}.
+2446|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en todo el condado de Broward. El cargo por viaje en el condado de Broward es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2447|Las calles de Broward y tus gomas
+2448|Manejar en Broward significa la I-{0}, la I-{1}, la I-{2}, el Turnpike y la Sawgrass Expressway, además de largos bulevares de este a oeste como Oakland Park, Commercial y Sunrise. Eso es mucha velocidad de autopista con un calor que envejece las gomas, luego tráfico de frenar y arrancar que exige a los frenos, y luego tormentas de verano que ponen a prueba la banda de rodamiento. Revisa la presión cada mes con las gomas frías, mira la profundidad de la banda de rodamiento y rota las gomas a tiempo: compra cuatro gomas con nosotros y las rotaciones son gratis durante la vida útil de esas gomas. Usa el <a>buscador de gomas</a> o cambia a <b>rines</b> nuevos.
+2449|Servicios que se hacen solo en nuestro taller de Sunrise
+2450|Como nuestro taller está en el centro de Broward, la mayor parte del condado queda a poca distancia. Ven para los servicios que se hacen solo en el taller: <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c>, <d>aire acondicionado</d>, <e>kits de elevación</e>, <f>rines personalizados</f>, <g>luces y bocinas</g> y <h>mejoras para carritos de golf</h>.
+2451|¿Cuánto cuesta el servicio móvil en Broward?
+2452|El cargo por viaje del servicio móvil en el condado de Broward es de ${0}. Las gomas, las piezas y la mano de obra se cotizan según tu vehículo.
+2453|¿Qué puede hacer tu equipo móvil en el condado de Broward?
+2454|Guías por ciudad:
+2455|Gomas y servicio móvil de gomas en el condado de Miami-Dade
+2456|Gomas y servicio móvil de gomas en el condado de Miami-Dade
+2457|Extreme Tires lleva el servicio móvil de gomas al condado de Miami-Dade. Nuestro equipo va a tu casa, oficina, garaje de tu edificio o patio de flota para instalación y reemplazo de gomas, reparación de ponchaduras, rotaciones, servicio de TPMS, cambios de aceite a domicilio, apertura de vehículos y paso de corriente. El cargo por viaje en todo Miami-Dade es de ${0}.
+2458|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en todo el condado de Miami-Dade. El cargo por viaje en el condado de Miami-Dade es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2459|Por qué conviene el servicio móvil en Miami-Dade
+2460|Cruzar Miami-Dade puede tomarte buena parte del día, entre la I-{0}, el Palmetto, el Dolphin y el Turnpike. Hacer el trabajo de gomas donde ya está el carro te ahorra ese viaje. La lluvia fuerte del verano y las calles bajas de Miami-Dade también hacen que la profundidad de la banda de rodamiento sea un verdadero tema de seguridad: las gomas gastadas no pueden desalojar el agua y es más probable que hidroplaneen. Si ya te toca cambiarlas, consulta nuestro <a>buscador de gomas</a> y las <b>instalamos</b> donde estés. Compra cuatro gomas con nosotros y las rotaciones son gratis durante la vida útil de esas gomas.
+2461|Algunos trabajos requieren taller: <a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c>, <d>aire acondicionado</d> y <e>kits de elevación</e> se hacen en nuestro taller en {0} West Oakland Park Blvd en Sunrise, condado de Broward. Desde Miami-Dade se llega por la I-{1}, la I-{2} o el Turnpike.
+2462|¿Cuál es el cargo por viaje en Miami-Dade?
+2463|${0} en todo el condado de Miami-Dade. Las gomas, las piezas y la mano de obra se cotizan según tu vehículo.
+2464|¿Qué puede hacer tu equipo móvil en el condado de Miami-Dade?
+2465|Gomas y servicio móvil de gomas en el condado de Palm Beach
+2466|Gomas y servicio móvil de gomas en el condado de Palm Beach
+2467|El equipo móvil de Extreme Tires atiende el condado de Palm Beach. Vamos a tu casa, oficina, comunidad o patio de flota para instalación y reemplazo de gomas, reparación de ponchaduras, rotaciones, servicio de TPMS, cambios de aceite a domicilio, apertura de vehículos y paso de corriente. El cargo por viaje en el condado de Palm Beach es de ${0}.
+2468|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite a domicilio</f> y <g>apertura de vehículos y paso de corriente a la batería</g> en todo el condado de Palm Beach. El cargo por viaje en el condado de Palm Beach es de ${0}. Las gomas y la mano de obra se cotizan según tu vehículo: envíanos el año, la marca, el modelo y la medida de la goma y te damos una cotización. La alineación de ruedas y la reparación de frenos se hacen solo en el taller.
+2469|Manejo y cuidado de las gomas en el condado de Palm Beach
+2470|El condado de Palm Beach es grande, y buena parte se recorre a velocidad de autopista por la I-{0} y el Turnpike. Muchos hogares también tienen vehículos de temporada o un segundo vehículo que pasa meses parado. Las gomas envejecen aunque no se usen: el sol y el calor resecan el caucho, y la presión baja mientras el carro está parado. Antes de volver a usar a diario un vehículo estacionado, haz que revisen si las gomas tienen grietas o zonas planas y cómo está la presión; nuestro equipo puede hacerlo donde estés, junto con el <a>servicio de TPMS</a> si la luz de presión está encendida. ¿Buscas un juego nuevo? Usa nuestro <b>buscador de gomas</b>; compra cuatro gomas con nosotros y las rotaciones son gratis durante la vida útil de esas gomas.
+2471|Los trabajos que requieren taller (<a>alineación</a> con equipos Hunter Engineering, <b>frenos</b>, <c>suspensión</c>, <d>aire acondicionado</d>, <e>kits de elevación</e> y <f>mejoras para carritos de golf</f>) se hacen en nuestro taller en {0} West Oakland Park Blvd en Sunrise, condado de Broward. Desde el sur del condado de Palm Beach se llega por el Turnpike o la Sawgrass Expressway.
+2472|¿Cuál es el cargo por viaje en el condado de Palm Beach?
+2473|${0}. Las gomas, las piezas y la mano de obra se cotizan según tu vehículo.
+2474|¿Qué puede hacer tu equipo móvil en el condado de Palm Beach?
+2475|Cambio de aceite sintético completo: agenda y paga en línea
+2480|Cambio de aceite sintético completo
+2490|Qué incluye
+2491|Drenamos el aceite viejo y reemplazamos el filtro de aceite.
+2492|Rellenamos con aceite de motor sintético completo del grado que indica el fabricante de tu vehículo.
+2493|Algunos vehículos llevan más aceite, un aceite especial o un filtro de cartucho. Si no estás seguro del tuyo, llámanos al <a>({0}) {1}-{2}</a> antes de agendar.
+2494|En nuestro taller o donde estés
+2495|Ven a nuestro taller en {0} West Oakland Park Blvd en Sunrise, o elige el servicio móvil al pagar y vamos a tu casa o trabajo en el condado de Broward, Miami-Dade o Palm Beach. El servicio móvil añade un cargo por viaje según tu condado, que se muestra antes de pagar.
+2496|Cómo funciona la reserva
+2497|Toca <a>Comprar y agendar</a> arriba.
+2498|Al pagar, elige nuestro taller o el servicio móvil, escoge un día y un horario, y paga de forma segura.
+2499|Te llamamos o te enviamos un mensaje de texto para confirmar la hora exacta.
+2500|¿Pueden cambiar el aceite en mi casa o trabajo?
+2501|Sí. El cambio de aceite está disponible como servicio móvil en los condados de Broward, Miami-Dade y Palm Beach. Elige el servicio móvil al pagar; el cargo por viaje de tu condado se muestra antes de pagar.
+2502|¿Queda confirmada mi hora cuando pago?
+2503|Eliges un día y un horario al pagar. Eso es una solicitud: te llamamos o te enviamos un mensaje de texto para confirmar la hora exacta.
+2504|¿Todos los vehículos llevan el mismo aceite?
+2505|No. Usamos el aceite sintético completo del grado que indica el fabricante de tu vehículo. Algunos vehículos necesitan más aceite o un filtro especial, así que llámanos si no estás seguro.
+2506|¿Hablan español?
+2507|Sí. Se habla español. Nuestro equipo puede ayudarte en inglés o en español.
+2508|Más sobre nuestro <a>servicio de cambio de aceite</a>, o mira <b>todos los servicios que puedes agendar en línea</b>.
+2509|Alineación de ruedas: agenda y paga en línea
+2521|Medimos los ángulos de alineación (camber, caster y toe) con equipos Hunter Engineering y los comparamos con las especificaciones del fabricante de tu vehículo.
+2522|Ajustamos lo que está fuera de rango y te mostramos las lecturas de antes y después.
+2523|Si una pieza está doblada o gastada y no se puede ajustar a la especificación, te decimos lo que encontramos.
+2524|¿Qué tamaño es mi vehículo?
+2525|Escribe tu vehículo y elegimos el tamaño por ti. <a>Carro o SUV</a> (${0} en línea) incluye sedanes, cupés, hatchbacks, crossovers y la mayoría de las SUV; <b>pickup o SUV grande</b> (${1} en línea) incluye pickups de media tonelada (F-{2}, Silverado {3}, Ram {4}), Tahoe, Suburban, Expedition y Wrangler; y <c>servicio pesado o dually</c> (${5} en línea) incluye camionetas de servicio pesado y de doble rueda trasera. ¿No estás seguro? Llámanos al <d>({6}) {7}-{8}</d>.
+2526|La alineación requiere una plataforma nivelada y equipos de medición precisos, por eso se hace solo en nuestro taller en {0} West Oakland Park Blvd en Sunrise. Nos visitan conductores de todo Broward, Miami-Dade y Palm Beach.
+2527|¿También vas a comprar gomas?
+2528|La alineación cuesta menos con cualquier juego de {0} gomas (mira el precio arriba). <a>Compra gomas</a> y añade la alineación cuando agendes.
+2529|Escribe tu vehículo (o elige un tamaño) arriba y toca <a>Comprar y agendar</a>.
+2530|Al pagar, escoge un día y un horario en nuestro taller de Sunrise, y paga de forma segura.
+2531|No. La alineación se hace solo en nuestro taller de Sunrise, con equipos Hunter Engineering.
+2532|Es buena idea si tus gomas viejas muestran desgaste disparejo, si el vehículo se va hacia un lado o si ha pasado tiempo desde la última alineación.
+2533|Más sobre nuestro <a>servicio de alineación de ruedas</a>, o mira <b>todos los servicios que puedes agendar en línea</b>.
+2534|Rotación de gomas: agenda y paga en línea
+2536|Cambiamos tus gomas de posición en el vehículo para que se gasten de forma más pareja.
+2537|Apretamos las tuercas de las ruedas según la especificación de tu vehículo.
+2538|Las gomas delanteras y traseras se gastan de forma distinta. Rotarlas con regularidad (el manual del propietario indica el intervalo) ayuda a que el juego se gaste parejo.
+2539|¿Nos compraste un juego de {0} gomas? Las rotaciones son gratis de por vida con cualquier juego de cuatro gomas, así que llámanos al <a>({1}) {2}-{3}</a> para agendar esa en su lugar.
+2540|Ven a nuestro taller en {0} West Oakland Park Blvd en Sunrise, o elige el servicio móvil al pagar y vamos a ti en el condado de Broward, Miami-Dade o Palm Beach. El servicio móvil añade un cargo por viaje según tu condado, que se muestra antes de pagar.
+2541|¿Pueden rotar mis gomas en mi casa o trabajo?
+2542|Sí. La rotación de gomas está disponible como servicio móvil en los condados de Broward, Miami-Dade y Palm Beach. Elige el servicio móvil al pagar; el cargo por viaje de tu condado se muestra antes de pagar.
+2543|Sigue el intervalo del manual del propietario. Si no estás seguro, pregúntanos cuando confirmemos tu hora.
+2544|Más sobre nuestro <a>servicio de rotación de gomas</a>, o mira <b>todos los servicios que puedes agendar en línea</b>.
+2545|Montaje y balanceo de tus gomas: agenda en línea
+2547|Montaje y balanceo de tus gomas
+2554|Quitamos las gomas viejas y montamos las nuevas en tus rines.
+2555|Balanceamos cada rin con su goma en una balanceadora.
+2556|Volvemos a poner las ruedas y apretamos las tuercas según la especificación de tu vehículo.
+2557|Encuentra la medida de tu rin
+2558|Mira la medida en el costado de la goma. El número después de la R es la medida del rin. Por ejemplo, {0}R{1} va en un rin de {2} pulgadas. Elige esa medida arriba y escoge cuántas gomas.
+2559|Trae tus gomas a nuestro taller en {0} West Oakland Park Blvd en Sunrise, o elige el servicio móvil al pagar y vamos a ti en el condado de Broward, Miami-Dade o Palm Beach; ten las gomas a mano. El servicio móvil añade un cargo por viaje según tu condado, que se muestra antes de pagar.
+2560|¿Necesitas gomas? <a>Compra gomas</a> con instalación incluida.
+2561|Elige la medida del rin y el número de gomas arriba y toca <a>Comprar y agendar</a>.
+2562|¿Pueden montar gomas que compré en línea?
+2563|Sí. Este servicio es para gomas que ya tienes. Tenlas contigo en el taller o en la dirección del servicio móvil.
+2564|¿Pueden hacerlo en mi casa o trabajo?
+2565|Sí. El montaje y balanceo está disponible como servicio móvil en los condados de Broward, Miami-Dade y Palm Beach. Elige el servicio móvil al pagar; el cargo por viaje de tu condado se muestra antes de pagar.
+2566|Más sobre <a>instalación y balanceo de gomas</a>, o mira <b>todos los servicios que puedes agendar en línea</b>.
+2567|Reparación de goma ponchada: agenda y paga en línea
+2571|Encontramos la ponchadura y revisamos la goma por dentro y por fuera.
+2572|Si es seguro reparar la goma, la parchamos por dentro, la volvemos a poner y ajustamos la presión de aire.
+2573|Elige <a>carro</a> o <b>camión grande</b> arriba y escoge cuántas gomas necesitan reparación.
+2574|Cuando una goma no se puede reparar
+2575|Los daños en el costado o el hombro, un corte grande o una goma con la que se manejó una larga distancia sin aire normalmente no se pueden reparar de forma segura. Si ese es el caso, te mostramos por qué y repasamos tus opciones, como una <a>goma de reemplazo</a>.
+2576|Ven a nuestro taller en {0} West Oakland Park Blvd en Sunrise, o elige el servicio móvil al pagar y vamos a ti en el condado de Broward, Miami-Dade o Palm Beach. El servicio móvil añade un cargo por viaje según tu condado, que se muestra antes de pagar. La reserva en línea es por día y horario; si estás varado ahora mismo, llámanos al <a>({1}) {2}-{3}</a>.
+2577|Elige tu vehículo y el número de gomas arriba y toca <a>Comprar y agendar</a>.
+2578|¿Pueden arreglar mi goma ponchada en mi casa o trabajo?
+2579|Sí. La reparación de gomas ponchadas está disponible como servicio móvil en los condados de Broward, Miami-Dade y Palm Beach. Elige el servicio móvil al pagar; el cargo por viaje de tu condado se muestra antes de pagar.
+2580|¿Y si mi goma no se puede reparar?
+2581|Te mostramos el daño y repasamos tus opciones, como una goma de reemplazo.
+2582|Más sobre nuestro <a>servicio de reparación de gomas ponchadas</a>, o mira <b>todos los servicios que puedes agendar en línea</b>.
+2583|Calibración de TPMS: agenda y paga en línea
+2585|Calibración de TPMS
+2586|Revisamos que cada sensor de presión de las gomas esté enviando señal.
+2587|Hacemos el procedimiento de reaprendizaje (calibración) de tu vehículo para que sepa qué sensor está en cada rueda.
+2588|Los sensores de reemplazo no están incluidos. Si un sensor no funciona, te damos un precio antes de reemplazar cualquier cosa.
+2589|Cuándo lo necesitas
+2590|Muchos vehículos necesitan un reaprendizaje de TPMS después de una rotación de gomas, o al poner gomas, rines o sensores nuevos. Si la luz de presión de las gomas sigue encendida o parpadea después de poner las gomas a la presión correcta, el próximo paso es una calibración o una revisión de los sensores.
+2591|La calibración de TPMS se hace en nuestro taller en {0} West Oakland Park Blvd en Sunrise, para conductores de Broward, Miami-Dade y Palm Beach.
+2592|¿Pueden calibrar el TPMS en mi casa?
+2593|No. La calibración de TPMS se hace solo en nuestro taller de Sunrise.
+2594|¿El precio incluye sensores nuevos?
+2595|No. El precio cubre revisar los sensores y calibrarlos. Si hay que reemplazar un sensor, primero te damos un precio.
+2596|Más sobre nuestro <a>servicio de TPMS</a>, o mira <b>todos los servicios que puedes agendar en línea</b>.
+2597|Diagnóstico de la luz de check engine: agenda en línea
+2599|Diagnóstico de la luz de check engine
+2600|Leemos los códigos de falla guardados en la computadora de tu vehículo.
+2601|Hacemos pruebas para encontrar qué causa la luz, no solo qué código aparece.
+2602|Te explicamos lo que encontramos y te damos un estimado de la reparación.
+2603|El precio del diagnóstico cubre encontrar el problema. Las reparaciones son aparte, y tú decides si seguir adelante.
+2604|¿Es seguro manejar?
+2605|Una luz de check engine fija normalmente significa que debes hacerla revisar pronto. Una luz que parpadea puede indicar una falla grave de encendido del motor: baja la velocidad y llámanos al <a>({0}) {1}-{2}</a>.
+2606|Los diagnósticos se hacen en nuestro taller en {0} West Oakland Park Blvd en Sunrise, para conductores de Broward, Miami-Dade y Palm Beach.
+2607|¿El diagnóstico incluye la reparación?
+2608|No. Cubre encontrar la causa de la luz. Te damos un estimado de la reparación y tú decides.
+2609|¿Pueden hacer el diagnóstico en mi casa?
+2610|No. Los diagnósticos de check engine se hacen solo en nuestro taller de Sunrise.
+2611|Mira <a>todos los servicios que puedes agendar en línea</a>.
+2612|Hay que verificar tu conexión antes de continuar
+2613|Extensión del navegador o configuración de red incompatible
+2614|Las extensiones de tu navegador o la configuración de tu red bloquearon el proceso de verificación de seguridad que requiere extremetires.com. Para resolverlo, prueba estos pasos:
+2615|Desactiva temporalmente las extensiones del navegador:
+2616|Ve a la configuración de tu navegador.
+2617|Busca las extensiones del navegador y desactívalas temporalmente.
+2618|Cuando las extensiones estén desactivadas, <a>actualiza esta página</a>.
+2619|Revisa la configuración de tu red:
+2620|Verifica si la configuración de tu internet o firewall ha bloqueado el acceso de tu dispositivo a “challenges.cloudflare.com”. Es posible que tengas que consultar la documentación de ayuda de tu sistema operativo o a tu administrador de red para saber cómo ajustar el firewall.
+2621|Si no tienes permiso para ajustar la configuración de la red, intenta conectarte a otra red.
+2622|Si estos pasos no resuelven el problema, consulta la <a>documentación de solución de problemas</a> de Cloudflare para más ayuda. Para instrucciones detalladas sobre cómo desactivar las extensiones del navegador o revisar la configuración de la red, consulta la documentación de tu navegador o dispositivo.
+2623|Verificación exitosa. Esperando respuesta de extremetires.com
+2633|Ir a un servicio
+2637|Luz de check engine
+2645|Taller o móvil: dónde se hace cada servicio
+2646|Móvil (vamos a ti)
+2647|<a>Pastillas de freno</a> (llama para saber el precio)
+2648|El servicio móvil cubre los condados de Broward, Miami-Dade y Palm Beach y añade un cargo por viaje según tu condado, que se muestra antes de pagar.
+2649|Elige un servicio arriba y toca <a>Comprar y agendar</a>.
+2650|Al pagar, elige nuestro taller o el servicio móvil (donde se ofrezca), escoge un día y un horario, y paga de forma segura.
+2651|¿Qué servicios pueden hacerse en mi casa o trabajo?
+2652|El cambio de aceite, la rotación de gomas, el montaje y balanceo y la reparación de gomas ponchadas están disponibles como servicio móvil en Broward, Miami-Dade y Palm Beach. La alineación, la calibración de TPMS, los diagnósticos y los frenos se hacen en nuestro taller de Sunrise.
+2653|Resultados para <a>“tires”</a>
+2654|Buscar de nuevo
+2655|Resultados de búsqueda
+2656|Páginas <a>{0}</a>
+2657|Servicio e información
+2658|Ver página →
+2659|Guías <a>{0}</a>
+2660|Guía
+2661|{0} nov {1}
+2662|Leer guía →
+2663|¿Necesitas ayuda?
+2664|Buscar guías de gomas
+2665|Guías
+2666|Última guía
+2667|Rines y elevación
+2668|Leer la guía
+2669|· {0} min de lectura
+2670|Todas las guías
+2671|Mostrando {0} guías
+2672|Filtrar guías por tema
+2673|Todas<a>{0}</a>
+2674|Cuidado del carro<a>{0}</a>
+2675|Rines y elevación<a>{0}</a>
+2676|Banda y desgaste<a>{0}</a>
+2677|Alineación y suspensión<a>{0}</a>
+2678|Ponchaduras y reparaciones<a>{0}</a>
+2679|Clima de Florida<a>{0}</a>
+2680|Servicio móvil y flotas<a>{0}</a>
+2681|Cuidado del carro
+2682|Se encendió la luz de TPMS: qué hacer ahora
+2683|Desgaste en copas, en pluma y en los bordes: explicación
+2684|Por qué tu carro se va hacia un lado
+2685|Alineación de ruedas: señales de que la necesitas
+2686|Ninguna guía coincide con esa búsqueda
+2687|Prueba otra palabra o explora todos los temas.
+2688|Mostrar todas las guías
+2689|Sur de Florida
+2690|Van móvil
+2691|¿Necesitas gomas o reparar una ponchadura?
+2692|Lo sentimos, ese enlace no funciona o la página cambió de lugar. Estos son los sitios que la mayoría busca:
+2693|Inicio: compra gomas, rines y servicio móvil
+2694|Consejos y guías de gomas

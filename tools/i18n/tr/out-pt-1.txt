@@ -1,0 +1,1045 @@
+0|Ir para o conteúdo
+1|Ir para a página…
+2|Pneus
+3|Serviço móvel
+4|Solicitar orçamento
+5|Rodas
+6|Serviços automotivos
+7|Serviço: reparo de freios
+8|Agendar um reparo
+9|Diagnóstico e consultor de manutenção
+10|Comercial e frotas
+11|Marcas de pneus
+12|Marca: Michelin
+13|Dicas para pneus e carros
+14|Dica: verifique a pressão dos pneus
+15|Cupons e ofertas
+16|Financiamento
+17|Avaliações
+18|Sobre nós
+19|Endereços
+20|Fale conosco
+21|Novidades e galeria
+22|Área de atendimento
+23|Acessibilidade
+24|Mapa do site
+25|Página {0}
+26|Cidade: Sunrise
+27|Cidade: Davie
+28|<a>Fechado no Natal.</a> Reabrimos sábado às {0} AM. Agende online a qualquer hora.
+29|Ligar ({0}) {1}-{2}
+30|Agende online {0}
+32|Seg–Sex {0}–{1} · Sáb {2}–{3} · Dom fechado
+34|Pneus ▾
+35|Comprar pneus
+36|Reembolsos de pneus
+37|Dicas e guias de pneus
+38|Serviços ▾
+39|Agendar e pagar online
+40|Áreas de atendimento
+41|Ofertas ▾
+42|Cupons
+43|Pedir orçamento
+44|Página inicial da Extreme Tires
+45|Extreme Tires, serviço móvel de pneus
+46|Mais ▾
+47|Carreiras · Vagas abertas
+48|Jogos
+49|Minha conta
+50|Buscar no site
+51|Carrinho
+52|Minha conta
+53|Agendar agora
+54|Agendar
+56|Principal
+57|Busque pneus, serviços, dicas…
+58|Buscar
+59|Sugestões de busca
+60|Agendar agora
+61|Ligar
+62|Mensagem
+63|<a>● Fechado · abre sábado às {0} AM</a> · Agende online {1}
+64|Loja
+65|Serviços
+66|Agendar e pagar online <a>Economize</a>
+67|Frotas
+68|Economize
+69|Reembolsos
+71|Sobre
+72|Endereço
+73|Contato
+74|Carreiras <a>Vagas abertas</a>
+75|Dicas de pneus
+76|Galeria
+77|Precisa de ajuda?
+78|Ligue ou mande mensagem.
+79|Fechado · abre sábado às {0} AM
+80|Ligue para nós
+81|Mande mensagem
+82|Envie uma foto e receba um orçamento
+83|Ou escolha uma mensagem rápida
+84|Pneu furado
+85|Preço de pneu
+86|Venham até mim
+87|Ofertas da casa: troca de óleo 100% sintético por ${0} e alinhamento por ${1} com {2} pneus. Veja as ofertas.
+88|O ano todo
+89|Ofertas<a/>da casa
+90|Todos os dias
+91|Busque pneus, serviços e dicas de pneus
+92|Enviamos pneus para todo o estado
+93|· Qualquer lugar da Flórida
+94|Ver o mapa <a>→</a>
+95|Fachada da Extreme Tires em Sunrise com dois Jeeps elevados na frente
+96|Assistir com som
+97|Abre o vídeo completo no YouTube
+98|Pausar o vídeo de fundo
+99|Pneus e serviços. Na loja ou na sua porta. Sunrise, FL.
+100|Encontre pneus que servem no seu veículo
+101|Estoque e preços em tempo real, com instalação na loja ou na sua porta.
+102|Buscar por
+103|Por veículo
+104|Por medida do pneu
+105|Ano
+106|Selecione…
+107|Marca
+108|Outro / não listado
+109|Modelo
+110|Versão
+111|Não sei / qualquer versão
+112|Buscar pneus
+113|Largura
+114|Perfil
+115|Aro (pol.)
+116|Sua medida
+117|Escolha sua medida
+118|Buscar esta medida
+119|Não sabe a sua medida? Ela está impressa na lateral do pneu, como {0}R{1}.
+120|Por que a Extreme Tires
+121|Nota {0} de {1} no Google, com {2} avaliações
+122|{0} avaliações no Google
+124|Equipamento de alinhamento Hunter Engineering
+125|Marcas de pneus, de Goodyear a Nitto
+126|Condados atendidos: Broward, Miami-Dade, Palm Beach
+127|Ofertas da casa
+128|Nova loja online
+129|Renove suas
+130|rodas
+131|Mais de {0} marcas <a>★</a> Extreme Tires
+132|Feitas para <a>se destacar</a>
+133|Agora online
+134|Busque por veículo ou medida. Nossa equipe confirma a compatibilidade antes de qualquer pedido.
+135|Comprar rodas →
+136|Novos
+137|pneus
+138|Principais marcas <a>★</a> Extreme Tires
+139|Pneus para <a>toda estrada</a>
+140|Busque por veículo ou medida. Enviamos pneus para qualquer lugar da Flórida.
+141|Comprar pneus →
+142|Por tempo limitado
+143|Oferta de
+144|primavera
+145|Termina em {0} de maio <a>★</a> Extreme Tires
+146|<a>Rodízio</a> de pneus
+147|GRÁTIS
+148|Com {0} pneus novos
+149|Grátis quando chegar a hora, a cada {0}–{1} milhas. Visitas móveis têm taxa de serviço móvel.
+150|Aproveitar a oferta →
+151|Ofertas
+152|da casa
+153|Todos os dias <a>★</a> Extreme Tires
+154|<a>Troca de óleo</a> 100% sintético
+155|Até {0} quarts
+156|Nosso preço da casa de todos os dias. Válido para veículos elegíveis; há exclusões.
+157|Agende seu horário →
+158|<a>Alinhamento</a> de rodas
+159|Na compra de <a>{0} pneus</a>, na maioria dos veículos.
+160|Homenagem aos heróis
+161|Oferta para
+162|heróis
+163|Militares <a>★</a> Socorristas
+164|Nossos heróis <a>economizam</a>
+165|DE DESCONTO
+166|Obrigado
+167|Em compras de ${0} ou mais. Desbloqueie com sua identificação.
+168|Desbloquear o Hero Pass →
+169|Oferta anterior
+170|Próxima oferta
+171|Envio para todo o estado
+172|para qualquer lugar da Flórida
+173|Não está perto de Sunrise? Sem problema. Peça seus pneus na Extreme Tires e nós enviamos para qualquer lugar da Flórida, de Miami a Pensacola, direto do depósito mais próximo de você.
+174|Toda a Flórida
+175|Casa, trabalho ou a oficina do seu bairro
+176|Depósitos em todo o estado
+177|Envio a partir do mais próximo de você
+178|Pessoas reais, loja real
+179|Dúvidas? Ligue ({0}) {1}-{2}
+180|Comprar pneus
+181|Mais estados em breve.
+182|Mapa da Flórida com os depósitos de envio da Extreme Tires em Miami, West Palm Beach, Fort Myers, Tampa, Orlando, Jacksonville, Tallahassee e Pensacola
+183|Depósito: quanto mais perto você estiver, mais rápido seus pneus chegam
+184|Caminhão de entrega
+186|As entregas são feitas das {0} AM às {1} PM (horário do leste dos EUA), então os caminhões estão descansando nos depósitos. Toque em um caminhão para fazê-lo sair. É uma ilustração, não um rastreamento ao vivo.
+187|Pneus e rodas em estoque
+188|Disponível agora
+189|em estoque
+190|Pneus que nosso distribuidor tem agora, com instalação incluída.
+191|Busque pela medida do seu pneu para ver o que está disponível ou ligue para ({0}) {1}-{2}.
+192|Ver todos os pneus
+193|Rodas que nosso distribuidor tem agora. Confirmamos se elas servem no seu veículo.
+194|Busque por medida ou furação para ver o que está disponível ou ligue para ({0}) {1}-{2}.
+195|Ver todas as rodas
+196|O estoque e os preços podem mudar. A página de pagamento mostra o preço final dos pneus antes de você pagar. Para rodas, nossa equipe confirma os dois com você primeiro.
+197|Orçamento e agendamento
+198|Agendado em <a>{0} segundos.</a>
+199|Cinco toques rápidos. Escolha uma janela de chegada e confirmamos o horário por telefone. Você recebe uma mensagem quando o técnico estiver a caminho e o preço final antes de começarmos.
+200|Preço final antes de começarmos, sem taxas surpresa
+201|Avisos por mensagem, do agendamento ao "técnico a caminho"
+202|Vai trazer seus próprios pneus? Também instalamos
+203|Compre agora e pague depois com o financiamento Kafene
+204|Vans de serviço da Extreme Mobile Tires estacionadas ao anoitecer em frente aos prédios de Miami
+205|Etapa {0} de {1}
+206|Onde
+207|Onde devemos fazer <a>o serviço?</a>
+208|No meu endereço<a>Casa, trabalho ou beira da estrada</a>
+209|Na loja de Sunrise<a>{0} W Oakland Park Blvd</a>
+210|← Voltar
+211|Avançar
+212|Envie uma foto do seu pneu e receba um orçamento
+213|Tire uma foto da medida na lateral ou do dano e envie por mensagem. Respondemos com opções e um preço.
+214|Novo: agende e pague online
+215|Pague online. Economize em relação à loja.
+216|Escolha o serviço, o dia e a janela de horário e pague com segurança no cartão. O preço online é menor do que no balcão, e a maioria dos serviços vem com um bônus online grátis.
+217|Troca de óleo sintético
+218|Preço na loja ${0}
+219|+ verificação grátis da pressão dos pneus
+220|Agendar →
+221|Alinhamento de rodas
+222|A partir de
+223|Na loja a partir de ${0}
+224|+ rodízio de pneus grátis · equipamento Hunter
+225|Rodízio de pneus
+226|+ verificação de pressão grátis · também móvel
+227|Pacote de cuidados com pneus
+228|Rodízio + balanceamento dos {0} + verificação do TPMS (até {1} pol.)
+229|Adicionar →
+230|Ver todos os serviços online
+231|Preços online por veículo, mais impostos. O alinhamento é feito somente na nossa loja de Sunrise. O serviço móvel tem uma taxa de deslocamento conforme o seu condado.
+232|Serviços automotivos
+233|Com o que você precisa de ajuda?
+234|Escolha um serviço para agendar ou pedir um orçamento. Não sabe qual é o problema? Descreva os sintomas e nossa equipe dirá qual é o próximo passo.
+235|Agendar um reparo
+236|Reparo de freios
+237|Serviço de rodas personalizadas
+238|Kits de elevação
+239|Trocas de óleo
+240|Reparo de suspensão
+241|Alinhamento de rodas
+242|Previsão de chegada, acompanhe seu técnico
+243|Balanceamento de pneus
+244|Instalação de pneus
+245|Conserto de pneus
+246|Rodízio de pneus
+247|Serviço de TPMS
+248|Abertura de veículo trancado
+249|Partida auxiliar de bateria
+250|Compre agora, pague depois
+251|Agendamento, marque uma visita
+252|Ofertas atuais
+253|Ofertas de pneus, ofertas de serviços e reembolsos de fabricantes. Pergunte à loja quais ofertas valem para o seu veículo.
+254|Rodízio de pneus com {0} pneus novos
+255|Grátis quando chegar a hora, a cada {0}–{1} milhas, na nossa loja. Visitas móveis têm taxa de serviço móvel. Termina em {2} de maio de {3}.
+256|Aproveitar a oferta
+257|Troca de óleo 100% sintético
+258|Até {0} quarts. Nosso preço da casa de todos os dias. Válido para veículos elegíveis; há exclusões.
+259|Agendar
+260|Alinhamento de rodas com {0} pneus
+261|Na compra de {0} pneus, na maioria dos veículos.
+262|${0} de desconto
+263|Militares e socorristas
+264|Em compras de ${0} ou mais. Desbloqueie seu código online com o Hero Pass. Na loja, traga sua identificação ou outro comprovante de serviço. Os reembolsos de fabricantes estão na nossa <a>página de reembolsos</a>.
+265|Desbloquear o Hero Pass
+266|Compre agora, pague depois
+267|Financiamento de aluguel com opção de compra para pneus, rodas e serviços pela Kafene.
+269|Solicitar financiamento
+270|Serviço móvel de pneus: conte com a praticidade
+271|Serviço móvel de pneus. Conte com a praticidade. Dispense a sala de espera: nossa van leva os pneus, a balanceadora e o técnico até sua casa, seu escritório ou local de trabalho. {0} Conte qual é o veículo e o problema, por orçamento online ou ligando para ({1}) {2}-{3}. {4} Escolha um horário e um lugar: casa, trabalho ou beira da estrada. {5} Instalamos, balanceamos e pronto: instalação, balanceamento, consertos e trocas de óleo no local.
+272|Verificar meu ZIP e agendar serviço móvel
+273|Só na Extreme
+274|Instalação móvel hoje. Alinhamento na loja quando for melhor para você.
+275|Vans que só fazem serviço móvel não conseguem alinhar suas rodas, e as grandes redes não vão até você. Nós fazemos os dois, para que os pneus novos se desgastem por igual desde o primeiro dia.
+276|Agendar o combo
+277|Serviços somente móveis
+278|Instalação na sua porta
+279|Sem alinhamento
+280|Alinhamento Hunter em Sunrise
+281|Elevação, rodas e serviço completo
+282|de {0} no Google
+283|{0} avaliações no Google de motoristas do sul da Flórida
+284|{0}★ · {1} avaliações no Google
+285|Avalie-nos no Google
+286|<a>O que os clientes mencionam</a>Preço, rapidez, equipe simpática, serviço móvel e trabalhos de elevação e rodas são os temas mais citados nas avaliações públicas.
+287|<a>Leia as mais recentes no Google</a>Veja avaliações recentes e respostas do proprietário no nosso Perfil da Empresa no Google.
+288|<a>Deixe uma avaliação</a>Fez um serviço conosco? Conte a outros motoristas do sul da Flórida como foi.
+289|Elevação e nivelamento: monte aqui
+290|Elevação e nivelamento, monte aqui. Cada kit informa o tempo de instalação desde o início. Kit de nivelamento: {0} a {1} horas. Elevação de {2} a {3} polegadas: {4} a {5} horas. Elevação de {6} a {7} polegadas, inclui alinhamento em equipamento Hunter: {8} a {9} horas. Pacote de pneus e rodas, montado, balanceado e com compatibilidade verificada: {10} a {11} horas.
+291|Orçar meu projeto
+292|Galeria · @extremetires
+293|Direto da loja
+294|Os reels mais novos de @extremetires. Toque em qualquer um para assistir no Instagram.
+295|Ver galeria completa
+296|Seguir no Instagram
+297|Filtrar galeria
+298|Todos
+300|Fotos de clientes
+301|Veja quem encontramos debaixo do papel de presente. 🎄 Feliz Natal de toda a equipe da Extreme Tires. Obrigado po
+302|Até o Papai Noel faz um alinhamento antes da grande noite. 🎅 Este ano ele trocou as renas por um Porsche vermelho, então n
+303|Até o Papai Noel precisa dar uma passada de última hora no Publix antes do Natal. 😂🎅🏼 Mas antes de sair pelo
+304|🦆 ou disco de freio? 🤣 Este é o sinal para você trazer seu carro para uma verificação. - - - 📍{0} West Oakland Park Blvd · Sunrise,
+305|O soquete de {0}mm tem duas funções: apertar parafusos e desaparecer sem deixar rastro. 😂🔧 - - - 📍{1} West Oakland Park
+306|Reels mais recentes de @extremetires. Toque em um para assistir no Instagram.
+307|Marque seu projeto com <a>#extremetires</a> para aparecer aqui
+308|Frotas e comercial
+309|Vans, caminhões-baú, reboques e motorhomes. Atendimento no local conforme a sua agenda. Pergunte sobre contas de frota.
+310|Orçamento para frota
+311|Perguntas
+312|Perguntas frequentes sobre o serviço móvel de pneus
+313|Vocês vão mesmo até mim?
+314|Sim. Nossa equipe móvel instala, balanceia e conserta pneus na sua casa, escritório ou local de trabalho nos condados de Broward, Miami-Dade e Palm Beach. Solicite um orçamento e escolha "serviço móvel no meu endereço".
+315|O que vocês fazem no local?
+316|Instalação de pneus, balanceamento, conserto de pneus e trocas de óleo. Alinhamento, freios e suspensão são feitos na loja de Sunrise com equipamento Hunter Engineering.
+317|Posso pagar em parcelas?
+318|Sim. O financiamento de aluguel com opção de compra pela Kafene cobre pneus, rodas e serviços. Solicite online em poucos minutos.
+319|Qual é o horário da loja?
+320|Segunda a sexta, das {0} AM às {1} PM; sábado, das {2} AM às {3} PM; domingo fechado. {4} West Oakland Park Blvd, Sunrise, FL {5}.
+321|Receba as ofertas de pneus primeiro
+322|Cupons, reembolsos e lançamentos de rodas por mensagem ou e-mail.
+323|A frequência das mensagens varia.
+324|Número de celular
+325|E-mail
+326|voce@email.com
+327|Participar
+328|Termos
+329|Por e-mail, nossa mensagem de boas-vindas chega na hora. Por SMS, você recebe primeiro uma mensagem de confirmação. Responda STOP a qualquer momento.
+330|Trilha de navegação
+331|Pneus que servem no seu veículo
+332|Compre por veículo ou pela medida na lateral do pneu, com estoque e preços em tempo real do nosso distribuidor. Instalação na nossa loja de Sunrise ou pela nossa van móvel na sua casa.
+333|Cupons de pneus
+334|Reembolsos de pneus
+335|<a>★★★★★</a> <b><c>{0}★ · {1} avaliações no Google</c></b> · Alinhamento Hunter · Móvel + loja · <d>Ligar ({2}) {3}-{4}</d>
+336|Encontre pneus compatíveis
+337|Digite a medida da lateral do seu pneu: largura, perfil e aro, como {0} {1} R{2}.
+338|Buscar pneus por
+339|Por medida
+340|Submodelo
+341|Qualquer submodelo
+342|Escaneie seu pneu ou a etiqueta da porta
+343|Diâmetro do aro
+344|Filtros
+345|Ordenar: destaques
+346|Preço: menor para maior
+347|Preço: maior para menor
+348|Marca A–Z
+349|Limpar tudo
+350|Os filtros aparecem quando os resultados carregam.
+351|Mostrar resultados
+352|Carregando preços de pneus em tempo real…
+353|Resultados de pneus
+354|Carregar mais
+355|Os preços e o estoque vêm do nosso distribuidor e podem mudar. A página de pagamento mostra o preço final antes de você pagar, e nossa equipe confirma a compatibilidade antes de instalar.
+356|Fechar detalhes
+357|Fechar
+358|Vai comprar {0} pneus? Adicione um alinhamento de rodas por ${1}.
+359|Para carro, SUV pequeno ou picape / SUV médio. O preço da oferta aparece automaticamente no pagamento quando seu carrinho tem {0} pneus. O alinhamento é feito na nossa loja de Sunrise com equipamento Hunter.
+360|Adicionar alinhamento: carro / SUV pequeno
+361|Adicionar alinhamento: picape / SUV médio
+362|O rodízio é grátis para sempre com qualquer jogo de quatro pneus comprado conosco.
+363|Vai trazer seus próprios pneus?
+364|Montagem e balanceamento online a partir de ${0} por pneu
+365|Todos os serviços que você pode agendar e pagar online
+366|Pacotes de pneus + rodas
+367|Montados, balanceados e com compatibilidade verificada para o seu veículo, com kits de elevação e nivelamento instalados na mesma visita.
+368|Veja o visual primeiro
+369|Teste acabamentos, medidas e estilos na nossa prévia de rodas. Depois, nossa equipe confirma a compatibilidade exata para o seu veículo.
+370|Compatibilidade garantida
+371|Offset, furação e folga verificados de acordo com o seu projeto, elevado ou original.
+372|Dezenas de marcas de rodas
+373|Fuel, KMC, XD, American Racing e outras. Peça qualquer uma que não esteja na lista.
+374|Orçar um pacote
+375|Agende ou fale conosco
+376|Prontos quando você estiver
+377|Agende em {0} segundos ou ligue e fale com uma pessoa de verdade.<a/>Seg–Sex {1}–{2} · Sáb {3}–{4}.
+378|Agende em {0} segundos
+379|Solicitar um orçamento
+380|Extreme Tires · Serviço móvel
+381|Um orçamento melhor começa com as informações certas.
+382|Conte alguns detalhes sobre seu veículo e onde você está para que nossa equipe possa fazer um orçamento mais preciso, com menos idas e vindas.
+383|Pneus, rodas e serviços automotivos
+384|Serviço móvel no seu endereço
+385|Preços confirmados pela nossa equipe
+386|Opção de comprar agora e pagar depois
+387|Etapas do orçamento
+388|Veículo
+389|Quando
+390|Você
+391|Etapa {0} de {1}: Onde
+392|Aonde a van deve ir?
+393|Aonde a van deve ir? (endereço)
+394|Comece a digitar seu endereço
+395|Código ZIP (código postal)
+396|ZIP de {0} dígitos
+397|Taxa de deslocamento do serviço móvel: Broward ${0} · Miami-Dade e Palm Beach ${1} · ${2} na nossa loja de Sunrise
+398|Prefiro o serviço móvel no meu endereço
+399|Etapa {0} de {1}: Veículo
+400|Seu veículo
+401|Medida do pneu (opcional)
+402|Como {0}R{1}, impressa na lateral do pneu
+403|Cor do veículo (opcional)
+404|ex.: branco, preto, prata
+405|Etapa {0} de {1}: Serviço
+406|Escolha um ou mais. Não tem certeza? Avance e descreva no final.
+407|Manutenção de frotas
+408|Serviço para carretas
+409|Serviço para cortadores de grama
+410|Serviço para minicarregadeiras
+411|O que está acontecendo?
+412|Pneu furado, vazando ou danificado
+413|Preciso de pneus novos ou de preços
+414|Vibração, balanceamento ou rodízio
+415|Veículo trancado ou bateria descarregada
+416|Etapa {0} de {1}: Quando
+417|Escolha o dia e o horário
+418|Dia
+419|Mês anterior
+420|Dezembro de {0}
+421|Próximo mês
+422|Sáb, {0} de dezembro
+423|Seg, {0} de dezembro
+424|Ter, {0} de dezembro
+425|Qua, {0} de dezembro
+426|Qui, {0} de dezembro
+427|Seg–Sex {0} am–{1} pm · Sáb {2} am–{3} pm · Dom fechado. Precisa para hoje? Ligue ({4}) {5}-{6}.
+428|Horário
+429|Manhã (das {0} am ao meio-dia)
+430|Início da tarde (do meio-dia às {0} pm)
+431|Tarde (das {0} às {1} pm)
+432|Seu horário: <a>Sáb, {0} de dez, manhã (das {1} am ao meio-dia)</a>
+433|Escolha o dia de sua preferência e uma janela de horário. Isto é uma solicitação: confirmamos o horário exato por telefone.
+434|Etapa {0} de {1}: Seus dados
+435|Com quem devemos falar?
+436|Nome
+437|Digite seu nome
+438|Sobrenome
+439|Digite seu sobrenome
+440|Número de telefone
+441|Digite seu número
+442|Salvamos o que você digita aqui para podermos ajudar se a conexão cair.
+443|Digite seu e-mail
+444|Detalhes do veículo e do serviço
+445|Ano/marca/modelo do veículo, medida do pneu, sintomas ou serviço necessário
+446|Como você nos conheceu? (opcional)
+447|Escolha uma opção
+448|Busca no Google
+452|Amigo / família
+453|Passei em frente
+454|Outro
+455|Podem me ligar ou enviar mensagens sobre esta solicitação.
+456|Este site é protegido pelo reCAPTCHA e estão sujeitos à <a>Política de Privacidade</a> e aos <b>Termos de Serviço</b> do Google.
+457|Voltar
+458|Avançar: Veículo
+459|Enviar minha solicitação
+460|Sua solicitação inicia uma conversa sobre o orçamento. Os preços e as recomendações de serviço serão confirmados pela nossa equipe.
+461|Serviço móvel de pneus
+462|Nossa van leva os pneus, a balanceadora de alta velocidade e um técnico da Extreme até sua casa, seu escritório ou local de trabalho. Seu dia segue normalmente.
+463|Atendemos no seu endereço?
+464|Seu código ZIP
+465|Verificar
+466|O que fazemos no local
+467|O que fazemos no local: instalação de pneus ({0} a {1} minutos), balanceamento de alta velocidade ({2} a {3} minutos), consertos e atendimento na estrada ({4} a {5} minutos) e trocas de óleo ({6} a {7} minutos).
+468|Como funciona o serviço móvel
+469|Escolha o dia e a janela de chegada online, por mensagem ou por telefone. Confirmamos o horário exato por telefone.
+470|Lembrete
+471|Uma mensagem na noite anterior, com o que o local de estacionamento precisa ter.
+472|A caminho
+473|Uma mensagem com o nome do técnico quando a van sair em sua direção.
+474|Concluído
+475|Recibo e um link rápido para avaliação por mensagem quando o serviço terminar.
+476|Área de atendimento
+477|Cidades que atendemos
+478|Serviço móvel nos condados de Miami-Dade, Broward e Palm Beach, de Homestead a West Palm Beach e além. Toque na sua cidade para ver os detalhes.
+479|Condado de Miami-Dade
+480|Condado de Broward
+481|Condado de Palm Beach
+482|Rodas personalizadas, com o encaixe certo
+483|Veja o estoque de rodas em tempo real por veículo ou medida, confira uma prévia do visual e nossa equipe confirma a compatibilidade para o seu veículo.
+484|Orçar um pacote de rodas
+485|Comprar rodas
+486|Usar o visualizador
+487|Comprar rodas por medida
+488|Escolha um diâmetro, uma largura ou uma furação para ver as rodas em estoque no nosso distribuidor. Nossa equipe confirma a compatibilidade antes de qualquer pedido.
+489|Buscar rodas por
+490|Buscar rodas
+491|Diâmetro
+492|Qualquer
+493|Furação
+495|Carregando preços de rodas em tempo real…
+496|Resultados de rodas
+497|Os preços e o estoque vêm do nosso distribuidor e podem mudar. O preço final, a compatibilidade e a instalação são confirmados pela nossa equipe antes de qualquer pedido.
+498|Visualizador de rodas
+499|Veja antes de comprar
+500|Escolha um tipo de veículo e teste acabamentos, medidas e estilos.
+501|Roda Fuel Flux em preto brilhante
+502|Preto brilhante · {0}" · Raios divididos
+503|Na imagem: Fuel Flux em preto brilhante. Disponível no catálogo em {0}, {1} e {2} polegadas. Confirmamos o estoque e a compatibilidade antes do pedido.
+504|Tipo de veículo
+505|Picape
+507|Carro
+508|Rodas e pneus maiores em uma picape costumam ser combinados com um kit de nivelamento ou de elevação. A capacidade de carga é importante.
+509|Acabamento
+510|Preto brilhante
+511|Acabamento da roda
+512|Usinado
+514|Aspecto cromado
+515|Cinza fosco
+516|{0} polegadas
+517|Diâmetro da roda em polegadas
+518|Estilo
+519|Raios divididos
+520|Estilo da roda
+521|{0} raios
+522|Malha
+523|Clássico
+524|Orçar este visual
+525|Opções de financiamento
+526|Marcas de rodas
+527|Dezenas de marcas de rodas para escolher
+528|Pergunte à nossa equipe sobre qualquer roda que você não veja na lista.
+529|Procurando outra marca?
+530|Diga qual roda você quer e verificaremos medidas e acabamentos.
+531|Uma visita e pronto para rodar
+532|Um pacote combina suas rodas com os pneus certos para que tudo seja montado, balanceado e verificado em conjunto.
+533|Escolha a roda
+534|Escolha estilo, acabamento e diâmetro. Nossa equipe confirma se ela é adequada ao seu veículo.
+535|Rodas maiores geralmente pedem um pneu de perfil mais baixo, com medida que mantém o diâmetro total próximo do original.
+536|Montagem e balanceamento
+537|Os pneus são montados nas rodas e balanceados como um conjunto, com os sensores TPMS incluídos no processo.
+538|Instalação e verificação
+539|As rodas são colocadas no veículo, as porcas são apertadas com o torque especificado e a compatibilidade é verificada.
+540|Verificação de compatibilidade
+541|O que verificamos antes de instalar uma roda
+542|Uma roda que parece certa ainda pode raspar, não ser compatível com os freios ou ficar desalinhada. Veja o que nossa equipe analisa. Este é um guia geral, não uma garantia para nenhuma roda específica.
+543|{0} · Furação
+544|O número de parafusos e o círculo em que eles ficam, escrito como {0}x{1}. Precisa corresponder exatamente ao veículo.
+546|A distância entre a face da roda e a linha central, em milímetros. Define o quanto a roda e o pneu ficam para fora ou para dentro.
+547|{0} · Folga
+548|Espaço para pinças de freio, peças da suspensão e para-lamas com o volante todo virado e em todo o curso da suspensão, principalmente com pneus mais largos ou elevação.
+549|{0} · Furo central e carga
+550|O furo central deve encaixar no cubo, e a roda e o pneu devem ter capacidade para o peso do veículo.
+551|Nenhuma promessa é feita aqui até que a loja escreva os termos.
+552|Quer um projeto maior?
+553|Eleve ou nivele e depois ajuste as rodas
+554|Rodas e pneus maiores costumam ser combinados com um kit de elevação ou de nivelamento. Podemos planejar os dois juntos.
+555|Kits de elevação e nivelamento
+556|Serviço de rodas personalizadas
+557|Perguntas frequentes sobre rodas
+558|Posso colocar qualquer roda no meu veículo?
+559|Não. A furação, o offset, o furo central e a folga precisam ser compatíveis com o seu veículo. Por isso nossa equipe verifica a compatibilidade antes do pedido.
+560|Rodas maiores mudam meus pneus?
+561|Sim. Uma roda maior geralmente usa um pneu com lateral mais baixa. O objetivo é manter o diâmetro total do pneu próximo do original para que o velocímetro e a relação de marchas continuem corretos.
+562|Meus sensores TPMS vão funcionar com rodas novas?
+563|Muitas vezes, os sensores podem ser transferidos para as rodas novas ou substituídos. Nossa equipe explica as opções quando você pedir um orçamento.
+564|O financiamento de aluguel com opção de compra está disponível pela Kafene. Os termos são definidos pela empresa; veja na <a>página de financiamento</a> como solicitar.
+565|Serviços automotivos, na loja ou na sua casa
+566|Alguns serviços fazemos onde você está. Os demais são feitos na nossa loja de Sunrise.
+567|Agendar um reparo
+568|Não sabe do que precisa?
+569|Móvel
+570|No seu endereço
+571|Nossa van vai até sua casa, escritório ou local de trabalho nos condados de Broward, Miami-Dade e Palm Beach.
+572|Verificar meu ZIP
+573|Móvel + loja
+574|Pneus novos ou usados montados e balanceados na loja ou na sua casa.
+575|Detalhes →
+576|Conserto de pneus furados e vazamentos lentos, inclusive na estrada.
+577|Desgaste uniforme e maior durabilidade com o rodízio regular, na loja ou no seu endereço.
+578|Sensores de pressão dos pneus escaneados, reiniciados ou substituídos.
+579|Somente móvel
+580|Trancou o carro com a chave dentro? Nossa equipe móvel vai até você.
+581|Bateria descarregada? Levamos a partida auxiliar até você.
+582|Balanceamento de alta velocidade para reduzir a vibração.
+583|Troca de óleo e filtro no seu endereço ou na loja.
+584|Na loja de Sunrise
+585|{0} West Oakland Park Blvd. O alinhamento é feito com equipamento Hunter Engineering. A loja também faz todos os serviços acima.
+586|Horário e como chegar
+587|Somente na loja
+588|Alinhamento de rodas
+589|Alinhamento Hunter Engineering para proteger seus pneus e sua direção.
+590|Pastilhas, discos, pinças e fluido, inspecionados e explicados.
+591|Amortecedores, colunas de suspensão e peças da direção verificados e substituídos.
+592|Rodas personalizadas
+593|Busca de rodas, verificação de compatibilidade e pacotes de pneus + rodas.
+594|Kits de elevação e nivelamento
+595|Kits de nivelamento e elevação instalados na loja de Sunrise.
+596|A lista completa
+597|Mais do que fazemos
+598|De ar-condicionado e mecânica a projetos personalizados, iluminação, buzinas de trem e serviços para frotas, carretas, cortadores de grama e minicarregadeiras.
+599|Reparo de ar-condicionado
+600|Diagnóstico e reparo para carros, picapes e outros veículos.
+601|Mecânica geral
+602|Serviços de rotina, diagnósticos e reparos.
+603|Pintura de pinças de freio
+604|Pintura personalizada de pinças em qualquer cor.
+605|Conserto de rodas
+606|Reparo de arranhões de meio-fio, amassados e danos na superfície.
+607|Projetos personalizados
+608|De preparações off-road a projetos para exposição.
+609|Iluminação personalizada
+610|LED, luz inferior, rock lights e conjuntos completos.
+611|Buzinas de trem
+612|Sistemas de buzina potentes e duráveis com instalação personalizada.
+613|Melhorias para carrinhos de golfe
+614|Elevação, rodas, pneus, iluminação e melhorias de desempenho.
+615|Manutenção programada e reparos, de carros e picapes a carretas.
+616|Pneus, manutenção e reparos para carretas.
+617|Pneus, manutenção e reparo para cortadores de grama comerciais e residenciais.
+618|Pneus, manutenção e reparos para equipamentos compactos.
+619|<a>Consultor de manutenção</a>Informe sua quilometragem em milhas para ver uma lista geral do que perguntar.
+620|<a>Guia de luzes do painel</a>O que as luzes de aviso comuns geralmente significam, em linguagem simples.
+621|<a>Agendar um reparo</a>Escolha os serviços, o dia e a janela de chegada.
+622|Móvel mais loja
+623|Pneus na sua porta. Alinhamento na loja.
+624|Instale pneus novos onde você está e depois traga o veículo para um alinhamento, para que eles se desgastem por igual. Conte tudo em uma única solicitação e nós organizamos.
+625|Agendar o combo
+626|Instalação de pneus
+627|Balanceamento
+628|Consertos e atendimento na estrada
+629|Trocas de óleo
+630|Na loja
+631|Alinhamento Hunter
+632|Freios e suspensão
+633|Tudo da lista de serviços móveis
+634|Perguntas frequentes sobre serviços automotivos
+635|Quais serviços vocês fazem no meu endereço?
+636|Instalação de pneus, balanceamento de alta velocidade, conserto de pneus, inclusive na estrada, e trocas de óleo. Todo o resto é feito na loja de Sunrise.
+637|Preciso de agendamento?
+638|Você pode solicitar um horário online ou ligar para ({0}) {1}-{2}. Conte o que está acontecendo e nossa equipe confirma o que é possível.
+639|Onde fica a loja e quando ela abre?
+640|{0} West Oakland Park Blvd, Sunrise, FL {1}. Segunda a sexta, das {2} AM às {3} PM; sábado, das {4} AM às {5} PM; domingo fechado.
+641|Como descubro quanto vai custar um reparo?
+642|Solicite um orçamento com os dados do veículo e os sintomas. Nossa equipe confirma o preço antes de o trabalho começar.
+643|Diga onde, o quê e quando. Nossa equipe confirma por telefone. Quer um preço antes? <a>Solicite um orçamento</a>.
+644|Etapas do agendamento
+645|Onde devemos fazer o serviço?
+646|Escolha a loja de Sunrise ou peça que nossa van vá até você. O atendimento móvel cobre os serviços da van; todo o resto é feito na loja.
+647|No meu endereço<a>Serviço móvel com van</a>
+648|Na loja, você pode
+649|Forma de entrega do veículo
+650|Vou esperar
+651|Vou deixar meu veículo
+652|Se você pode esperar ou precisa deixar o veículo depende do serviço. A loja confirmará.
+653|Endereço
+654|Escolha seu endereço na lista e nós preenchemos o ZIP.
+655|O que o local precisa ter
+656|Cerca de {0} pés livres ao redor do veículo
+657|Piso plano e firme (entrada de casa, estacionamento ou garagem)
+658|Chaves disponíveis e a chave antifurto das rodas no carro
+659|Assim deixamos as peças e os pneus certos prontos.
+660|O que precisa ser feito?
+661|Escolha um ou mais. Não tem certeza? Escolha o mais próximo e descreva no final.
+662|Quando é melhor para você?
+663|Janela de horário
+664|Como podemos falar com você?
+665|Sua solicitação
+666|Melhor forma de contato
+667|Preferência de contato
+668|Nome
+669|Nome e sobrenome
+670|Telefone
+671|(opcional)
+672|voce@example.com
+673|Algo que devemos saber?
+674|Sintomas, ruídos, medida do pneu, elevado ou nivelado etc.
+675|Esta é uma solicitação, não um agendamento confirmado. Nossa equipe confirmará o dia e o horário com você. Precisa antes? Ligue <a><b>({0}) {1}-{2}</b></a>.
+676|Central de diagnóstico e consultor de manutenção
+677|Uma lista de verificação para sua quilometragem e um guia em linguagem simples das luzes do painel. São guias, não diagnósticos.
+678|Seções do consultor
+679|Consultor de manutenção
+680|Central de diagnóstico
+681|Quilometragem atual (em milhas)
+682|ex.: {0}
+683|Como ele é usado na maior parte do tempo?
+684|Principalmente em rodovias
+685|Velocidade constante, viagens mais longas
+686|Anda e para
+687|Trânsito, trajetos curtos, calor
+688|Reboque ou off-road
+689|Cargas, terra, estradas ruins
+690|Montar minha lista
+691|Somente intervalos gerais. Siga sempre primeiro o manual do proprietário.
+692|Informe a quilometragem em milhas e escolha como você dirige para ver uma lista do que perguntar.
+693|<a>Segurança em primeiro lugar.</a> Se uma luz acender junto com fumaça, cheiro de queimado, ruído alto, pedal de freio mole ou mudança no comportamento do veículo, pare em um lugar seguro e peça ajuda. Este guia não pode dizer se é seguro continuar dirigindo.
+694|Luzes do painel
+695|O que a luz geralmente significa
+696|As cores variam conforme o veículo, então consulte o manual do proprietário. Em geral, vermelho significa parar com segurança e pedir ajuda, e âmbar ou amarelo significa mandar verificar em breve.
+697|Luz de verificação do motor (check engine)
+698|Âmbar · mande verificar em breve
+699|O que geralmente significa
+700|O computador do motor registrou uma falha, geralmente relacionada às emissões ou ao desempenho do motor. A luz, por si só, não indica qual peça é o problema.
+701|Uma luz fixa geralmente significa mandar verificar em breve. A tampa do tanque solta ou ausente é uma causa comum e simples em alguns veículos, então verifique se ela está bem fechada.
+702|O que fazer
+703|Se a luz estiver fixa e o veículo rodar normalmente, planeje uma inspeção em breve.
+704|Se a luz estiver piscando, ou se o motor falhar ou perder potência, reduza a velocidade, pare em um lugar seguro e peça ajuda. Uma luz piscando geralmente indica algo mais sério.
+705|Não ignore a luz por semanas. Problemas pequenos podem virar reparos maiores.
+706|<a>Peça sempre a inspeção de um técnico.</a> Uma luz mostra que algo precisa ser verificado, não qual é o reparo.
+707|Agendar uma inspeção
+708|Luz de pressão dos pneus (TPMS)
+709|Âmbar · verifique seus pneus
+710|Um ou mais pneus estão com pouco ar, ou o sistema de monitoramento da pressão dos pneus tem uma falha. Se a luz piscar por cerca de um minuto e depois ficar acesa, isso geralmente indica um problema no próprio sistema.
+711|Verifique os quatro pneus com um calibrador quando estiverem frios. Compare com a pressão na etiqueta da coluna da porta, não com o número no pneu.
+712|Adicione ar se necessário. A luz muitas vezes se apaga depois de rodar uma distância curta.
+713|Se um pneu estiver muito baixo, parecer furado ou continuar perdendo ar, não continue rodando com ele. Mande inspecionar.
+714|Se a luz continuar acesa depois de corrigir as pressões, um sensor pode precisar de atenção.
+715|Luz de aviso do freio
+716|Vermelho · trate como urgente
+717|Esta luz pode significar que o freio de estacionamento ainda está acionado, que o fluido de freio está baixo ou que há um problema no sistema de freios.
+718|Verifique se o freio de estacionamento está totalmente solto.
+719|Se a luz continuar acesa, ou se o pedal parecer mole, baixar demais ou o veículo demorar mais para parar, não continue dirigindo. Pare com segurança e peça ajuda.
+720|Não fique completando o fluido e dirigindo. Fluido de freio baixo pode indicar vazamento ou pastilhas gastas e precisa ser inspecionado.
+721|Luz da bateria / carga
+722|Vermelho · tempo de uso limitado
+723|O sistema de carga não está mantendo a bateria carregada. A causa pode ser o alternador, uma correia, uma conexão ou a bateria.
+724|O veículo pode funcionar só por pouco tempo com a energia da bateria. Desligue itens extras, como o rádio e o ar-condicionado.
+725|Vá direto para um lugar seguro ou uma oficina. Evite desligar o motor, pois ele pode não ligar de novo.
+726|Se você também notar um chiado ou a temperatura do motor subindo, pare e peça ajuda.
+727|Luz de pressão do óleo
+728|Vermelho · pare com segurança
+729|O motor não está recebendo pressão de óleo suficiente. Pode ser óleo baixo ou um problema mais sério, e rodar sem pressão de óleo pode destruir o motor rapidamente.
+730|Pare em um lugar seguro e desligue o motor.
+731|Espere alguns minutos e verifique o nível do óleo com a vareta.
+732|Se o óleo estiver baixo, adicionar o óleo correto pode ajudar, mas ainda é preciso encontrar a causa. Se a luz continuar acesa, não dirija. Chame um guincho para o veículo.
+733|Luz do ABS
+734|Âmbar · os freios ainda funcionam
+735|O sistema de freios antitravamento detectou um problema. Os freios normais geralmente continuam funcionando, mas a função antitravamento pode não funcionar.
+736|Dirija com cuidado e mantenha uma distância de frenagem maior, principalmente em pista molhada.
+737|Se a luz do ABS estiver acesa junto com a luz vermelha do freio, trate como urgente e peça ajuda.
+738|Mande inspecionar o sistema em breve. Um sensor de velocidade da roda com defeito é uma das várias causas possíveis.
+739|Luz acesa e está em dúvida?
+740|Peça a inspeção de um técnico. Uma luz de aviso é um ponto de partida, e a causa só pode ser encontrada com testes no veículo.
+741|Bom saber
+742|Antes de confiar em um guia
+743|Isto é um diagnóstico?
+744|Não. Estas páginas explicam o que as luzes e os intervalos geralmente significam. Um técnico precisa inspecionar e testar o veículo para encontrar a causa real.
+745|Qual cronograma devo seguir?
+746|O do manual do proprietário. Ele traz os intervalos definidos pelo fabricante para o seu veículo exato. A lista daqui é apenas um ponto de partida para a conversa.
+747|Posso fazer essa verificação no meu endereço?
+748|Instalação de pneus, balanceamento, consertos e trocas de óleo podem ser feitos pela nossa equipe móvel. Inspeções que exigem elevador ou equipamento de alinhamento são feitas na loja de Sunrise.
+749|Serviço comercial e para frotas
+750|Pneus, reparos e manutenção completa para carros, picapes, carretas, cortadores de grama e minicarregadeiras, no seu pátio ou na nossa loja de Sunrise.
+751|Orçamento para frota
+752|Conte sobre sua frota
+753|Informe alguns detalhes e nossa equipe entrará em contato. Os preços e planos de serviço são confirmados pela nossa equipe, não por este formulário.
+754|Serviço móvel ou na loja, você escolhe
+755|Área de atendimento: condados de Broward, Miami-Dade e Palm Beach
+756|Ou ligue <a>({0}) {1}-{2}</a>. Seg–Sex {3} AM–{4} PM, Sáb {5} AM–{6} PM.
+757|Onde fica a sua <a>frota?</a>
+758|No nosso estacionamento ou pátio<a>Vamos até a sua frota</a>
+759|Serviço onde for melhor para a sua frota
+760|Serviço onde for melhor para a sua frota. No local, com a van móvel: instalação de pneus no seu estacionamento ou pátio, balanceamento de alta velocidade feito na própria van, consertos e reparo de pneus furados na estrada, onde o veículo parou, e trocas de óleo no local. Na loja de Sunrise, para trabalhos que exigem elevador, rampa de alinhamento ou box completo: alinhamento de rodas em equipamento Hunter Engineering, inspeção e reparo de freios, reparo de suspensão com componentes gastos ou danificados e serviço de TPMS, com sensores e reinicialização.
+761|Todos os serviços
+762|Para quem é
+763|Veículos que atendemos
+764|De uma única van de trabalho a uma frota mista: carros, picapes, vans, caminhões-baú, carretas, reboques, cortadores de grama, minicarregadeiras, carrinhos de golfe e mais.
+765|Carros e picapes
+766|Carros, SUVs e picapes de frota: pneus, freios, ar-condicionado e reparos gerais.
+767|Vans de trabalho
+768|Pneus, reparos e trocas de óleo onde a van está estacionada.
+769|Caminhões-baú
+770|Caminhões de entrega e mudança que não podem ficar parados em uma sala de espera.
+771|Reboques
+772|Reboques utilitários, de carga e de equipamentos.
+773|Veículos de recreio (RVs)
+774|Motorhomes e trailers de viagem.
+775|Carretas
+776|Cavalos mecânicos e veículos comerciais pesados.
+777|Reboques de barco
+778|Conserto de furos e troca de pneus de reboque.
+779|Carrinhos de golfe
+780|Pneus, rodas, melhorias e serviços para carrinhos.
+781|Cortadores de grama e equipamentos de jardim
+782|Manutenção e reparo para frotas de paisagismo.
+783|Minicarregadeiras e equipamentos
+784|Serviço e manutenção para minicarregadeiras e equipamentos de obra.
+785|Ônibus
+786|Ônibus de traslado e de passageiros.
+787|Ver a galeria de trabalhos
+788|Categorias de pneus para veículos de trabalho
+789|Informe a medida e o tipo de uso, e faremos o orçamento do pneu certo.
+790|Caminhonete leve
+791|Picapes, vans e SUVs com pneus de classificação LT para carga e reboque.
+792|Caminhão comercial
+793|Pneus para caminhões médios e pesados, para os eixos direcional, de tração e de reboque.
+794|Reboque
+795|Pneus específicos para reboques utilitários, de carga, de barco e trailers.
+796|Agrícola
+797|Pneus para equipamentos agrícolas e de fazenda. Ligue para verificar a disponibilidade.
+798|Como funciona uma conta de frota
+799|Quatro etapas, sem surpresas
+800|Conte sobre sua frota
+801|Envie os tipos de veículos, as medidas dos pneus, a quantidade de unidades e onde elas ficam.
+802|Montamos um plano
+803|Nossa equipe recomenda os pneus e um cronograma de serviços, no local ou na loja.
+804|Atendemos os veículos
+805|A van vai até você, ou você deixa as unidades em Sunrise, em um cronograma que se encaixa nas suas rotas.
+806|Guarde os registros e peça de novo
+807|Repita as mesmas medidas e serviços sem começar do zero a cada vez.
+808|Condições de faturamento, preços por volume, requisitos para abrir a conta, janelas de agendamento e formato dos registros. Nossa equipe define tudo isso com cada conta de frota.
+809|Páginas relacionadas
+810|Continue explorando
+811|Serviço móvel de pneus
+812|Marcas de pneus
+813|Galeria de trabalhos
+814|Perguntas sobre frotas
+815|Perguntas frequentes
+816|Vocês vão ao nosso estacionamento ou pátio?
+817|Nossa van móvel faz instalação de pneus, balanceamento, conserto de furos e trocas de óleo no local nos condados de Broward, Miami-Dade e Palm Beach. Serviços maiores podem ser mais adequados na loja. Nossa equipe informa isso no orçamento.
+818|Vocês oferecem faturamento para frotas ou pagamento a prazo?
+819|Pergunte à nossa equipe sobre as condições de faturamento e a abertura de conta para a sua frota.
+820|Há preços por volume?
+821|Os preços por volume e os descontos para frotas são orçados por conta. Os preços são sempre confirmados pela nossa equipe.
+822|Quais veículos vocês atendem?
+823|Vans de trabalho, caminhões-baú, reboques, motorhomes, carretas, reboques de barco, carrinhos de golfe e ônibus aparecem na nossa galeria de trabalhos. Informe seu veículo e a medida do pneu e confirmaremos o que podemos fazer.
+824|Vocês atendem emergências de pneu furado?
+825|Ligue para ({0}) {1}-{2} para conserto de pneu furado e ajuda na estrada. O tempo de atendimento depende do local e da agenda, então pergunte ao ligar.
+826|Podemos programar um serviço recorrente?
+827|Cronogramas recorrentes, lembretes e registros de serviço para contas de frota são combinados com nossa equipe.
+828|Quarenta e cinco marcas para escolher. Selecione uma para ver a página dela ou busque pelo nome.
+829|Lista de marcas
+830|Buscar marcas
+831|Tente "Nitto"
+832|Filtrar por categoria
+834|Econômicos
+835|Picape e off-road
+836|Mostrando {0} de {1} marcas
+837|Ver marca
+838|Nenhuma marca corresponde a essa busca. Limpe o filtro ou <a>peça para encomendarmos</a>.
+839|<a>Não encontrou sua marca?</a> Podemos encomendar. <b>Informe a marca e a medida</b> ou <c>compre pneus</c>.
+840|A disponibilidade das marcas e as medidas são confirmadas pela nossa equipe.
+841|Dicas
+842|Dicas de cuidados com pneus e carros
+843|Guias em linguagem simples para motoristas do sul da Flórida.
+844|Pergunte a um técnico
+845|Artigos
+846|Filtrar por assunto
+847|Cuidados com pneus
+848|Cuidados com o carro
+849|{0} artigos
+850|Como verificar a pressão dos pneus
+851|A pressão correta é a manutenção de pneus mais barata que existe. Leva cinco minutos e um calibrador, e afeta o desgaste,…
+852|{0} min de leitura
+853|Quando fazer o rodízio dos pneus
+854|Os pneus dianteiros e traseiros se desgastam de forma diferente. O rodízio muda cada pneu de posição para que o jogo se desgaste de modo mais uniforme…
+855|Profundidade do sulco: o teste das moedas de um e de 25 centavos
+856|Você não precisa de ferramentas especiais para ter uma ideia aproximada de quanto sulco ainda resta. Uma moeda e um minuto bastam.
+857|Sinais de que você precisa de alinhamento
+858|O alinhamento ajusta os ângulos das rodas para que toquem o solo como o fabricante planejou. Quando esses…
+859|Por que o balanceamento dos pneus é importante
+860|Um pneu e uma roda nunca são perfeitamente uniformes em toda a volta. O balanceamento adiciona pequenos pesos para que o conjunto gire…
+861|O que significa a luz de pressão dos pneus (TPMS)
+862|O símbolo no painel que parece um pneu furado com um ponto de exclamação é o sistema de monitoramento da pressão dos pneus…
+863|Como ler a medida de um pneu
+864|A sequência de números na lateral, como {0}R{1}, é uma descrição resumida do pneu. Depois que você conhece o…
+865|Idade do pneu e o código de data DOT
+866|Os pneus envelhecem mesmo sem rodar. A borracha endurece aos poucos com o tempo, o calor e o sol, então a data em que um pneu foi…
+867|Noções básicas de troca de óleo
+868|O óleo lubrifica, resfria e limpa as peças móveis do motor. Óleo novo e do tipo certo é uma das…
+869|Sinais de alerta dos freios
+870|Os freios geralmente dão avisos antes de falhar. Saber o que os sons e as sensações significam ajuda você a agir cedo.
+871|A bateria do seu carro no calor da Flórida
+872|As pessoas esperam que a bateria falhe em manhãs frias, mas o calor é pior para ela. Os verões do sul da Flórida encurtam a…
+873|Noções básicas de palhetas e líquido de arrefecimento
+874|Dois itens pequenos que importam muito na Flórida: conseguir enxergar em uma chuva forte e evitar que o motor superaqueça.
+875|Sinais de alerta da suspensão
+876|A suspensão mantém os pneus no chão, sustenta o veículo e absorve os impactos. Quando as peças se desgastam, o conforto e…
+877|Como preparar seu carro para uma viagem
+878|Um pouco de preparação antes de uma viagem longa evita a maioria dos problemas na estrada. Siga esta lista uma semana antes de…
+879|Nota para a equipe do site
+880|Esta central substitui três seções repetidas e {0} posts curtos do site antigo por {1} artigos focados. Cada assunto fica em um único endereço.
+881|Cupons e ofertas
+882|Ofertas atuais de pneus e serviços, escritas em texto para você ler em qualquer celular. Quem tem conta gratuita desbloqueia todos os cupons. Os reembolsos de fabricantes têm uma página própria: <a>Reembolsos de pneus</a>.
+883|Aproveite uma oferta
+884|O que está disponível
+885|Escolha um grupo e aproveite a oferta que você quer. Mencione a oferta ao agendar ou mostre no celular no balcão.
+886|Tipo de oferta
+887|Todas as ofertas
+888|Ofertas de pneus
+889|Ofertas de serviços
+890|Somente para membros
+891|Cadastre-se grátis para desbloquear nossos cupons
+892|Crie sua conta gratuita da Extreme Tires com o número do seu celular ou entre. Todos os cupons abrem na sua conta, prontos para imprimir ou mostrar no balcão.
+893|Cadastrar ou entrar
+894|Ver reembolsos de pneus
+895|Mostrar oferta {0}
+896|Reembolsos de fabricantes em mais marcas importantes de pneus: Michelin, BFGoodrich, Goodyear, Bridgestone, Firestone, Pirelli, Cooper, Toyo, Yokohama e General Tire
+897|Procurando reembolsos de pneus?
+898|Os reembolsos de fabricantes agora têm uma página própria: todos os reembolsos abertos hoje, com as datas e um link para solicitar no site da marca.
+899|Receba novas ofertas por mensagem ou e-mail
+900|Seja o primeiro a saber das ofertas e dos reembolsos.
+901|Dúvidas sobre uma oferta?
+902|As ofertas e os reembolsos de fabricantes mudam com frequência. Ligue ou mande mensagem e nossa equipe dirá quais ofertas valem para o seu veículo antes de você agendar.
+903|Aluguel com opção de compra · Financiamento por
+904|Rode agora.<a/><b>Pague aos poucos.</b>
+905|Aluguel com opção de compra pela Kafene para pneus, rodas e serviços na Extreme Tires. Solicite online e depois agende a instalação na nossa loja de Sunrise ou com a equipe móvel.
+906|Para que você pode usar
+907|Loja ou móvel
+908|Solicitar com a Kafene<a>↗</a><b> (abre em uma nova aba)</b>
+909|Peça um orçamento antes
+910|<a>★★★★★</a> <b><c>{0}★ · {1} avaliações no Google</c></b> · Alinhamento Hunter · <d>Ligar ({2}) {3}-{4}</d>
+911|Parceiro de aluguel com opção de compra
+912|Nós instalamos para você
+913|O que o financiamento cobre
+914|Todas as medidas, principais marcas
+915|Personalizadas e estilo original
+916|Alinhamento, freios e mais
+917|Instalação móvel
+918|Vamos até você
+919|Como solicitar
+920|Três etapas
+921|Inicie a solicitação
+922|Use o botão de solicitação. Ele abre o site da Kafene em uma nova aba, onde você informa seus dados.
+923|Aguarde a decisão da Kafene
+924|A Kafene decide se aprova você e em quais condições. A loja não toma essa decisão.
+925|Avise ao agendar
+926|Informe à equipe que você fez a solicitação. Explicaremos como funciona com os pneus, rodas ou serviços que você escolheu.
+927|Solicite no site seguro da própria Kafene
+928|A Kafene toma a decisão e define os termos
+929|Use para pneus, rodas e serviços
+930|Avise que você solicitou ao agendar
+931|Parceiros de aluguel com opção de compra
+933|Em breve
+935|Do nosso catálogo
+936|Escolha seu jogo e solicite
+937|Planejar minha compra
+938|Qual é o tamanho aproximado do serviço?
+939|Deslize até o valor da compra que você tem em mente. Não calculamos parcelas aqui: os termos do aluguel com opção de compra vêm da Kafene, então pergunte e nós explicaremos tudo.
+940|Valor total da compra que você planeja
+941|Para cerca de ${0}, peça uma estimativa mensal. A Kafene define os termos, então vamos explicá-los antes de você solicitar.
+942|Peça uma estimativa mensal
+943|Aluguel com opção de compra não é o mesmo que empréstimo
+944|Em um contrato de aluguel com opção de compra, você normalmente aluga o item com a opção de ficar com ele, e o total pago pode ser diferente do preço da etiqueta. Leia o contrato completo da Kafene antes de aceitar e pergunte o que não estiver claro.
+945|A Extreme Tires não informa taxas, tarifas, prazos de aprovação ou valores neste site. Todos os termos vêm da Kafene.
+946|<a>Comprar pneus</a>Veja medidas e marcas
+947|<a>Ver rodas</a>Dezenas de marcas de rodas
+948|<a>Agendar serviço</a>Na loja ou móvel
+949|Prontos quando você estiver.
+950|Solicite com a Kafene, depois ligue ou agende e nós cuidamos do resto.
+951|Solicitar agora<a>↗</a><b> (abre em uma nova aba)</b>
+952|Perguntas frequentes sobre financiamento
+953|Para que posso usar?
+954|A loja oferece a Kafene para pneus, rodas e serviços. Confirme exatamente o que está coberto com a Kafene ou com a equipe antes de solicitar.
+955|A loja define os termos?
+956|Não. A Kafene define os termos e toma a decisão. Não podemos prometer aprovação nem informar quanto um contrato vai custar.
+957|A solicitação afeta meu crédito?
+958|Não podemos dizer. A solicitação da Kafene e seus avisos explicam o que ela verifica, então leia tudo antes de enviar.
+959|Posso receber um orçamento antes?
+960|Sim. <a>Solicite um orçamento</a> e confirmaremos o preço para o seu veículo. Depois, você decide se quer solicitar o financiamento.
+961|Funciona para o serviço móvel?
+962|Pergunte a nós. Avise a equipe ao agendar que pretende usar a Kafene e confirmaremos como funciona para a sua visita.
+963|Com quem falo sobre meu contrato?
+964|A Kafene administra o seu contrato, então fale com ela sobre pagamentos ou a sua conta. Para qualquer assunto sobre pneus ou serviços, ligue para nós.
+965|O que os clientes dizem
+966|Notas de sites públicos de avaliação.
+967|Deixe uma avaliação<a> (abre o Google Maps em uma nova aba)</a>
+968|Resumo das notas
+969|Nossa nota no Google
+970|<a>{0} avaliações no Google</a>, ao vivo do nosso Perfil da Empresa no Google. A nota e a contagem são atualizadas automaticamente.
+971|Avaliações no Google
+972|Avaliações mais recentes
+973|Veja o que os motoristas estão dizendo ou deixe sua avaliação no Google.
+974|Ler e escrever no Google<a> (abre em uma nova aba)</a>
+975|{0} de {1} estrelas
+978|há {0} semanas · Avaliação no Google
+979|Ler no Google
+982|na última semana · Avaliação no Google
+985|há {0} meses · Avaliação no Google
+986|O que os clientes mais mencionam
+987|Preços
+988|Rapidez
+989|Equipe simpática
+990|Serviço móvel
+991|Trabalhos de elevação e rodas
+992|Próximos passos
+993|<a>Serviço móvel</a>Vamos até você
+994|<a>Nossos serviços</a>Alinhamento, freios e mais
+995|<a>Sobre a loja</a>Conheça a equipe
+996|Sobre a Extreme Tires
+997|Uma loja de pneus em Sunrise e um serviço móvel de pneus que vai até você, atendendo Broward, Miami-Dade e Palm Beach.
+998|Extreme Tires em resumo
+999|Duas formas de atendimento
+1000|{0} condados
+1002|{0} marcas de pneus
+1003|Além das marcas de rodas abaixo
+1005|O que fazemos
+1006|Pneus, rodas e serviços
+1007|{0} marcas, de Michelin a Yokohama, instaladas na loja ou pela van.
+1008|Dezenas de marcas de rodas, incluindo busca de rodas personalizadas e kits de elevação.
+1009|Alinhamento, freios, suspensão, TPMS, balanceamento e mais na loja.
+1010|Instalação, balanceamento, consertos e trocas de óleo onde você estiver.
+1011|Por que a Extreme
+1012|Uma loja e uma van, trabalhando juntas
+1013|Loja e móvel
+1014|Venha a Sunrise ou peça que a van leve os pneus e a balanceadora até sua casa, seu escritório ou local de trabalho.
+1015|A loja faz alinhamento com equipamento Hunter Engineering (Hawkeye) para carros, picapes e veículos elevados.
+1016|Pessoas que você conhece pelo nome
+1017|Os clientes pedem para falar com Simon e AV pelo nome. Conheça a equipe abaixo.
+1018|Conheça a equipe
+1019|A equipe que atende você
+1020|Do balcão à van, estas são as pessoas que vão cuidar do seu veículo.
+1021|Membro da equipe: Simon
+1022|Proprietário
+1023|Membro da equipe: AV
+1024|Gerente operacional
+1025|Membro da equipe: Eric
+1026|Gerente de piso
+1027|Membro da equipe: Lajaun
+1028|Gerente do setor de óleo
+1029|Membro da equipe: Albert
+1030|Consultor de vendas e serviços
+1031|Membro da equipe: Leshaun
+1032|Membro da equipe: Daniel
+1033|Técnico móvel master
+1034|Membro da equipe: Derby
+1035|Técnico móvel de pneus
+1036|Membro da equipe: Kyle
+1037|Mecânico
+1038|Nossa história
+1039|Atendendo o sul da Flórida desde {0}
+1040|A Extreme Tires é uma loja de pneus e serviços automotivos em {0} West Oakland Park Blvd, em Sunrise, FL. Nosso serviço móvel de pneus, Extreme Mobile Tires, atende motoristas em Broward, Miami-Dade e Palm Beach.
+1041|Visite-nos de Seg–Sex {0} AM–{1} PM e Sáb {2} AM–{3} PM ou ligue <a>({4}) {5}-{6}</a>.
+1042|<a>Visite a loja</a>Horário e como chegar
+1043|Ler avaliações
+1044|<a>Fale conosco</a>Ligação, SMS ou mensagem
+1045|Endereços e como chegar
+1046|Visite a loja em Sunrise ou peça que a van vá até você em Broward, Miami-Dade e Palm Beach.
+1047|Como chegar<a> (abre o Google Maps em uma nova aba)</a>
+1048|Loja de Sunrise
+1050|Fechado · abre sábado às {0} AM (ET)
+1051|Horário da loja, horário do leste dos EUA
+1052|Segunda-feira
+1054|Terça-feira
+1055|Quarta-feira
+1056|Quinta-feira
+1057|Sexta-feira
+1058|Fechado (hoje)
+1059|Sábado
+1060|Domingo
+1061|Fechado
+1062|Aberto/fechado segue o horário da loja (ET).
+1063|Agendar uma visita
+1064|Verificação de ZIP
+1065|A van vai até você?
+1066|Digite seu ZIP para ver se ele está na nossa rota de três condados.
+1067|Cidades próximas
+1068|Mapa
+1069|Abrir no Google Maps<a> (abre em uma nova aba)</a>
+1070|Área do serviço móvel
+1071|Condados e cidades que atendemos
+1072|Ver todas as cidades atendidas

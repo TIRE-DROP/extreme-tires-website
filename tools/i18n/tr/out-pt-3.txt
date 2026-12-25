@@ -1,0 +1,337 @@
+2112|O que avaliamos na inspeção dos freios
+2113|Retiramos as rodas e verificamos a espessura das pastilhas, o estado dos discos, as pinças, as mangueiras e o fluido de freio. Depois explicamos o que encontramos, o que precisa de atenção agora e o que pode esperar, e passamos um orçamento antes de fazer qualquer serviço. Sem surpresas.
+2114|Freios e pneus trabalham juntos: os freios reduzem a velocidade da roda, mas são os pneus que aderem à pista. Pneus gastos aumentam a distância de frenagem, principalmente em pista molhada durante as tempestades de verão. Enquanto seu veículo estiver aqui para os freios, também vamos olhar a banda de rodagem dos pneus. Se você precisar de pneus novos, consulte o <a>buscador de pneus</a> e nós cuidamos da <b>instalação</b> na mesma visita. Um veículo que puxa para um lado ao frear também pode indicar um problema de <c>suspensão</c> ou <d>alinhamento</d>, que podemos verificar na oficina.
+2115|Visite a oficina em Sunrise
+2116|A Extreme Tires fica em {0} West Oakland Park Blvd, Sunrise, FL {1}. Horário: de segunda a sexta, das {2} AM às {3} PM, e sábado, das {4} AM às {5} PM. Nossa equipe móvel faz serviços de pneus, trocas de óleo e assistência na estrada, mas os freios são feitos aqui na oficina. Está pensando em uma <a>pintura das pinças de freio</a>? A hora de fazer os freios é um bom momento para perguntar.
+2117|Vocês consertam freios no local onde estou?
+2118|Não. O conserto de freios é feito somente na nossa oficina em Sunrise.
+2119|Vocês informam o preço antes de começar?
+2120|Sim. Inspecionamos, explicamos o que encontramos e passamos um orçamento antes de fazer qualquer serviço.
+2121|Agendar online ou ligar para ({0}) {1}-{2} nos ajuda a planejar sua visita.
+2122|Troca de óleo: na nossa oficina em Sunrise ou no serviço móvel
+2123|A troca de óleo é a coisa mais simples que você pode fazer para manter o motor saudável, e a mais fácil de adiar. A Extreme Tires facilita de duas formas: venha à nossa oficina em Sunrise ou agende uma troca de óleo móvel e nós vamos até sua casa, seu escritório ou o pátio da sua frota nos condados de Broward, Miami-Dade ou Palm Beach.
+2124|Por que os motores trabalham mais no sul da Flórida
+2125|Calor, umidade, motor em marcha lenta no trânsito com o ar-condicionado ligado e muitos trajetos curtos são o que muitos manuais do proprietário descrevem como condições de uso "severas". Se isso parece com o seu dia a dia, o fabricante do veículo pode recomendar um intervalo de troca de óleo menor que o padrão. Consulte a seção de manutenção do manual do proprietário ou pergunte para nós, e verificamos para o seu veículo.
+2126|O que fazemos em uma troca de óleo
+2127|Drenamos o óleo usado e trocamos o filtro.
+2128|Abastecemos com o tipo e a viscosidade de óleo indicados para o seu veículo.
+2129|Conferimos o nível e verificamos se há vazamentos.
+2130|Damos uma olhada nos pneus (banda de rodagem e pressão), já que estamos ali.
+2131|Se notarmos mais alguma coisa, avisamos e deixamos você decidir. Nenhum serviço é feito sem a sua autorização.
+2132|Troca de óleo móvel
+2133|Com a troca de óleo móvel, seu carro recebe o serviço enquanto você trabalha ou descansa em casa. Taxa de deslocamento do serviço móvel: ${0} em Broward, ${1} em Miami-Dade e Palm Beach. Ela combina bem com outros serviços móveis: inclua um <a>rodízio de pneus</a> (gratuito durante a vida útil dos pneus quando você compra um jogo de quatro conosco) ou uma <b>verificação do TPMS</b> na mesma visita. Tem uma frota? Pergunte sobre o <c>serviço para empresas e frotas</c>.
+2134|Prefere vir até aqui? Estamos em {0} West Oakland Park Blvd, Sunrise, de segunda a sexta, das {1} AM às {2} PM, e sábado, das {3} AM às {4} PM. Durante a visita, também podemos verificar os <a>freios</a>, o <b>ar-condicionado</b> ou o <c>alinhamento</c>, todos serviços feitos na oficina.
+2135|Vocês fazem troca de óleo móvel?
+2136|Sim, em Broward (taxa de deslocamento de ${0}), Miami-Dade (${1}) e Palm Beach (${2}).
+2137|Que óleo vocês usam?
+2138|O tipo e a viscosidade especificados pelo fabricante do seu veículo.
+2139|Quanto custa uma troca de óleo?
+2140|Agende online ou ligue para ({0}) {1}-{2} para receber um orçamento para o seu veículo.
+2141|Conserto de suspensão em Sunrise, FL
+2142|A suspensão mantém os pneus em contato com a pista, absorve os impactos e mantém o veículo estável em uma mudança de faixa na I-{0}. Quando as peças se desgastam, você sente, e os pneus mostram. A Extreme Tires diagnostica e conserta problemas de suspensão e direção na nossa oficina em Sunrise.
+2143|Sintomas de suspensão desgastada
+2144|Batidas ou estalos ao passar por buracos, cruzamentos de trem ou lombadas.
+2145|O veículo continua balançando depois de uma depressão, ou a frente mergulha muito ao frear.
+2146|Carroceria inclinada ou sensação de flutuação em curvas e acessos de rodovias.
+2147|Direção imprecisa ou um desvio para o lado que volta depois do alinhamento.
+2148|Desgaste ondulado ou em escamas nos pneus.
+2149|Vazamento de fluido em um amortecedor.
+2150|O que inspecionamos e consertamos
+2151|Com o veículo no elevador, verificamos amortecedores, molas, braços de controle e buchas, pivôs, terminais de direção, bieletas da barra estabilizadora e rolamentos de roda. Mostramos o que está gasto, explicamos o que isso afeta e passamos o orçamento do conserto antes de iniciar qualquer serviço. Entre os consertos comuns estão a troca de amortecedores, a troca de braços de controle e buchas e peças do sistema de direção.
+2152|Finalize com um alinhamento
+2153|A troca de componentes da direção ou da suspensão costuma alterar os ângulos de alinhamento, por isso o alinhamento posterior faz parte de um conserto completo. Fazemos <a>alinhamento de rodas</a> aqui mesmo com equipamentos Hunter Engineering, então tudo é resolvido no mesmo lugar. Se os pneus já se desgastaram de forma irregular, veja a <b>instalação de pneus</b> ou use o <c>buscador de pneus</c>.
+2154|Pensando em deixar o veículo mais alto?
+2155|Se você já vai trocar a suspensão desgastada de uma picape ou SUV, pode ser um bom momento para considerar um <a>kit de elevação ou de nivelamento</a>. Explicamos como ele muda o conforto ao rodar, a medida dos pneus e o alinhamento. Nossa oficina fica em {0} West Oakland Park Blvd, Sunrise: de segunda a sexta, das {1} AM às {2} PM, e sábado, das {3} AM às {4} PM.
+2156|O conserto da suspensão é feito no local onde estou?
+2157|Não. O serviço de suspensão é feito na nossa oficina em Sunrise, em um elevador.
+2158|Preciso de alinhamento depois do serviço de suspensão?
+2159|Geralmente, sim. A troca de peças da direção ou da suspensão muitas vezes altera o alinhamento, e podemos fazê-lo na mesma visita.
+2160|Quanto vai custar?
+2161|Depende do que está desgastado. Primeiro inspecionamos e passamos um orçamento antes de qualquer serviço.
+2162|Kits de elevação e nivelamento em Sunrise, FL
+2163|Se você quer corrigir a inclinação de fábrica da frente da sua picape ou montar um veículo alto com pneus grandes, a Extreme Tires instala kits de elevação e nivelamento na nossa oficina em Sunrise. Como também vendemos <a>pneus</a> e <b>rodas</b> e fazemos <c>alinhamento</c> com equipamentos Hunter Engineering, todo o seu projeto pode ser planejado e finalizado em um só lugar.
+2164|Kit de nivelamento ou kit de elevação?
+2165|Os <a>kits de nivelamento</a> levantam a frente da picape até a altura da traseira, eliminando a inclinação de fábrica. Eles deixam a postura mais uniforme e abrem espaço para pneus um pouco maiores, com mudanças moderadas no conforto ao rodar.
+2166|Os <a>kits de elevação</a> levantam o veículo inteiro, usando componentes de suspensão mais altos. Eles abrem espaço para pneus bem maiores e mudam completamente o visual, mas também afetam o conforto, a dirigibilidade e a forma de entrar e sair do veículo. Conversamos sobre como você usa o veículo (trajeto diário, trabalho, reboque, idas à praia) antes de recomendar um caminho.
+2167|Planeje as rodas e os pneus junto com a elevação
+2168|A elevação, o tamanho e o offset das rodas e a medida dos pneus precisam funcionar em conjunto para evitar que os pneus raspem e manter o veículo rodando bem. Por isso gostamos de planejar o pacote completo: kit, <a>rodas</a> ou <b>rodas personalizadas</b> e <c>pneus</c>. Também cuidamos dos <d>sensores TPMS</d> se você for trocar as rodas. Compre quatro pneus conosco e os rodízios são gratuitos durante a vida útil desses pneus.
+2169|O alinhamento faz parte do serviço
+2170|Elevar um veículo altera a geometria da suspensão. Depois da instalação, alinhamos o veículo para que ele rode em linha reta e gaste os pneus por igual. Como fazemos isso aqui mesmo, conferimos nosso próprio trabalho antes de você sair. Precisa trocar peças da suspensão ao mesmo tempo? Veja <a>conserto de suspensão</a>.
+2171|Complete o visual
+2172|Muitos donos de picapes elevadas acrescentam <a>iluminação personalizada e buzinas de trem</a> para completar o projeto. Tem um carrinho de golfe? Também fazemos a elevação: veja <b>melhorias para carrinhos de golfe</b>.
+2173|A instalação de kits de elevação é feita na nossa oficina: {0} West Oakland Park Blvd, Sunrise. Agende uma consulta online ou ligue para ({1}) {2}-{3} para receber um orçamento.
+2174|Vocês instalam kits de elevação em qualquer picape?
+2175|Informe o ano, a marca e o modelo e o que você quer alcançar, e diremos quais opções servem e passaremos o orçamento do serviço.
+2176|Preciso de alinhamento depois da elevação?
+2177|Sim. A elevação altera a geometria da suspensão, e alinhamos o veículo aqui mesmo depois da instalação.
+2178|Posso comprar as rodas e os pneus com vocês também?
+2179|Sim. Vendemos pneus e rodas e podemos planejar o pacote completo junto com a elevação.
+2180|Iluminação personalizada e buzinas de trem
+2181|Conserto de ar-condicionado automotivo em Sunrise, FL
+2182|No sul da Flórida, um ar-condicionado que funciona no carro não é luxo. Ficar parado no trânsito da Sunrise Blvd em agosto com ar quente saindo das saídas de ventilação é muito desconfortável e, para crianças, passageiros idosos e animais, pode ser perigoso. A Extreme Tires diagnostica e conserta ar-condicionado automotivo na nossa oficina em Sunrise.
+2183|Problemas comuns do ar-condicionado
+2184|<a>Sopra ar quente ou pouco frio</a>: muitas vezes é pouco gás refrigerante por causa de um vazamento, ou um problema no compressor ou no ventilador do condensador.
+2185|<a>Frio na rodovia, quente em marcha lenta</a>: com frequência indica um problema no fluxo de ar pelo condensador.
+2186|<a>Fluxo de ar fraco</a>: pode ser um filtro de cabine entupido ou um problema no ventilador interno.
+2187|<a>Cheiro de mofo</a> quando o ar-condicionado liga.
+2188|<a>Ruídos</a> quando o ar-condicionado é acionado.
+2189|Primeiro o diagnóstico, depois o conserto
+2190|Completar o gás refrigerante sem encontrar o vazamento só significa que o ar-condicionado vai falhar de novo. Nossos técnicos verificam as pressões do sistema e procuram a causa (vazamentos, componentes com defeito, problemas elétricos), depois explicam o que encontramos e passam um orçamento antes de fazer o conserto. Dizemos com clareza o que é urgente e o que não é.
+2191|Por que o ar-condicionado se desgasta no sul da Flórida
+2192|Aqui o ar-condicionado funciona quase o ano todo, muitas vezes no máximo, com calor e umidade. A maresia perto da costa e a sujeira no condensador, na frente do veículo, aumentam o desgaste. Dar atenção cedo, quando o ar só "não gela mais como antes", muitas vezes resulta em um conserto mais simples.
+2193|Aproveite a visita
+2194|O serviço de ar-condicionado é feito na nossa oficina em {0} West Oakland Park Blvd, Sunrise (de segunda a sexta, das {1} AM às {2} PM, e sábado, das {3} AM às {4} PM). Enquanto o carro estiver conosco, também podemos fazer uma <a>troca de óleo</a>, verificar os <b>freios</b> ou conferir os pneus. Consulte o <c>buscador de pneus</c> se já estiver na hora de um jogo novo.
+2195|Vocês podem consertar o ar-condicionado na minha casa?
+2196|Não. O diagnóstico e o conserto do ar-condicionado são feitos na nossa oficina em Sunrise.
+2197|Não dá para simplesmente recarregar o gás?
+2198|Se o sistema está com pouco gás, geralmente há um vazamento. Encontramos a causa primeiro para que o conserto dure.
+2199|Quanto custa o conserto do ar-condicionado?
+2200|Depende do problema. Primeiro fazemos o diagnóstico e passamos o orçamento do conserto antes de fazer qualquer serviço.
+2201|Rodas personalizadas, conserto de rodas e pintura de pinças de freio
+2202|As rodas são a forma mais rápida de mudar o visual de um veículo, e uma das partes mais fáceis de danificar em uma rampa apertada de estacionamento ou em um meio-fio que você não viu na chuva. A Extreme Tires vende rodas personalizadas, conserta rodas danificadas e pinta pinças de freio na nossa oficina em Sunrise.
+2203|Rodas personalizadas
+2204|Veja nossa <a>seleção de rodas</a> para encontrar um estilo e um acabamento de que você goste. A compatibilidade é importante: diâmetro, largura, offset e furação precisam corresponder ao seu veículo, e a medida do pneu precisa funcionar com a roda. Confirmamos a compatibilidade, montamos e balanceamos seus <b>pneus</b> novos nas rodas e transferimos ou adicionamos <c>sensores TPMS</c> para que o sistema de pressão dos pneus continue funcionando. Quer rodas maiores na picape? Planeje as rodas junto com um <d>kit de elevação ou de nivelamento</d>.
+2205|Conserto de rodas
+2206|Raspões de meio-fio, riscos e arranhões deixam uma roda bonita com aparência de gasta. Uma roda empenada pode causar vibração ou um vazamento lento de ar. Traga suas rodas, e vamos avaliar o dano e dizer com honestidade se dá para consertar ou se a troca faz mais sentido. Uma roda com trincas ou dano estrutural grave deve ser trocada, não consertada. Avisaremos se for esse o caso.
+2207|Se você tem um vazamento lento e não sabe se é no pneu ou na roda, comece pelo <a>conserto de pneu furado</a> e nós encontramos a origem.
+2208|Pintura de pinças de freio
+2209|Pinças pintadas atrás de uma roda de raios abertos dão um toque final: um detalhe em vermelho, amarelo ou em uma cor que combine com o acabamento do veículo. É um adicional muito procurado por quem está colocando rodas novas ou fazendo <a>serviço de freios</a>, já que as rodas já estão fora. Pergunte sobre as cores e passaremos um orçamento para o seu veículo.
+2210|Os serviços de rodas e a pintura de pinças são feitos na nossa oficina em {0} West Oakland Park Blvd, Sunrise: de segunda a sexta, das {1} AM às {2} PM, e sábado, das {3} AM às {4} PM. Quer a personalização completa? Combine com <a>iluminação personalizada</a>.
+2211|Toda roda danificada pode ser consertada?
+2212|Não. Danos estéticos e alguns empenos muitas vezes podem ser consertados; rodas trincadas ou com dano estrutural devem ser trocadas. Inspecionamos e dizemos qual é o seu caso.
+2213|Vocês montam os pneus nas rodas novas?
+2214|Sim. Montamos e balanceamos os pneus nas suas rodas novas e cuidamos dos sensores TPMS.
+2215|Quanto custa a pintura das pinças de freio?
+2216|Depende do veículo. Agende online ou ligue para ({0}) {1}-{2} para receber um orçamento.
+2217|Instalação de iluminação personalizada e buzinas de trem
+2218|É na iluminação e nas buzinas que um projeto ganha personalidade. A Extreme Tires instala iluminação personalizada e buzinas de trem na nossa oficina em Sunrise, com o mesmo cuidado que dedicamos a pneus, rodas e suspensão. Uma instalação limpa, com a fiação bem-feita, é o que separa uma melhoria que funciona por anos de uma que causa problemas elétricos.
+2219|Iluminação personalizada
+2220|Entre as opções de iluminação mais procuradas estão barras de LED, faróis auxiliares compactos, luzes inferiores (rock lights) para picapes elevadas e Jeeps e iluminação decorativa. Antes de instalar qualquer coisa, conversamos sobre onde você quer as luzes, como vai ligá-las e desligá-las e como elas combinam com o restante do veículo. Uma boa instalação usa fusíveis e relés adequados, fiação protegida e interruptores em locais que você realmente consegue alcançar.
+2221|Buzinas de trem
+2222|Uma buzina de trem é uma das melhorias mais barulhentas que você pode fazer. Esses sistemas normalmente usam um compressor de ar e um tanque que alimentam a buzina, e precisam de um local adequado para fixar cada peça e de uma fiação sólida para alimentar o compressor. Planejamos a instalação de acordo com o espaço do seu veículo e com a forma como você quer acioná-la. Use com responsabilidade: ela foi feita para ser ouvida de longe.
+2223|Parte de um projeto maior?
+2224|Iluminação e buzinas muitas vezes acompanham um <a>kit de elevação ou de nivelamento</a>, <b>rodas</b> novas e <c>pneus</c> maiores. Planejar tudo junto faz com que a fiação, os suportes e as folgas funcionem de primeira. Também fazemos <d>pintura de pinças de freio</d> se você quiser completar o visual. Tem um carrinho de golfe? A iluminação é uma das nossas <e>melhorias para carrinhos de golfe</e> mais comuns.
+2225|Cada veículo é diferente, por isso fazemos um orçamento individual para instalações de iluminação e buzinas. Conte qual é o seu veículo e o que você tem em mente, ou traga as peças que já comprou e nós avaliamos. Agende online ou ligue para ({0}) {1}-{2}. As instalações são feitas na nossa oficina em {3} West Oakland Park Blvd, Sunrise.
+2226|Posso levar minhas próprias luzes ou meu kit de buzina?
+2227|Informe o que você tem ao agendar, e vamos avaliar as peças e dar um retorno.
+2228|A instalação é feita no local onde estou?
+2229|Não. As instalações de iluminação e buzinas de trem são feitas na nossa oficina em Sunrise.
+2230|Quanto custa uma instalação?
+2231|Depende do veículo e das peças. Fazemos um orçamento individual para cada instalação.
+2232|Melhorias para carrinhos de golfe no sul da Flórida
+2233|No sul da Flórida, os carrinhos de golfe fazem muito mais do que rodar no campo. Eles circulam todos os dias em condomínios fechados, marinas, campi e grandes propriedades. A Extreme Tires faz melhorias em carrinhos de golfe na nossa oficina em Sunrise, com a mesma experiência em pneus, rodas e elevação que aplicamos a carros e picapes.
+2234|Rodas e pneus novos são a melhoria mais visível em um carrinho de golfe. Rodas maiores com pneus de rua de perfil baixo dão um visual marcante em caminhos pavimentados; pneus all-terrain são indicados para carrinhos que passam por grama, cascalho ou areia. Ajudamos você a escolher medidas que sirvam no seu carrinho, com ou sem elevação, e montamos e balanceamos tudo. Veja nossas <a>rodas</a> e nossos <b>pneus</b> para ter ideias ou pergunte sobre opções específicas para carrinhos.
+2235|Um kit de elevação levanta o carrinho para dar mais altura do solo e espaço para pneus maiores. Ele muda o visual e a dirigibilidade do carrinho, por isso conversamos sobre como você o usa antes de recomendar uma configuração. Se você já elevou uma picape conosco, a ideia é a mesma em escala menor: veja <a>kits de elevação e nivelamento</a>.
+2236|Iluminação e acessórios
+2237|A iluminação torna o carrinho mais útil depois do pôr do sol e acrescenta estilo. Instalamos faróis, lanternas traseiras, barras de luz e iluminação decorativa com fiação limpa e protegida. Quer algo mais barulhento? Pergunte sobre <a>iluminação e buzinas personalizadas</a>.
+2238|Como funciona
+2239|Traga seu carrinho à nossa oficina em {0} West Oakland Park Blvd, Sunrise, ou fale conosco sobre ele antes, e passaremos o orçamento das melhorias. Informe a marca e o modelo do carrinho e como você quer que ele fique, e ajudaremos a planejar. Horário: de segunda a sexta, das {1} AM às {2} PM, e sábado, das {3} AM às {4} PM.
+2240|Tem uma frota de carrinhos em um condomínio ou empresa? Veja o <a>serviço para empresas e frotas</a>.
+2241|Vocês trabalham com todas as marcas de carrinho de golfe?
+2242|Informe a marca e o modelo do seu carrinho ao agendar, e confirmaremos o que podemos fazer e passaremos o orçamento.
+2243|Posso trocar as rodas por maiores sem elevar o carrinho?
+2244|Muitas vezes, sim, dentro da medida que o seu carrinho comporta. Recomendaremos medidas que sirvam.
+2245|As melhorias em carrinhos de golfe são feitas na minha casa?
+2246|Não. As melhorias em carrinhos de golfe são feitas na nossa oficina em Sunrise.
+2247|Serviço de pneus para empresas e frotas
+2248|Quando um veículo de trabalho para, o serviço para. A Extreme Tires atende empresas do sul da Flórida com pneus e serviços para frotas de todos os tipos: carros, vans, picapes, carretas e equipamentos como cortadores de grama comerciais e minicarregadeiras. Atendemos os condados de Broward, Miami-Dade e Palm Beach, na nossa oficina em Sunrise e com nossa equipe móvel.
+2249|O que atendemos
+2250|<a>Carros, vans e picapes</a>: frotas de vendas, vans de serviço, veículos de entrega.
+2251|<a>Carretas</a>: serviço de pneus para cavalo mecânico e reboque.
+2252|<a>Equipamentos de paisagismo</a>: cortadores de grama comerciais e seus pneus.
+2253|<a>Equipamentos de construção</a>: minicarregadeiras e máquinas semelhantes.
+2254|O serviço de pneus para frotas, carretas e equipamentos pesados pode ser feito no seu pátio ou local de trabalho, ou na nossa oficina em Sunrise, conforme o que mantiver suas unidades rodando. Ligue para ({0}) {1}-{2} para combinar.
+2255|Serviço móvel no seu pátio ou local de trabalho
+2256|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneus</c>, <d>rodízios</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>partida auxiliar e abertura de veículos trancados</g> no seu local, para que seus veículos sejam atendidos no pátio em vez de atravessar a cidade. Taxa de deslocamento: ${0} em Broward, ${1} em Miami-Dade e Palm Beach.
+2257|Serviços na oficina para veículos de frota
+2258|Alguns serviços precisam da oficina. Em {0} West Oakland Park Blvd, em Sunrise, fazemos <a>alinhamento</a> com equipamentos Hunter Engineering, <b>conserto de freios</b>, <c>conserto de suspensão</c> e <d>conserto de ar-condicionado</d>. Em uma frota, o alinhamento se paga com a vida útil dos pneus: vans e caminhões que fazem longos trajetos pela I-{1} e pela Turnpike gastam os pneus rapidamente quando estão fora das especificações.
+2259|Trabalhe com a Extreme Tires
+2260|Atendemos motoristas e empresas do sul da Flórida desde {0}. Veja o que os clientes dizem nas nossas avaliações no Google. Conte sobre a sua frota (quantas unidades, quais tipos, onde ficam) e prepararemos um orçamento. Administra carrinhos de golfe em um condomínio ou resort? Veja <a>melhorias para carrinhos de golfe</a>.
+2261|Quais áreas vocês atendem para frotas?
+2262|Os condados de Broward, Miami-Dade e Palm Beach, na nossa oficina em Sunrise e com nossa equipe móvel.
+2263|Vocês atendem carretas e equipamentos pesados?
+2264|Sim. Fazemos serviço de pneus para carretas, cortadores de grama comerciais e minicarregadeiras no seu local ou na nossa oficina em Sunrise.
+2265|Como contrato o serviço para frotas?
+2266|Ligue para ({0}) {1}-{2} ou envie um e-mail para info@extremetires.com com os dados da sua frota, e prepararemos um orçamento.
+2267|Assistência na estrada: veículo trancado e partida auxiliar de bateria
+2268|Chaves trancadas dentro do carro. Uma bateria que não dá partida depois de o carro ficar uma semana no aeroporto. São momentos que estragam o dia. A equipe móvel da Extreme Tires oferece assistência para veículos trancados e partida auxiliar de bateria nos condados de Broward, Miami-Dade e Palm Beach. Ligue para nós durante o horário de atendimento.
+2269|Assistência para veículo trancado
+2270|Se as chaves ficaram trancadas no veículo, ligue para ({0}) {1}-{2} e informe sua localização e seu veículo. Nosso técnico móvel irá até você para ajudar a abrir o veículo.
+2271|Se uma criança ou um animal estiver trancado em um carro quente, ligue para o {0} imediatamente. O calor do sul da Flórida faz disso uma emergência.
+2272|O calor prejudica as baterias dos carros, e calor não falta no sul da Flórida. Se o seu veículo não ligar, nosso técnico vai até você e faz a partida auxiliar da bateria. Se ele ligar, mas a bateria parecer fraca, vale a pena verificá-la para você não ficar parado de novo. Diremos o que encontrarmos.
+2273|Problema com pneu também?
+2274|A assistência na estrada complementa nossos outros serviços móveis. Se o problema for um pneu, nossa equipe faz <a>conserto de pneu furado</a> e <b>troca de pneus</b> no local, além do <c>serviço de TPMS</c> para aquela luz de alerta. Veja tudo o que fazemos fora da oficina na página do <d>serviço móvel de pneus</d>.
+2275|Horários e taxas de deslocamento
+2276|Nosso horário de atendimento é de segunda a sexta, das {0} AM às {1} PM, e sábado, das {2} AM às {3} PM; fechado no domingo. Taxa de deslocamento: ${4} em Broward, ${5} em Miami-Dade e Palm Beach. Se você estiver no acostamento de uma rodovia (I-{6}, I-{7}, Turnpike ou Sawgrass), vá para um local seguro, longe do trânsito, e ligue para o {8} se estiver em perigo. Para empresas com veículos na rua o dia todo, veja o <a>serviço para empresas e frotas</a>.
+2277|Quando posso ligar para pedir assistência na estrada?
+2278|Ligue para ({0}) {1}-{2} durante o horário de atendimento: de segunda a sexta, das {3} AM às {4} PM, e sábado, das {5} AM às {6} PM. Fechamos no domingo.
+2279|Quais áreas vocês atendem?
+2280|Broward (taxa de deslocamento de ${0}), Miami-Dade (${1}) e Palm Beach (${2}).
+2281|O que devo informar ao ligar?
+2282|Sua localização, seu veículo e o que aconteceu, para que possamos enviar a ajuda certa.
+2283|Pneus e serviço móvel de pneus em Sunrise, FL
+2284|Pneus e serviço móvel de pneus em Sunrise, FL
+2285|Sunrise é a nossa casa. A Extreme Tires fica em {0} West Oakland Park Blvd e atende motoristas daqui desde {1}. Se você mora perto do Sawgrass Mills, trabalha em um dos centros empresariais ao longo da Sawgrass Expressway ou só passa pela Oakland Park Blvd no trajeto diário, pode vir à oficina ou chamar nossa equipe móvel até você.
+2286|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Sunrise. Sunrise fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2287|Dirigir em Sunrise: estacionamentos, a Sawgrass e o calor do verão
+2288|Sunrise fica bem onde a I-{0}, a I-{1} e a Sawgrass Expressway se encontram, então boa parte dos trajetos locais mistura rodovias de alta velocidade com estacionamentos grandes e quentes, como em noites de evento na arena ou em um fim de semana no Sawgrass Mills. O asfalto preto em julho pode ficar muito mais quente que o ar, e esse calor acelera o envelhecimento dos pneus e agrava a pressão baixa. Verifique a pressão todo mês com os pneus frios e fique atento a rachaduras nas laterais. Se o veículo puxar para um lado depois de passar por um dos desvios de faixa em obras na Oakland Park ou na University, um <a>alinhamento</a> na oficina resolve.
+2289|Nossa oficina em Sunrise
+2290|Nossa oficina fica na West Oakland Park Blvd, em Sunrise, com fácil acesso de qualquer ponto da cidade. Venha de segunda a sexta, das {0} AM às {1} PM, ou sábado, das {2} AM às {3} PM, para serviços feitos só na oficina, como <a>alinhamento de rodas</a> com equipamentos Hunter Engineering, <b>conserto de freios</b>, <c>suspensão</c>, <d>ar-condicionado</d> e <e>kits de elevação</e>.
+2291|Onde fica a oficina de vocês em Sunrise?
+2292|{0} West Oakland Park Blvd, Sunrise, FL {1}. Ligue para ({2}) {3}-{4}.
+2293|O que a equipe móvel de vocês pode fazer em Sunrise?
+2294|Instalação e troca de pneus, conserto de pneu furado, rodízio de pneus, serviço de TPMS, troca de óleo móvel, assistência para veículo trancado e partida auxiliar de bateria. Alinhamento e freios são feitos na nossa oficina em Sunrise.
+2295|Como faço para agendar?
+2296|Agende online em extremetires.com ou ligue para ({0}) {1}-{2}. O horário da oficina é de segunda a sexta, das {3} AM às {4} PM, e sábado, das {5} AM às {6} PM.
+2297|Áreas próximas:
+2298|Serviços:
+2299|Serviços e áreas próximas
+2300|Pneus e serviço móvel de pneus em Fort Lauderdale, FL
+2301|Pneus e serviço móvel de pneus em Fort Lauderdale, FL
+2302|Dos condomínios ao longo da A{0}A aos bairros próximos à Las Olas e aos galpões perto de Port Everglades, os motoristas de Fort Lauderdale têm a agenda cheia. A Extreme Tires atende a cidade de duas formas: nossa equipe móvel vai até sua casa, seu escritório ou o estacionamento da marina, e nossa oficina em Sunrise, cerca de {1} milhas a oeste, faz os serviços que precisam de elevador.
+2303|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Fort Lauderdale. Fort Lauderdale fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2304|Maresia, marés altas e a I-{0}: Fort Lauderdale e os seus pneus
+2305|Morar perto da água é ótimo até você ver o que isso faz com um veículo. A maresia prejudica rodas, porcas de roda e peças de freio, e durante as marés altas sazonais algumas ruas baixas perto da Intracoastal e do New River ficam alagadas. Evite passar por água acumulada quando puder: ela esconde buracos e detritos que cortam pneus e empenam <a>rodas</a>. Os trajetos diários na I-{0}, na US-{1} e na Broward Blvd aumentam o desgaste dos freios e dos ombros dos pneus com o anda e para, por isso <b>rodízios</b> regulares valem a pena. Compre quatro pneus conosco e os rodízios são gratuitos durante a vida útil desses pneus.
+2306|Como chegar à nossa oficina em Sunrise saindo de Fort Lauderdale
+2307|Nossa oficina em Sunrise fica cerca de {0} milhas a oeste do centro de Fort Lauderdale, em linha reta pela Oakland Park Blvd ou pela Broward Blvd, ou pela I-{1}. Venha para os serviços feitos só na oficina: <a>alinhamento</a> com equipamentos Hunter Engineering, <b>conserto de freios</b>, <c>suspensão</c> e <d>ar-condicionado</d>.
+2308|Vocês podem ir ao estacionamento do meu condomínio ou da marina?
+2309|Informe onde o veículo está ao agendar. O serviço móvel em Fort Lauderdale tem uma taxa de deslocamento de ${0}.
+2310|O que a equipe móvel de vocês pode fazer em Fort Lauderdale?
+2311|Pneus e serviço móvel de pneus em Plantation, FL
+2312|Pneus e serviço móvel de pneus em Plantation, FL
+2313|Plantation é nossa vizinha. Nossa oficina em Sunrise fica a apenas cerca de {0} milhas do centro de Plantation, então, se você está perto da Broward Blvd, de Jacaranda ou do corredor da Peters Road, é fácil cuidar dos seus pneus. Venha à oficina ou chame nossa equipe móvel até sua garagem ou seu escritório.
+2314|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Plantation. Plantation fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2315|Dirigir em Plantation: ruas arborizadas, canais e a I-{0}
+2316|Os bairros mais antigos de Plantation têm grandes árvores e muitos canais. São bonitos, mas as raízes levantam as bordas do pavimento, e as valas alagam nas chuvas fortes de verão. Bater em uma borda elevada ou em uma depressão escondida pode tirar o <a>alinhamento</a> do lugar ou empenar uma roda. Além disso, a I-{0} e a Turnpike levam muitos motoristas de Plantation em velocidade de rodovia, em que um pneu desbalanceado se faz sentir no volante. Se você notar uma vibração nova, pergunte sobre <b>balanceamento</b>.
+2317|Como chegar à nossa oficina em Sunrise saindo de Plantation
+2318|Saindo de Plantation, siga para o norte pela University Drive ou pela Pine Island Road até a Oakland Park Blvd e você chega à nossa oficina em Sunrise, a cerca de {0} milhas. Os serviços feitos só na oficina incluem <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c> e <d>ar-condicionado</d>.
+2319|É melhor ir à oficina ou usar o serviço móvel?
+2320|As duas opções funcionam. Nossa oficina fica a cerca de {0} milhas; o serviço móvel em Plantation custa ${1} e cobre serviços de pneus, rodízios, TPMS, trocas de óleo e assistência na estrada.
+2321|O que a equipe móvel de vocês pode fazer em Plantation?
+2322|Pneus e serviço móvel de pneus em Davie, FL
+2323|Pneus e serviço móvel de pneus em Davie, FL
+2324|Davie mistura o trânsito universitário em torno dos campi com propriedades em estilo rancho, reboques para cavalos e caminhões de trabalho. A Extreme Tires atende tudo isso: nossa equipe móvel vai até sua casa, seu celeiro ou local de trabalho, e nossa oficina em Sunrise, cerca de {0} milhas ao norte, faz alinhamento, freios e projetos de personalização.
+2325|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Davie. Davie fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2326|Picapes, reboques e estradas rurais em Davie
+2327|O oeste de Davie ainda tem entradas sem pavimento, estradas de cascalho e terrenos gramados, e muitos moradores puxam reboques de cavalos, barcos ou equipamentos. Esse tipo de uso exige muito dos pneus: pedras afiadas causam cortes e furos, e cargas pesadas exigem o índice de carga e a pressão corretos. Se você usa reboque, confira se os pneus correspondem ao que seu veículo e seu reboque pedem. Podemos ajudar você a escolher no nosso <a>buscador de pneus</a>. Picapes que trabalham pesado muitas vezes se beneficiam de um <b>kit de nivelamento</b> e de um <c>alinhamento</c>, ambos feitos na oficina. Pegou um prego em uma obra? Nossa equipe faz <d>conserto de pneu furado</d> no local.
+2328|Como chegar à nossa oficina em Sunrise saindo de Davie
+2329|Saindo de Davie, siga para o norte pela University Drive ou pela Pine Island Road, ou pegue a I-{0} para o oeste, até chegar à nossa oficina na West Oakland Park Blvd, em Sunrise: cerca de {1} milhas. Serviços feitos só na oficina: <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c>, <d>kits de elevação</d>.
+2330|Vocês atendem picapes, caminhões e veículos de trabalho em Davie?
+2331|Sim. Fazemos serviço de pneus para carros, picapes, caminhões e veículos de frota, com serviço móvel em Davie por uma taxa de deslocamento de ${0}. Para veículos de empresas, veja o serviço para empresas e frotas.
+2332|O que a equipe móvel de vocês pode fazer em Davie?
+2333|Pneus e serviço móvel de pneus em Weston, FL
+2334|Pneus e serviço móvel de pneus em Weston, FL
+2335|As famílias de Weston rodam muitas milhas em SUVs e minivans: trajeto escolar, torneios de fim de semana e idas ao trabalho pela I-{0} em direção a Miami ou para o leste pela I-{1}. A Extreme Tires facilita o cuidado com os pneus para as famílias ocupadas de Weston: nossa equipe móvel vai até sua casa, e nossa oficina em Sunrise fica a cerca de {2} milhas.
+2336|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Weston. Weston fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2337|Dirigir em Weston: milhas de rodovia e a borda dos Everglades
+2338|Weston fica no extremo oeste de Broward, bem ao lado dos Everglades. Muitos motoristas daqui começam o dia na I-{0} ou na Sawgrass Expressway, onde a velocidade constante de rodovia e o calor do verão elevam rapidamente a temperatura dos pneus. A pressão baixa piora a situação: um pneu com pouca pressão a {1} mph flexiona mais e esquenta mais. Verifique a pressão todo mês e antes de viagens longas pela Alligator Alley. SUVs e crossovers costumam gastar mais rápido os pneus dianteiros, por isso <a>rodízios</a> regulares são importantes; compre quatro pneus conosco e os rodízios são gratuitos durante a vida útil desses pneus. Se a luz de pressão dos pneus acender, nossa equipe faz o <b>serviço de TPMS</b> na sua casa.
+2339|Como chegar à nossa oficina em Sunrise saindo de Weston
+2340|Nossa oficina fica a cerca de {0} milhas de Weston: pegue a Sawgrass Expressway ou a I-{1} até a University Drive ou a Pine Island Road e siga para a West Oakland Park Blvd, em Sunrise. Venha para <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c> ou <d>ar-condicionado</d>.
+2341|Vocês podem instalar pneus novos na entrada da minha casa em Weston?
+2342|Sim. A instalação móvel de pneus está disponível em Weston com uma taxa de deslocamento de ${0}.
+2343|O que a equipe móvel de vocês pode fazer em Weston?
+2344|Pneus e serviço móvel de pneus em Tamarac, FL
+2345|Pneus e serviço móvel de pneus em Tamarac, FL
+2346|Tamarac faz divisa com Sunrise ao norte, e nossa oficina na West Oakland Park Blvd fica a apenas cerca de {0} milhas da maior parte da cidade. Isso faz da Extreme Tires uma escolha natural para os motoristas de Tamarac, seja para deixar o carro na oficina ou para chamar nossa equipe móvel até sua casa ou condomínio.
+2347|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Tamarac. Tamarac fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2348|Dirigir em Tamarac: ruas de condomínio e a Commercial Blvd
+2349|Muitos trajetos em Tamarac são curtos: ir ao mercado, a compromissos, circular em condomínios fechados com lombadas e curvas apertadas. Trajetos curtos e baixa quilometragem podem esconder problemas nos pneus: eles envelhecem mesmo quando não estão se desgastando, e um carro parado ao sol pode ter rachaduras nas laterais antes de a banda de rodagem ficar baixa. Veja o código de data de quatro dígitos na lateral (explicamos em <a>como ler as marcações do pneu</a>) e peça para verificarmos pneus mais velhos. O trânsito da Commercial Blvd e da University Drive é de anda e para, o que exige dos <b>freios</b>; nós os inspecionamos na oficina.
+2350|Como chegar à nossa oficina em Sunrise saindo de Tamarac
+2351|Saindo de Tamarac, siga para o sul pela University Drive ou pela Pine Island Road até a Oakland Park Blvd. Nossa oficina em Sunrise fica a cerca de {0} milhas. Os serviços feitos só na oficina incluem <a>alinhamento</a> com equipamentos Hunter Engineering, <b>conserto de freios</b>, <c>suspensão</c> e <d>ar-condicionado</d>.
+2352|Meu carro roda pouco. Os pneus ainda precisam ser verificados?
+2353|Sim. Os pneus envelhecem com o tempo e a exposição ao sol, não só com as milhas rodadas. Podemos verificar a banda de rodagem, as laterais e o código de data.
+2354|O que a equipe móvel de vocês pode fazer em Tamarac?
+2355|Pneus e serviço móvel de pneus em Lauderhill, FL
+2356|Pneus e serviço móvel de pneus em Lauderhill, FL
+2357|Lauderhill fica logo ao lado: nossa oficina está na West Oakland Park Blvd, em Sunrise, a cerca de {0} milhas de boa parte de Lauderhill. Os motoristas daqui podem vir direto pela Oakland Park Blvd até a oficina ou agendar nossa equipe móvel para fazer o serviço de pneus em casa ou no trabalho.
+2358|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Lauderhill. Lauderhill fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2359|Dirigir em Lauderhill: State Road {0}, a Turnpike e vias movimentadas
+2360|As principais vias de Lauderhill (Oakland Park Blvd, Commercial Blvd, Sunrise Blvd e State Road {0}) são movimentadas, com várias faixas e muitos semáforos, e a Florida's Turnpike passa bem ao lado da cidade. Isso significa muitas freadas e acelerações, além de mudanças de faixa frequentes em velocidade de rodovia. Pneus gastos aumentam a distância de frenagem, principalmente na chuva da tarde. Uma verificação rápida: se a banda de rodagem está no mesmo nível dos indicadores de desgaste moldados nos sulcos, é hora de trocar os pneus. Use nosso <a>buscador de pneus</a> e nós <b>fazemos a instalação</b> na oficina ou na sua porta.
+2361|Como chegar à nossa oficina em Sunrise saindo de Lauderhill
+2362|Siga para o oeste pela Oakland Park Blvd saindo de Lauderhill e você chega à nossa oficina em Sunrise em cerca de {0} milhas. Venha para <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c> ou <d>ar-condicionado</d>.
+2363|Como sei se preciso de pneus novos?
+2364|Se a banda de rodagem está no mesmo nível dos indicadores de desgaste nos sulcos, ou se você vê rachaduras ou bolhas na lateral, mande verificar os pneus. Podemos inspecioná-los na oficina ou em uma visita móvel.
+2365|O que a equipe móvel de vocês pode fazer em Lauderhill?
+2366|Pneus e serviço móvel de pneus em Coral Springs, FL
+2367|Pneus e serviço móvel de pneus em Coral Springs, FL
+2368|Coral Springs vive de horários: buscar os filhos na escola, treinos, idas ao trabalho pela Sawgrass Expressway. A Extreme Tires se encaixa na sua agenda: nossa equipe móvel vai até sua casa ou seu escritório em Coral Springs, e nossa oficina em Sunrise fica cerca de {0} milhas ao sul para os serviços que precisam da oficina.
+2369|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Coral Springs. Coral Springs fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2370|Dirigir em Coral Springs: avenidas largas e a Sawgrass
+2371|Coral Springs tem avenidas largas (University Drive, Sample Road, Atlantic Blvd, Wiles Road), onde o trânsito anda rápido entre os semáforos, além de acesso rápido à Sawgrass Expressway. Os SUVs e as minivans das famílias daqui levam muita gente e bagagem, o que torna a pressão correta dos pneus especialmente importante; o número certo está no adesivo do lado de dentro da porta do motorista, não no pneu. Se a luz de pressão dos pneus acender, nossa equipe faz o <a>serviço de TPMS</a> na sua casa. E depois de um verão de asfalto quente, um <b>rodízio</b> uniformiza o desgaste: é gratuito durante a vida útil dos pneus quando você compra um jogo de quatro conosco.
+2372|Como chegar à nossa oficina em Sunrise saindo de Coral Springs
+2373|Saindo de Coral Springs, siga para o sul pela University Drive ou pegue a Sawgrass Expressway até nossa oficina na West Oakland Park Blvd, em Sunrise: cerca de {0} milhas. Os serviços feitos só na oficina incluem <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c> e <d>kits de elevação</d>.
+2374|Onde encontro a pressão correta dos pneus?
+2375|No adesivo no batente da porta do motorista ou no manual do proprietário. O número na lateral do pneu é a pressão máxima, não a recomendada.
+2376|O que a equipe móvel de vocês pode fazer em Coral Springs?
+2377|Pneus e serviço móvel de pneus em Pembroke Pines, FL
+2378|Pneus e serviço móvel de pneus em Pembroke Pines, FL
+2379|Pembroke Pines é uma das maiores cidades de Broward e se estende da Turnpike até os Everglades, a oeste. Onde quer que você esteja em Pines, a equipe móvel da Extreme Tires pode ir até você, e nossa oficina em Sunrise, cerca de {0} milhas ao norte, faz alinhamento, freios e outros serviços de oficina.
+2380|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Pembroke Pines. Pembroke Pines fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2381|Trajetos em Pembroke Pines: I-{0}, a Turnpike e a Pines Blvd
+2382|Muitos moradores de Pines vão todos os dias para o sul, até Miami-Dade, ou para o norte pela I-{0} e pela Turnpike, acumulando milhas de rodovia rapidamente. Com trajetos longos, os pneus se desgastam mais cedo, e nem sempre por igual: um veículo desalinhado pode gastar a borda interna do pneu antes que você perceba. A Pines Blvd e a Sheridan Street ainda somam as freadas do anda e para. Observe se o volante está fora de centro ou se o veículo puxa para um lado e, se isso acontecer, agende um <a>alinhamento</a> na oficina. Quando chegar a hora de trocar os pneus, nossa equipe móvel pode <b>fazer a instalação</b> enquanto você está em casa.
+2383|Como chegar à nossa oficina em Sunrise saindo de Pembroke Pines
+2384|Nossa oficina em Sunrise fica a cerca de {0} milhas do centro de Pembroke Pines: siga para o norte pela I-{1} ou pela Turnpike até a I-{2} e depois suba pela University Drive ou pela Pine Island Road até a West Oakland Park Blvd. Venha para <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c> ou <d>ar-condicionado</d>.
+2385|Pembroke Pines está na zona móvel de ${0}?
+2386|Sim. Pembroke Pines fica no condado de Broward, então a taxa de deslocamento do serviço móvel é de ${0}.
+2387|O que a equipe móvel de vocês pode fazer em Pembroke Pines?
+2388|Pneus e serviço móvel de pneus em Miramar, FL
+2389|Pneus e serviço móvel de pneus em Miramar, FL
+2390|Miramar fica na divisa entre Broward e Miami-Dade, com bairros residenciais, centros empresariais e muitos motoristas que cruzam a divisa do condado todos os dias. Como Miramar fica no condado de Broward, nossa taxa de deslocamento do serviço móvel aqui é de ${0}. Nossa oficina em Sunrise fica cerca de {1} milhas ao norte para os serviços que precisam de elevador.
+2391|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Miramar. Miramar fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2392|Dirigir em Miramar: trajetos entre condados e tempestades de verão
+2393|Saindo de Miramar, muitos trajetos seguem para o sul, até Miami-Dade, pela Turnpike, pela I-{0} ou pela Red Road, ou para o norte, para o restante de Broward. No verão, as tempestades da tarde podem trazer chuva forte em pouco tempo, e ruas planas e baixas podem acumular água. Pneus com boa banda de rodagem escoam a água e ajudam a evitar a aquaplanagem; pneus gastos não conseguem. Se a banda de rodagem estiver ficando baixa, consulte nosso <a>buscador de pneus</a> e deixe nossa equipe móvel <b>instalar</b> o jogo novo na sua casa ou no seu escritório nos centros empresariais próximos à Miramar Parkway. Você é gestor de frota em um desses centros? Veja o <c>serviço para empresas e frotas</c>.
+2394|Como chegar à nossa oficina em Sunrise saindo de Miramar
+2395|Nossa oficina em Sunrise fica a cerca de {0} milhas de Miramar: siga para o norte pela I-{1} ou pela Turnpike em direção à I-{2} e continue até a West Oakland Park Blvd. Os serviços feitos só na oficina incluem <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c> e <d>ar-condicionado</d>.
+2396|Em Miramar, vale a taxa de deslocamento de Broward ou de Miami-Dade?
+2397|Miramar fica no condado de Broward, então a taxa de deslocamento do serviço móvel é de ${0}.
+2398|O que a equipe móvel de vocês pode fazer em Miramar?
+2399|Pneus e serviço móvel de pneus em Hollywood, FL
+2400|Pneus e serviço móvel de pneus em Hollywood, FL
+2401|Hollywood vai do Broadwalk e da A{0}A, a leste, até depois da I-{1} e da Turnpike, a oeste. Onde quer que você more ou trabalhe em Hollywood, a equipe móvel da Extreme Tires pode ir até você, e nossa oficina em Sunrise, cerca de {2} milhas a noroeste, faz os serviços exclusivos da oficina.
+2402|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Hollywood. Hollywood fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2403|Dirigir em Hollywood: maresia, US-{0} e I-{1}
+2404|Os veículos do leste de Hollywood convivem com maresia e areia, que prejudicam rodas, porcas de roda e componentes dos freios, e estacionar perto da praia muitas vezes significa vagas apertadas e meios-fios que raspam as rodas. Se suas rodas estão raspadas, pergunte sobre o <a>conserto de rodas</a>. Mais a oeste, a Hollywood Blvd, a Sheridan Street e a I-{0} trazem trânsito de anda e para e entradas de rodovia. Carros de praia com baixa quilometragem também podem ter pneus velhos: verifique o código de data (veja <b>como ler as marcações do pneu</b>). E, se a bateria falhar depois de ficar parada no calor, nossa equipe faz <c>partida auxiliar</c>.
+2405|Como chegar à nossa oficina em Sunrise saindo de Hollywood
+2406|Nossa oficina em Sunrise fica a cerca de {0} milhas de Hollywood: siga para o norte pela I-{1} ou pela Turnpike até a I-{2} oeste, saia em direção à University Drive ou à Pine Island Road e vá até a West Oakland Park Blvd. Serviços feitos só na oficina: <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c>, <d>ar-condicionado</d>.
+2407|Vocês atendem Hollywood Beach?
+2408|Sim. Hollywood fica no condado de Broward, e o serviço móvel lá tem uma taxa de deslocamento de ${0}.
+2409|O que a equipe móvel de vocês pode fazer em Hollywood?
+2410|Pneus e serviço móvel de pneus em Pompano Beach, FL
+2411|Pneus e serviço móvel de pneus em Pompano Beach, FL
+2412|Pompano Beach tem de tudo: condomínios à beira-mar, áreas industriais movimentadas perto do aeroporto local e bairros dos dois lados da I-{0}. A Extreme Tires atende motoristas e empresas de Pompano com serviço móvel no seu local e na nossa oficina em Sunrise, cerca de {1} milhas a sudoeste.
+2413|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Pompano Beach. Pompano Beach fica no condado de Broward, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2414|Dirigir em Pompano: caminhões de trabalho, a I-{0} e a praia
+2415|Os corredores industriais de Pompano estão cheios de caminhões de trabalho, vans e equipamentos, e os locais de obra que eles visitam estão cheios de parafusos e pregos. Um vazamento lento descoberto cedo muitas vezes é um <a>conserto</a> simples; um pneu usado até murchar pode não ter conserto. Empresas com vários veículos podem evitar muito tempo parado com o serviço de pneus no local: veja o <b>serviço para empresas e frotas</b>. Mais perto do mar, a maresia e a areia desgastam rodas e freios, e o trânsito da Atlantic Blvd e da Copans Road mantém o anda e para constante. Um <c>rodízio</c> de tempos em tempos mantém o desgaste uniforme: é gratuito durante a vida útil dos pneus quando você compra quatro conosco.
+2416|Como chegar à nossa oficina em Sunrise saindo de Pompano Beach
+2417|Saindo de Pompano Beach, siga para o oeste pela Atlantic Blvd ou pela Commercial Blvd, ou para o sul pela Turnpike, em direção a Sunrise. Nossa oficina na West Oakland Park Blvd fica a cerca de {0} milhas. Serviços feitos só na oficina: <a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c> e <d>ar-condicionado</d>.
+2418|Vocês atendem veículos de empresas em Pompano Beach?
+2419|Sim. Atendemos carros, picapes, caminhões, carretas, cortadores de grama e minicarregadeiras de empresas, com serviço móvel em Pompano por uma taxa de deslocamento de ${0}.
+2420|O que a equipe móvel de vocês pode fazer em Pompano Beach?
+2421|Pneus e serviço móvel de pneus em Miami, FL
+2422|Pneus e serviço móvel de pneus em Miami, FL
+2423|O trânsito de Miami faz parte da rotina, e ninguém quer somar a ele uma viagem pelo condado até uma loja de pneus. A equipe móvel da Extreme Tires vai até você em Miami (sua casa, a garagem do escritório, o estacionamento do prédio) para instalação de pneus, conserto de pneu furado, rodízio, serviço de TPMS, troca de óleo e assistência na estrada. A taxa de deslocamento do serviço móvel no condado de Miami-Dade é de ${0}.
+2424|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Miami. Miami fica no condado de Miami-Dade, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2425|Dirigir em Miami: alagamentos, vias expressas e estacionamentos
+2426|A chuva forte pode alagar rapidamente ruas em partes de Miami, de Brickell a pontos baixos ao longo das vias expressas. A água acumulada esconde buracos que podem cortar um pneu ou empenar uma roda, e a banda de rodagem gasta aumenta o risco de aquaplanagem na I-{0}, na Dolphin ({1}) e na Palmetto ({2}). Os estacionamentos apertados são outro risco em Miami: rodas raspadas e danos nas laterais dos pneus causados por bordas de concreto são comuns; fazemos <a>conserto de rodas</a> na oficina. Se um pneu estiver perdendo ar, nossa equipe móvel pode fazer o <b>conserto</b> ou a <c>troca</c> onde você estiver estacionado.
+2427|Como chegar à nossa oficina em Sunrise saindo de Miami
+2428|Nossa oficina fica em Sunrise, cerca de {0} milhas ao norte do centro de Miami, pela I-{1} ou pela Turnpike até a I-{2}. Para a maioria dos motoristas de Miami, o serviço móvel é a opção mais fácil. Os serviços feitos só na oficina (<a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c>, <d>ar-condicionado</d>, <e>kits de elevação</e>) são realizados em {3} West Oakland Park Blvd.
+2429|Qual é a taxa de deslocamento do serviço móvel em Miami?
+2430|Miami fica no condado de Miami-Dade, onde a taxa de deslocamento do serviço móvel é de ${0}.
+2431|O que a equipe móvel de vocês pode fazer em Miami?
+2432|Pneus e serviço móvel de pneus em Boca Raton, FL
+2433|Pneus e serviço móvel de pneus em Boca Raton, FL
+2434|Os motoristas de Boca Raton esperam um serviço que se encaixe no seu dia. A equipe móvel da Extreme Tires vai até sua casa, seu escritório ou o estacionamento do clube em Boca para instalação de pneus, conserto de pneu furado, rodízio, serviço de TPMS, troca de óleo móvel e ajuda com veículo trancado ou partida auxiliar. A taxa de deslocamento do serviço móvel no condado de Palm Beach é de ${0}.
+2435|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> na sua casa, no escritório ou no local de trabalho em Boca Raton. Boca Raton fica no condado de Palm Beach, então a taxa de deslocamento é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2436|Dirigir em Boca: pneus de alta performance, a I-{0} e a Glades Road
+2437|Boca tem muitos veículos de luxo e de alta performance, vários com pneus de perfil baixo e rodas grandes. Essas configurações ficam bonitas, mas toleram menos os buracos, os meios-fios e a pressão baixa, e algumas usam pneus run-flat ou medidas diferentes na frente e atrás, que exigem a reposição correta. Quando chegar a hora de trocar os pneus, consulte nosso <a>buscador de pneus</a> por veículo e nós <b>instalamos</b> os pneus no seu local. A Glades Road, a Palmetto Park Road e os acessos da I-{0} e da Turnpike têm trânsito intenso, e as tempestades de verão deixam água acumulada: boa banda de rodagem e pressão correta fazem diferença. Veículos de temporada com baixa quilometragem devem ter os pneus verificados quando voltam a ser usados; os pneus envelhecem mesmo parados.
+2438|Como chegar à nossa oficina em Sunrise saindo de Boca Raton
+2439|Nossa oficina em Sunrise fica a cerca de {0} milhas de Boca Raton pela Turnpike ou pela Sawgrass Expressway. Os serviços feitos só na oficina (<a>alinhamento</a> com equipamentos Hunter Engineering, <b>freios</b>, <c>suspensão</c>, <d>rodas personalizadas e pintura de pinças de freio</d>) são realizados em {1} West Oakland Park Blvd.
+2440|Qual é a taxa de deslocamento do serviço móvel em Boca Raton?
+2441|Boca Raton fica no condado de Palm Beach, onde a taxa de deslocamento do serviço móvel é de ${0}.
+2442|O que a equipe móvel de vocês pode fazer em Boca Raton?
+2443|Pneus e serviço móvel de pneus no condado de Broward
+2444|Pneus e serviço móvel de pneus no condado de Broward
+2445|Broward é o nosso condado. A Extreme Tires atende motoristas de Broward desde {0} na nossa oficina em {1} West Oakland Park Blvd, em Sunrise, bem no meio do condado. De Weston às praias e de Parkland até a divisa com Miami-Dade, nossa equipe móvel vai até você por uma taxa de deslocamento de ${2}.
+2446|Nossa <a>equipe móvel</a> faz <b>instalação e troca de pneus</b>, <c>conserto de pneu furado</c>, <d>rodízio de pneus</d>, <e>serviço de TPMS</e>, <f>troca de óleo móvel</f> e <g>assistência para veículo trancado e partida auxiliar de bateria</g> em qualquer lugar do condado de Broward. A taxa de deslocamento no condado de Broward é de ${0}. Pneus e mão de obra são orçados para o seu veículo: envie o ano, a marca, o modelo e a medida dos pneus, e passaremos um orçamento. Alinhamento de rodas e conserto de freios são feitos só na oficina.
+2447|As vias de Broward e os seus pneus
+2448|Dirigir em Broward significa usar a I-{0}, a I-{1}, a I-{2}, a Turnpike e a Sawgrass Expressway, além de longas avenidas leste-oeste como Oakland Park, Commercial e Sunrise. É muita velocidade de rodovia no calor, que envelhece os pneus, depois o anda e para, que exige dos freios, e depois as tempestades de verão, que testam a banda de rodagem. Verifique a pressão todo mês com os pneus frios, observe a profundidade dos sulcos e faça o rodízio no prazo: compre quatro pneus conosco e os rodízios são gratuitos durante a vida útil desses pneus. Use o <a>buscador de pneus</a> ou troque por <b>rodas</b> novas.
