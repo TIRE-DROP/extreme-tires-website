@@ -227,20 +227,23 @@ test('atd: paging plan lines up with Wheel Pros pages', () => {
   const seen = []; for (let pg = 1; pg <= 6; pg++) { const pl = A.plan(pg, 24, 30).wp; for (let i = (pl.page - 1) * pl.pageSize; i < pl.page * pl.pageSize; i++) seen.push(i); }
   assert.deepStrictEqual(seen, Array.from({ length: seen.length }, (_, i) => i));
 });
-test('atd: filter, sort, item shape, facets, no cost', () => {
+test('atd: filter, sort, item shape, facets, no cost', async () => {
+  const F = async f => A.filter(await A.live(), f);
   A._setData({ items: [
-    { sku: 'A100001', brand: 'TIS', model: '544', d: 20, w: 9, bolts: ['6X139.7', '6X135'], off: 18, finish: 'Gloss Black', img: '/tire-img/a.jpg', price: 398, set: true, trailer: false, mpn: '544B-2098', lugs: 6, hub: 106.1, load: 2500, mat: 'alloy' },
-    { sku: 'A100002', brand: 'DTS', model: '606', d: 17, w: 8.5, bolts: ['5X127'], off: 0, finish: 'Satin Black', img: null, price: 289, set: false, trailer: false, mpn: 'x', lugs: 5, hub: 71.5, load: 1900, mat: 'alloy' },
+    { sku: 'A100001', brand: 'TIS', model: '544', d: 20, w: 9, bolts: ['6X139.7', '6X135'], off: 18, finish: 'Gloss Black', imgs: ['https://images.atdonline.com/a.jpg'], price: 398, st: 'ship', mpn: '544B-2098', lugs: 6, hub: 106.1, load: 2500, mat: 'alloy' },
+    { sku: 'A100002', brand: 'DTS', model: '606', d: 17, w: 8.5, bolts: ['5X127'], off: 0, finish: 'Satin Black', imgs: [], price: 289, st: 'few', mpn: 'x', lugs: 5, hub: 71.5, load: 1900, mat: 'alloy' },
   ] });
-  assert.deepStrictEqual(A.filter({ diameter: '20', boltPattern: '6x139.7' }).map(r => r.sku), ['A100001']);
-  assert.deepStrictEqual(A.filter({ brand: 'dts,Fuel' }).map(r => r.sku), ['A100002']);
-  assert.deepStrictEqual(A.filter({ finish: 'GLOSS BLACK', width: '9.00' }).map(r => r.sku), ['A100001']);
-  assert.deepStrictEqual(A.sort(A.filter({}), 'price', 'asc').map(r => r.sku), ['A100002', 'A100001']);
-  const it = A.toItem(A.bySku('A100001'), true);
-  assert.strictEqual(it.price.display, 398); assert.strictEqual(it.price.label, 'each'); assert.strictEqual(it.stock.label, 'Call to confirm stock');
-  assert.strictEqual(it.image, 'https://tiredroponline.com/tire-img/a.jpg'); assert.strictEqual(it.size.boltPattern, '6X139.7/6X135');
+  assert.deepStrictEqual((await F({ diameter: '20', boltPattern: '6x139.7' })).map(r => r.sku), ['A100001']);
+  assert.deepStrictEqual((await F({ brand: 'dts,Fuel' })).map(r => r.sku), ['A100002']);
+  assert.deepStrictEqual((await F({ finish: 'GLOSS BLACK', width: '9.00' })).map(r => r.sku), ['A100001']);
+  assert.deepStrictEqual(A.sort(await F({}), 'price', 'asc').map(r => r.sku), ['A100002', 'A100001']);
+  const it = A.toItem(await A.bySku('A100001'), true);
+  assert.strictEqual(it.price.display, 398); assert.strictEqual(it.price.label, 'each, installation included with a set of 4');
+  assert.deepStrictEqual(it.stock, { status: 'call', qty: null, label: 'Ships in 3-5 days' }); // no online card payment for a rim
+  assert.strictEqual(A.toItem(await A.bySku('A100002')).stock.label, 'Call to confirm stock'); // fewer than 4
+  assert.strictEqual(it.image, 'https://images.atdonline.com/a.jpg'); assert.strictEqual(it.size.boltPattern, '6X139.7/6X135');
   assertNoCost(JSON.stringify(it));
-  const f = A.mergeFacets({ brand: [{ value: 'Fuel', count: 5 }], diameter: [{ value: '20.0', count: 3 }], width: [], finish: [], boltPattern: [] }, A.filter({}));
+  const f = A.mergeFacets({ brand: [{ value: 'Fuel', count: 5 }], diameter: [{ value: '20.0', count: 3 }], width: [], finish: [], boltPattern: [] }, await F({}));
   assert.deepStrictEqual(f.diameter.find(b => b.value === '20.0'), { value: '20.0', count: 4 }); assert.ok(f.brand.find(b => b.value === 'TIS'));
   assert.ok(A.isSku('A100001')); assert.ok(!A.isSku('AB040BX20904635')); assert.ok(!A.isSku('D53120909850'));
   A._setData({ items: [] });
@@ -544,18 +547,85 @@ test('sizes factoryOnly=1: factory + option sizes from Wheel-Size only, no Wheel
   assert.strictEqual(k.statusCode, 200); assert.deepStrictEqual(k.json(), { vehicle: { year: 2018, make: 'Honda', model: 'Nope' }, factoryOnly: true, found: false, sizes: [], factory: null });
 }));
 
-// ATD wheels are hidden unless ATD_WHEELS=on (owner Dec 10 2026)
-test('atd wheels: hidden by default (product view 404, none mixed into the list); ATD_WHEELS=on brings them back', withEnv(CREDS, async () => {
-  A._setData({ items: [{ sku: 'A281165', brand: 'TIS', model: '544B', d: 20, w: 9, off: 0, bolts: ['6x139.7'], finish: 'Black', price: 438, img: null }] });
+// ---------- Dec 25 2026: ATD wheels from the live list ("use our rim rule pricing") ----------
+const rim = (n, o) => ({ sku: 'A' + (500000 + n), brand: 'TIS', model: '5' + n, d: 20, w: 9, off: 0, bolts: ['6X139.7'], finish: 'Gloss Black', price: 300 + n, imgs: ['https://images.atdonline.com/x.jpg'], st: 'ship', ...o });
+test('atd wheels: shown with price; ATD_WHEELS=off hides them; unknown number is 404', withEnv(CREDS, async () => {
+  A._setData({ items: [rim(1)] });
   try {
     C._setFetch(async (url) => url.endsWith('/auth/v1/authorize') ? jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 }) : jsonResp(200, { results: [], totalCount: 0 }));
-    const r = await call(H.product, '/x?sku=A281165'); assert.strictEqual(r.statusCode, 404);
-    const l = (await call(H.search, '/x?type=wheel&diameter=20')).json(); assert.strictEqual(l.total, 0); assert.ok(!l.items.some(i => i.sku === 'A281165'));
-    process.env.ATD_WHEELS = 'on';
-    const on = await call(H.product, '/x?sku=A281165'); assert.strictEqual(on.statusCode, 200); assert.strictEqual(on.json().item.sku, 'A281165');
+    const on = await call(H.product, '/x?sku=A500001'); assert.strictEqual(on.statusCode, 200); assert.strictEqual(on.json().item.price.display, 301); assert.strictEqual(on.json().item.stock.status, 'call');
+    assert.strictEqual((await call(H.search, '/x?type=wheel&diameter=20')).json().total, 1);
+    assert.strictEqual((await call(H.product, '/x?sku=A999999')).statusCode, 404);
+    process.env.ATD_WHEELS = 'off';
+    assert.strictEqual((await call(H.product, '/x?sku=A500001')).statusCode, 404);
+    assert.strictEqual((await call(H.search, '/x?type=wheel&diameter=20')).json().total, 0);
   } finally { delete process.env.ATD_WHEELS; A._setData({ items: [] }); }
 }));
-
+test('atd wheels: the live list is asked once per 10 minutes, a failure never breaks the page, one rim out of stock is still found', async () => {
+  let n = 0, down = false; const err = console.error; console.error = () => {};
+  try {
+    A._setData(null); A._setAsk(async (b) => { n++; if (down) throw new Error('down'); return b.p_sku ? (b.p_sku === 'A600000' ? [rim(0, { sku: 'A600000', st: 'none' })] : []) : [rim(1), rim(2, { model: '51', imgs: [] }), { sku: 'BAD' }]; });
+    const [x, y] = await Promise.all([A.live(), A.live()]); assert.strictEqual(n, 1); assert.strictEqual(x.length, 2); assert.strictEqual(y, x);
+    assert.deepStrictEqual(x[1].imgs, x[0].imgs); // no photo from ATD: the photo of the same brand and model
+    assert.strictEqual((await A.bySku('A600000')).st, 'none'); assert.strictEqual(await A.bySku('A600001'), null);
+    down = true; A._setAsk(async () => { throw new Error('down'); }); assert.deepStrictEqual(await A.live(), []);
+  } finally { console.error = err; A._setData({ items: [] }); }
+});
+test('atd wheels: the default order shows a new design each time; a full set before a few; the angled photo leads', () => {
+  const l = [rim(1, { model: 'X', set: true }), rim(2, { model: 'X', set: true, d: 22 }), rim(3, { model: 'Y', set: true }), rim(4, { model: 'Z', set: false })];
+  assert.deepStrictEqual(A.sort(l).map(r => r.sku), ['A500001', 'A500003', 'A500002', 'A500004']);
+  A._setData({ items: [rim(1, { imgs: ['https://images.atdonline.com/a_bottom.jpg', 'https://images.atdonline.com/a_angle.jpg'] })] });
+  return A.live().then(x => { assert.ok(x[0].imgs[0].endsWith('_angle.jpg')); A._setData({ items: [] }); });
+});
+test('atd wheels: finish groups read the way the parent catalog reads them', () => {
+  for (const [f, k] of [['Satin Bronze w/ Black Ring', 'bronze'], ['Anthracite w/Black Ring', 'gunmetal'], ['Machined & Black', 'black'], ['Machined and Silver', 'silver'], ['High Polish', 'machined'], ['BLK & Milled w/Clear Coat', 'black'], ['Baron Red', 'other']]) assert.strictEqual(A.family(f), k, f);
+});
+// a stand-in for the parent site's catalog: filters by brand, sorts by diameter, 24 a page, old ATD rows included
+function parent(rows) {
+  const real = global.fetch; let calls = 0;
+  global.fetch = async (u) => { calls++; const q = new URL(u).searchParams, br = (q.get('brand') || '').split(',').filter(Boolean);
+    let r = rows.filter(x => !br.length || br.includes(x.brand)); if (q.get('sort') === 'diameter') r = r.slice().sort((a, b) => a.diameter - b.diameter);
+    const cnt = (list, k) => [...list.reduce((m, x) => m.set(x[k], (m.get(x[k]) || 0) + 1), new Map())].map(([value, count]) => ({ value, count }));
+    const L = +q.get('limit'), P0 = (+q.get('page') - 1) * L; return jsonResp(200, { items: r.slice(P0, P0 + L), total: r.length, facets: { brands: cnt(rows, 'brand'), diameters: cnt(r, 'diameter'), colors: cnt(r, 'color') } }); };
+  return { stop: () => { global.fetch = real; }, calls: () => calls };
+}
+const wpRow = (i) => ({ sku: 'TDW-W' + i, brand: 'Fuel', model: 'M' + i, diameter: 17 + (i % 4), wheelWidth: 9, boltPatterns: ['6x139.7'], color: 'black', price: 200 });
+const walk = async (qs, pages) => { C._resetRateLimit(); const out = []; let total; for (let p = 1; p <= pages; p++) { const r = await call(H.search, `/x?type=wheel&catalog=1&pageSize=24&page=${p}${qs}`); assert.strictEqual(r.statusCode, 200, r.body); const j = r.json(); out.push(...j.items); total = j.total; assert.ok(!r.body.includes('__n')); } return { out, total }; };
+test('atd wheels in the catalog list: every wheel once, exact count, old sheet rows never shown', withEnv({ ...CREDS, WHEELPROS_SHOW_PRICES: '' }, async () => {
+  const oldOne = A.old()[0]; // a rim of the Nov 9 sheet, the way the parent catalog lists it
+  const rows = Array.from({ length: 100 }, (_, i) => wpRow(i)); rows.splice(5, 0, { sku: oldOne.sku, brand: oldOne.brand, model: oldOne.model, diameter: oldOne.d, price: oldOne.price, color: 'machined' });
+  A._setData({ items: Array.from({ length: 50 }, (_, i) => rim(i, { d: 17 + (i % 6) })) }); const p = parent(rows);
+  try {
+    for (const qs of ['', '&sortField=diameter', '&sortField=price&sortOrder=asc', '&sortField=price&sortOrder=desc', '&sortField=brand']) {
+      const { out, total } = await walk(qs, 7); assert.strictEqual(total, 150, qs); assert.strictEqual(out.length, 150, qs); assert.strictEqual(new Set(out.map(i => i.sku)).size, 150, qs);
+      assert.ok(!out.some(i => i.sku === oldOne.sku));
+      if (qs.includes('diameter')) assert.deepStrictEqual(out.map(i => i.size.diameter), out.map(i => i.size.diameter).slice().sort((a, b) => a - b));
+      if (qs.includes('price')) { const pr = out.slice(0, 50).map(i => i.price.display); assert.ok(pr.every(x => x > 0)); assert.deepStrictEqual(pr, pr.slice().sort((a, b) => (qs.includes('desc') ? b - a : a - b))); assert.ok(out.slice(50).every(i => i.price.display === null)); }
+    }
+    const j = (await call(H.search, '/x?type=wheel&catalog=1&pageSize=24')).json();
+    assert.strictEqual(j.facets.brand.find(b => b.value === 'TIS').count, 50);
+    const only = await walk('&brand=TIS', 3); assert.strictEqual(only.total, 50); assert.strictEqual(only.out.length, 50); assert.ok(only.out.every(i => i.brand === 'TIS' && i.price.display > 0));
+  } finally { p.stop(); A._setData({ items: [] }); }
+}));
+test('atd wheels in a long catalog list: in turns, nothing twice, one or two catalog calls a page', withEnv({ ...CREDS, WHEELPROS_SHOW_PRICES: '' }, async () => {
+  A._setData({ items: Array.from({ length: 50 }, (_, i) => rim(i, { brand: 'Zeta', d: 17 + (i % 4) })) }); const p = parent(Array.from({ length: 1000 }, (_, i) => wpRow(i)));
+  try {
+    for (const qs of ['', '&sortField=diameter', '&sortField=price&sortOrder=asc', '&sortField=brand']) {
+      const { out, total } = await walk('&brand=Fuel,Zeta' + qs, 44); assert.strictEqual(total, 1050, qs); assert.strictEqual(out.length, 1050, qs); assert.strictEqual(new Set(out.map(i => i.sku)).size, 1050, qs);
+      if (qs.includes('diameter')) assert.deepStrictEqual(out.map(i => i.size.diameter), out.map(i => i.size.diameter).slice().sort((a, b) => a - b));
+      if (!qs) assert.strictEqual(out.slice(0, 24).filter(i => /^A5/.test(i.sku)).length, 12);
+    }
+    assert.ok(p.calls() <= 4 * 44 * 3);
+  } finally { p.stop(); A._setData({ items: [] }); }
+}));
+test('atd wheels: sizes and finishes of one rim come from the live list; accents in a brand name are accepted', withEnv(CREDS, async () => {
+  A._setData({ items: [rim(1, { d: 22 }), rim(2, { model: '51' }), rim(3)] });
+  try {
+    const j = (await call(H.search, '/x?type=wheel&family=A500001')).json(); assert.deepStrictEqual(j.items.map(i => i.sku), ['A500002', 'A500001']);
+    assert.deepStrictEqual((await call(H.search, '/x?type=wheel&family=A999999')).json().items, []);
+    const p = parent([]); try { assert.strictEqual((await call(H.search, '/x?type=wheel&catalog=1&brand=' + encodeURIComponent('König'))).statusCode, 200); } finally { p.stop(); }
+  } finally { A._setData({ items: [] }); }
+}));
 
 test('stock wording: 11 or more is in stock, 1 to 10 is low stock, none is call', () => {
   const s = (n) => C.stockOf({ type: 'ST', localStock: 0, globalStock: n }).status;
