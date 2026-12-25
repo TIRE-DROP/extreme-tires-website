@@ -554,7 +554,7 @@ test('sizes factoryOnly=1: fit details (bolts, hubs, rims, tires by axle) for th
     { trim: 'GT', bolt: '5x114.3', hub: '70.5', oe: [{ front: sz('255/40ZR19', '9Jx19 ET45', 96), rear: sz('285/40ZR19', '9.5JJx19 ET52.5', 100) }], options: [] },
     { trim: 'Base', bolt: '5x114.3', hub: '70.5', oe: [], options: [{ front: sz('235/50R18', '8Jx18', 97), rear: null }] }, { trim: 'Odd', bolt: '', hub: '', oe: [{ front: sz('', '', null), rear: null }] }] }) : jsonResp(500, {})));
   const f = (await call(H.sizes, '/x?year=2018&make=Honda&model=CR-V&factoryOnly=1')).json().factory;
-  assert.deepStrictEqual(f.bolts, ['5x114.3']); assert.deepStrictEqual(f.hubs, [70.5]);
+  assert.strictEqual(f.minRim, 19); assert.deepStrictEqual(f.bolts, ['5x114.3']); assert.deepStrictEqual(f.hubs, [70.5]);
   assert.deepStrictEqual(f.rims, [{ d: 19, w: 9, et: 45 }, { d: 19, w: 9.5, et: 52.5 }, { d: 18, w: 8, et: null }]);
   assert.deepStrictEqual(f.tires, [{ size: '255/40R19', axles: ['front'], oe: true, load: 96 }, { size: '285/40R19', axles: ['rear'], oe: true, load: 100 }, { size: '235/50R18', axles: ['all'], oe: false, load: 97 }]);
 }));
