@@ -1,0 +1,38 @@
+{
+ "ht": {
+  "Home": "Akèy",
+  "<a>Home</a> /": "<a>Akèy</a> /",
+  "Book online {0}": "Randevou {0}",
+  "We ship": "Nou voye",
+  "statewide": "nan tout Florid",
+  "Ask a tech": "Teknisyen",
+  "We ship tires": "Nou voye kawotchou",
+  "Match the tires": "Jwenn kawotchou ki mache ak yo"
+ },
+ "pt": {
+  "Home": "Início",
+  "Text": "SMS",
+  "Book now": "Agendar",
+  "Book online {0}": "Agende {0}",
+  "We ship": "Enviamos",
+  "statewide": "para toda a Flórida",
+  "Ask a tech": "Técnico",
+  "We ship tires": "Enviamos pneus",
+  "Match the tires": "Combine os pneus"
+ },
+ "fr": {
+  "Home": "Accueil",
+  "Text": "SMS",
+  "Book now": "Réserver",
+  "Book online {0}": "Réservez {0}",
+  "We ship": "Nous expédions",
+  "statewide": "dans tout l'État",
+  "Ask a tech": "Technicien",
+  "We ship tires": "Nous expédions des pneus",
+  "Match the tires": "Assortir les pneus"
+ },
+ "es": {
+  "Home": "Inicio",
+  "Match the tires": "Combine las gomas"
+ }
+}

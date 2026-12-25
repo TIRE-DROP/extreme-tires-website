@@ -1,0 +1,946 @@
+2449|Services en atelier uniquement, à notre adresse de Sunrise
+2450|Notre atelier se trouve au centre de Broward : la plus grande partie du comté est à une courte distance en voiture. Venez nous voir pour les services en atelier uniquement : <a>alignement des roues</a> sur équipement Hunter Engineering, <b>freins</b>, <c>suspension</c>, <d>climatisation</d>, <e>kits de rehausse</e>, <f>jantes personnalisées</f>, <g>éclairage et klaxons</g> et <h>améliorations pour voiturettes de golf</h>.
+2451|Combien coûte le service mobile à Broward ?
+2452|Les frais de déplacement dans le comté de Broward sont de ${0}. Les pneus, les pièces et la main-d'œuvre font l'objet d'un devis pour votre véhicule.
+2453|Que peut faire votre équipe mobile dans le comté de Broward ?
+2454|Guides par ville :
+2455|Pneus et service de pneus mobile dans le comté de Miami-Dade
+2456|Pneus et service de pneus mobile dans le comté de Miami-Dade
+2457|Extreme Tires propose son service de pneus mobile dans le comté de Miami-Dade. Notre équipe se rend à votre domicile, à votre bureau, dans le garage de votre immeuble ou au dépôt de votre flotte pour l'installation et le remplacement de pneus, la réparation de crevaisons, les permutations, le service TPMS, les vidanges mobiles, l'ouverture de véhicules verrouillés et le démarrage de batteries. Les frais de déplacement partout à Miami-Dade sont de ${0}.
+2458|Notre <a>équipe mobile</a> assure <b>l'installation et le remplacement de pneus</b>, <c>la réparation de crevaisons</c>, <d>la permutation des pneus</d>, <e>le service TPMS</e>, <f>les vidanges mobiles</f>, ainsi que <g>l'ouverture de véhicules verrouillés et le démarrage de batteries</g> partout dans le comté de Miami-Dade. Les frais de déplacement dans le comté de Miami-Dade sont de ${0}. Les pneus et la main-d'œuvre font l'objet d'un devis pour votre véhicule : envoyez-nous l'année, la marque, le modèle et la dimension de vos pneus, et nous vous préparerons un devis. L'alignement des roues et la réparation des freins se font uniquement en atelier.
+2459|Pourquoi le service mobile est pratique à Miami-Dade
+2460|Traverser Miami-Dade peut prendre une bonne partie de votre journée, entre l'I-{0}, le Palmetto, le Dolphin et le Turnpike. Faire faire le travail là où la voiture se trouve déjà vous évite ce trajet. Les fortes pluies d'été et les rues basses de Miami-Dade font aussi de la profondeur de la bande de roulement un vrai enjeu de sécurité : des pneus usés n'évacuent pas l'eau et risquent davantage l'aquaplanage. S'il est temps de les changer, consultez notre <a>outil de recherche de pneus</a> et nous les <b>installerons</b> sur place. Achetez quatre pneus chez nous et les permutations sont gratuites pendant toute la durée de vie de ces pneus.
+2461|Certains travaux doivent se faire à l'atelier : <a>l'alignement des roues</a> sur équipement Hunter Engineering, <b>les freins</b>, <c>la suspension</c>, <d>la climatisation</d> et <e>les kits de rehausse</e> sont réalisés à notre atelier du {0} West Oakland Park Blvd à Sunrise, dans le comté de Broward, accessible depuis Miami-Dade par l'I-{1}, l'I-{2} ou le Turnpike.
+2462|Quels sont les frais de déplacement à Miami-Dade ?
+2463|${0} partout dans le comté de Miami-Dade. Les pneus, les pièces et la main-d'œuvre font l'objet d'un devis pour votre véhicule.
+2464|Que peut faire votre équipe mobile dans le comté de Miami-Dade ?
+2465|Pneus et service de pneus mobile dans le comté de Palm Beach
+2466|Pneus et service de pneus mobile dans le comté de Palm Beach
+2467|L'équipe mobile d'Extreme Tires dessert le comté de Palm Beach. Nous nous rendons à votre domicile, à votre bureau, dans votre résidence ou au dépôt de votre flotte pour l'installation et le remplacement de pneus, la réparation de crevaisons, les permutations, le service TPMS, les vidanges mobiles, l'ouverture de véhicules verrouillés et le démarrage de batteries. Les frais de déplacement dans le comté de Palm Beach sont de ${0}.
+2468|Notre <a>équipe mobile</a> assure <b>l'installation et le remplacement de pneus</b>, <c>la réparation de crevaisons</c>, <d>la permutation des pneus</d>, <e>le service TPMS</e>, <f>les vidanges mobiles</f>, ainsi que <g>l'ouverture de véhicules verrouillés et le démarrage de batteries</g> partout dans le comté de Palm Beach. Les frais de déplacement dans le comté de Palm Beach sont de ${0}. Les pneus et la main-d'œuvre font l'objet d'un devis pour votre véhicule : envoyez-nous l'année, la marque, le modèle et la dimension de vos pneus, et nous vous préparerons un devis. L'alignement des roues et la réparation des freins se font uniquement en atelier.
+2469|Conduite et entretien des pneus dans le comté de Palm Beach
+2470|Le comté de Palm Beach est vaste, et une grande partie se parcourt à vitesse d'autoroute sur l'I-{0} et le Turnpike. De nombreux foyers ont aussi un véhicule saisonnier ou un second véhicule qui reste immobile pendant des mois. Les pneus vieillissent même sans rouler : le soleil et la chaleur dessèchent le caoutchouc, et la pression baisse quand la voiture est à l'arrêt. Avant de remettre en usage quotidien un véhicule immobilisé, faites vérifier les fissures, les méplats et la pression des pneus. Notre équipe peut le faire sur place, avec le <a>service TPMS</a> si le voyant de pression est allumé. Vous cherchez un nouveau jeu ? Utilisez notre <b>outil de recherche de pneus</b> ; achetez quatre pneus chez nous et les permutations sont gratuites pendant toute la durée de vie de ces pneus.
+2471|Les travaux en atelier uniquement (<a>alignement des roues</a> sur équipement Hunter Engineering, <b>freins</b>, <c>suspension</c>, <d>climatisation</d>, <e>kits de rehausse</e> et <f>améliorations pour voiturettes de golf</f>) sont réalisés à notre atelier du {0} West Oakland Park Blvd à Sunrise, dans le comté de Broward, accessible depuis le sud du comté de Palm Beach par le Turnpike ou la Sawgrass Expressway.
+2472|Quels sont les frais de déplacement dans le comté de Palm Beach ?
+2473|${0}. Les pneus, les pièces et la main-d'œuvre font l'objet d'un devis pour votre véhicule.
+2474|Que peut faire votre équipe mobile dans le comté de Palm Beach ?
+2475|Vidange à l'huile 100 % synthétique : réservez et payez en ligne
+2476|Payez en ligne, choisissez un jour et une plage horaire, et faites faire le travail à notre atelier de Sunrise ou dans votre allée.
+2477|Voir les prix et réserver
+2478|Acheter et réserver en ligne
+2479|Choisissez votre service et payez en ligne. Sélectionnez ensuite le jour et la plage horaire au moment du paiement.
+2480|Vidange à l'huile 100 % synthétique
+2481|Prix en ligne
+2482|En atelier ${0}
+2483|Offert avec la réservation en ligne : vérification gratuite de la pression des pneus
+2484|À notre atelier de Sunrise, {0} W Oakland Park Blvd
+2485|Mobile : nous venons à vous à Broward, Miami-Dade ou Palm Beach <a>(frais de déplacement : +${0} Broward, +${1} Miami-Dade et Palm Beach)</a>
+2486|Acheter et réserver · ${0}
+2487|Ensuite : choisissez notre atelier ou le service mobile, sélectionnez un jour et une plage horaire, puis payez. Nous confirmons l'heure par téléphone ou par SMS.
+2488|Ce que nos clients disent sur Google
+2489|Lire tous les avis sur Google
+2490|Ce qui est inclus
+2491|Nous vidangeons l'huile usagée et remplaçons le filtre à huile.
+2492|Nous remplissons avec de l'huile moteur 100 % synthétique du grade exigé par le constructeur de votre véhicule.
+2493|Certains véhicules demandent plus d'huile, une huile spéciale ou un filtre à cartouche. Si vous avez un doute pour le vôtre, appelez-nous au <a>({0}) {1}-{2}</a> avant de réserver.
+2494|À notre atelier ou chez vous
+2495|Venez à notre atelier du {0} West Oakland Park Blvd à Sunrise, ou choisissez le service mobile au moment du paiement et nous nous rendons à votre domicile ou à votre travail dans les comtés de Broward, Miami-Dade ou Palm Beach. Le service mobile ajoute des frais de déplacement selon votre comté, affichés avant le paiement.
+2496|Comment fonctionne la réservation
+2497|Touchez <a>Acheter et réserver</a> ci-dessus.
+2498|Au moment du paiement, choisissez notre atelier ou le service mobile, sélectionnez un jour et une plage horaire, puis payez en toute sécurité.
+2499|Nous vous appelons ou vous envoyons un SMS pour confirmer l'heure exacte.
+2500|Pouvez-vous faire ma vidange à domicile ou au travail ?
+2501|Oui. Les vidanges sont proposées en service mobile dans les comtés de Broward, Miami-Dade et Palm Beach. Choisissez le service mobile au moment du paiement ; les frais de déplacement pour votre comté sont affichés avant que vous payiez.
+2502|Mon heure est-elle confirmée quand je paie ?
+2503|Vous choisissez un jour et une plage horaire au moment du paiement. Il s'agit d'une demande : nous vous appelons ou vous envoyons un SMS pour confirmer l'heure exacte.
+2504|Tous les véhicules prennent-ils la même huile ?
+2505|Non. Nous utilisons l'huile 100 % synthétique du grade exigé par le constructeur de votre véhicule. Certains véhicules demandent plus d'huile ou un filtre spécial ; appelez-nous si vous avez un doute.
+2506|Parlez-vous espagnol ?
+2507|Oui. Se habla español. Notre équipe peut vous aider en anglais ou en espagnol.
+2508|En savoir plus sur notre <a>service de vidange</a>, ou voir <b>tous les services réservables en ligne</b>.
+2509|Alignement des roues : réservez et payez en ligne
+2510|Choisissez la taille de votre véhicule, payez en ligne et sélectionnez une heure à notre atelier de Sunrise. L'alignement se fait uniquement en atelier.
+2511|Saisissez votre véhicule et nous sélectionnons le bon prix.
+2512|Taille du véhicule
+2513|Alignement des roues : voiture ou SUV
+2514|Alignement des roues : pickup ou grand SUV
+2515|Alignement des roues : pickup à usage intensif ou à roues arrière jumelées
+2516|Voiture ou SUV : Civic, Camry, CR-V, RAV{0}. Pickup ou grand SUV : F-{1}, Silverado {2}, Tahoe, Wrangler. Usage intensif : F-{3}, {4}, {5}, roues arrière jumelées.
+2517|Offert avec la réservation en ligne : permutation gratuite des pneus
+2518|Vous achetez {0} pneus ? Cet alignement est à ${1} avec tout jeu de {2} pneus. <a>Voir les pneus</a>
+2519|En atelier uniquement. Non proposé en service mobile.
+2520|Ensuite : choisissez un jour et une plage horaire à notre atelier de Sunrise, puis payez. Nous confirmons l'heure par téléphone ou par SMS.
+2521|Nous mesurons les angles d'alignement (carrossage, chasse et parallélisme) sur équipement Hunter Engineering et les comparons aux spécifications du constructeur de votre véhicule.
+2522|Nous réglons ce qui est hors tolérance et vous montrons les mesures avant et après.
+2523|Si une pièce est tordue ou usée et ne peut pas être réglée selon les spécifications, nous vous disons ce que nous avons trouvé.
+2524|Quelle est la taille de mon véhicule ?
+2525|Saisissez votre véhicule et nous choisissons la taille pour vous. <a>Voiture ou SUV</a> (${0} en ligne) couvre les berlines, les coupés, les voitures à hayon, les crossovers et la plupart des SUV ; <b>pickup ou grand SUV</b> (${1} en ligne) couvre les pickups d'une demi-tonne (F-{2}, Silverado {3}, Ram {4}), Tahoe, Suburban, Expedition et Wrangler ; et <c>usage intensif ou roues arrière jumelées</c> (${5} en ligne) couvre les pickups à usage intensif et à roues arrière jumelées. Vous hésitez ? Appelez-nous au <d>({6}) {7}-{8}</d>.
+2526|L'alignement exige un pont parfaitement de niveau et un équipement de mesure précis ; il se fait donc uniquement à notre atelier du {0} West Oakland Park Blvd à Sunrise. Les conducteurs viennent chez nous de tout Broward, Miami-Dade et Palm Beach.
+2527|Vous achetez aussi des pneus ?
+2528|L'alignement coûte moins cher avec tout jeu de {0} pneus (voir le prix ci-dessus). <a>Choisissez vos pneus</a> et ajoutez l'alignement lors de la réservation.
+2529|Saisissez votre véhicule (ou choisissez une taille) ci-dessus et touchez <a>Acheter et réserver</a>.
+2530|Au moment du paiement, choisissez un jour et une plage horaire à notre atelier de Sunrise, puis payez en toute sécurité.
+2531|Non. L'alignement se fait uniquement en atelier, à notre adresse de Sunrise, sur équipement Hunter Engineering.
+2532|C'est une bonne idée si vos anciens pneus présentent une usure irrégulière, si le véhicule tire d'un côté ou si le dernier alignement remonte à un certain temps.
+2533|En savoir plus sur notre <a>service d'alignement des roues</a>, ou voir <b>tous les services réservables en ligne</b>.
+2534|Permutation des pneus : réservez et payez en ligne
+2535|Uniformisez l'usure des pneus. Payez en ligne et faites faire le travail à notre atelier de Sunrise, à votre domicile ou à votre travail.
+2536|Nous changeons vos pneus de position sur le véhicule pour qu'ils s'usent plus uniformément.
+2537|Nous serrons les écrous de roue selon les spécifications de votre véhicule.
+2538|Les pneus avant et arrière s'usent différemment. Les permuter à intervalles réguliers (indiqués dans le manuel du propriétaire) aide le jeu de pneus à s'user uniformément.
+2539|Vous avez acheté un jeu de {0} pneus chez nous ? Les permutations sont gratuites à vie avec tout jeu de quatre pneus ; appelez-nous plutôt au <a>({1}) {2}-{3}</a> pour réserver celle-ci.
+2540|Venez à notre atelier du {0} West Oakland Park Blvd à Sunrise, ou choisissez le service mobile au moment du paiement et nous venons à vous dans les comtés de Broward, Miami-Dade ou Palm Beach. Le service mobile ajoute des frais de déplacement selon votre comté, affichés avant le paiement.
+2541|Pouvez-vous permuter mes pneus à domicile ou au travail ?
+2542|Oui. La permutation des pneus est proposée en service mobile dans les comtés de Broward, Miami-Dade et Palm Beach. Choisissez le service mobile au moment du paiement ; les frais de déplacement pour votre comté sont affichés avant que vous payiez.
+2543|Suivez l'intervalle indiqué dans le manuel du propriétaire. Si vous avez un doute, posez-nous la question lorsque nous confirmons votre heure.
+2544|En savoir plus sur notre <a>service de permutation des pneus</a>, ou voir <b>tous les services réservables en ligne</b>.
+2545|Montage et équilibrage de vos pneus : réservez en ligne
+2546|Vous avez acheté vos pneus en ligne ou ailleurs ? Nous les montons et les équilibrons. Prix par pneu selon le diamètre de jante.
+2547|Montage et équilibrage de vos pneus
+2548|Diamètre de jante
+2549|Montage et équilibrage de votre pneu, {0}-{1} po
+2550|${0} par pneu
+2551|Combien de pneus ?
+2552|par pneu
+2553|Offert avec la réservation en ligne : réinitialisation gratuite du voyant de pression des pneus
+2554|Nous retirons les anciens pneus et montons vos nouveaux pneus sur vos jantes.
+2555|Nous équilibrons chaque roue avec son pneu sur une équilibreuse.
+2556|Nous remettons les roues en place et serrons les écrous selon les spécifications de votre véhicule.
+2557|Trouvez votre diamètre de jante
+2558|Regardez la dimension inscrite sur le flanc du pneu. Le nombre après le R est le diamètre de jante. Par exemple, {0}R{1} convient à une jante de {2} pouces. Choisissez ce diamètre ci-dessus, puis le nombre de pneus.
+2559|Apportez vos pneus à notre atelier du {0} West Oakland Park Blvd à Sunrise, ou choisissez le service mobile au moment du paiement et nous venons à vous dans les comtés de Broward, Miami-Dade ou Palm Beach ; les pneus doivent être sur place. Le service mobile ajoute des frais de déplacement selon votre comté, affichés avant le paiement.
+2560|Besoin de pneus ? <a>Voir les pneus</a> avec installation incluse.
+2561|Choisissez le diamètre de jante et le nombre de pneus ci-dessus, puis touchez <a>Acheter et réserver</a>.
+2562|Pouvez-vous monter des pneus que j'ai achetés en ligne ?
+2563|Oui. Ce service concerne les pneus que vous avez déjà. Ayez-les avec vous à l'atelier ou à l'adresse du service mobile.
+2564|Pouvez-vous le faire à domicile ou au travail ?
+2565|Oui. Le montage et l'équilibrage sont proposés en service mobile dans les comtés de Broward, Miami-Dade et Palm Beach. Choisissez le service mobile au moment du paiement ; les frais de déplacement pour votre comté sont affichés avant que vous payiez.
+2566|En savoir plus sur <a>l'installation et l'équilibrage des pneus</a>, ou voir <b>tous les services réservables en ligne</b>.
+2567|Réparation de crevaison : réservez et payez en ligne
+2568|Un clou ou une vis dans votre pneu ? Réservez la réparation en ligne à notre atelier de Sunrise ou en service mobile.
+2569|Réparation de crevaison (rustine) : voiture / SUV
+2570|Réparation de crevaison (rustine) : gros camion
+2571|Nous localisons la perforation et vérifions l'intérieur et l'extérieur du pneu.
+2572|Si le pneu peut être réparé sans danger, nous posons une rustine par l'intérieur, le remontons et réglons la pression.
+2573|Choisissez <a>voiture</a> ou <b>gros camion</b> ci-dessus, puis le nombre de pneus à réparer.
+2574|Quand un pneu ne peut pas être réparé
+2575|Un dommage au flanc ou à l'épaule, une grande entaille ou un pneu qui a roulé longtemps à plat ne peuvent généralement pas être réparés sans danger. Dans ce cas, nous vous montrons pourquoi et passons en revue vos options, comme un <a>pneu de remplacement</a>.
+2576|Venez à notre atelier du {0} West Oakland Park Blvd à Sunrise, ou choisissez le service mobile au moment du paiement et nous venons à vous dans les comtés de Broward, Miami-Dade ou Palm Beach. Le service mobile ajoute des frais de déplacement selon votre comté, affichés avant le paiement. La réservation en ligne se fait par jour et par plage horaire ; si vous êtes en panne en ce moment, appelez-nous au <a>({1}) {2}-{3}</a>.
+2577|Choisissez votre véhicule et le nombre de pneus ci-dessus, puis touchez <a>Acheter et réserver</a>.
+2578|Pouvez-vous réparer ma crevaison à domicile ou au travail ?
+2579|Oui. La réparation de crevaison est proposée en service mobile dans les comtés de Broward, Miami-Dade et Palm Beach. Choisissez le service mobile au moment du paiement ; les frais de déplacement pour votre comté sont affichés avant que vous payiez.
+2580|Et si mon pneu ne peut pas être réparé ?
+2581|Nous vous montrons le dommage et passons en revue vos options, comme un pneu de remplacement.
+2582|En savoir plus sur notre <a>service de réparation de crevaison</a>, ou voir <b>tous les services réservables en ligne</b>.
+2583|Calibrage TPMS : réservez et payez en ligne
+2584|Le voyant de pression des pneus reste allumé ? Réservez un calibrage TPMS en ligne à notre atelier de Sunrise.
+2585|Calibrage TPMS
+2586|Nous vérifions que chaque capteur de pression envoie un signal.
+2587|Nous lançons la procédure de réapprentissage (calibrage) de votre véhicule pour qu'il sache quel capteur se trouve sur quelle roue.
+2588|Les capteurs de remplacement ne sont pas inclus. Si un capteur est hors service, nous vous donnons un prix avant de remplacer quoi que ce soit.
+2589|Quand en avez-vous besoin ?
+2590|De nombreux véhicules demandent un réapprentissage TPMS après une permutation, ou la pose de pneus, de jantes ou de capteurs neufs. Si le voyant de pression reste allumé ou clignote une fois vos pneus réglés à la bonne pression, l'étape suivante est un calibrage ou une vérification des capteurs.
+2591|Le calibrage TPMS se fait à notre atelier du {0} West Oakland Park Blvd à Sunrise, pour les conducteurs de Broward, Miami-Dade et Palm Beach.
+2592|Pouvez-vous calibrer le TPMS chez moi ?
+2593|Non. Le calibrage TPMS se fait uniquement à notre atelier de Sunrise.
+2594|Le prix comprend-il des capteurs neufs ?
+2595|Non. Le prix couvre la vérification et le calibrage des capteurs. Si un capteur doit être remplacé, nous vous donnons d'abord un prix.
+2596|En savoir plus sur notre <a>service TPMS</a>, ou voir <b>tous les services réservables en ligne</b>.
+2597|Diagnostic du voyant moteur : réservez en ligne
+2598|Découvrez pourquoi votre voyant moteur est allumé. Réservez le diagnostic en ligne à notre atelier de Sunrise.
+2599|Diagnostic du voyant moteur
+2600|Nous lisons les codes d'erreur enregistrés dans l'ordinateur de votre véhicule.
+2601|Nous effectuons des tests pour trouver la cause du voyant, pas seulement le code enregistré.
+2602|Nous vous expliquons ce que nous avons trouvé et vous donnons une estimation pour la réparation.
+2603|Le prix du diagnostic couvre la recherche du problème. Les réparations sont facturées séparément, et c'est vous qui décidez de les faire ou non.
+2604|Puis-je conduire sans danger ?
+2605|Un voyant moteur fixe signifie en général qu'il faut faire vérifier le véhicule rapidement. Un voyant clignotant peut indiquer de graves ratés d'allumage : ralentissez et appelez-nous au <a>({0}) {1}-{2}</a>.
+2606|Les diagnostics se font à notre atelier du {0} West Oakland Park Blvd à Sunrise, pour les conducteurs de Broward, Miami-Dade et Palm Beach.
+2607|Le diagnostic comprend-il la réparation ?
+2608|Non. Il couvre la recherche de la cause du voyant. Nous vous donnons une estimation pour la réparation, et vous décidez.
+2609|Pouvez-vous faire le diagnostic chez moi ?
+2610|Non. Les diagnostics du voyant moteur se font uniquement à notre atelier de Sunrise.
+2611|Voir <a>tous les services réservables en ligne</a>.
+2612|Votre connexion doit être vérifiée avant de continuer
+2613|Extension de navigateur ou configuration réseau incompatible
+2614|Les extensions de votre navigateur ou vos paramètres réseau ont bloqué la vérification de sécurité exigée par extremetires.com. Pour résoudre ce problème, essayez les étapes suivantes :
+2615|Désactivez temporairement les extensions de navigateur :
+2616|Ouvrez les paramètres de votre navigateur.
+2617|Repérez les extensions de votre navigateur et désactivez-les temporairement.
+2618|Une fois les extensions désactivées, <a>actualisez cette page</a>.
+2619|Vérifiez vos paramètres réseau :
+2620|Vérifiez si vos paramètres Internet ou de pare-feu empêchent votre appareil d'accéder à « challenges.cloudflare.com ». Il peut être nécessaire de consulter l'aide de votre système d'exploitation ou votre administrateur réseau pour savoir comment modifier les paramètres du pare-feu.
+2621|Si vous n'êtes pas autorisé à modifier les paramètres réseau, essayez de vous connecter à un autre réseau.
+2622|Si ces étapes ne résolvent pas le problème, consultez la <a>documentation de dépannage</a> de Cloudflare pour obtenir plus d'aide. Pour savoir en détail comment désactiver les extensions de votre navigateur ou vérifier vos paramètres réseau, consultez la documentation de votre navigateur ou de votre appareil.
+2623|Vérification réussie. En attente de la réponse de extremetires.com
+2624|Réservez vos services auto en ligne
+2625|Choisissez un service, payez en ligne et sélectionnez le jour et l'heure. À notre atelier de Sunrise ; de nombreux services sont aussi proposés à votre adresse.
+2626|Choisissez un service
+2627|Voyez le prix avant de payer
+2628|Paiement par carte sécurisé
+2629|Choisissez votre heure
+2630|À notre atelier ou à votre adresse
+2631|Prendre rendez-vous
+2632|Voir les prix en ligne
+2633|Aller à un service
+2634|Alignement des roues
+2635|Montage et équilibrage
+2637|Voyant moteur
+2638|Réservez votre rendez-vous
+2639|Dites-nous ce dont vous avez besoin et choisissez un jour et une plage horaire. Aucun paiement maintenant. Nous vous appelons pour confirmer l'heure.
+2640|Chargement du formulaire de réservation...
+2641|Vous préférez payer maintenant ?
+2642|Plaquettes de frein
+2643|Le prix des plaquettes de frein dépend de votre véhicule et du type de plaquettes ; nous établissons donc un devis pour chaque travail. Appelez-nous ou envoyez une demande de devis et nous vous répondrons.
+2644|Appelez pour un prix ({0}) {1}-{2}
+2645|Atelier ou mobile : où se fait chaque service
+2646|Mobile (nous venons à vous)
+2647|<a>Plaquettes de frein</a> (prix par téléphone)
+2648|Le service mobile couvre les comtés de Broward, Miami-Dade et Palm Beach et ajoute des frais de déplacement selon votre comté, affichés avant le paiement.
+2649|Choisissez un service ci-dessus et touchez <a>Acheter et réserver</a>.
+2650|Au moment du paiement, choisissez notre atelier ou le service mobile (lorsqu'il est proposé), sélectionnez un jour et une plage horaire, puis payez en toute sécurité.
+2651|Quels services peuvent se faire à domicile ou au travail ?
+2652|Les vidanges, la permutation des pneus, le montage et l'équilibrage ainsi que la réparation de crevaisons sont proposés en service mobile à Broward, Miami-Dade et Palm Beach. L'alignement des roues, le calibrage TPMS, les diagnostics et les freins se font à notre atelier de Sunrise.
+2653|Résultats pour <a>« tires »</a>
+2654|Nouvelle recherche
+2655|Résultats de recherche
+2657|Services et infos
+2658|Voir la page →
+2661|{0} nov. {1}
+2662|Lire le guide →
+2663|Besoin d'aide
+2664|Rechercher dans les guides sur les pneus
+2666|Dernier guide
+2667|Jantes et rehausse
+2668|Lire le guide
+2669|· {0} min de lecture
+2670|Tous les guides
+2671|{0} guides affichés
+2672|Filtrer les guides par sujet
+2673|Tous<a>{0}</a>
+2674|Entretien auto<a>{0}</a>
+2675|Jantes et rehausse<a>{0}</a>
+2676|Bande de roulement et usure<a>{0}</a>
+2677|Alignement et suspension<a>{0}</a>
+2678|Crevaisons et réparations<a>{0}</a>
+2679|Météo en Floride<a>{0}</a>
+2680|Service mobile et flotte<a>{0}</a>
+2681|Entretien auto
+2682|Votre voyant TPMS s'est allumé : que faire ensuite
+2683|Usure en creux, en dents de scie et des bords : explications
+2684|Pourquoi votre voiture tire d'un côté
+2685|Alignement des roues : les signes qu'il est nécessaire
+2686|Aucun guide ne correspond à cette recherche
+2687|Essayez un autre mot ou parcourez tous les sujets.
+2688|Afficher tous les guides
+2689|Sud de la Floride
+2690|Camionnette mobile
+2691|Besoin de pneus ou d'une réparation de crevaison ?
+2692|Désolé, ce lien est rompu ou la page a été déplacée. Voici les pages les plus recherchées :
+2693|Accueil : pneus, jantes et service mobile
+2694|Conseils et guides sur les pneus
+2700|fourni par Google
+2701|suggestions d'adresses
+2702|Échap
+2703|Entrée
+2704|Notre équipe vous donnera le prix et confirmera la compatibilité avec votre véhicule.
+2707|Nous confirmons la disponibilité
+2708|Matin
+2709|Mi-journée
+2710|Après-midi
+2711|bonus en ligne
+2712|Installation mobile : nous venons à vous
+2713|Livraison à domicile
+2714|Installation à notre atelier de Sunrise
+2715|Heure demandée
+2716|Articles
+2717|Remise
+2718|Livraison à votre domicile
+2720|Inclus
+2721|Frais de service mobile
+2722|Taxe de vente
+2723|Taxe de Floride sur les pneus neufs
+2724|Notre équipe confirme la compatibilité avant l'installation.
+2725|Retour au panier
+2726|Chiffré et traité par Clover
+2727|Paiement sécurisé
+2728|Commande
+2729|Paiement express
+2730|ou payez par carte
+2731|Informations de la carte
+2732|Nom sur la carte
+2733|Numéro de carte
+2734|Date d'expiration
+2735|Code de sécurité
+2736|Les informations de votre carte sont transmises directement à Clover, notre prestataire de paiement. Extreme Tires ne voit ni n'enregistre jamais votre numéro de carte.
+2737|Votre banque peut vous demander de confirmer votre identité. C'est normal et cela protège votre carte.
+2738|Un problème ? Payez plutôt sur la page sécurisée de Clover
+2740|Traitement en cours…
+2741|Votre carte a été refusée. Rien n'a été débité. Essayez une autre carte ou appelez-nous.
+2742|Le code de sécurité (CVV) ne correspond pas ; le paiement a donc été annulé. Vérifiez-le et réessayez.
+2743|Le code postal (ZIP) de facturation ne correspond pas à votre carte ; le paiement a donc été annulé. Vérifiez-le et réessayez.
+2744|Votre banque n'a pas pu vérifier cette carte. Rien n'a été débité. Réessayez ou utilisez une autre carte.
+2745|Pour votre sécurité, les paiements de cette commande sont suspendus. Veuillez nous appeler pour terminer.
+2746|Cette commande ne peut plus être payée en ligne. Veuillez nous appeler.
+2747|Paiement reçu ! Nous ouvrons votre commande…
+2748|Confirmation de votre paiement. Veuillez garder cette page ouverte…
+2749|Nous attendons encore la confirmation de ce paiement par votre banque. Veuillez ne pas payer de nouveau. Appelez-nous et nous vérifierons pour vous.
+2750|Un problème est survenu. Rien n'a été débité. Veuillez réessayer.
+2751|Vérification auprès de votre banque…
+2752|Paiement avec
+2753|Veuillez vérifier les informations de la carte.
+2754|Payer avec Apple Pay
+2755|Payer avec
+2763|Paiement
+2764|Ajouté
+2765|Le paiement en ligne n'est pas encore ouvert. Appelez-nous ou demandez un devis et nous nous occuperons de vous.
+2766|Cet article n'est plus disponible. Retirez-le pour continuer :
+2767|Cet article nécessite un devis par téléphone :
+2768|Un prix a changé pendant votre paiement. Veuillez vérifier votre nouveau total.
+2769|Nous n'avons pas pu obtenir les prix en direct. Veuillez réessayer dans une minute ou nous appeler.
+2770|Trop de commandes depuis cet appareil. Veuillez nous appeler pour terminer.
+2771|Veuillez saisir votre nom complet.
+2772|Veuillez saisir un numéro de mobile à {0} chiffres.
+2773|Veuillez saisir une adresse e-mail valide.
+2774|Veuillez saisir votre code postal (ZIP) de facturation à {0} chiffres.
+2775|Veuillez saisir l'adresse du service.
+2776|Veuillez choisir votre comté.
+2777|Ce créneau vient d'être complet. Veuillez en choisir un autre.
+2778|La réservation de services en ligne arrive bientôt. Appelez-nous pour réserver :
+2779|La réservation de services en ligne arrive bientôt ; les services de votre panier ne sont donc pas inclus dans ce total. Appelez-nous pour les réserver :
+2780|Ce service se fait uniquement en atelier ; nous avons donc sélectionné notre atelier de Sunrise.
+2781|Ce service est proposé uniquement en service mobile :
+2782|Un seul alignement par commande. Retirez-en un pour continuer :
+2783|Cette quantité n'est pas disponible pour cet article :
+2784|Ceci fait déjà partie d'un forfait dans votre panier. Retirez l'un des deux pour continuer :
+2785|Le Care Club n'est pas encore ouvert en ligne. Retirez-le pour continuer :
+2786|Vous êtes déjà membre de l'Extreme Care Club ; vos prix membre sont donc appliqués à cette commande.
+2787|Veuillez cocher la case pour accepter le prélèvement mensuel du Care Club.
+2788|Pour le moment, nous livrons uniquement en Floride. Veuillez saisir un code postal (ZIP) de Floride.
+2789|Veuillez saisir votre adresse et votre ville.
+2790|Nous ne pouvons pas livrer ce pneu à domicile en ligne. Veuillez nous appeler, ou choisir l'installation en atelier ou mobile.
+2791|La livraison à domicile concerne uniquement les pneus. Les jantes et les services sont assurés à notre atelier ou par notre équipe mobile.
+2792|Connectez-vous ou créez un compte pour utiliser vos récompenses.
+2793|Connectez-vous avec votre numéro de mobile pour utiliser vos récompenses.
+2794|Votre compte a déjà utilisé le code d'un ami. Il est valable une fois par compte.
+2795|Cette récompense appartient à un autre compte.
+2796|Vous n'avez aucune récompense à utiliser.
+2797|Vous ne pouvez pas utiliser votre propre code de parrainage.
+2798|Les codes de parrainage sont valables uniquement sur votre première commande de pneus en ligne.
+2799|Nous ne reconnaissons pas ce code.
+2800|Ce code a expiré.
+2801|Ce code n'est pas encore actif.
+2802|Ce code a été entièrement utilisé.
+2803|Ce code a déjà été utilisé avec ce numéro de téléphone.
+2804|Votre commande n'atteint pas le minimum requis pour ce code.
+2805|Ce code ne s'applique pas aux articles de votre panier.
+2806|Ce code s'applique à un jeu de {0} pneus.
+2807|Ce code ne peut pas être combiné avec des points de récompense ou d'autres offres. Pour l'utiliser, retirez l'offre d'alignement de votre panier.
+2808|Ce code s'applique à un jeu de {0} jantes.
+2809|Ce code ne s'applique pas à ces jantes. Veuillez nous appeler.
+2810|Nous n'avons pas pu vérifier les codes. Réessayez dans une minute.
+2811|Vidange + permutation des pneus
+2812|Forfait entretien des pneus (jusqu'à {0} po)
+2813|Forfait entretien des pneus ({0}-{1} po)
+2814|Alignement des roues : voiture / petit SUV
+2815|Alignement des roues : pickup / SUV intermédiaire
+2816|Alignement des roues : roues arrière jumelées / gros camion
+2817|Montage et équilibrage, {0}-{1} po
+2818|Réparation de crevaison (rustine)
+2819|Diagnostic du voyant moteur
+2820|Offre plaquettes de frein
+2821|Comprend
+2822|Complet
+2823|Retirer
+2824|Abonnement mensuel
+2825|Prix membre sur cette commande
+2826|Bientôt en ligne · appelez pour réserver
+2827|Prix Care Club
+2828|Où souhaitez-vous recevoir votre commande ?
+2829|Expédié sous {0}-{1} jours.
+2830|Nous vous contacterons pour vous donner la date de livraison.
+2831|Ce service se fait uniquement en atelier
+2832|Vous avez des récompenses de parrainage ?
+2833|Les utiliser sur cette commande
+2834|Vous avez
+2835|en récompenses de parrainage.
+2836|Jusqu'à
+2837|par commande. Le reste demeure sur votre compte.
+2838|Votre panier et votre code seront toujours là à votre retour.
+2839|Créer un compte
+2841|Ajoutez un alignement à partir de
+2842|Avec vos {0} pneus. Réalisé à notre atelier de Sunrise. Choisissez la taille de votre véhicule :
+2843|passez à
+2844|Votre vidange devient
+2845|Passer à
+2846|Une seule touche l'ajoute à cette commande.
+2847|Bonus gratuit
+2848|Ajouter à la commande
+2849|permutations de pneus gratuites
+2850|de remise sur les vidanges
+2851|de remise sur les autres services
+2852|Les membres bénéficient de
+2853|sur cette commande
+2854|Adhérer et économiser
+2855|Un problème est survenu. Veuillez réessayer ou nous appeler.
+2856|appliqués à cette commande
+2857|restent sur votre compte pour une prochaine commande.
+2859|Économies Care Club
+2860|Livraison incluse
+2861|Taxe de vente et taxe sur les pneus
+2862|Prix de l'alignement défini pour votre véhicule
+2863|Redirection vers le paiement…
+2864|Ouverture du paiement sécurisé…
+2865|Ma dimension n'est pas ici
+2866|Dimension d'origine
+2867|pour ce véhicule :
+2868|Pas en stock en ligne actuellement. Comparez-la avec le flanc de votre pneu.
+2869|et nous vous donnerons le prix.
+2870|Nous n'avons pas pu trouver les dimensions de pneus de ce véhicule. Saisissez la dimension inscrite sur le flanc de votre pneu, ou
+2871|et nous la trouverons pour vous.
+2872|Saisir ma dimension de pneu
+2873|Toutes les dimensions proposées par notre distributeur, options non d'origine comprises
+2874|Affichage de votre dimension d'origine
+2875|pour ce véhicule
+2876|Dimension de pneu d'origine
+2877|Autre dimension d'origine :
+2878|Pas en stock en ligne actuellement.
+2879|et nous vous donnerons le prix.
+2880|Les dimensions sans la mention « origine » sont des options non d'origine. Notre équipe confirme la compatibilité avant l'installation.
+2881|Afficher d'autres dimensions pour ce véhicule (options non d'origine, nous confirmons la compatibilité)
+2882|Les dimensions d'origine proviennent de Wheel-Size.com. Vérifiez toujours qu'elles correspondent à celle du flanc de votre pneu.
+2883|Choisissez la dimension inscrite sur le flanc de votre pneu
+2884|Quel est le diamètre des jantes montées ?
+2885|Choisissez maintenant la dimension inscrite sur le flanc de votre pneu
+2886|Nous n'avons pas pu confirmer la dimension d'origine de ce véhicule. Voici les dimensions proposées par notre distributeur, y compris des dimensions supérieures. Vérifiez toujours qu'elles correspondent à celle du flanc de votre pneu.
+2887|Recherche des dimensions de pneus pour
+2888|Nous n'avons pas pu trouver les dimensions de pneus pour le moment. Saisissez la dimension inscrite sur le flanc de votre pneu sous Par dimension, ou
+2889|pneus en stock en ligne pour le moment ; voici donc tout ce que nous avons.
+2890|et nous vous donnerons le prix de votre dimension.
+2891|Autres sites :
+2892|Jeu de {0} :
+2893|Stock et livraison près de
+2894|Nous livrons uniquement en Floride pour le moment. Appelez-nous pour les commandes hors de l'État.
+2895|Saisissez un code postal (ZIP) à {0} chiffres.
+2896|par page
+2897|Rechercher des finitions
+2898|Sélectionner
+2899|Chargement…
+2900|Aucune version
+2901|Choisissez l'année, la marque et le modèle pour voir
+2902|compatibles.
+2903|Recherche en cours…
+2904|Réessayer
+2905|Chargement du stock en direct
+2906|Notre stock en direct de
+2907|n'est pas accessible pour le moment. Appelez le
+2908|ou demandez un devis et nous vous donnerons le prix.
+2909|Vous cherchez
+2910|par jante
+2911|pour les {0}, installation incluse
+2912|Choisir la dimension et la finition
+2913|Devis pour ce style
+2914|Demande de devis :
+2915|Dimension
+2916|Entraxe et déport
+2917|pour les {0}
+2918|Demande de devis, jeu de {0} :
+2919|Demande de devis, {0}
+2921|Bon
+2922|Excellent prix
+2923|Marque reconnue
+2924|Grande marque
+2925|Bon · Mieux · Meilleur
+2926|par pneu
+2927|Affichage de
+2929|Prix des pneus sur devis
+2930|Notre équipe établit le prix de vos pneus et confirme la compatibilité. Appelez le
+2931|ou demandez un devis.
+2932|Vous cherchez des pneus pour
+2933|Retirez un filtre pour en voir plus, ou
+2934|nous pouvons quand même le trouver. Appelez le
+2935|Effacer les filtres
+2937|Afficher moins
+2938|Afficher tout
+2939|Ajouter au panier
+2940|Largeur de section
+2941|Caractéristiques
+2942|pour
+2943|uniquement. L'installation, les frais et la taxe font l'objet d'un devis de notre équipe.
+2944|Le prix de cet article est communiqué par téléphone ou par devis.
+2945|Prix égalé.
+2946|Montrez-nous un prix annoncé plus bas pour cet article exact chez un grand vendeur en ligne et nous l'égalerons.
+2947|Installation :
+2948|Ajouter des pneus assortis
+2949|Composez un ensemble jantes + pneus : monté, équilibré et installé en une seule visite.
+2950|Voir les pneus assortis
+2951|Besoin aussi de jantes ?
+2952|Associez ces pneus à de nouvelles jantes dans un ensemble monté et équilibré.
+2953|Recherche de pneus…
+2954|Devis pour l'ensemble
+2955|Ensemble jantes + pneus :
+2956|Aucun pneu assorti répertorié pour
+2957|cette jante
+2958|pour le moment. Demandez-nous et nous trouverons ceux qui conviennent.
+2959|Chargement du stock de pneus en direct. Appelez le
+2960|pour trouver les pneus adaptés à cette jante.
+2961|Particularités
+2962|Flanc
+2963|Roulage à plat
+2964|Homologué neige rigoureuse ({0}PMSF)
+2965|Homologué neige rigoureuse
+2967|Camion léger (LT)
+2968|Remorque (ST)
+2969|Plage de charge
+2970|Tous les prix
+2971|Toutes les garanties
+2972|Homologué neige
+2973|Prix
+2974|Filtré par
+2988|Langue / Idioma
+2989|Case SMS promotionnels :
+2990|non cochée
+2991|Désolé, ce formulaire n'a pas pu être envoyé. Veuillez appeler ou envoyer un SMS au
+2992|Envoi en cours...
+2993|Mobile :
+2994|Inscription en cours...
+2995|Vous êtes inscrit(e).
+2996|Veuillez vérifier votre saisie et réessayer.
+2997|Encore une étape : ajoutez votre nom.
+2998|Inscription aux offres (page d'accueil)
+2999|Veuillez m'ajouter à la liste des offres de pneus. Mobile :
+3000|E-mail :
+3001|Vous êtes inscrit(e). Vos offres arrivent.
+3002|Inscription aux offres (page des coupons)
+3003|Veuillez m'ajouter à la liste des offres. Mobile :
+3004|Vous êtes inscrit(e). Vos offres arrivent.
+3005|Message de la page de contact
+3006|Sujet :
+3007|Meilleur moyen de vous joindre :
+3008|SMS acceptés :
+3009|Merci, votre message a été envoyé à l'atelier. Nous vous contacterons par
+3010|pendant les heures d'ouverture. Besoin d'une réponse plus rapide ? Appelez le
+3011|Envoi de votre message...
+3012|Signalement d'un lien rompu
+3013|Page ou lien :
+3014|Attendu :
+3015|Merci, votre signalement a été envoyé à l'équipe.
+3016|Désolé, l'envoi n'a pas abouti. Veuillez réessayer, ou appeler ou envoyer un SMS au
+3018|Vous êtes membre
+3019|Vous êtes inscrit(e)
+3020|Votre mot de passe My Extreme Tires est défini. Connectez-vous pour voir vos offres, vos coupons et vos visites.
+3021|Vous êtes connecté(e) à My Extreme Tires. Vos offres et vos coupons sont dans votre compte.
+3022|Votre compte gratuit My Extreme Tires est prêt. Définissez votre mot de passe pour voir vos offres, vos coupons et vos visites.
+3023|Ouvrir mon compte
+3024|Définir mon mot de passe
+3026|Encore une étape
+3027|Indiquez-nous votre nom pour terminer l'inscription. Votre compte gratuit donne accès à nos coupons membres.
+3028|Terminer l'inscription
+3029|Inscription non terminée. Appuyez sur S'inscrire pour réessayer.
+3030|Pas maintenant
+3031|Veuillez saisir votre prénom.
+3032|Veuillez saisir votre nom de famille.
+3034|L'envoi n'a pas abouti. Veuillez réessayer ou appeler le ({0}) {1}-{2}.
+3035|Le formulaire de devis n'est pas disponible pour le moment. Appelez le
+3036|ou écrivez à
+3037|Remboursements fabricant ouverts aujourd'hui
+3038|Veuillez saisir votre nom.
+3039|Pour vous inscrire aux SMS, veuillez cocher la case des SMS de service.
+3040|Cette adresse e-mail semble incorrecte.
+3041|Nous n'avons pas pu joindre le système de l'atelier. Veuillez réessayer ou appeler le ({0}) {1}-{2}.
+3042|Un problème est survenu. Veuillez réessayer dans un instant.
+3043|Vous êtes inscrit(e) aux SMS d'Extreme Tires. Répondez STOP pour annuler ou HELP pour obtenir de l'aide.
+3044|Avis Google de conducteurs du sud de la Floride
+3045|Note de
+3046|sur {0} sur Google d'après
+3047|Avis sur Google
+3048|sur {0} étoiles
+3050|Fermé le jour de Noël.
+3051|Fermé pour Noël.
+3052|Fermé le jour de l'An.
+3053|Fermé pour le jour de l'An.
+3054|Fermé ·
+3055|Horaires de fête aujourd'hui :
+3056|nous avons fermé à
+3057|Nous rouvrons
+3058|Ouvert jusqu'à
+3059|Ouvert maintenant
+3061|ouvre aujourd'hui
+3062|Ouvert maintenant · de vraies personnes répondent jusqu'à
+3063|Fermé · ouvre aujourd'hui
+3064|Ouvert maintenant. Ferme à
+3065|Fermé maintenant. Ouvre aujourd'hui à
+3067|Déport arrière
+3069|Ajouter {0} au panier
+3070|Alésage central
+3071|Profondeur du rebord
+3072|Capacité de charge
+3073|Poids
+3074|Charge maximale
+3075|Compatible TPMS
+3076|Roulage à plat
+3077|Garantie structurelle
+3078|Garantie de finition
+3079|Garantie de kilométrage
+3080|Profondeur de la bande de roulement
+3081|Diamètre total
+3082|Indice de charge
+3083|Indice de plis
+3085|Matériau
+3087|Nombre d'écrous
+3088|Indices de charge et de vitesse
+3089|N° de pièce
+3090|Largeur de jante approuvée
+3091|Points clés
+3092|Sélectionné pour votre
+3093|La page de paiement indique la taxe, les taxes sur les pneus et les éventuels frais de déplacement mobile avant que vous payiez.
+3094|La taxe et les frais sont confirmés par notre équipe avant que vous payiez.
+3095|Compatibilité vérifiée par notre équipe avant toute commande.
+3096|Financement en location avec option d'achat disponible via Kafene.
+3097|Voir le financement
+3098|Chargement du prix et du stock en direct…
+3099|Pneus assortis
+3100|Autres pneus dans cette dimension
+3101|Comparez le prix et le stock avant de décider.
+3102|Voir tout
+3103|entraxe
+3104|pour un jeu de {0}
+3105|Produit
+3106|Offre
+3107|Cet article n'est pas disponible pour le moment
+3108|Appelez-nous ou demandez un devis et nous trouverons cet article ou un équivalent.
+3109|n° de pièce
+3110|Retour à
+3111|ou réessayez.
+3113|Aucun pneu assorti répertorié pour le moment. Demandez-nous et nous trouverons ceux qui conviennent.
+3114|Chargement en direct
+3115|Ami ou famille
+3118|Votre partie est en pause.
+3119|Le trafic vous a rattrapé.
+3120|La pile a basculé.
+3121|Meilleur score
+3122|Évitez le trafic. Dépassez des voitures pour marquer des points.
+3123|Déposez chaque pneu sur la pile.
+3124|REJOUER
+3125|COMMENCER
+3126|Touchez le côté gauche ou droit pour changer de voie. Au clavier, utilisez A et D ou les touches fléchées. Chaque voiture dépassée rapporte {0} points. Une seule collision met fin à la partie.
+3127|Touchez Déposer ou appuyez sur Espace quand le pneu passe au-dessus de la pile. Gardez chaque pneu près de celui du dessous et la pile au-dessus de la base. Chaque pneu posé rapporte un point.
+3128|Espace
+3129|DROITE ❯
+3130|COMMENT JOUER
+3131|Appuyez sur H pour les commandes ou sur Échap pour mettre en pause.
+3132|RETOUR AU JEU
+3133|Achetez vos pneus en ligne maintenant
+3134|Choisissez votre dimension de pneu et commandez en ligne. Nous livrons partout en Floride.
+3135|Débloquez nos coupons
+3136|Créez votre compte gratuit Extreme Tires avec votre numéro de mobile pour voir tous les coupons.
+3137|Créer un compte gratuit
+3144|au panier
+3145|jeu de {0}
+3146|Demande de devis,
+3147|Devis
+3148|Achat au plus tard le {0} déc. {1}
+3149|{0} janvier {1}
+3152|Achat au plus tard le {0} janv. {1}
+3153|{0} février {1}
+3156|Effacer la recherche
+3157|Recherches populaires
+3158|Recherches récentes
+3159|Effacer les recherches récentes
+3160|Raccourcis
+3162|Produits
+3164|Atelier ou service mobile, environ {0} secondes
+3165|Lun–Ven {0}–{1} · Sam {2}–{3}
+3166|Aucun résultat rapide pour
+3167|Essayez un autre mot ou laissez notre équipe vous aider.
+3168|Voir tous les résultats pour
+3169|Résultats pour
+3170|Recherches populaires et actions rapides disponibles. Utilisez les touches fléchées pour parcourir.
+3171|Aucune suggestion. Options de réservation ou d'appel disponibles.
+3172|suggestion disponible. Utilisez les flèches haut et bas pour parcourir.
+3173|suggestions disponibles. Utilisez les flèches haut et bas pour parcourir.
+3174|Pneus en dimension
+3175|Voir cette dimension et obtenir un prix
+3176|Appelez ou demandez un devis pour cette dimension
+3177|Jantes :
+3178|Voir les jantes correspondantes
+3184|Pression des pneus
+3185|pression des pneus
+3187|réparation de crevaison
+3188|alignement des roues
+3189|service de pneus mobile
+3190|Préparation aux ouragans
+3191|préparation aux ouragans
+3192|Âge des pneus
+3193|âge des pneus
+3194|Détails du service et réservation
+3195|Trouvez votre dimension et obtenez un prix
+3198|Recherche par diamètre, largeur et entraxe
+3199|Nous venons à vous à Broward, Miami-Dade et Palm Beach
+3206|Démarrage de batterie
+3207|Véhicules commerciaux et flottes
+3208|Pneus et services pour véhicules de travail
+3209|Tout ce que fait notre équipe
+3211|Broward, Miami-Dade et Palm Beach
+3219|Payez en plusieurs fois
+3224|Notre équipe à Sunrise, FL
+3228|Lun–Ven {0}–{1} · Sam {2}–{3} · Dim fermé
+3230|Itinéraire vers l'atelier
+3232|Notre équipe confirme votre prix
+3235|Articles de notre équipe
+3237|Toutes les marques
+3238|Page de la marque
+3239|par essieu
+3240|frais de déplacement
+3241|Mobile : nous venons à vous à Broward, Miami-Dade ou Palm Beach
+3242|Appeler pour un prix
+3243|Appeler pour réserver
+3244|Demander un rendez-vous
+3245|Taille choisie pour votre
+3246|Ce n'est pas la bonne ? Choisissez une autre taille ci-dessous.
+3247|Chargement des prix…
+3248|Réservez ce service par téléphone ou avec notre formulaire de rendez-vous. Nous confirmons l'heure et le prix avant votre visite.
+3250|Combien d'essieux ?
+3251|En atelier
+3252|Total pour
+3253|Offert avec la réservation en ligne :
+3254|Vous achetez
+3255|pneus ? Cet alignement est à
+3256|avec tout jeu de
+3257|Acheter et réserver
+3259|Ouverture du paiement…
+3260|Nous n'avons pas pu vérifier cette demande. Veuillez appeler ou envoyer un SMS au ({0}) {1}-{2}.
+3261|Suivant : Service
+3262|Suivant : Date
+3263|Suivant : Vos coordonnées
+3264|Veuillez choisir un jour et une heure.
+3265|Ce champ est obligatoire
+3266|Saisissez un code postal (ZIP) ou une adresse pour que la camionnette sache où aller.
+3267|Saisissez une adresse e-mail comme name@example.com
+3268|Votre créneau :
+3269|Soir (de {0} à {1} pm)
+3270|N'importe quelle heure ce jour-là
+3271|Plus aucun créneau ce jour-là. Veuillez choisir un autre jour.
+3272|Bonne nouvelle, nous desservons ce code postal (ZIP).
+3274|Ce code postal (ZIP) est hors de notre zone de service. Appelez le
+3275|et nous verrons ce que nous pouvons faire.
+3277|Saisissez l'adresse, ou une rue transversale / une borne milliaire.
+3278|Un instant, nous vérifions votre code postal (ZIP). Touchez de nouveau.
+3279|Choisissez la marque et le modèle de votre véhicule pour que nous apportions les bons pneus.
+3280|Choisissez ce dont vous avez besoin pour que nous envoyions le bon service.
+3281|Veuillez choisir un jour et une plage horaire.
+3282|Saisissez un numéro de téléphone américain à {0} chiffres.
+3283|Veuillez cocher la case pour que nous puissions vous contacter au sujet de cette demande.
+3284|Pour recevoir des SMS promotionnels, veuillez aussi cocher la case des SMS de service ci-dessus. Ou décochez cette case pour continuer sans SMS.
+3285|Version :
+3286|Demande reçue : nous confirmerons par téléphone
+3287|Ce code postal (ZIP) est hors de notre zone de service.
+3288|Ce jour ou cette heure n'est pas disponible. Veuillez en choisir un autre.
+3289|Nous venons de recevoir beaucoup de demandes. Veuillez réessayer dans un moment, ou appeler le
+3290|La réservation en ligne est suspendue pour le moment. Veuillez appeler le
+3291|Veuillez vérifier et réessayer.
+3292|L'envoi n'a pas abouti. Veuillez réessayer, ou appeler le
+3293|L'envoi n'a pas abouti. Veuillez vérifier votre connexion et réessayer, ou appeler le
+3299|Les chiffres Google proviennent en direct de Google. Les autres sites proviennent de fiches publiques, oct. {0}.
+3308|Sélectionnez l'année et la marque
+3309|Chargement des modèles…
+3310|Chargement
+3311|Frais de déplacement mobile pour votre secteur : $
+3312|Oui, nous desservons
+3313|(comté).
+3314|Frais de déplacement mobile : $
+3315|Choisissez un jour et une heure dans le formulaire de réservation ci-dessus.
+3316|Ce code postal (ZIP) est hors de notre itinéraire habituel, mais demandez-nous : nous pourrons peut-être vous aider.
+3317|Janvier
+3318|Février
+3319|Mars
+3320|Avril
+3321|Juin
+3322|Juillet
+3323|Août
+3324|Septembre
+3325|Octobre
+3326|Novembre
+3327|Décembre
+3328|Lun&ndash;Ven {0}&ndash;{1} &middot; Sam {2}&ndash;{3} &middot; Fermé le dimanche. Besoin aujourd'hui ? Appelez le ({4}) {5}-{6}.
+3329|Créneau mobile demandé :
+3330|Délai
+3331|Entretien de flotte
+3332|Mécanique générale
+3333|Réparation de pneus / dépannage routier
+3334|Installation sur place
+3336|Permutation / inspection programmée
+3337|SMS
+3338|ou choisissez l'atelier.
+3339|Nous desservons
+3340|Hors de notre itinéraire habituel. Appelez et nous essaierons.
+3341|Étape
+3342|sur {0}
+3343|Envoyé
+3344|Réservé
+3345|Demande reçue
+3346|Demander mon devis
+3347|Où se trouve votre
+3348|Où devons-nous faire
+3349|Sur notre parking ou à notre dépôt
+3350|Nous venons à votre flotte
+3351|Tarifs flotte : appelez le
+3352|pour un devis.
+3353|Parlez-nous de votre
+3354|Taille de la flotte
+3355|Choisissez une tranche
+3356|Types de véhicules (sélectionnez tout ce qui s'applique)
+3357|Véhicule le plus courant (facultatif)
+3358|Parlez-nous du véhicule
+3359|De quoi la flotte a-t-elle
+3360|Choisissez une ou plusieurs options.
+3361|En atelier uniquement. Touchez pour passer à l'atelier.
+3362|Mobile uniquement. Touchez pour passer au service mobile.
+3363|De quoi avez-vous besoin ?
+3364|Mobile ou à l'atelier
+3365|Mobile uniquement (nous venons à vous)
+3366|Vous avez choisi
+3367|à mon adresse
+3368|Passez à l'atelier pour y avoir accès
+3369|l'atelier de Sunrise
+3370|Passer au service mobile
+3371|Aucun jour disponible pour le moment. Veuillez appeler le
+3372|Choisissez le jour et la plage horaire que vous préférez. Il s'agit d'une demande : nous confirmons l'heure exacte par téléphone.
+3373|Nom de l'entreprise
+3374|Nom du contact
+3375|Moyen de contact préféré
+3376|Autre chose à nous signaler ? (facultatif)
+3377|Dimensions de pneus, marques actuelles, horaires, toute information utile
+3378|Symptômes, dimension des pneus, code du portail, etc.
+3379|Demande reçue,
+3380|Mobile à
+3381|Il s'agit d'une demande, pas d'un rendez-vous confirmé. Nous vous contacterons pour confirmer.
+3382|Besoin plus tôt ? Appelez le
+3383|Faire une autre demande
+3384|Choisissez l'atelier ou votre adresse pour que nous planifiions la visite.
+3385|Un instant, nous vérifions votre code postal (ZIP). Touchez de nouveau Suivant.
+3386|Choisissez la taille de votre flotte.
+3387|Choisissez au moins un type de véhicule.
+3388|Choisissez l'année, la marque et le modèle de votre véhicule pour que nous ayons les bonnes pièces.
+3389|Choisissez au moins un service dont votre flotte a besoin.
+3390|Choisissez au moins un service.
+3391|Indiquez quand vous avez besoin du service.
+3392|Veuillez saisir le nom de votre entreprise.
+3393|Veuillez saisir une adresse e-mail pour que nous puissions vous envoyer votre devis.
+3394|MOBILE : service à l'adresse du client
+3395|À L'ATELIER
+3396|DEMANDE DE DEVIS, délai :
+3397|La réservation en ligne n'est pas ouverte pour le moment ; rien n'a donc été envoyé. Veuillez appeler le
+3398|et nous vous réserverons un rendez-vous.
+3399|Il s'agit d'une demande, pas d'un rendez-vous confirmé. Nous vous contacterons pour confirmer le jour et l'heure.
+3400|Devis pour
+3401|Notre équipe étudiera votre demande et vous contactera avec les prix. Il s'agit d'une demande de devis, pas d'un rendez-vous confirmé.
+3402|Notre équipe étudiera les détails de votre flotte et vous recontactera avec les prix et les options de service. Il s'agit d'une demande de devis, pas d'un rendez-vous confirmé.
+3403|Reel · nov. {0} · voir sur Instagram
+3404|Camionnette mobile au bord de la route · photo de Pressure People LLC sur Google
+3405|Pneu de camion commercial éclaté · photo de Pressure People LLC sur Google
+3406|Roue de véhicule commercial après un éclatement · photo de Pressure People LLC sur Google
+3407|Roue de véhicule commercial, côté intérieur · photo de Pressure People LLC sur Google
+3408|Photo d'un client sur Google
+3409|Rehausse
+3410|Travaux en atelier
+3411|Aucune publication dans cette catégorie pour le moment.
+3412|Lire la vidéo de l'atelier
+3413|Touchez pour lire la vidéo
+3414|La lecture automatique est désactivée sur ce téléphone
+3415|Désactiver le son de la vidéo
+3416|Activer le son de la vidéo
+3417|Son activé
+3418|Touchez pour activer le son
+3419|Touchez pour couper le son
+3420|Écoutez la musique · touchez pour activer le son
+3421|Lire la vidéo d'arrière-plan
+3422|Pour vous inscrire par SMS, cochez la case des SMS. Ou laissez le téléphone vide et inscrivez-vous par e-mail.
+3423|Merci, nous avons bien reçu votre demande. Nous vous contacterons sous peu.
+3424|Saisissez un numéro de mobile ou une adresse e-mail pour vous inscrire.
+3425|Veuillez indiquer quand vous avez besoin du service.
+3426|Merci, nous avons bien reçu votre demande. Nous vous contacterons sous peu
+3427|Ce n'est pas votre véhicule ? Effacer
+3428|La puissance de freinage ne se devine pas. Nous inspectons vos freins et vous disons ce qui demande une intervention.
+3429|Inspection visuelle des plaquettes, des disques, des étriers et des conduites de frein
+3430|Mesure de l'épaisseur des plaquettes et de l'état des disques
+3431|Remplacement des plaquettes ou des disques lorsqu'ils sont usés
+3432|Vérification du niveau et de l'état du liquide de frein
+3433|Vérification après les travaux que le véhicule s'arrête en ligne droite et freine normalement
+3434|Crissement, frottement ou grincement au freinage
+3435|Pédale de frein molle, spongieuse ou basse
+3436|Le véhicule tire d'un côté au freinage
+3437|Vibrations ou pulsations dans la pédale ou le volant
+3438|Un voyant de frein allumé sur le tableau de bord
+3439|Le véhicule met plus de temps à s'arrêter qu'avant
+3440|Comment savoir si mes freins sont usés ?
+3441|Le bruit, les vibrations, un changement de sensation à la pédale et les voyants sont des indices courants. Le seul moyen d'en être sûr est de faire mesurer les plaquettes et les disques.
+3442|Les plaquettes et les disques sont-ils toujours remplacés ensemble ?
+3443|Pas toujours. Cela dépend de l'usure des plaquettes et de l'état des disques. Un technicien mesure les deux avant de recommander quoi que ce soit.
+3444|Peut-on continuer à rouler sans danger avec des freins qui grincent ?
+3445|Un grincement signifie souvent que la garniture des plaquettes a disparu et que le métal frotte contre le métal. Cela peut endommager les disques et réduire la capacité de freinage ; faites donc inspecter vos freins dès que possible.
+3446|Notre atelier réalise l'alignement sur équipement Hunter Engineering pour que votre véhicule roule droit et que vos pneus s'usent uniformément.
+3447|Mesure des angles de carrossage, de chasse et de parallélisme
+3448|Alignement des roues sur équipement Hunter Engineering
+3449|Réglage vers les spécifications du véhicule lorsque celui-ci le permet
+3450|Examen de l'usure des pneus pour repérer un problème d'alignement
+3451|Vérification des pièces de suspension et de direction pouvant fausser l'alignement
+3452|Le véhicule dévie ou tire d'un côté
+3453|Le volant est décentré en ligne droite
+3454|Les pneus s'usent de façon irrégulière ou rapidement
+3455|Vous avez heurté un trottoir ou un gros nid-de-poule
+3456|Vous venez de faire installer des pneus neufs ou une rehausse, ou de faire réparer la suspension
+3457|À quoi sert réellement un alignement des roues ?
+3458|Il règle les angles des roues par rapport au véhicule et à la route, pour que les pneus touchent la chaussée comme le constructeur l'a prévu.
+3459|C'est souvent recommandé. Si l'alignement est mauvais, les pneus neufs peuvent s'user de façon irrégulière. Une vérification lors de l'installation aide à protéger les pneus.
+3460|À quelle fréquence faut-il vérifier l'alignement ?
+3461|De nombreux ateliers suggèrent une vérification environ une fois par an, ou dès que vous remarquez des symptômes ou faites réparer la suspension. Le manuel du propriétaire et vos conditions de conduite comptent aussi.
+3462|Pneus neufs ou d'occasion installés selon votre emploi du temps, à notre atelier de Sunrise ou par notre équipe mobile, là où vous êtes.
+3463|Dépose des anciens pneus et montage des nouveaux
+3464|Équilibrage de chaque ensemble roue et pneu
+3465|Valves ou bouchons neufs si nécessaire
+3466|Écrous de roue serrés au couple spécifié pour le véhicule
+3467|Vérification et réinitialisation du TPMS si le véhicule en est équipé
+3468|Élimination des anciens pneus
+3469|Bande de roulement usée jusqu'aux témoins d'usure, soit environ {0} pouce
+3470|Fissures, bosses ou hernies sur le flanc
+3471|Un pneu qui perd sans cesse de l'air ou qui a été réparé plus d'une fois
+3472|Pneus de six ans ou plus présentant un vieillissement visible (vérifiez le code de date DOT)
+3473|Vibrations que l'équilibrage ne corrige pas
+3474|Comment lire la dimension de mes pneus ?
+3475|Une dimension comme {0}R{1} signifie {2} millimètres de largeur, une hauteur de flanc égale à {3} pour cent de la largeur, une construction radiale et une jante de {4} pouces. La dimension est inscrite sur le flanc du pneu et sur une étiquette dans le montant de la portière.
+3476|Dois-je remplacer les quatre pneus ?
+3477|Pas toujours, mais les pneus d'un même essieu doivent être identiques. Certains véhicules à transmission intégrale exigent que les quatre pneus aient une profondeur de bande de roulement proche ; consultez le manuel du propriétaire.
+3478|Comment connaître l'âge de mes pneus ?
+3479|Cherchez le code DOT sur le flanc. Les quatre derniers chiffres indiquent la semaine et l'année de fabrication ; par exemple, {0} signifie la {1}e semaine de {2}.
+3480|Un clou ou une fuite lente n'oblige pas toujours à acheter un pneu neuf. Nous vérifions le dommage et vous disons s'il peut être réparé.
+3481|Localisation de la fuite
+3482|Inspection de l'intérieur et de l'extérieur du pneu pour voir s'il peut être réparé
+3483|Réparation par l'intérieur du pneu lorsque le dommage le permet
+3484|Regonflage à la bonne pression et vérification de la valve
+3485|Nouvel équilibrage si nécessaire
+3486|Réparation de crevaison au bord de la route par notre équipe mobile, là où nous pouvons vous rejoindre
+3487|Un pneu qui perd de la pression jour après jour
+3488|Un clou ou une vis planté dans la bande de roulement
+3489|Un sifflement ou un pneu à plat le matin
+3490|Le voyant TPMS s'est allumé
+3491|Vous avez roulé à plat et ne connaissez pas l'étendue des dommages
+3492|Toutes les crevaisons peuvent-elles être réparées ?
+3493|Non. En général, seules les petites perforations de la bande de roulement peuvent être réparées. Un dommage au flanc ou à l'épaule, ou un pneu qui a roulé à plat, implique généralement un remplacement. C'est le technicien qui en décide.
+3494|Une mèche suffit-elle ?
+3495|De nombreux fabricants de pneus recommandent une réparation par l'intérieur, pneu démonté de la jante, plutôt qu'une simple mèche posée de l'extérieur.
+3496|Puis-je rouler à plat pour venir chez vous ?
+3497|Évitez de le faire. Même un court trajet à plat peut détruire le pneu et rendre la réparation impossible. Montez la roue de secours ou appelez pour obtenir de l'aide.
+3498|L'équilibrage répartit le poids autour de la roue et du pneu pour que la conduite reste souple. Notre camionnette transporte une équilibreuse à grande vitesse, et l'atelier en a une aussi.
+3499|Montage de l'ensemble roue et pneu sur l'équilibreuse
+3500|Mesure des points de déséquilibre de l'ensemble
+3501|Ajout de petites masses pour l'équilibrer
+3502|Vérification du pneu et de la roue pour repérer les dommages ou le voile visibles
+3503|Mobile ou en atelier, le même procédé
+3504|Vibrations dans le volant à vitesse d'autoroute
+3505|Tremblements ressentis dans le siège ou le plancher
+3506|Usure irrégulière ou en creux des pneus
+3507|Vous avez des pneus neufs, une réparation ou une roue qui a perdu une masse
+3508|Tremblement perceptible après avoir heurté un nid-de-poule
+3509|Quelle est la différence entre l'équilibrage et l'alignement des roues ?
+3510|L'équilibrage répartit le poids autour de chaque roue et pneu. L'alignement règle les angles des roues. Ils corrigent des problèmes différents, même si les deux peuvent se manifester par des vibrations ou une usure irrégulière.

@@ -1,0 +1,643 @@
+875|Señales de problemas en la suspensión
+876|La suspensión mantiene las gomas en contacto con la carretera, sostiene el vehículo y absorbe los baches. Cuando las piezas se desgastan, el manejo y…
+877|Cómo preparar tu carro para un viaje por carretera
+878|Un poco de preparación antes de un viaje largo evita la mayoría de los problemas en la carretera. Revisa esta lista una semana antes de…
+879|Nota para el equipo del sitio
+880|Esta sección reemplaza tres secciones repetidas y {0} artículos cortos del sitio anterior con {1} artículos bien enfocados. Cada tema tiene una sola dirección.
+881|Cupones y ofertas
+882|Ofertas actuales de gomas y de servicio, escritas en texto para que puedas leerlas desde cualquier teléfono. Los miembros con cuenta gratis desbloquean todos los cupones. Los reembolsos del fabricante tienen su propia página de <a>Reembolsos de gomas</a>.
+883|Reclama una oferta
+884|Qué hay disponible
+885|Elige un grupo y reclama la oferta que quieras. Menciónala al agendar o muéstrala en tu teléfono en el mostrador.
+886|Tipo de oferta
+887|Todas las ofertas
+888|Ofertas de gomas
+889|Ofertas de servicio
+890|Solo para miembros
+891|Regístrate gratis para desbloquear nuestros cupones
+892|Crea tu cuenta gratis de Extreme Tires con tu número de celular o inicia sesión. Todos los cupones se abren en tu cuenta, listos para imprimir o mostrar en el mostrador.
+893|Regístrate o inicia sesión
+894|Ver reembolsos de gomas
+895|Mostrar oferta {0}
+896|Reembolsos del fabricante en más marcas principales de gomas: Michelin, BFGoodrich, Goodyear, Bridgestone, Firestone, Pirelli, Cooper, Toyo, Yokohama y General Tire
+897|¿Buscas reembolsos de gomas?
+898|Los reembolsos del fabricante ahora tienen su propia página: todos los reembolsos vigentes hoy, con las fechas y un enlace para reclamarlos en el sitio de la marca.
+899|Recibe nuevas ofertas por texto o correo electrónico
+900|Entérate primero de las ofertas y los reembolsos.
+901|¿Preguntas sobre una oferta?
+902|Las ofertas y los reembolsos del fabricante cambian con frecuencia. Llámanos o envíanos un texto y nuestro equipo te dirá qué ofertas aplican a tu vehículo antes de agendar.
+903|Arrendamiento con opción a compra · Financiamiento de
+904|Maneja ahora.<a/><b>Paga con el tiempo.</b>
+905|Arrendamiento con opción a compra a través de Kafene para gomas, rines y servicio en Extreme Tires. Haz tu solicitud en línea y luego agenda la instalación en nuestro taller de Sunrise o con el equipo móvil.
+906|Para qué lo puedes usar
+907|Taller o móvil
+908|Solicitar con Kafene<a>↗</a><b> (se abre en una pestaña nueva)</b>
+909|Pide una cotización primero
+911|Socio de arrendamiento con opción a compra
+912|Nosotros lo instalamos
+913|Qué cubre el financiamiento
+914|Todas las medidas, las mejores marcas
+915|Personalizados y estilo original (OE)
+916|Alineación, frenos y más
+917|Instalación móvil
+918|Vamos a donde estás
+919|Cómo hacer la solicitud
+920|Tres pasos
+921|Comienza la solicitud
+922|Usa el botón para solicitar. Abre el sitio de Kafene en una pestaña nueva, donde ingresas tus datos.
+923|Espera la decisión de Kafene
+924|Kafene decide si te aprueba y con qué criterios. El taller no toma esa decisión.
+925|Avísanos al agendar
+926|Dile al equipo que hiciste la solicitud. Te explicaremos cómo funciona con las gomas, los rines o el servicio que elegiste.
+927|Haz la solicitud en el sitio seguro de Kafene
+928|Kafene toma la decisión y fija los términos
+929|Úsalo en gomas, rines y servicio
+930|Avísanos al agendar que hiciste la solicitud
+931|Socios de arrendamiento con opción a compra
+933|Próximamente
+935|De nuestro catálogo
+936|Elige tu juego y luego haz la solicitud
+937|Planea mi compra
+938|¿De qué tamaño es el trabajo, más o menos?
+939|Desliza hasta el monto de la compra que tienes en mente. Aquí no calculamos pagos: los términos del arrendamiento con opción a compra vienen de Kafene, así que pregúntanos y te lo explicaremos.
+940|Total de la compra que planeas
+941|Para unos ${0}, pídenos un estimado mensual. Kafene fija los términos, así que te los explicaremos antes de que hagas la solicitud.
+942|Pídenos un estimado mensual
+943|El arrendamiento con opción a compra no es lo mismo que un préstamo
+944|Con un contrato de arrendamiento con opción a compra, normalmente arriendas el artículo con la opción de ser su dueño, y el total que pagas puede ser distinto del precio de etiqueta. Lee el contrato completo de Kafene antes de aceptar y pregúntanos cualquier cosa que no esté clara.
+945|Extreme Tires no indica tasas, cargos, tiempos de aprobación ni montos en este sitio. Todos los términos vienen de Kafene.
+946|<a>Comprar gomas</a>Explora medidas y marcas
+947|<a>Ver rines</a>Decenas de marcas de rines
+948|<a>Agendar servicio</a>En el taller o móvil
+949|Cuando estés listo.
+950|Haz la solicitud con Kafene, luego llama o agenda y nosotros nos encargamos del resto.
+951|Solicitar ahora<a>↗</a><b> (se abre en una pestaña nueva)</b>
+952|Preguntas sobre financiamiento
+953|¿Para qué lo puedo usar?
+954|El taller ofrece Kafene para gomas, rines y servicio. Confirma exactamente qué está cubierto con Kafene o con el equipo antes de hacer la solicitud.
+955|¿El taller fija los términos?
+956|No. Kafene fija los términos y toma la decisión. No podemos prometer la aprobación ni decirte cuánto costará un contrato.
+957|¿La solicitud afectará mi crédito?
+958|No podemos decirlo. La solicitud de Kafene y sus divulgaciones explican qué revisan, así que léelas antes de enviarla.
+959|¿Puedo pedir una cotización primero?
+960|Sí. <a>Pide una cotización</a> y confirmaremos los precios para tu vehículo; luego puedes decidir si haces la solicitud.
+961|¿Funciona para el servicio móvil?
+962|Pregúntanos. Dile al equipo al agendar que piensas usar Kafene y confirmaremos cómo funciona para tu visita.
+963|¿A quién contacto sobre mi contrato?
+964|Kafene administra tu contrato, así que comunícate con ellos para preguntas sobre pagos o tu cuenta. Para cualquier cosa sobre tus gomas o servicio, llámanos.
+965|Lo que dicen los clientes
+966|Calificaciones de sitios públicos de reseñas.
+967|Deja una reseña<a> (abre Google Maps en una pestaña nueva)</a>
+968|Resumen de calificaciones
+969|Nuestra calificación en Google
+971|Reseñas de Google
+972|Reseñas recientes
+973|Mira lo que dicen los conductores, o deja tu propia reseña, en Google.
+974|Lee y escribe en Google<a> (se abre en una pestaña nueva)</a>
+986|Lo que más mencionan los clientes
+987|Precios
+988|Rapidez
+989|Personal amable
+990|Servicio móvil
+991|Trabajo de elevación y rines
+992|Próximos pasos
+993|<a>Servicio móvil</a>Vamos a donde estás
+994|<a>Nuestros servicios</a>Alineación, frenos y más
+995|<a>Sobre el taller</a>Conoce al equipo
+996|Sobre Extreme Tires
+997|Un taller de gomas en Sunrise y un servicio móvil de gomas que va a donde estás, en Broward, Miami-Dade y Palm Beach.
+998|Extreme Tires en resumen
+999|Dos maneras de recibir servicio
+1000|{0} condados
+1001|Broward, Miami-Dade y Palm Beach
+1002|{0} marcas de gomas
+1003|Además de las marcas de rines a continuación
+1004|Fuel, XD, KMC y Mickey Thompson
+1005|Lo que hacemos
+1006|Gomas, rines y servicio
+1007|{0} marcas, desde Michelin hasta Yokohama, instaladas en el taller o con la van.
+1008|Decenas de marcas de rines, incluida la búsqueda de rines personalizados y kits de elevación.
+1009|Alineación, frenos, suspensión, TPMS, balanceo y más en el taller.
+1010|Instalación, balanceo, reparaciones y cambios de aceite donde estés.
+1011|Por qué Extreme
+1012|Un taller y una van que trabajan juntos
+1013|Taller y móvil
+1014|Ven a Sunrise, o pide que la van lleve las gomas y la balanceadora a tu casa, oficina o lugar de trabajo.
+1015|El taller alinea con equipo de Hunter Engineering (Hawkeye) para carros, camionetas y vehículos elevados.
+1016|Gente que conoces por nombre
+1017|Los clientes preguntan por Simon y AV por su nombre. Conoce al equipo a continuación.
+1018|Conoce al equipo
+1019|El equipo que te atiende
+1020|Desde el mostrador hasta la van, estas son las personas que cuidarán de tu vehículo.
+1021|Miembro del equipo: Simon
+1022|Dueño
+1023|Miembro del equipo: AV
+1024|Gerente de operaciones
+1025|Miembro del equipo: Eric
+1026|Gerente de piso
+1027|Miembro del equipo: Lajaun
+1028|Gerente del área de aceite
+1029|Miembro del equipo: Albert
+1030|Asesor de ventas y servicio
+1031|Miembro del equipo: Leshaun
+1032|Miembro del equipo: Daniel
+1033|Técnico móvil maestro
+1034|Miembro del equipo: Derby
+1035|Técnico móvil de gomas
+1036|Miembro del equipo: Kyle
+1037|Mecánico
+1038|Nuestra historia
+1039|Al servicio del sur de Florida desde {0}
+1040|Extreme Tires es un taller de gomas y servicio automotriz en {0} West Oakland Park Blvd en Sunrise, FL. Nuestro servicio móvil de gomas, Extreme Mobile Tires, lleva el trabajo de gomas a conductores en Broward, Miami-Dade y Palm Beach.
+1041|Visítanos de lun a vie de {0} AM a {1} PM y sáb de {2} AM a {3} PM, o llama al <a>({4}) {5}-{6}</a>.
+1042|<a>Visita el taller</a>Horario y cómo llegar
+1043|Leer reseñas
+1044|<a>Contáctanos</a>Llamada, texto o mensaje
+1045|Ubicación y cómo llegar
+1046|Visita el taller en Sunrise, o pide que la van vaya a donde estás en Broward, Miami-Dade y Palm Beach.
+1047|Cómo llegar<a> (abre Google Maps en una pestaña nueva)</a>
+1048|Taller de Sunrise
+1051|Horario del taller, hora del Este
+1052|Lunes
+1054|Martes
+1055|Miércoles
+1056|Jueves
+1057|Viernes
+1059|Sábado
+1060|Domingo
+1061|Cerrado
+1062|Abierto/cerrado se basa en el horario del taller (hora del Este).
+1063|Agenda una visita
+1064|Verificar ZIP
+1065|¿La van llega a tu zona?
+1066|Ingresa tu ZIP (código postal) para ver si está dentro de nuestra ruta de tres condados.
+1067|Ciudades cercanas
+1068|Mapa
+1069|Abrir en Google Maps<a> (se abre en una pestaña nueva)</a>
+1070|Área de servicio móvil
+1071|Condados y ciudades que cubrimos
+1072|Ver todas las ciudades con servicio
+1073|Contáctanos
+1074|Llama, envía un texto o un mensaje. Para precios de gomas y citas móviles, pedir una cotización es lo más rápido.
+1075|WhatsApp<a> (fuera de horario, se abre en una pestaña nueva)</a>
+1076|Visítanos
+1077|Cómo llegar y mapa
+1078|Horario (hora del Este)
+1079|Lun
+1080|Mar
+1081|Mié
+1082|Jue
+1083|Vie
+1084|Sáb
+1085|Dom
+1086|Síguenos
+1087|Facebook<a> (se abre en una pestaña nueva)</a>
+1088|Instagram<a> (se abre en una pestaña nueva)</a>
+1089|YouTube<a> (se abre en una pestaña nueva)</a>
+1090|Envíanos un mensaje
+1091|Tu mensaje se envía por correo electrónico al taller. Respondemos en horario de atención. Para algo urgente, llama al ({0}) {1}-{2}.
+1092|Tu nombre
+1093|Tema
+1094|Elige un tema
+1095|Gomas o precios
+1096|Rines o kits de elevación
+1097|Servicio o reparación
+1098|Cupones o reembolsos
+1099|Otra cosa
+1100|Mensaje
+1101|Vehículo, medida de goma, qué está pasando o tu pregunta
+1102|Llamada telefónica
+1103|Enviar mensaje
+1104|Se envía de forma segura a través de nuestra tienda Shopify. Solo usamos tus datos para responderte.
+1105|Respuestas rápidas
+1106|Antes de contactarnos
+1107|¿Cuál es su horario?
+1108|De lunes a viernes de {0} AM a {1} PM, sábado de {2} AM a {3} PM, domingo cerrado. Hora del Este.
+1109|¿Van a mi zona?
+1110|La van atiende los condados de Broward, Miami-Dade y Palm Beach. <a>Verifica tu ZIP</a> o pregúntanos.
+1111|¿Puedo llevar mis propias gomas?
+1112|Pregúntanos. Llama o envía un texto al taller antes de comprar para decirte qué podemos hacer.
+1113|¿Cuál es la manera más rápida de obtener un precio?
+1114|Envía una <a>solicitud de cotización</a> con tu vehículo y la medida de goma, o llama al taller en horario de atención.
+1115|Arcade de Extreme Tires
+1116|Juega gratis en tu teléfono o computadora. No necesitas iniciar sesión.
+1117|Jugar Drift King
+1119|Derrapa por Miami durante {0} segundos.
+1120|Jugar
+1121|Jugar Pit Stop {0}
+1123|Completa {0} toques en {1} segundos.
+1124|Jugar {0} Traffic Rush
+1126|Esquiva el tráfico en el causeway de Miami.
+1127|Jugar Tire Stack
+1129|Calcula cada caída para armar una pila más alta.
+1130|Juego de Extreme Tires
+1131|Proyectos del taller de Sunrise y de la van móvil, además de novedades escritas por el equipo de Extreme.
+1132|Sigue a @extremetires
+1134|Noticias y galería
+1135|Noticias
+1136|Filtrar la galería por categoría
+1137|Foto de cliente · Supreme Entertainment en Google
+1138|<a>Últimos reels de @extremetires</a> · toca uno para verlo en Instagram · las fotos de clientes se comparten con sus reseñas de Google
+1139|Desde el taller
+1140|Consejos para cuidar tus gomas, guías prácticas y noticias del taller del equipo de Extreme Tires.
+1141|Camioneta pickup gris con elevación moderada y gomas todo terreno, estacionada frente a un taller
+1142|{0} dic {1}
+1143|Kit de nivelación o kit de elevación: ¿cuál es el adecuado para tu camioneta?
+1144|Un kit de nivelación sube la parte delantera para que la camioneta quede nivelada. Un kit de elevación sube todo el vehículo. Así es como...
+1145|Leer artículo →
+1146|Batería de carro en el compartimiento del motor con corrosión blanca en un terminal
+1147|¿Cuánto duran las baterías de carro en Florida?
+1148|Muchas baterías de carro duran unos tres años en los climas calurosos del sur, en comparación con cinco o más en el norte. Conoce las señales de alerta,...
+1149|Disco de freno y cáliper de un carro levantado en el elevador del taller, sin la rueda
+1150|¿Por qué rechinan o raspan mis frenos? Qué significa cada ruido
+1151|Un rechinido corto por la mañana suele ser solo humedad. Un chillido constante o un sonido de raspado es una advertencia. Aquí está...
+1152|Leer el blog
+1153|Envía tu proyecto
+1154|Etiqueta <a>#extremetires</a> en Instagram y es posible que lo publiquemos. Pedimos tu permiso antes de publicar fotos de clientes.
+1155|Etiquétanos en Instagram
+1156|Foto de la galería
+1157|Foto anterior
+1158|Foto siguiente
+1159|Ver en Instagram
+1160|A dónde te llevamos el taller
+1161|Servicio móvil de gomas en los condados de Broward, Miami-Dade y Palm Beach, con el respaldo de nuestro taller de Sunrise.
+1162|Verifica tu ZIP
+1163|Ingresa tu código postal (ZIP) para ver si tu dirección está en nuestra área regular de servicio móvil.
+1165|Condado de Broward <a>{0} ciudades</a>
+1166|Condado de Palm Beach <a>{0} ciudades</a>
+1167|Condado de Miami-Dade <a>{0} ciudades</a>
+1168|¿Preguntas? Llama al <a><b>({0}) {1}-{2}</b></a>
+1169|<a>Cómo obtener ayuda.</a> Responde <b>HELP</b> a cualquier mensaje, o llama al <c>({0}) {1}-{2}</c>.
+1170|Nuestro compromiso con un sitio web que funcione para todos.
+1171|{0}. Nuestro compromiso
+1172|{0}. Estándares y meta
+1173|{0}. Lo que estamos haciendo
+1174|{0}. Problemas conocidos
+1175|{0}. ¿Necesitas ayuda o quieres reportar una barrera?
+1176|{0}. Última revisión
+1177|Fecha de vigencia: {0} de noviembre de {1} · Última revisión: {2} de noviembre de {3}
+1178|Extreme Tires quiere que todas las personas puedan encontrar información sobre gomas, rines y servicio, y pedir una cotización o una cita. Estamos trabajando para que este sitio web lo puedan usar personas con distintas capacidades y tecnologías de asistencia.
+1179|Nuestra <a>meta</a> es cumplir con las Pautas de Accesibilidad para el Contenido Web (WCAG) {0} Nivel AA. Es un objetivo hacia el que trabajamos, no una certificación.
+1180|Navegación, formularios y ventanas de diálogo que funcionan con el teclado, con enfoque visible.
+1181|Encabezados, puntos de referencia y etiquetas para lectores de pantalla.
+1182|Texto con contraste legible y tamaño ajustable, y movimiento que respeta la configuración de movimiento reducido.
+1183|Texto alternativo para las imágenes con significado.
+1184|Todavía no hemos completado una auditoría de accesibilidad independiente. Es posible que algunas páginas o funciones no cumplan del todo con nuestra meta. Si encuentras una barrera, avísanos para poder corregirla.
+1185|Llámanos al <a><b>({0}) {1}-{2}</b></a> en horario de atención (lun–vie {3} AM–{4} PM, sáb {5} AM–{6} PM, dom cerrado), escribe a <c>info@extrememobiletires.com</c> o usa la <d><e>página de contacto</e></d>. Indícanos la página y el problema que encontraste, y te ayudaremos a obtener la información o el servicio que necesitas.
+1186|Esta declaración se revisó por última vez el {0} de noviembre de {1}.
+1187|Todas las páginas del sitio en un solo lugar.
+1188|Gomas y rines
+1189|Gomas comerciales
+1190|Servicios
+1191|Servicios para autos
+1192|Asesor de gomas
+1193|Móvil y zonas
+1194|Recursos
+1195|Consejos y guías
+1196|Nosotros y ayuda
+1198|{0} enlaces
+1199|Página no encontrada
+1200|No encontramos esa página
+1201|Es posible que el enlace sea antiguo o esté mal escrito. Aquí es a donde va la mayoría.
+1202|Páginas populares
+1203|Servicios para autos
+1204|Ubicación y horario
+1205|Volver al inicio
+1206|<a>Nota de desarrollo:</a> esta página con la marca reemplaza el texto simple “Page not found” del sitio anterior, que aparecía en páginas activas.
+1207|Reportar un enlace roto
+1208|Dinos dónde encontraste el enlace y lo corregiremos.
+1209|Página o enlace que no funcionó
+1210|¿Dónde hiciste clic?
+1211|¿Qué esperabas ver? (opcional)
+1212|Reportar enlace
+1213|Responde unas preguntas para que nuestro equipo entienda lo que necesitas y te contacte.
+1214|<a>HORARIO</a>Lun–vie: {0} AM–{1} PM<b/>Sáb: {2} AM–{3} PM<c/>Dom: cerrado
+1215|Primer plano de la banda de rodamiento y el costado de una goma todo terreno
+1217|Comparte algunos detalles de tu vehículo y del servicio que necesitas para que nuestro equipo pueda darte una cotización más precisa con menos mensajes de ida y vuelta.
+1218|Elige uno o más. ¿No estás seguro? Omítelo y describe los síntomas abajo.
+1219|Instalación de gomas<a>Móvil o taller</a>
+1220|Reparación de gomas<a>Móvil o taller</a>
+1221|Balanceo de gomas<a>Móvil o taller</a>
+1222|Rotación de gomas<a>Móvil o taller</a>
+1223|Servicio de TPMS<a>Móvil o taller</a>
+1224|Cambios de aceite<a>Móvil o taller</a>
+1225|Apertura de vehículos cerrados<a>Solo móvil</a>
+1226|Arranque de batería<a>Solo móvil</a>
+1227|Reparación de frenos<a>Solo en taller</a>
+1228|Alineación<a>Solo en taller</a>
+1229|Reparación de suspensión<a>Solo en taller</a>
+1230|Servicio de rines personalizados<a>Solo en taller</a>
+1231|Kits de elevación<a>Solo en taller</a>
+1232|Reparación de A/C<a>Solo en taller</a>
+1233|Mecánica general<a>Solo en taller</a>
+1234|Reparación de rines<a>Solo en taller</a>
+1235|Pintura de cálipers<a>Solo en taller</a>
+1236|Proyectos personalizados<a>Solo en taller</a>
+1237|Luces personalizadas<a>Solo en taller</a>
+1238|Bocinas de tren<a>Solo en taller</a>
+1239|Mejoras para carritos de golf<a>Solo en taller</a>
+1240|Mantenimiento de flotas<a>Móvil o taller</a>
+1241|Servicio para tractocamiones<a>Móvil o taller</a>
+1242|Servicio para cortadoras de césped<a>Móvil o taller</a>
+1243|Servicio para minicargadores<a>Móvil o taller</a>
+1244|Ubicación o área de servicio
+1245|Ciudad, ZIP o empieza a escribir una dirección
+1246|¿Cuándo necesitas el servicio?
+1247|Elige cuándo
+1248|Hoy / lo antes posible
+1249|Esta semana
+1250|La próxima semana
+1251|Solo precios por ahora
+1252|¿Qué le pasa al vehículo?
+1253|Frenos, alineación, suspensión u otro servicio
+1254|Pedir mi cotización
+1255|Marcas de gomas que vendemos
+1256|Las {0} marcas →
+1257|Servicio móvil de gomas de Extreme Tires
+1258|Gomas, rines y servicio en nuestro taller de Sunrise o en tu puerta, en Broward, Miami-Dade y Palm Beach.
+1259|Extreme Tires en Instagram
+1260|Marcas
+1261|Consejos y guías de gomas
+1262|Conoce tus gomas
+1263|Cada cuánto debes rotar tus gomas
+1264|Cambio de aceite sintético
+1265|Agenda servicios en línea
+1266|Reparación de frenos
+1267|Apertura de vehículos cerrados
+1268|Arranque de batería
+1269|Comercial y flotas
+1270|Áreas de servicio
+1271|Todas las ciudades
+1272|Empresa
+1273|Sobre nosotros
+1275|Lun–vie {0}–{1}<a/>Sáb {2}–{3}<b/>Dom cerrado
+1276|El camión navideño y la van de servicio de Extreme Tires pasan dejando una estela de destellos festivos
+1277|Todos los servicios y áreas de servicio
+1278|Todos los servicios y ciudades
+1279|Instalación y balanceo de gomas
+1280|Reparación de gomas ponchadas
+1281|Servicio de TPMS
+1282|Cambio de aceite
+1283|Reparación de suspensión
+1284|Kits de elevación y nivelación
+1285|Reparación de A/C
+1286|Rines personalizados y reparación de rines
+1287|Luces personalizadas y bocinas de tren
+1288|Mejoras para carritos de golf
+1289|Apertura de vehículos y arranque de batería
+1290|Taller de gomas cerca de ti
+1292|Tus opciones de privacidad
+1293|Acciones rápidas
+1294|Llamadas, cotizaciones y citas
+1295|· Lun–vie {0}–{1} · Sáb {2}–{3}
+1296|Cotización gratis
+1311|{0}" · Negro
+1312|Ver detalles ›
+1314|{0}" · Cromado
+1316|{0}" · Pulido
+1319|{0}" · Negro brillante con cara maquinada
+1321|{0}" · Cepillado
+1323|{0}" · Negro brillante fresado
+1325|{0}" · Gris metálico brillante
+1404|Goma
+1406|{0}V · XL (carga extra) · Toda temporada · Garantía de {1}K millas
+1418|{0}V · XL (carga extra) · Alto rendimiento · Garantía de {1}K millas
+1419|{0}V · Toda temporada · Garantía de {1}K millas
+1420|{0}T · XL (carga extra) · Toda temporada
+1421|{0}W · XL (carga extra) · Alto rendimiento · Garantía de {1}K millas
+1422|{0}Y · XL (carga extra) · Alto rendimiento · Garantía de {1}K millas
+1423|{0}H · Toda temporada · Garantía de {1}K millas
+1424|{0}H · Toda temporada
+1425|{0}S · Toda temporada · Garantía de {1}K millas
+1426|{0}V · Toda temporada
+1427|{0}W · Alto rendimiento · Garantía de {1}K millas
+1428|{0}W · XL (carga extra) · Toda temporada · Garantía de {1}K millas
+1429|{0}T · Toda temporada · Garantía de {1}K millas
+1430|{0}H · XL (carga extra) · Toda temporada
+1449|Desplazamiento (mm)
+1526|Pulido
+1528|Negro brillante con cara maquinada
+1529|Cepillado
+1530|Negro brillante fresado
+1531|Gris metálico brillante
+1532|Gris metálico mate texturizado
+1533|Rojo candy
+1534|Negro brillante
+1535|Negro mate maquinado
+1536|Negro mate con doble tinte oscuro
+1537|Cromado con borde negro brillante
+1538|Negro brillante maquinado
+1539|Negro mate
+1540|Bronce mate
+1541|Negro mate con aro gris metálico brillante
+1544|Gomas <a>▾</a>
+1545|Servicios <a>▾</a>
+1546|Ofertas <a>▾</a>
+1547|Más <a>▾</a>
+1548|¿Preguntas sobre gomas, rines, servicio o una visita móvil? Llama o envía un texto para la respuesta más rápida, o envía un mensaje y nuestro equipo te responderá.
+1549|Enviar un mensaje
+1550|¿Cómo podemos ayudarte?
+1551|¿Necesitas un precio o una cita? <a>Pide una cotización</a> o <b>agenda en línea</b>.
+1552|Llama o envía un texto
+1553|Visita el taller
+1554|Horario
+1555|Vamos a tu casa o trabajo en Broward, Miami-Dade y Palm Beach.
+1556|Llamar ahora
+1557|Reclamar un reembolso
+1558|Compra rines por diámetro, ancho y patrón de tornillos, con existencias y precios en vivo de nuestro distribuidor. Nuestro equipo verifica el patrón de tornillos, el desplazamiento y el espacio libre, y luego monta, balancea e instala en nuestro taller de Sunrise.
+1563|Paquetes de rines y gomas
+1564|Encuentra tus gomas: compra todas las gomas para camionetas y SUV
+1565|Desplazamiento (offset)
+1566|Espacio libre
+1567|Espacio para los cálipers de freno, las piezas de la suspensión y los guardafangos con el volante girado al máximo y la suspensión en todo su recorrido, sobre todo con gomas más anchas o un kit de elevación.
+1568|Diámetro del centro y carga
+1569|Una guía general, no una garantía para ningún rin en particular.
+1575|Busca en el buscador de arriba para ver el catálogo completo en vivo, o pregúntanos por cualquier rin que no veas.
+1576|Preguntas sobre rines
+1577|¿Los precios y las existencias de rines son en vivo?
+1578|Los precios y las existencias del buscador de rines vienen de nuestro distribuidor y pueden cambiar. Algunos rines indican que debes llamar para saber el precio. Nuestro equipo confirma contigo el precio final y la compatibilidad antes de ordenar nada.
+1579|Hay financiamiento de arrendamiento con opción a compra a través de Kafene. El proveedor fija los términos, así que pregúntanos al agendar.
+1580|Los rines y las gomas más grandes suelen ir con un kit de elevación o nivelación. Podemos planear ambos juntos. Llama al <a>({0}) {1}-{2}</a>.
+1585|Cómo funciona la compra de gomas aquí
+1586|{0}. Encuentra tu medida
+1587|Busca por la medida que aparece en el costado de tu goma. Cada resultado muestra la medida, la marca y las existencias actuales.
+1588|{0}. Ordena en línea
+1589|Agrega un juego a tu carrito y paga en línea, o pídenos una cotización. La página de pago muestra el total completo antes de pagar.
+1590|{0}. Instalación a tu manera
+1591|Ven al taller de Sunrise o pide que nuestra van móvil las instale en tu casa o trabajo.
+1592|Mejora tus rines: compra todos los rines para carros, camionetas y SUV
+1593|Marcas de gomas que instalamos
+1594|¿No ves tu marca? Pregúntanos. <a>Ver cupones y reembolsos del fabricante vigentes</a>.
+1595|Preguntas sobre gomas
+1596|¿Cómo encuentro la medida de mis gomas?
+1597|Mira el costado de la goma que tienes ahora. Verás un código como {0}R{1}: {2} es el ancho en milímetros, {3} es la altura del costado como porcentaje del ancho y {4} es el diámetro del rin en pulgadas.
+1598|¿Cómo obtengo el precio de una goma?
+1599|Elige tu medida para ver las gomas en existencia con nuestro distribuidor y sus precios. Agrégalas al carrito y la página de pago mostrará el total completo antes de pagar, o pide una cotización. Nuestro equipo confirma la compatibilidad antes de instalar.
+1600|¿Pueden instalar las gomas en mi casa o trabajo?
+1601|Sí. Nuestra van móvil instala gomas en tu casa u oficina en los condados de Broward, Miami-Dade y Palm Beach, o puedes venir a nuestro taller en {0} West Oakland Park Blvd en Sunrise.
+1602|¿Tienen cupones de gomas o reembolsos del fabricante?
+1603|Sí. Consulta nuestra página de cupones para ver las ofertas de gomas y los reembolsos del fabricante vigentes. Los programas de reembolso cambian con frecuencia, así que pregunta a nuestro equipo cuáles aplican a las gomas que elijas.
+1604|¿Quieres que elijamos por ti?
+1605|Dinos cómo manejas y cuánto quieres gastar, y te recomendaremos un juego. Llama al <a>({0}) {1}-{2}</a>.
+1629|Nombre completo
+1639|Sitio web
+1652|Hankook Season of Savings: recibe hasta ${0} con un juego de {1} gomas Dynapro o Weatherflex elegibles, del {2} de noviembre al {3} de diciembre de {4}
+1660|Reembolso Dunlop de ${0} con un juego de {1} gomas Dunlop que califiquen
+1665|Reembolso Continental de ${0} con un juego de {1} gomas SecureContact AW
+1672|Reembolso Continental anterior de ${0} con un juego de {1} gomas que califiquen, compradas del {2} de noviembre al {3} de diciembre de {4}
+1677|Encuentra tus gomas: compra todas las gomas de alto rendimiento para carros
+1690|Lun-vie {0}-{1} · Sáb {2}-{3}
+1691|· Dom cerrado
+1692|Vista previa con datos de ejemplo. No hay información real de clientes.
+1693|Idioma
+1694|Cuenta
+1695|Iniciar sesión
+1696|Consulta tus órdenes de trabajo, recibos, vehículos y recompensas.
+1697|Continuar
+1698|o
+1699|¿Eres nuevo aquí?
+1700|Crear una cuenta
+1701|¿No tienes celular? Usar mi correo
+1702|Lo que recibes con tu cuenta
+1703|Gratis para los clientes de Extreme Tires. Usa el mismo número de celular que nos das en el mostrador.
+1704|Órdenes de trabajo abiertas
+1705|Mira qué incluye tu orden de trabajo mientras tu vehículo está con nosotros.
+1706|Paga en línea
+1707|Paga una orden de trabajo abierta con tarjeta desde tu teléfono, sin hacer fila en el mostrador.
+1708|Recibos e historial de visitas
+1709|Todas tus visitas en un solo lugar. Descarga cualquier recibo en PDF.
+1710|Tus vehículos
+1711|Guarda tus vehículos, mira qué servicio les toca y compra gomas que les queden.
+1712|Recompensas
+1713|Gana puntos en cada visita y úsalos en una orden de trabajo futura.
+1714|Todos los cupones vigentes de Extreme Tires en un solo lugar. Muéstralos en el mostrador o agenda con ellos.
+1715|Agenda tu próxima visita
+1716|Elige un día para el taller o nuestro servicio móvil, directamente desde tu cuenta.
+1717|Seguimiento del trabajo en vivo
+1718|Sigue tu vehículo o a tu técnico en vivo desde el enlace que te enviamos por texto.
+1719|Mira cómo funciona el seguimiento en vivo
+1720|Juega mientras esperas
+1721|Cuatro juegos gratis: Drift King, Pit Stop {0}, {1} Traffic Rush y Tire Stack.
+1722|Jugar
+1724|Gracias. Tu pago se procesó.
+1725|Tenemos tu pedido y nuestro equipo te llamará o te enviará un texto para confirmar la hora de instalación. Ten tu teléfono a mano.
+1726|¿Preguntas? Llama o envía un texto a Extreme Tires al <a>({0}) {1}-{2}</a>.
+1733|Empleos
+1734|Empleos en Extreme Tires
+1735|Buscamos técnicos que se enorgullezcan de su trabajo. Únete a nuestro taller en Sunrise y a nuestro equipo móvil de gomas que atiende Broward, Miami-Dade y Palm Beach. Haz tu solicitud en unos {0} minutos.
+1736|Solicitar ahora
+1737|Puestos disponibles
+1738|Técnico mecánico
+1739|Frenos, suspensión, A/C, kits de elevación y reparación general en carros y camionetas.
+1740|Técnico de alineación
+1741|Alineaciones, revisiones de dirección y suspensión, e instalación de gomas.
+1742|Técnico de cambio de aceite
+1743|Cambios de aceite, servicio de fluidos y filtros, e inspecciones rápidas en el taller.
+1744|Técnico móvil
+1745|Instalación, reparación y cambio de gomas en la casa o el trabajo del cliente desde nuestros camiones de servicio.
+1746|<a>Taller con movimiento</a>Trabajo constante en nuestro taller de Sunrise y en la calle por todo el sur de Florida.
+1747|<a>Aprende y crece</a>Capacitamos a los técnicos nuevos en nuestro equipo y nuestra forma de trabajar.
+1748|<a>Buen equipo</a>Un grupo que trabaja duro, atiende bien a los clientes y se apoya entre sí.
+1749|Puesto <a>*</a>
+1750|Años de experiencia
+1751|Elige
+1752|Nuevo / sin experiencia
+1753|De {0} a {1} años
+1754|{0}+ años
+1755|¿Cuándo puedes empezar?
+1756|De inmediato
+1757|En {0} semanas o menos
+1758|En un mes o menos
+1759|Aún no lo sé
+1760|Tu experiencia
+1761|(dónde trabajaste, qué hacías, certificaciones)
+1762|Disponibilidad <a>(elige todas las que apliquen)</a>
+1763|Tiempo completo
+1764|Medio tiempo
+1765|Entre semana
+1766|Sábados
+1767|¿Tienes una licencia de conducir válida?
+1768|Sí
+1770|Sube tu currículum <a>(opcional)</a>
+1771|PDF, Word o una foto. Hasta {0} MB.
+1772|¿No tienes currículum? No hay problema. Solo completa tu experiencia arriba.
+1773|¿Algo más que debamos saber?
+1774|Enviar solicitud
+1775|Solo usamos tu información para revisar tu solicitud y contactarte sobre este empleo. No incluyas tu número de Seguro Social, fecha de nacimiento ni datos bancarios. Extreme Tires es un empleador que ofrece igualdad de oportunidades. No discriminamos por raza, color, religión, sexo, origen nacional, edad, discapacidad, condición de veterano ni ninguna otra condición protegida.
+1799|La foto de identificación que elegiste
+1828|¿Cuál es la medida de mis gomas?
+1829|Ir al formulario de cotización
+1830|Pide una cotización
+1842|Tipo de cotización
+1843|Kits de elevación
+1893|A/C, TPMS o mecánica general
+1894|Rines personalizados, reparación de rines o pintura de cálipers
+1895|Kits de elevación, proyectos personalizados, luces, bocinas o carritos de golf
+1896|Servicio para flotas, tractocamiones, cortadoras de césped o minicargadores
+1897|Apertura de vehículo cerrado o arranque de batería
+1952|Cambios de aceite móviles
+1960|Agendar en línea
+1963|Servicio móvil de gomas en Broward, Miami-Dade y Palm Beach
+1964|Hay días en que simplemente no puedes perder la mañana en una sala de espera. Extreme Tires te lleva el taller de gomas: nuestro equipo móvil va a tu casa, al estacionamiento de tu oficina o al patio de tu flota y hace el trabajo de gomas en el lugar. Trabajamos con gomas en el sur de Florida desde {0}, y el servicio móvil opera desde nuestro taller de Sunrise en {1} West Oakland Park Blvd.
+1965|Extreme Tires · {0} West Oakland Park Blvd, Sunrise, FL {1} · Lun–vie {2} AM–{3} PM · Sáb {4} AM–{5} PM · Dom cerrado
+1966|Lo que nuestro equipo móvil puede hacer donde estás
+1967|El servicio móvil cubre los trabajos que te mantienen en marcha:
+1968|<a>Instalación y reemplazo de gomas</a> — gomas nuevas montadas y balanceadas donde estacionaste.
+1969|<a>Reparación de gomas ponchadas</a> cuando el daño se puede reparar.
+1970|Rotación de gomas
+1971|<a>Servicio de TPMS</a> para esa luz de presión de las gomas que no se apaga.
+1972|Apertura de vehículos cerrados y arranque de batería
+1973|Algunos trabajos necesitan un elevador, un puesto de trabajo y equipo de taller, así que se hacen en el taller: la <a>alineación</a> con nuestro equipo de Hunter Engineering y la <b>reparación de frenos</b>.
+1974|Cargo por viaje según el condado
+1975|Las visitas móviles tienen un cargo fijo por viaje según a dónde vamos:
+1976|Condado de Broward:
+1977|Condado de Miami-Dade:
+1978|Condado de Palm Beach:
+1979|Las gomas y la mano de obra se cotizan por separado para tu vehículo. Dinos el año, la marca, el modelo y la medida de goma (está impresa en el costado — mira <a>cómo leer las marcas de una goma</a>) y te enviaremos una cotización.
+1980|Compra gomas en línea, instálalas en tu puerta
+1981|Puedes ver gomas en nuestro <a>buscador de gomas</a> o mejorar el aspecto de tu vehículo con <b>rines</b> nuevos, y luego elegir la instalación móvil. Compra un juego de cuatro gomas con nosotros y las rotaciones son gratis durante la vida útil de esas gomas, algo importante en el sur de Florida, donde el calor y las muchas millas de autopista desgastan las gomas de manera desigual.
+1982|Por qué los conductores y las flotas usan el servicio móvil
+1983|Si vas al trabajo a diario, te ponen las gomas nuevas mientras estás en tu escritorio. Si tienes hijos, no tienes que llevarlos a una sala de espera. Si tienes un negocio, tus vans y camiones siguen en la ruta en lugar de esperar en fila. También atendemos <a>vehículos comerciales y flotas</a> en los tres condados. Las reseñas de nuestros clientes en Google lo dicen mejor que nadie, y trabajamos para merecerlas en cada visita.
+1984|Los militares y el personal de primera respuesta reciben ${0} de descuento en un servicio de ${1} o más (<a>desbloquéalo con Hero Pass</a>).
+1985|Preguntas frecuentes
+1986|¿Qué áreas cubre su servicio móvil?
+1987|Los condados de Broward, Miami-Dade y Palm Beach. El cargo por viaje es de ${0} en Broward y de ${1} en Miami-Dade y Palm Beach.
+1988|¿Pueden hacer una alineación o los frenos en mi casa?
+1989|No. La alineación y la reparación de frenos se hacen solo en nuestro taller de Sunrise, donde tenemos el elevador y el equipo de alineación de Hunter Engineering.
+1990|¿Cómo obtengo un precio?
+1991|Agenda en línea o llama al ({0}) {1}-{2} con los datos de tu vehículo y la medida de goma, y te cotizaremos las gomas, la mano de obra y el cargo por viaje.
+1992|¿Tengo que estar presente?
+1993|Cuéntanos sobre tu ubicación al agendar y confirmaremos los detalles contigo antes de la visita.
+1994|Relacionado:
+1995|Instalación y balanceo de gomas
+1996|Reparación de gomas ponchadas
+1997|Ayuda en carretera: apertura de vehículos y arranque de batería
+1998|Servicio comercial y de flotas
+1999|Áreas que atendemos:
+2003|Instalación y balanceo de gomas
+2004|Una buena goma solo rinde tan bien como su instalación. En Extreme Tires montamos, balanceamos y ajustamos la presión de cada goma nueva, ya sea que vengas a nuestro taller de Sunrise o que nuestro equipo móvil vaya a donde estés en los condados de Broward, Miami-Dade o Palm Beach.
+2005|Qué incluye una instalación correcta
+2006|Instalar gomas es más que cambiar una por otra. Nuestros técnicos:
+2007|Desmontan la goma vieja e inspeccionan el rin y el asiento del talón.
+2008|Montan la goma nueva y balancean cada rueda para que gire con suavidad a velocidad de autopista.
+2009|Revisan los sensores de presión de las gomas para que la luz del TPMS funcione bien — mira <a>servicio de TPMS</a>.
+2010|Ajustan la presión a la especificación de tu vehículo y aprietan las tuercas con el torque correcto.
+2011|Una goma desbalanceada se nota como una vibración en el volante o el asiento, normalmente entre {0} y {1} mph en la I-{2} o el Turnpike. El balanceo lo corrige y ayuda a que la banda de rodamiento se desgaste de manera uniforme.
+2012|Primero encuentra la goma correcta
+2013|¿No sabes qué comprar? Usa nuestro <a>buscador de gomas</a> para buscar por vehículo o medida, o lee <b>Conoce tus gomas</b> para entender los diseños de la banda de rodamiento y las clasificaciones. En el sur de Florida, el agarre en mojado importa: los aguaceros de la tarde y el agua acumulada en las autopistas son parte del manejo diario casi todo el año. Con gusto hablamos de las opciones antes de que elijas.
+2014|En el taller o en tu puerta
+2015|Pasa por el taller en {0} West Oakland Park Blvd en Sunrise, de lunes a viernes de {1} AM a {2} PM y sábado de {3} AM a {4} PM, o agenda el <a>servicio móvil de gomas</a> e instalaremos las gomas donde estés. Cargo por viaje móvil: ${5} en Broward, ${6} en Miami-Dade y Palm Beach.
+2016|Si tus gomas nuevas van en un vehículo que se va hacia un lado o que desgastó de manera desigual el juego anterior, combina la instalación con una <a>alineación</a> en el taller. Eso protege la inversión que acabas de hacer.
+2017|Rotaciones gratis con un juego de cuatro
+2018|Compra cuatro gomas en Extreme Tires y las <a>rotaciones de gomas</a> son gratis durante la vida útil de esas gomas. ¿También vas a cambiar los rines? Mira nuestros <b>rines</b> y montaremos y balancearemos el paquete completo.
+2019|¿Balancean todas las gomas que instalan?
+2020|Sí. Cada goma nueva que montamos se balancea y se ajusta a la presión especificada para tu vehículo.
+2021|¿Pueden instalar gomas en mi casa o trabajo?
+2022|Sí. La instalación móvil de gomas está disponible en Broward (cargo por viaje de ${0}), Miami-Dade (${1}) y Palm Beach (${2}).
+2023|¿Cuánto cuesta la instalación?
+2024|Depende de la goma y del vehículo. Agenda en línea o llama al ({0}) {1}-{2} y te enviaremos una cotización.
+2025|¿Recibo algo adicional al comprar cuatro gomas?
+2026|Sí. Compra cuatro gomas con nosotros y las rotaciones son gratis durante la vida útil de esas gomas.
+2027|Un clavo de una zona de construcción, un tornillo recogido en un estacionamiento, una fuga lenta que te obliga a echarle aire cada semana: las gomas ponchadas son parte de manejar en el sur de Florida, donde parece haber obras nuevas en todas las vías principales. Extreme Tires repara gomas ponchadas en nuestro taller de Sunrise y con nuestro servicio móvil en Broward, Miami-Dade y Palm Beach.
+2028|¿Reparar o reemplazar? Revisamos antes de arreglar
+2029|No todos los pinchazos se deben parchar. Nuestros técnicos quitan la goma del rin y la revisan por dentro, porque una goma con la que se manejó desinflada puede tener daños que no se ven desde afuera. En general, un pinchazo pequeño en la banda de rodamiento a menudo se puede reparar; los daños en el costado o el hombro, los cortes grandes o una goma que rodó desinflada normalmente requieren reemplazo. Te mostraremos lo que encontramos y te explicaremos tus opciones antes de hacer cualquier trabajo.

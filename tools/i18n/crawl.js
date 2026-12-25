@@ -1,0 +1,16 @@
+const {chromium}=require('playwright');const fs=require('fs');
+const eng=fs.readFileSync(__dirname+'/et-i18n.js','utf8');
+const views='home,about,accessibility,advisor,brands,cities,commercial,contact,coupons,financing,gallery,locations,mobile,notfound,quote,reviews,schedule,services,sitemap,tips,start,tires,wheels'.split(',');
+const pages='contact,wheels,tires,checkout,rebates,my-account,order-received,careers,hero-pass,tire-size,go,mobile-tire-shop,tire-installation,flat-tire-repair,tire-rotation,tpms-service,wheel-alignment,brake-repair,oil-change,suspension-repair,lift-kits,ac-repair,custom-wheels-rim-repair,custom-lighting-train-horns,golf-cart-upgrades,commercial-fleet,roadside-assistance,tires-sunrise-fl,tires-fort-lauderdale-fl,tires-plantation-fl,tires-davie-fl,tires-weston-fl,tires-tamarac-fl,tires-lauderhill-fl,tires-coral-springs-fl,tires-pembroke-pines-fl,tires-miramar-fl,tires-hollywood-fl,tires-pompano-beach-fl,tires-miami-fl,tires-boca-raton-fl,tires-broward-county,tires-miami-dade-county,tires-palm-beach-county,oil-change-online,wheel-alignment-online,tire-rotation-online,mount-and-balance-online,flat-tire-repair-online,tpms-calibration-online,check-engine-diagnostic-online,brake-pads,book-services-online'.split(',');
+const lang=process.argv[2]||'en';
+(async()=>{const b=await chromium.launch();const out={};
+ const urls=[['home','/']].concat(views.map(v=>['#'+v,'/#'+v]),pages.map(p=>[p,'/pages/'+p]),[['cart','/cart'],['search','/search?q=tires'],['blog','/blogs/news'],['404','/pages/nope-nope']]);
+ const queue=urls.slice();
+ const work=async()=>{const ctx=await b.newContext({viewport:{width:1300,height:900},locale:'en-US'});
+  await ctx.addInitScript(l=>{localStorage.setItem('et_lang',JSON.stringify(l))},lang);
+  await ctx.route(/googletagmanager|google-analytics|omnisend|giveaway|facebook|doubleclick|monorail|\.(mp4|webm|woff2?)(\?|$)/,r=>r.abort());
+  while(queue.length){const [n,u]=queue.shift();const p=await ctx.newPage();try{await p.goto('https://extremetires.com'+u,{waitUntil:'domcontentloaded',timeout:45000});await p.waitForTimeout(3500);await p.evaluate(eng);
+   const m=await p.evaluate(async()=>{ETI18n.collect();for(let y=0;y<9000;y+=1500){scrollTo(0,y);await new Promise(r=>setTimeout(r,150))}await new Promise(r=>setTimeout(r,800));return ETI18n.misses()});
+   let c=0;for(const k in m)if(!out[k]){out[k]={ex:m[k],p:n};c++}console.log(n,Object.keys(m).length,'new',c)}catch(e){console.log('ERR',n,e.message.slice(0,120))}await p.close()}};
+ await Promise.all(Array.from({length:7},work));await b.close();
+ fs.writeFileSync(__dirname+'/keys-'+lang+'.json',JSON.stringify(out,null,1));const ks=Object.keys(out);console.log('TOTAL',ks.length,ks.join('').length)})();

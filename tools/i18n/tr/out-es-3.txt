@@ -1,0 +1,290 @@
+2030|Las pérdidas lentas de aire también tienen su causa
+2031|No toda pérdida de aire viene de un clavo. Una pérdida lenta puede venir de corrosión en el asiento del rin donde sella la goma, de una válvula con fuga o de un <a>sensor TPMS</a> dañado. Si la luz de presión de las gomas sigue apareciendo, buscaremos el origen en vez de solo echar aire. Los rines doblados o dañados por un bordillo también pueden perder aire: pregunta por la <b>reparación de rines</b>.
+2032|¿No puedes mover el carro?
+2033|Si el carro está en la entrada de tu casa o en el estacionamiento de tu oficina con una goma ponchada, nuestro <a>equipo móvil</a> puede ir a donde estás. La reparación de gomas es uno de los servicios que hacemos a domicilio. Cargo por viaje del servicio móvil: ${0} en Broward, ${1} en Miami-Dade y Palm Beach. ¿También necesitas pasar corriente o dejaste las llaves adentro? Mira la <b>asistencia en carretera</b>.
+2034|Por favor, no manejes con una goma ponchada para llegar al taller: unas pocas cuadras con la goma vacía pueden convertir una reparación sencilla en un reemplazo, y también pueden dañar el rin.
+2035|Cuando ya toca una goma nueva
+2036|Si la goma no se puede reparar de forma segura, te ayudamos a elegir un reemplazo de nuestra <a>selección de gomas</a> y nos encargamos de la <b>instalación y el balanceo</b>. En la mayoría de los vehículos conviene cambiar las gomas en pares en el mismo eje, y algunos vehículos con tracción en las cuatro ruedas son sensibles a las diferencias de profundidad del dibujo. Te diremos qué aplica al tuyo.
+2037|¿Se puede reparar cualquier goma ponchada?
+2038|No. Las gomas con daño en el costado, con cortes grandes o que rodaron sin aire normalmente hay que reemplazarlas. Inspeccionamos la goma antes de recomendar una reparación.
+2039|¿Reparan gomas ponchadas donde yo esté?
+2040|Sí. La reparación de gomas es parte de nuestro servicio móvil en los condados de Broward, Miami-Dade y Palm Beach.
+2041|¿Cuánto cuesta reparar una goma ponchada?
+2042|Llama al ({0}) {1}-{2} o agenda en línea para recibir una cotización; la confirmaremos después de ver la goma.
+2043|Tus gomas no se gastan al mismo ritmo. En la mayoría de los carros, las gomas delanteras cargan el peso del motor y hacen la mayor parte del trabajo al girar y frenar; en las camionetas de tracción trasera, las gomas de atrás reciben la potencia. La rotación mueve cada goma a una nueva posición para que el juego se gaste parejo y dure más. Extreme Tires rota gomas en nuestro taller de Sunrise y con nuestro servicio móvil en Broward, Miami-Dade y Palm Beach.
+2044|Rotaciones gratis durante toda la vida de tus gomas
+2045|Compra un juego de cuatro gomas en Extreme Tires y las rotaciones son gratis durante toda la vida de esas gomas. Es nuestra manera de ayudarte a aprovechar cada milla que pagaste. Para empezar, usa el <a>buscador de gomas</a>.
+2046|Por qué importa la rotación en las calles del sur de Florida
+2047|Manejar por aquí castiga las gomas de maneras específicas: pavimento caliente gran parte del año, tramos largos y rectos en la I-{0}, la I-{1} y el Turnpike, y luego giros cerrados en estacionamientos y rampas de peaje. Esa combinación suele gastar más rápido los hombros de las gomas delanteras. La rotación regular reparte ese desgaste entre las cuatro. El manual del propietario indica el intervalo que recomienda el fabricante de tu vehículo; muchos conductores la hacen coincidir con cada cambio de aceite. Podemos hacer las dos cosas en una sola visita: mira <a>cambio de aceite</a>.
+2048|Qué revisamos durante una rotación
+2049|Una rotación es un buen momento para revisar las gomas de cerca. Miramos la profundidad del dibujo y los patrones de desgaste, y ajustamos la presión. El desgaste disparejo puede ser señal de un problema de alineación; si lo vemos, te lo diremos y te recomendaremos una <a>alineación</a> en el taller. Si una goma está perdiendo aire, revisaremos si tiene un pinchazo (<b>reparación de gomas ponchadas</b>) o un problema con el sensor (<c>servicio de TPMS</c>).
+2050|En el taller o donde estés
+2051|La rotación es uno de los servicios que nuestro <a>equipo móvil</a> hace a domicilio. Cargo por viaje del servicio móvil: ${0} en Broward, ${1} en Miami-Dade y Palm Beach. También puedes venir al taller en {2} West Oakland Park Blvd, en Sunrise, durante el horario de atención.
+2052|¿De verdad son gratis las rotaciones si les compro las gomas?
+2053|Sí. Compra cuatro gomas en Extreme Tires y las rotaciones son gratis durante toda la vida de esas gomas.
+2054|¿Cada cuánto debo rotar mis gomas?
+2055|Sigue el intervalo del manual del propietario. Muchos conductores las rotan con cada cambio de aceite.
+2056|¿Pueden rotar mis gomas en mi casa?
+2057|Sí. La rotación de gomas es parte de nuestro servicio móvil en Broward, Miami-Dade y Palm Beach.
+2058|Cambio de aceite
+2059|Servicio de TPMS: diagnóstico de la luz de presión de las gomas y reemplazo de sensores
+2060|El sistema de monitoreo de presión de las gomas (TPMS) vigila el aire de cada goma y enciende una luz en el tablero cuando algo no está bien. A veces esa luz significa que una goma realmente está baja; otras veces, que falló un sensor. Extreme Tires determina cuál es el caso y lo arregla en nuestro taller de Sunrise o con nuestro servicio móvil.
+2061|¿Luz fija o intermitente?
+2062|En la mayoría de los vehículos, una luz TPMS <a>fija</a> significa que una o más gomas están por debajo de la presión recomendada. Revisa las gomas y échales aire hasta la presión que indica la etiqueta del interior de la puerta del conductor. Una luz que <b>parpadea</b> alrededor de un minuto y luego se queda encendida suele indicar un problema del sistema, como un sensor con la batería agotada, un sensor dañado o un sensor que el carro no reconoce. El manual del propietario explica cómo funciona exactamente en tu vehículo.
+2063|Consejo para el sur de Florida: la presión de las gomas cambia con la temperatura. Una mañana fresca después de un frente frío puede encender la luz, y es posible que se apague cuando las gomas se calienten. Si sigue apareciendo, haz que la revisen.
+2064|Qué incluye nuestro servicio de TPMS
+2065|Escanear cada sensor para ver cuáles responden y qué informan.
+2066|Encontrar pérdidas reales de aire (pinchazos, válvulas con fuga, fugas por el talón) y pasarte a <a>reparación de gomas ponchadas</a> si hace falta.
+2067|Reemplazar sensores dañados y componentes de las válvulas.
+2068|Hacer el reaprendizaje para que tu vehículo reconozca los sensores en sus posiciones.
+2069|Te cotizamos las piezas para tu vehículo específico antes de reemplazar nada.
+2070|Gomas nuevas, rines nuevos y TPMS
+2071|Los sensores TPMS van dentro del rin, así que entran en juego cada vez que se cambian las gomas. Los revisamos en cada <a>instalación de gomas</a>. Si vas a cambiar a un nuevo juego de <b>rines</b> o a <c>rines personalizados</c>, hay que pasar los sensores o agregar otros para que el sistema siga funcionando; lo planificamos contigo.
+2072|En el taller o donde estés
+2073|El servicio de TPMS es uno de los trabajos que nuestro <a>equipo móvil</a> hace a domicilio en Broward (cargo por viaje de ${0}), Miami-Dade (${1}) y Palm Beach (${2}). También puedes pasar por el taller en {3} West Oakland Park Blvd, Sunrise.
+2074|¿Es seguro manejar con la luz TPMS encendida?
+2075|Revisa la presión de las gomas en cuanto puedas hacerlo de forma segura. Si una goma está baja, échale aire o haz que la inspeccionen. Si la presión está bien y la luz sigue encendida, haz revisar el sistema.
+2076|¿Reemplazan sensores TPMS en mi casa?
+2077|Sí. El servicio de TPMS está disponible con nuestro equipo móvil en Broward, Miami-Dade y Palm Beach.
+2078|¿Cuánto cuesta un sensor TPMS?
+2079|Depende de tu vehículo. Agenda en línea o llama al ({0}) {1}-{2} para recibir una cotización.
+2080|Rines personalizados y reparación de rines
+2081|Alineación en Sunrise, FL
+2082|Si tu carro se va hacia un lado, el volante queda torcido en una calle recta o las gomas se gastan por un borde, es probable que la alineación esté mal. Extreme Tires hace alineaciones en nuestro taller de Sunrise con equipo Hunter Engineering. La alineación se hace solo en el taller: requiere una rampa de alineación nivelada y equipo de medición de precisión que no puede viajar en una van.
+2083|Señales de que necesitas una alineación
+2084|El vehículo se va a la izquierda o a la derecha cuando sueltas el volante en una calle plana.
+2085|El volante no queda centrado cuando manejas derecho.
+2086|El borde interior o exterior de una goma se gasta más rápido que el resto.
+2087|Hace poco golpeaste fuerte un bache o un bordillo, o te cambiaron piezas de la suspensión o la dirección.
+2088|Acabas de comprar gomas nuevas y quieres que se gasten parejo desde el primer día.
+2089|Las zonas de construcción, los desvíos de carril y algún bache profundo después de lluvias fuertes hacen que las calles del sur de Florida castiguen la alineación más de lo que parece.
+2090|Cómo hacemos la alineación
+2091|Nuestro técnico coloca objetivos de medición en cada rueda y el sistema Hunter Engineering mide los ángulos (camber, caster y toe) y los compara con las especificaciones del fabricante de tu vehículo. Ajustamos lo que está fuera de rango y te mostramos las lecturas de antes y después. Si algo está doblado o gastado y no se puede ajustar a la especificación, te diremos lo que encontramos; las piezas gastadas de la dirección o la suspensión se atienden en <a>reparación de suspensión</a>.
+2092|Camionetas elevadas y niveladas
+2093|Subir o bajar un vehículo cambia su geometría. Si vas a instalar un <a>kit de elevación o de nivelación</a>, la alineación posterior es parte de hacer bien el trabajo. Podemos hacer las dos cosas en el taller para que salgas manejando derecho.
+2094|La mala alineación gasta las gomas rápido y de forma dispareja. Combinar una alineación con <a>gomas nuevas</a> protege esa compra, y nuestras <b>rotaciones</b> gratis durante toda la vida de las gomas, con cualquier juego de cuatro, ayudan a mantener el desgaste parejo después. Compra gomas en nuestro <c>buscador de gomas</c>.
+2095|Visítanos en {0} West Oakland Park Blvd, Sunrise, de lunes a viernes de {1} AM a {2} PM y los sábados de {3} AM a {4} PM.
+2096|¿Pueden hacer una alineación en mi casa?
+2097|No. La alineación se hace solo en nuestro taller de Sunrise, con equipo Hunter Engineering.
+2098|¿Necesito una alineación con gomas nuevas?
+2099|Es buena idea si tus gomas viejas muestran desgaste disparejo, el vehículo se va hacia un lado o ha pasado tiempo desde la última alineación.
+2100|¿Cuánto cuesta una alineación?
+2101|Agenda en línea o llama al ({0}) {1}-{2} y te la cotizamos para tu vehículo.
+2102|Kits de elevación y nivelación
+2103|Reparación de frenos en Sunrise, FL
+2104|El tráfico de frenar y arrancar en Oakland Park Blvd, University Drive y cada hora pico en la I-{0} pone a trabajar los frenos en el sur de Florida. Cuando los tuyos empiecen a hacer ruido o se sientan diferentes, trae el vehículo a Extreme Tires en Sunrise. La reparación de frenos se hace solo en el taller: con el vehículo en el elevador y sin las ruedas, donde nuestros técnicos pueden ver y medir todo.
+2105|Señales de alerta que debes tomar en serio
+2106|<a>Chirrido</a> al frenar: muchas pastillas tienen un indicador de desgaste que chirría cuando se están gastando.
+2107|<a>Ruido de roce metálico</a>: a menudo es metal contra metal, lo que puede dañar los discos rápidamente.
+2108|<a>Vibración o pulsación</a> en el pedal o el volante al frenar.
+2109|<a>Pedal blando o bajo</a>, o el vehículo se va hacia un lado al frenar.
+2110|Una luz de advertencia de frenos en el tablero.
+2111|Un pedal blando o una luz de advertencia de frenos requiere atención de inmediato. Si no sabes si es seguro manejar el vehículo, llámanos al ({0}) {1}-{2}.
+2112|Qué se revisa en una inspección de frenos
+2113|Quitamos las ruedas y revisamos el grosor de las pastillas, el estado de los discos, los calipers, las mangueras y el líquido de frenos. Luego te explicamos lo que encontramos, qué necesita atención ahora y qué puede esperar, y te damos una cotización antes de hacer cualquier trabajo. Sin sorpresas.
+2114|Los frenos y las gomas trabajan juntos: los frenos detienen la rueda, pero son las gomas las que se agarran al pavimento. Las gomas gastadas alargan la distancia de frenado, sobre todo en calles mojadas durante las tormentas de verano. Mientras tu vehículo está en el taller por los frenos, también revisaremos el dibujo de las gomas. Si necesitas gomas nuevas, mira el <a>buscador de gomas</a> y hacemos la <b>instalación</b> en la misma visita. Si el vehículo se va hacia un lado al frenar, también puede ser un problema de <c>suspensión</c> o de <d>alineación</d>, que podemos revisar en el taller.
+2115|Visita el taller de Sunrise
+2116|Extreme Tires está en {0} West Oakland Park Blvd, Sunrise, FL {1}. Horario: lunes a viernes de {2} AM a {3} PM, sábados de {4} AM a {5} PM. Nuestro equipo móvil hace servicios de gomas, cambios de aceite y asistencia en carretera, pero los frenos se hacen aquí en el taller. ¿Estás pensando en <a>pintar los calipers</a>? El trabajo de frenos es un buen momento para preguntar.
+2117|¿Reparan frenos donde yo esté?
+2118|No. La reparación de frenos se hace solo en nuestro taller de Sunrise.
+2119|¿Me dirán el precio antes de empezar?
+2120|Sí. Inspeccionamos, te explicamos lo que encontramos y te damos una cotización antes de hacer cualquier trabajo.
+2121|Agendar en línea o llamar al ({0}) {1}-{2} nos ayuda a planificar tu visita.
+2122|Cambio de aceite: en nuestro taller de Sunrise o a domicilio
+2123|Un cambio de aceite es lo más sencillo que puedes hacer para mantener sano el motor, y lo más fácil de dejar para después. Extreme Tires te lo facilita de dos maneras: ven a nuestro taller en Sunrise, o agenda un cambio de aceite móvil y vamos a tu casa, oficina o patio de flota en los condados de Broward, Miami-Dade o Palm Beach.
+2124|Por qué los motores trabajan más en el sur de Florida
+2125|El calor, la humedad, estar parado en el tráfico con el A/C encendido y muchos viajes cortos son lo que muchos manuales describen como condiciones de manejo "severas". Si eso se parece a tu día a día, es posible que el fabricante de tu vehículo recomiende un intervalo de cambio de aceite más corto que el estándar. Consulta la sección de mantenimiento del manual del propietario, o pregúntanos y lo buscamos para tu vehículo.
+2126|Qué hacemos durante un cambio de aceite
+2127|Drenar el aceite viejo y reemplazar el filtro.
+2128|Poner el tipo y grado de aceite que pide tu vehículo.
+2129|Revisar el nivel y buscar fugas.
+2130|Mirar tus gomas (dibujo y presión), ya que estamos ahí.
+2131|Si algo más nos llama la atención, te lo diremos y tú decides. No se hace ningún trabajo sin tu aprobación.
+2132|Cambio de aceite móvil
+2133|Con el cambio de aceite móvil, atendemos tu carro mientras trabajas o descansas en casa. Cargo por viaje del servicio móvil: ${0} en Broward, ${1} en Miami-Dade y Palm Beach. Combina bien con otros servicios móviles: agrega una <a>rotación de gomas</a> (gratis durante toda la vida de tus gomas cuando nos compras un juego de cuatro) o una <b>revisión de TPMS</b> en la misma visita. ¿Manejas una flota? Pregunta por el <c>servicio comercial y de flotas</c>.
+2134|¿Prefieres venir? Estamos en {0} West Oakland Park Blvd, Sunrise, de lunes a viernes de {1} AM a {2} PM y los sábados de {3} AM a {4} PM. Mientras estás aquí, también podemos revisar los <a>frenos</a>, el <b>A/C</b> o la <c>alineación</c>, todos servicios de taller.
+2135|¿Ofrecen cambios de aceite móviles?
+2136|Sí, en Broward (cargo por viaje de ${0}), Miami-Dade (${1}) y Palm Beach (${2}).
+2137|¿Qué aceite usan?
+2138|El tipo y grado que especifica el fabricante de tu vehículo.
+2139|¿Cuánto cuesta un cambio de aceite?
+2140|Agenda en línea o llama al ({0}) {1}-{2} para recibir una cotización para tu vehículo.
+2141|Reparación de suspensión en Sunrise, FL
+2142|La suspensión mantiene las gomas pegadas al pavimento, absorbe los golpes y mantiene estable el vehículo al cambiar de carril en la I-{0}. Cuando las piezas se gastan, lo sientes, y tus gomas lo muestran. Extreme Tires diagnostica y repara problemas de suspensión y dirección en nuestro taller de Sunrise.
+2143|Síntomas de una suspensión gastada
+2144|Golpes secos o traqueteo al pasar por baches, cruces de tren o reductores de velocidad.
+2145|El vehículo sigue rebotando después de un desnivel, o la parte delantera se hunde mucho al frenar.
+2146|El vehículo se inclina o se siente flotando en las curvas y las rampas de la autopista.
+2147|Dirección inestable, o el vehículo vuelve a irse hacia un lado después de una alineación.
+2148|Desgaste de las gomas en forma de ondas o hundimientos.
+2149|Fuga de líquido en un amortiguador o strut.
+2150|Qué inspeccionamos y reparamos
+2151|Con el vehículo en el elevador, revisamos amortiguadores y struts, resortes, brazos de control y bujes, rótulas, terminales de dirección, enlaces de la barra estabilizadora y rodamientos de rueda. Te mostramos lo que está gastado, te explicamos a qué afecta y cotizamos la reparación antes de empezar cualquier trabajo. Las reparaciones comunes incluyen el reemplazo de amortiguadores y struts, el reemplazo de brazos de control y bujes, y piezas del varillaje de dirección.
+2152|Termina con una alineación
+2153|Reemplazar componentes de la dirección o la suspensión normalmente cambia los ángulos de alineación, así que alinear después es parte de una reparación completa. Hacemos <a>alineaciones</a> en nuestro propio taller con equipo Hunter Engineering, así que todo se resuelve en el mismo lugar. Si tus gomas ya se gastaron de forma dispareja, mira <b>instalación de gomas</b> o compra en el <c>buscador de gomas</c>.
+2154|¿Piensas subirla más?
+2155|Si de todos modos vas a reemplazar la suspensión gastada de una camioneta o SUV, puede ser buen momento para considerar un <a>kit de elevación o de nivelación</a>. Te explicaremos cómo cambia la marcha, la medida de las gomas y la alineación. Nuestro taller está en {0} West Oakland Park Blvd, Sunrise: lunes a viernes de {1} AM a {2} PM, sábados de {3} AM a {4} PM.
+2156|¿La reparación de suspensión se hace donde yo esté?
+2157|No. El trabajo de suspensión se hace en nuestro taller de Sunrise, en un elevador.
+2158|¿Necesito una alineación después de un trabajo de suspensión?
+2159|Normalmente, sí. Reemplazar piezas de la dirección o la suspensión suele cambiar la alineación, y podemos hacerla en la misma visita.
+2160|¿Cuánto costará?
+2161|Depende de lo que esté gastado. Primero inspeccionamos y te damos una cotización antes de cualquier trabajo.
+2162|Kits de elevación y nivelación en Sunrise, FL
+2163|Ya sea que quieras nivelar tu camioneta, que viene de fábrica con la parte delantera más baja, o armar algo alto con gomas grandes, Extreme Tires instala kits de elevación y nivelación en nuestro taller de Sunrise. Como también vendemos <a>gomas</a> y <b>rines</b> y hacemos <c>alineaciones</c> con equipo Hunter Engineering, todo tu proyecto se puede planificar y terminar en un solo lugar.
+2164|¿Kit de nivelación o kit de elevación?
+2165|Los <a>kits de nivelación</a> suben la parte delantera de la camioneta para igualarla con la trasera y eliminan la inclinación de fábrica. Dan una postura más limpia y espacio para gomas un poco más grandes, con cambios moderados en la marcha.
+2166|Los <a>kits de elevación</a> suben todo el vehículo con componentes de suspensión más altos. Dejan espacio para gomas mucho más grandes y cambian el aspecto por completo, pero también afectan la marcha, el manejo y la forma de subir y bajar del vehículo. Hablaremos de cómo usas el vehículo (ir al trabajo a diario, trabajar, remolcar, viajes a la playa) antes de recomendar una opción.
+2167|Planifica los rines y las gomas junto con la elevación
+2168|La elevación, la medida de los rines, el offset y la medida de las gomas tienen que funcionar juntos para evitar roces y para que el vehículo se maneje bien. Por eso nos gusta planificar el paquete completo: kit, <a>rines</a> o <b>rines personalizados</b>, y <c>gomas</c>. También nos encargamos de los <d>sensores TPMS</d> si cambias los rines. Cómpranos cuatro gomas y tus rotaciones son gratis durante toda la vida de esas gomas.
+2169|La alineación es parte del trabajo
+2170|Elevar un vehículo cambia la geometría de su suspensión. Después de la instalación, alineamos el vehículo para que vaya derecho y gaste las gomas parejo. Como lo hacemos en nuestro propio taller, revisamos nuestro trabajo antes de que te vayas. ¿Necesitas reemplazar piezas de la suspensión al mismo tiempo? Mira <a>reparación de suspensión</a>.
+2171|Completa el estilo
+2172|Muchos dueños de camionetas elevadas agregan <a>luces personalizadas y bocinas de tren</a> para completar el proyecto. Si tienes un carrito de golf, también los elevamos: mira <b>mejoras para carritos de golf</b>.
+2173|La instalación de kits de elevación se hace en nuestro taller: {0} West Oakland Park Blvd, Sunrise. Agenda una consulta en línea o llama al ({1}) {2}-{3} para recibir una cotización.
+2174|¿Instalan kits de elevación en cualquier camioneta?
+2175|Dinos el año, la marca y el modelo, y lo que quieres lograr. Te diremos qué opciones le quedan y cotizaremos el trabajo.
+2176|¿Necesito una alineación después de elevar el vehículo?
+2177|Sí. Elevar el vehículo cambia la geometría de la suspensión, y lo alineamos en nuestro taller después de la instalación.
+2178|¿También puedo comprarles los rines y las gomas?
+2179|Sí. Vendemos gomas y rines, y podemos planificar todo el paquete junto con la elevación.
+2180|Luces personalizadas y bocinas de tren
+2181|Reparación de A/C de carros en Sunrise, FL
+2182|En el sur de Florida, un A/C que funcione en el carro no es un lujo. Estar en el tráfico de Sunrise Blvd en agosto con aire caliente saliendo de las rejillas es muy desagradable, y para niños, pasajeros mayores y mascotas puede ser peligroso. Extreme Tires diagnostica y repara el aire acondicionado automotriz en nuestro taller de Sunrise.
+2183|Problemas comunes del A/C
+2184|<a>Sale aire caliente o apenas fresco</a>: a menudo es poco refrigerante por una fuga, o un problema del compresor o del ventilador del condensador.
+2185|<a>Frío en la autopista, caliente con el carro parado</a>: con frecuencia indica un problema del flujo de aire en el condensador.
+2186|<a>Poco flujo de aire</a>: puede ser un filtro de cabina tapado o un problema del ventilador interior.
+2187|<a>Olor a humedad</a> al encender el A/C.
+2188|<a>Ruidos</a> cuando se activa el A/C.
+2189|Primero el diagnóstico, después la reparación
+2190|Rellenar el refrigerante sin encontrar la fuga solo significa que el A/C volverá a fallar. Nuestros técnicos revisan las presiones del sistema y buscan la causa (fugas, componentes dañados, problemas eléctricos), luego te explican lo que encontraron y te dan una cotización antes de hacer la reparación. Te diremos con claridad qué es urgente y qué no.
+2191|Por qué se desgastan los sistemas de A/C en el sur de Florida
+2192|Aquí el A/C funciona casi todo el año, a menudo al máximo, con calor y humedad. El aire salado cerca de la costa y la suciedad en el condensador, en la parte delantera del vehículo, aumentan el desgaste. Prestar atención a tiempo, cuando el aire simplemente "ya no enfría como antes", a menudo permite una reparación más sencilla.
+2193|Aprovecha tu visita
+2194|El trabajo de A/C se hace en nuestro taller en {0} West Oakland Park Blvd, Sunrise (lunes a viernes de {1} AM a {2} PM, sábados de {3} AM a {4} PM). Mientras el carro está con nosotros, también podemos hacer un <a>cambio de aceite</a>, revisar los <b>frenos</b> o revisar tus gomas. Mira el <c>buscador de gomas</c> si ya te toca un juego nuevo.
+2195|¿Pueden arreglar el A/C en mi casa?
+2196|No. El diagnóstico y la reparación de A/C se hacen en nuestro taller de Sunrise.
+2197|¿No pueden simplemente recargarlo?
+2198|Si el sistema está bajo, normalmente hay una fuga. Primero encontramos la causa para que la reparación dure.
+2199|¿Cuánto cuesta reparar el A/C?
+2200|Depende de lo que esté fallando. Primero diagnosticamos y cotizamos la reparación antes de hacer cualquier trabajo.
+2201|Rines personalizados, reparación de rines y pintura de calipers
+2202|Los rines son la forma más rápida de cambiar el aspecto de un vehículo, y también de lo más fácil de dañar en una rampa estrecha de estacionamiento o contra un bordillo que no viste en la lluvia. Extreme Tires vende rines personalizados, repara rines dañados y pinta calipers de freno en nuestro taller de Sunrise.
+2203|Rines personalizados
+2204|Mira nuestra <a>selección de rines</a> para encontrar el estilo y acabado que te gusten. La compatibilidad importa: el diámetro, el ancho, el offset y el patrón de tornillos tienen que corresponder a tu vehículo, y la medida de la goma tiene que funcionar con el rin. Confirmamos la compatibilidad, montamos y balanceamos tus <b>gomas</b> nuevas en los rines, y pasamos o agregamos <c>sensores TPMS</c> para que el sistema de presión siga funcionando. ¿Vas a poner una medida más grande en una camioneta? Planifica los rines junto con un <d>kit de elevación o de nivelación</d>.
+2205|Reparación de rines
+2206|Los raspones de bordillo, las marcas y los rayones hacen que un buen rin se vea gastado. Un rin doblado puede causar vibración o una pérdida lenta de aire. Trae tus rines, miramos el daño y te decimos con honestidad si se puede reparar o si conviene más reemplazarlo. Un rin con grietas o daño estructural grave se debe reemplazar, no reparar; si es tu caso, te lo diremos.
+2207|Si tienes una pérdida lenta de aire y no sabes si es la goma o el rin, empieza por <a>reparación de gomas ponchadas</a> y encontraremos el origen.
+2208|Pintura de calipers de freno
+2209|Los calipers pintados detrás de un rin de rayos abiertos dan un toque final: rojo, amarillo o un color que combine con los detalles de tu vehículo. Es un complemento popular cuando compras rines nuevos o te hacen un <a>trabajo de frenos</a>, porque las ruedas ya están desmontadas. Pregúntanos por los colores y te lo cotizamos para tu vehículo.
+2210|El trabajo de rines y la pintura de calipers se hacen en nuestro taller en {0} West Oakland Park Blvd, Sunrise: lunes a viernes de {1} AM a {2} PM, sábados de {3} AM a {4} PM. ¿Quieres la personalización completa? Combínalo con <a>luces personalizadas</a>.
+2211|¿Se puede reparar cualquier rin dañado?
+2212|No. Los daños cosméticos y algunas dobladuras a menudo se pueden reparar; los rines agrietados o con daño estructural se deben reemplazar. Los inspeccionamos y te decimos cuál es tu caso.
+2213|¿Montan las gomas en los rines nuevos?
+2214|Sí. Montamos y balanceamos las gomas en tus rines nuevos y nos encargamos de los sensores TPMS.
+2215|¿Cuánto cuesta pintar los calipers?
+2216|Depende del vehículo. Agenda en línea o llama al ({0}) {1}-{2} para recibir una cotización.
+2217|Instalación de luces personalizadas y bocinas de tren
+2218|Las luces y las bocinas le dan personalidad a un proyecto. Extreme Tires instala luces personalizadas y bocinas de tren en nuestro taller de Sunrise, con el mismo cuidado que ponemos en gomas, rines y suspensión. Una instalación limpia y bien cableada es la diferencia entre una mejora que funciona por años y una que causa problemas eléctricos.
+2219|Luces personalizadas
+2220|Las mejoras de iluminación más populares incluyen barras de luces LED, luces tipo pod, rock lights para camionetas elevadas y Jeeps, y luces decorativas. Antes de instalar nada, hablamos de dónde las quieres, cómo las vas a encender y apagar, y cómo encajan con el resto de tu vehículo. Una buena instalación usa fusibles y relés adecuados, cableado protegido e interruptores colocados donde de verdad los puedas alcanzar.
+2221|Bocinas de tren
+2222|Una bocina de tren es una de las mejoras más ruidosas que puedes hacer. Estos sistemas suelen usar un compresor de aire y un tanque que alimentan la bocina, y necesitan un lugar adecuado para montar cada pieza y un cableado sólido para alimentar el compresor. Planificamos la instalación según el espacio de tu vehículo y cómo quieres activarla. Por favor, úsala con responsabilidad: está diseñada para oírse desde lejos.
+2223|¿Es parte de un proyecto más grande?
+2224|Las luces y las bocinas suelen ir de la mano con un <a>kit de elevación o de nivelación</a>, <b>rines</b> nuevos y <c>gomas</c> más grandes. Planificarlo todo junto hace que el cableado, los soportes y los espacios funcionen desde la primera vez. También hacemos <d>pintura de calipers</d> si quieres completar el estilo. Si tienes un carrito de golf, las luces son una de nuestras <e>mejoras para carritos de golf</e> más comunes.
+2225|Cada vehículo es diferente, así que cotizamos cada instalación de luces y bocinas por separado. Cuéntanos qué vehículo tienes y qué quieres hacer, o trae las piezas que ya compraste y las revisamos. Agenda en línea o llama al ({0}) {1}-{2}. Las instalaciones se hacen en nuestro taller en {3} West Oakland Park Blvd, Sunrise.
+2226|¿Puedo traer mis propias luces o mi kit de bocina?
+2227|Dinos qué tienes cuando agendes; revisaremos las piezas y te avisaremos.
+2228|¿La instalación se hace donde yo esté?
+2229|No. Las instalaciones de luces y bocinas de tren se hacen en nuestro taller de Sunrise.
+2230|¿Cuánto cuesta una instalación?
+2231|Depende del vehículo y de las piezas. Cotizamos cada instalación por separado.
+2232|Mejoras para carritos de golf en el sur de Florida
+2233|En el sur de Florida, los carritos de golf se usan para mucho más que el golf. Circulan todos los días por comunidades cerradas, marinas, campus y propiedades grandes. Extreme Tires mejora carritos de golf en nuestro taller de Sunrise, con la misma experiencia en gomas, rines y elevación que ponemos en carros y camionetas.
+2234|Los rines y las gomas nuevas son la mejora más visible en un carrito de golf. Los rines más grandes con gomas de calle de perfil bajo le dan un aspecto elegante en caminos pavimentados; las gomas todo terreno son mejores para carritos que andan por césped, grava o arena. Te ayudamos a elegir medidas que le queden a tu carrito, con o sin elevación, y montamos y balanceamos todo. Mira nuestros <a>rines</a> y <b>gomas</b> para tener ideas, o pregúntanos por opciones específicas para carritos.
+2235|Un kit de elevación sube el carrito para darle más altura sobre el suelo y espacio para gomas más grandes. Cambia el aspecto del carrito y cómo se maneja, así que hablaremos de cómo lo usas antes de recomendar una configuración. Si ya elevaste una camioneta con nosotros, es la misma idea a menor escala: mira <a>kits de elevación y nivelación</a>.
+2236|Luces y accesorios
+2237|Las luces hacen que un carrito sea más útil después del atardecer y le dan estilo. Instalamos faros, luces traseras, barras de luces y luces decorativas con cableado limpio y protegido. ¿Quieres algo que suene más? Pregunta por <a>luces personalizadas y bocinas</a>.
+2238|Cómo funciona
+2239|Trae tu carrito a nuestro taller en {0} West Oakland Park Blvd, Sunrise, o cuéntanos primero sobre él y cotizamos las mejoras. Dinos la marca y el modelo de tu carrito y cómo quieres que se vea, y te ayudamos a planificarlo. Horario: lunes a viernes de {1} AM a {2} PM, sábados de {3} AM a {4} PM.
+2240|¿Tienes una flota de carritos para una comunidad o un negocio? Mira <a>servicio comercial y de flotas</a>.
+2241|¿Trabajan con todas las marcas de carritos de golf?
+2242|Dinos la marca y el modelo de tu carrito cuando agendes; te confirmaremos lo que podemos hacer y lo cotizaremos.
+2243|¿Puedo cambiar los rines sin elevar el carrito?
+2244|A menudo, sí, dentro de la medida para la que tu carrito tenga espacio. Te recomendaremos medidas que le queden.
+2245|¿Las mejoras para carritos de golf se hacen en mi casa?
+2246|No. Las mejoras para carritos de golf se hacen en nuestro taller de Sunrise.
+2247|Servicio de gomas comercial y de flotas
+2248|Cuando un vehículo de trabajo se detiene, el trabajo también. Extreme Tires apoya a los negocios del sur de Florida con gomas y servicio para flotas de todo tipo: carros, vans, camionetas pickup, camiones semirremolque y equipos como cortadoras de césped comerciales y minicargadoras. Cubrimos los condados de Broward, Miami-Dade y Palm Beach, desde nuestro taller de Sunrise y con nuestro equipo móvil.
+2249|Qué atendemos
+2250|<a>Carros, vans y pickups</a>: flotas de ventas, vans de servicio, vehículos de reparto.
+2251|<a>Camiones semirremolque</a>: trabajo de gomas de tractor y remolque.
+2252|<a>Equipos de jardinería</a>: cortadoras de césped comerciales y sus gomas.
+2253|<a>Equipos de construcción</a>: minicargadoras y máquinas similares.
+2254|El trabajo de gomas para flotas, camiones semirremolque y equipo pesado se puede hacer en tu patio o lugar de trabajo, o en nuestro taller de Sunrise, según lo que mantenga tus unidades en movimiento. Llama al ({0}) {1}-{2} para coordinarlo.
+2255|Servicio móvil en tu patio o lugar de trabajo
+2256|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas</c>, <d>rotaciones</d>, <e>servicio de TPMS</e>, <f>cambios de aceite móviles</f>, y <g>paso de corriente y apertura de vehículos</g> donde estés, para que tus vehículos se atiendan en el patio en vez de cruzar la ciudad. Cargo por viaje: ${0} en Broward, ${1} en Miami-Dade y Palm Beach.
+2257|Servicios de taller para vehículos de flota
+2258|Algunos trabajos requieren el taller. En {0} West Oakland Park Blvd, en Sunrise, hacemos <a>alineaciones</a> con equipo Hunter Engineering, <b>reparación de frenos</b>, <c>reparación de suspensión</c> y <d>reparación de A/C</d>. En una flota, la alineación se paga sola con la vida de las gomas: las vans y los camiones que hacen rutas largas por la I-{1} y el Turnpike gastan las gomas rápidamente cuando están fuera de especificación.
+2259|Trabajar con Extreme Tires
+2260|Atendemos a conductores y negocios del sur de Florida desde {0}. Mira lo que dicen los clientes en nuestras reseñas de Google. Cuéntanos sobre tu flota (cuántas unidades, de qué tipo, dónde están) y prepararemos una cotización. ¿Tienes carritos de golf para una comunidad o un resort? Mira <a>mejoras para carritos de golf</a>.
+2261|¿Qué zonas cubren para flotas?
+2262|Los condados de Broward, Miami-Dade y Palm Beach, desde nuestro taller de Sunrise y con nuestro equipo móvil.
+2263|¿Atienden camiones semirremolque y equipo pesado?
+2264|Sí. Trabajamos con gomas para camiones semirremolque, cortadoras de césped comerciales y minicargadoras donde estés o en nuestro taller de Sunrise.
+2265|¿Cómo organizo el servicio para mi flota?
+2266|Llama al ({0}) {1}-{2} o escribe a info@extremetires.com con los datos de tu flota y prepararemos una cotización.
+2267|Asistencia en carretera: apertura de vehículos y paso de corriente
+2268|Las llaves encerradas en el carro. Una batería que no arranca después de que el carro pasó una semana en el aeropuerto. Son los momentos que arruinan un día. El equipo móvil de Extreme Tires ofrece apertura de vehículos y paso de corriente en los condados de Broward, Miami-Dade y Palm Beach. Llámanos durante el horario de atención.
+2269|Apertura de vehículos
+2270|Si las llaves quedaron encerradas en el vehículo, llámanos al ({0}) {1}-{2} e indícanos tu ubicación y tu vehículo. Nuestro técnico móvil irá a ayudarte a entrar.
+2271|Si hay un niño o una mascota encerrados en un carro caliente, llama al {0} de inmediato: con el calor del sur de Florida es una emergencia.
+2272|El calor castiga las baterías de los carros, y en el sur de Florida sobra. Si tu vehículo no arranca, nuestro técnico irá a donde estás y le pasará corriente a la batería. Si arranca pero la batería parece débil, vale la pena revisarla para que no te quedes varado otra vez. Te diremos lo que veamos.
+2273|¿También tienes un problema con las gomas?
+2274|La asistencia en carretera se combina con el resto de nuestros servicios móviles. Si el problema es una goma, nuestro equipo hace <a>reparación de gomas ponchadas</a> y <b>reemplazo de gomas</b> donde estés, además de <c>servicio de TPMS</c> para esa luz de advertencia. Mira todo lo que hacemos fuera del taller en nuestra página de <d>servicio móvil de gomas</d>.
+2275|Horario y cargos por viaje
+2276|Nuestro horario de atención es de lunes a viernes de {0} AM a {1} PM y los sábados de {2} AM a {3} PM; cerramos los domingos. Cargo por viaje: ${4} en Broward, ${5} en Miami-Dade y Palm Beach. Si estás en el arcén de una autopista (I-{6}, I-{7}, el Turnpike o el Sawgrass), ve a un lugar seguro lejos del tráfico y llama al {8} si estás en peligro. Para negocios con vehículos en la calle todo el día, mira <a>servicio comercial y de flotas</a>.
+2277|¿Cuándo puedo llamar para pedir asistencia en carretera?
+2278|Llama al ({0}) {1}-{2} durante el horario de atención: lunes a viernes de {3} AM a {4} PM y sábados de {5} AM a {6} PM. Cerramos los domingos.
+2279|¿Qué zonas cubren?
+2280|Broward (cargo por viaje de ${0}), Miami-Dade (${1}) y Palm Beach (${2}).
+2281|¿Qué debo decirles cuando llame?
+2282|Tu ubicación, tu vehículo y qué pasó, para que podamos enviar la ayuda adecuada.
+2283|Gomas y servicio móvil de gomas en Sunrise, FL
+2284|Gomas y servicio móvil de gomas en Sunrise, FL
+2285|Sunrise es nuestra casa. Extreme Tires está en {0} West Oakland Park Blvd y atiende a los conductores de aquí desde {1}. Si vives cerca de Sawgrass Mills, trabajas en uno de los parques de oficinas a lo largo del Sawgrass Expressway o simplemente pasas a diario por Oakland Park Blvd, puedes venir al taller o pedir que nuestro equipo móvil vaya a donde estás.
+2286|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite móviles</f>, y <g>apertura de vehículos y paso de corriente</g> en tu casa, oficina o lugar de trabajo en Sunrise. Sunrise está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan para tu vehículo: envíanos el año, la marca, el modelo y la medida de las gomas y te daremos una cotización. La alineación y la reparación de frenos se hacen solo en el taller.
+2287|Manejar en Sunrise: estacionamientos, el Sawgrass y el calor del verano
+2288|Sunrise está justo donde se juntan la I-{0}, la I-{1} y el Sawgrass Expressway, así que aquí se combina mucha autopista a alta velocidad con estacionamientos grandes y calientes, como en las noches de eventos en la arena o un fin de semana en Sawgrass Mills. En julio, el asfalto negro puede estar mucho más caliente que el aire, y ese calor acelera el envejecimiento de las gomas y empeora los efectos de la baja presión. Revisa la presión cada mes con las gomas frías y fíjate si hay grietas en los costados. Si tu vehículo se va hacia un lado después de pasar por uno de los desvíos de carril en las zonas de construcción de Oakland Park o University, una <a>alineación</a> en el taller lo corregirá.
+2289|Nuestro taller de Sunrise
+2290|Nuestro taller está en West Oakland Park Blvd, en Sunrise, y es fácil llegar desde cualquier parte de la ciudad. Ven de lunes a viernes de {0} AM a {1} PM o los sábados de {2} AM a {3} PM para los trabajos que se hacen solo en el taller, como <a>alineación</a> con equipo Hunter Engineering, <b>reparación de frenos</b>, <c>suspensión</c>, <d>A/C</d> y <e>kits de elevación</e>.
+2291|¿Dónde está su taller en Sunrise?
+2292|{0} West Oakland Park Blvd, Sunrise, FL {1}. Llama al ({2}) {3}-{4}.
+2293|¿Qué puede hacer su equipo móvil en Sunrise?
+2294|Instalación y reemplazo de gomas, reparación de gomas ponchadas, rotación de gomas, servicio de TPMS, cambios de aceite móviles, apertura de vehículos y paso de corriente. La alineación y los frenos se hacen en nuestro taller de Sunrise.
+2295|¿Cómo agendo?
+2296|Agenda en línea en extremetires.com o llama al ({0}) {1}-{2}. El horario del taller es de lunes a viernes de {3} AM a {4} PM y los sábados de {5} AM a {6} PM.
+2297|Zonas cercanas:
+2298|Servicios:
+2300|Gomas y servicio móvil de gomas en Fort Lauderdale, FL
+2301|Gomas y servicio móvil de gomas en Fort Lauderdale, FL
+2302|Desde los condominios a lo largo de la A{0}A hasta los vecindarios cerca de Las Olas y los almacenes junto a Port Everglades, los conductores de Fort Lauderdale tienen agendas ocupadas. Extreme Tires atiende la ciudad de dos maneras: nuestro equipo móvil va a tu casa, oficina o al estacionamiento de la marina, y nuestro taller de Sunrise, a unas {1} millas al oeste, hace los trabajos que necesitan un elevador.
+2303|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite móviles</f>, y <g>apertura de vehículos y paso de corriente</g> en tu casa, oficina o lugar de trabajo en Fort Lauderdale. Fort Lauderdale está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan para tu vehículo: envíanos el año, la marca, el modelo y la medida de las gomas y te daremos una cotización. La alineación y la reparación de frenos se hacen solo en el taller.
+2304|Aire salado, mareas altas y la I-{0}: cómo afecta Fort Lauderdale a tus gomas
+2305|Vivir cerca del agua es excelente hasta que ves lo que le hace a un vehículo. El aire salado castiga los rines, las tuercas y las piezas de los frenos, y durante las mareas altas de temporada algunas calles bajas cerca del Intracoastal y del New River se inundan. Evita manejar por agua estancada cuando puedas: esconde baches y escombros que cortan las gomas y doblan los <a>rines</a>. Los recorridos diarios por la I-{0}, la US-{1} y Broward Blvd, con tanto frenar y arrancar, suman desgaste a los frenos y a los hombros de las gomas, así que las <b>rotaciones</b> regulares valen la pena. Cómpranos cuatro gomas y las rotaciones son gratis durante toda la vida de esas gomas.
+2306|Cómo llegar a nuestro taller de Sunrise desde Fort Lauderdale
+2307|Nuestro taller de Sunrise está a unas {0} millas al oeste del centro de Fort Lauderdale, directo por Oakland Park Blvd o Broward Blvd, o por la I-{1}. Ven para los servicios que se hacen solo en el taller: <a>alineación</a> con equipo Hunter Engineering, <b>reparación de frenos</b>, <c>suspensión</c> y <d>A/C</d>.
+2308|¿Pueden venir al estacionamiento de mi condominio o de la marina?
+2309|Dinos dónde está el vehículo cuando agendes. El servicio móvil en Fort Lauderdale tiene un cargo por viaje de ${0}.
+2310|¿Qué puede hacer su equipo móvil en Fort Lauderdale?
+2322|Gomas y servicio móvil de gomas en Davie, FL
+2323|Gomas y servicio móvil de gomas en Davie, FL
+2324|Davie combina el tráfico universitario alrededor de los campus con propiedades tipo rancho, remolques para caballos y camionetas de trabajo. Extreme Tires atiende todo eso: nuestro equipo móvil va a tu casa, establo o lugar de trabajo, y nuestro taller de Sunrise, a unas {0} millas al norte, hace alineaciones, frenos y proyectos personalizados.
+2325|Nuestro <a>equipo móvil</a> hace <b>instalación y reemplazo de gomas</b>, <c>reparación de gomas ponchadas</c>, <d>rotación de gomas</d>, <e>servicio de TPMS</e>, <f>cambios de aceite móviles</f>, y <g>apertura de vehículos y paso de corriente</g> en tu casa, oficina o lugar de trabajo en Davie. Davie está en el condado de Broward, así que el cargo por viaje es de ${0}. Las gomas y la mano de obra se cotizan para tu vehículo: envíanos el año, la marca, el modelo y la medida de las gomas y te daremos una cotización. La alineación y la reparación de frenos se hacen solo en el taller.
+2326|Camionetas, remolques y caminos rurales en Davie
+2327|El oeste de Davie todavía tiene entradas sin pavimentar, caminos de piedra caliza y terrenos con hierba, y muchos residentes remolcan caballos, botes o equipos. Ese uso castiga las gomas: la piedra afilada causa cortes y pinchazos, y las cargas pesadas exigen el índice de carga y la presión correctos. Si remolcas, asegúrate de que tus gomas sean las que piden tu vehículo y tu remolque; podemos ayudarte a elegir en nuestro <a>buscador de gomas</a>. A las camionetas que trabajan duro a menudo les conviene un <b>kit de nivelación</b> y una <c>alineación</c>, ambos hechos en el taller. ¿Se te metió un clavo en una obra? Nuestro equipo hace <d>reparación de gomas ponchadas</d> donde estés.
+2328|Cómo llegar a nuestro taller de Sunrise desde Davie
+2329|Desde Davie, toma University Drive o Pine Island Road hacia el norte, o la I-{0} hacia el oeste, para llegar a nuestro taller en West Oakland Park Blvd, en Sunrise, a unas {1} millas. Trabajos que se hacen solo en el taller: <a>alineación</a> con equipo Hunter Engineering, <b>frenos</b>, <c>suspensión</c>, <d>kits de elevación</d>.
+2330|¿Trabajan con camionetas y vehículos de trabajo en Davie?
+2331|Sí. Hacemos trabajo de gomas para carros, camionetas y vehículos de flota, con servicio móvil en Davie por un cargo por viaje de ${0}. Mira servicio comercial y de flotas para vehículos de negocios.

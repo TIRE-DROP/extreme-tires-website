@@ -1,0 +1,830 @@
+3511|À quelle fréquence faut-il équilibrer les pneus ?
+3512|À l'installation, après une réparation de pneu et chaque fois que vous sentez une vibration. Certains propriétaires le font aussi vérifier à chaque permutation.
+3513|Pourquoi les masses d'équilibrage tombent-elles ?
+3514|Les bordures de trottoir, les nids-de-poule ou les routes en mauvais état peuvent les déloger. Si vous sentez une nouvelle vibration, une masse perdue fait partie des points à vérifier.
+3515|Les pneus s'usent différemment selon leur position sur le véhicule. La permutation rend l'usure plus régulière. Nous la faisons à notre atelier de Sunrise ou nous venons à vous avec la camionnette.
+3516|Déplacement des pneus vers de nouvelles positions selon un schéma adapté à votre véhicule
+3517|Vérification de la profondeur de la bande de roulement et de la pression des pneus
+3518|Examen de chaque pneu pour repérer les dommages ou l'usure irrégulière
+3519|Vérification de l'équilibrage si vous sentez une vibration
+3520|Vous approchez de l'intervalle indiqué dans le manuel du propriétaire (souvent tous les {0} à {1} miles)
+3521|Les pneus avant semblent plus usés que les pneus arrière, ou l'inverse
+3522|Vous remarquez un nouveau bourdonnement ou une nouvelle vibration
+3523|Le fabricant de vos pneus exige une permutation régulière pour la garantie
+3524|Pourquoi permuter les pneus ?
+3525|Les pneus avant et arrière supportent des charges différentes et travaillent différemment, donc ils ne s'usent pas au même rythme. La permutation répartit cette usure.
+3526|Quel est le bon schéma de permutation ?
+3527|Cela dépend de la transmission et des pneus. Les pneus directionnels et les dimensions différentes à l'avant et à l'arrière limitent les déplacements possibles. Nous utilisons le schéma adapté à votre configuration.
+3528|Est-ce grave de ne pas faire la permutation ?
+3529|Cela peut entraîner une usure irrégulière et réduire la durée de vie des pneus. Certaines garanties de pneus exigent aussi une permutation régulière, alors vérifiez les documents des vôtres.
+3530|La suspension maintient les pneus sur la route et le véhicule sous contrôle. Nous trouvons les pièces usées avant qu'elles ne causent de plus gros problèmes.
+3531|Inspection des amortisseurs, jambes de force, bras de suspension, silentblocs et rotules
+3532|Vérification du jeu dans les biellettes de direction, les biellettes de barre stabilisatrice et les pièces de direction
+3533|Recherche de fuites, de dommages et d'usure irrégulière des pneus
+3534|Remplacement des pièces usées
+3535|Alignement des roues après le remplacement de pièces qui l'influencent
+3536|Une conduite qui rebondit ou qui flotte
+3537|Des claquements ou des cognements sur les bosses
+3538|Le véhicule pique du nez au freinage ou penche dans les virages
+3539|Une usure des pneus irrégulière ou en creux
+3540|Une direction qui flotte ou qui semble lâche
+3541|Un coin du véhicule est plus bas que les autres
+3542|Combien de temps durent les amortisseurs et les jambes de force ?
+3543|Cela varie beaucoup selon le véhicule et les routes. Beaucoup de techniciens commencent à les évaluer vers {0} miles. Le remorquage, la conduite hors route et les routes en mauvais état les usent plus vite.
+3544|Pourquoi faut-il un alignement après des travaux de suspension ?
+3545|Le remplacement de nombreuses pièces de suspension modifie les angles des roues. Un alignement les ramène aux valeurs prescrites pour que les pneus s'usent également.
+3546|Un claquement est-il grave ?
+3547|Il peut l'être. Un claquement peut venir d'une biellette ou d'une rotule usée, et certaines pièces de direction et de suspension usées nuisent au contrôle. Faites-le inspecter rapidement.
+3548|De l'huile fraîche et un filtre neuf sont le moyen le plus simple de prendre soin d'un moteur. Notre équipe mobile peut s'en charger pendant que vous travaillez.
+3549|Vidange de l'huile usée et remplacement du filtre
+3550|Huile neuve du type prescrit par le constructeur
+3551|Vérification des niveaux de liquides et de la pression des pneus
+3552|Réinitialisation du rappel de vidange si le véhicule en a un
+3553|Le service mobile a besoin d'un endroit plat et ferme pour travailler
+3554|Le voyant ou le rappel de vidange est allumé
+3555|Vous approchez du kilométrage ou du délai indiqué dans votre manuel
+3556|L'huile sur la jauge est foncée et granuleuse, ou le niveau est bas
+3557|Le moteur est plus bruyant que d'habitude
+3558|Cela fait longtemps, même si vous avez peu roulé
+3559|À quelle fréquence dois-je faire la vidange ?
+3560|Suivez le manuel du propriétaire. Les intervalles varient beaucoup selon le moteur et l'huile. Les trajets courts, la circulation dense et le remorquage sont généralement considérés comme un usage intensif, avec des intervalles plus courts.
+3561|Huile synthétique ou conventionnelle ?
+3562|Utilisez le type d'huile et la viscosité indiqués dans votre manuel. Les huiles synthétiques résistent généralement plus longtemps à la chaleur et aux contraintes, mais c'est le manuel qui fait foi.
+3563|Pouvez-vous vraiment le faire chez moi ?
+3564|Oui, notre équipe mobile fait des vidanges dans notre zone de service. Il faut un endroit plat et ferme où la camionnette peut travailler, comme une allée ou un stationnement.
+3565|Quand le voyant de pression des pneus reste allumé, la cause est soit un manque d'air, soit un problème de capteur. Nous vérifions les deux.
+3566|Lecture de chaque capteur avec un outil TPMS
+3567|Vérification de la pression et du signal des capteurs
+3568|Réinitialisation ou réapprentissage du système après une intervention sur les pneus
+3569|Remplacement ou programmation des capteurs au besoin
+3570|Vérification des tiges de valve en même temps
+3571|Le voyant de pression des pneus est allumé, ou clignote puis reste allumé
+3572|Le voyant s'est allumé après un changement ou une permutation de pneus
+3573|Un pneu n'affiche aucune valeur
+3574|Un pneu perd toujours de l'air
+3575|Le voyant s'allume les matins froids
+3576|Pourquoi mon voyant de pression des pneus est-il allumé ?
+3577|Le plus souvent, un pneu manque d'air. Vérifiez les quatre avec un manomètre quand les pneus sont froids et comparez avec la pression indiquée sur l'étiquette du montant de porte. Si le voyant reste allumé, un capteur a peut-être besoin d'attention.
+3578|Les capteurs TPMS s'usent-ils ?
+3579|Oui. Les capteurs ont des piles scellées qui ne durent pas éternellement, et ils peuvent aussi être endommagés lors d'une intervention sur les pneus. Demandez une vérification des capteurs lors du service de vos pneus.
+3580|Puis-je continuer à rouler avec le voyant allumé ?
+3581|Si un pneu manque juste un peu d'air, conduisez prudemment pour aller le gonfler. Si un pneu semble à plat ou très bas, ne continuez pas à rouler dessus.
+3582|Choisissez une jante, et nous choisissons les pneus assortis et vérifions la compatibilité pour que l'ensemble ait belle allure et fonctionne bien sur votre véhicule.
+3583|Aide pour choisir une jante dans la finition, la dimension et le style voulus
+3584|Vérification du perçage, du déport et du dégagement
+3585|Choix de la dimension des pneus pour garder un diamètre total proche de l'origine
+3586|Montage et équilibrage de l'ensemble pneu et jante
+3587|Prise en charge des capteurs TPMS
+3588|Installation des roues sur le véhicule
+3589|Vos jantes sont voilées, fissurées, éraflées ou corrodées
+3590|Vous voulez un autre style ou des jantes plus grandes
+3591|Vous ajoutez un kit de rehausse ou de mise à niveau et voulez de nouvelles jantes et de nouveaux pneus
+3592|Vous voulez des jantes adaptées à un pneu précis
+3593|Des jantes plus grandes changent-elles le confort de conduite ?
+3594|Souvent, oui. Une jante plus grande reçoit généralement un pneu au flanc plus court, ce qui peut donner une conduite plus ferme et une allure plus sportive.
+3595|Ai-je besoin de pneus neufs avec des jantes neuves ?
+3596|Souvent oui, surtout si le diamètre de la jante change. La dimension du pneu doit correspondre à la jante.
+3597|Puis-je garder mes capteurs TPMS ?
+3598|Souvent, les capteurs peuvent être transférés sur les nouvelles jantes ou remplacés. Notre équipe vous expliquera ce dont votre véhicule a besoin.
+3599|Du kit de mise à niveau à la rehausse complète, nous vous aidons à planifier le projet et nous l'installons à l'atelier de Sunrise.
+3600|Une discussion sur votre utilisation du véhicule et la hauteur souhaitée
+3601|Installation du kit
+3602|Vérification de la direction, des angles de transmission et des conduites de frein, qu'une rehausse peut affecter
+3603|Planification de la compatibilité des pneus et des jantes
+3604|Alignement sur équipement Hunter Engineering après l'installation
+3605|Vous voulez monter des pneus plus grands
+3606|Vous voulez plus de garde au sol hors route
+3607|L'avant de votre pickup est plus bas que l'arrière et vous voulez une assiette à niveau
+3608|Vous préparez un Jeep, un pickup ou un SUV et voulez planifier l'ensemble du projet
+3609|Quelle est la différence entre mise à niveau et rehausse ?
+3610|Un kit de mise à niveau relève généralement l'avant d'un pickup ou d'un SUV à la hauteur de l'arrière. Un kit de rehausse relève davantage tout le véhicule et utilise des pièces différentes.
+3611|Oui. Changer la hauteur du véhicule modifie les angles des roues, donc l'alignement fait partie d'un travail bien fait.
+3612|Une rehausse change-t-elle le comportement du véhicule ?
+3613|Elle peut affecter la tenue de route, le freinage, l'orientation des phares et la précision du compteur de vitesse si les pneus sont plus grands. C'est pourquoi nous planifions le projet dans son ensemble.
+3614|Quand la climatisation ne souffle plus d'air froid, nous trouvons la cause et la réparons, pour que l'habitacle soit de nouveau confortable.
+3615|Diagnostic d'une climatisation qui ne refroidit pas
+3616|Vérification du niveau de réfrigérant et des fuites
+3617|Réparation du compresseur, du condenseur et des composants associés
+3618|Vérification du ventilateur et des commandes
+3619|Un test pour confirmer que le système refroidit bien après les travaux
+3620|L'air des bouches d'aération est chaud ou à peine frais
+3621|Le froid va et vient
+3622|Des bruits étranges quand la climatisation est en marche
+3623|Un faible débit d'air aux bouches d'aération
+3624|Une odeur de moisi quand le système fonctionne
+3625|Pourquoi une climatisation peut-elle cesser de refroidir ?
+3626|Les causes courantes sont un manque de réfrigérant dû à une fuite, un compresseur défaillant, des défauts électriques et des composants bouchés ou endommagés. Un technicien vérifie le système pour trouver la cause réelle.
+3627|Une recharge suffit-elle ?
+3628|Parfois, mais un manque de réfrigérant indique généralement une fuite. Nous cherchons la cause pour que la réparation dure.
+3629|Travaillez-vous aussi sur les camions et les équipements ?
+3630|Demandez à l'atelier. Indiquez-nous le véhicule et le problème, et nous confirmerons ce que nous pouvons prendre en charge.
+3631|De l'entretien courant au problème difficile à décrire, nos techniciens font le diagnostic et la réparation.
+3632|Inspection et diagnostic du problème
+3633|Entretien et service courants
+3634|Réparations une fois que vous avez approuvé les travaux
+3635|Service des liquides et des filtres au besoin
+3636|Une vérification du bon fonctionnement du véhicule après les travaux
+3637|Un voyant est allumé
+3638|Nouveaux bruits, vibrations ou fuites
+3639|Le moteur tourne mal ou hésite
+3640|L'entretien est en retard
+3641|Vous voulez une vérification avant un long trajet
+3642|Dois-je savoir ce qui ne va pas avant de venir ?
+3643|Non. Décrivez ce que vous remarquez ; nous ferons le diagnostic et vous expliquerons ce que nous trouvons avant de commencer les travaux.
+3644|Faites-vous aussi l'entretien courant ?
+3645|Oui. L'entretien courant fait partie de nos services, tout comme les réparations.
+3646|Appelez l'atelier ou demandez un devis. Le prix dépend du véhicule et des travaux.
+3647|Des étriers peints ajoutent une touche de finition derrière vos jantes. Choisissez la couleur et nous nous occupons du reste.
+3648|Peinture des étriers de frein dans la couleur de votre choix
+3649|Préparation de la surface avant la peinture
+3650|Masquage soigné des pièces à ne pas peindre
+3651|Remontage et vérification du système de freinage
+3652|Conseils sur la tenue de la finition
+3653|Vous voulez que vos jantes se démarquent
+3654|Vous faites une personnalisation ou changez de jantes
+3655|Vos étriers sont rouillés ou décolorés
+3656|Vous voulez des couleurs assorties à votre véhicule
+3657|Quelles couleurs proposez-vous ?
+3658|Toutes les couleurs. Dites-nous ce que vous avez en tête et nous confirmerons les options.
+3659|La peinture affecte-t-elle le freinage ?
+3660|La peinture est esthétique. Nous vérifions le système de freinage pendant que les étriers sont déposés pour qu'il fonctionne comme il se doit.
+3661|Peut-on le faire en même temps que des jantes ou des freins neufs ?
+3662|Oui, cela se combine bien avec un travail sur les jantes ou les freins. Renseignez-vous sur les délais auprès de l'atelier.
+3663|Une jante éraflée ou voilée n'a pas toujours besoin d'être remplacée. Nous examinons les dommages et vous disons ce qui peut être réparé.
+3664|Inspection des dommages de la jante
+3665|Réparation des éraflures de trottoir et de la surface
+3666|Redressage des jantes voilées quand c'est possible
+3667|Remise en finition assortie
+3668|Vérification de l'étanchéité et de l'équilibrage de la jante et du pneu
+3669|Éraflures ou entailles causées par une bordure de trottoir
+3670|Une jante voilée ou une vibration à vitesse élevée
+3671|Un pneu qui perd toujours de l'air au niveau de la jante
+3672|Corrosion ou finition qui s'écaille
+3673|Pas toujours. Certains dommages sont trop profonds ou la jante est fissurée. Un technicien l'inspecte et vous répond honnêtement.
+3674|La jante réparée sera-t-elle assortie aux autres ?
+3675|Nous refaisons la finition pour qu'elle soit la plus proche possible. Demandez à l'atelier à quoi vous attendre pour votre jante.
+3676|Remplacez-vous aussi les jantes ?
+3677|Oui. Consultez notre page Jantes personnalisées ou demandez un devis.
+3678|Dites-nous le style et l'usage voulus, du tout-terrain au véhicule d'exposition, et nous planifions le projet avec vous.
+3679|Une discussion pour planifier ce que vous voulez
+3680|Rehausse ou rabaissement, jantes et pneus
+3681|Améliorations de l'éclairage et de l'extérieur
+3682|Travaux de suspension et de mécanique pour soutenir le projet
+3683|Une vérification finale avant la remise du véhicule
+3684|Vous voulez un véhicule qui se démarque
+3685|Vous planifiez une configuration hors route
+3686|Vous voulez faire toutes les améliorations au même endroit
+3687|Vous ne savez pas par où commencer
+3688|Quels types de projets réalisez-vous ?
+3689|De la configuration hors route au véhicule d'exposition. Apportez votre idée et nous en discuterons.
+3690|Pouvez-vous faire les travaux par étapes ?
+3691|Souvent oui. Indiquez-nous votre budget et votre calendrier et nous vous proposerons un ordre.
+3692|Appelez l'atelier ou demandez un devis en indiquant le véhicule et ce que vous voulez faire.
+3693|Éclairez la route et votre véhicule, d'une simple barre lumineuse à un éclairage entièrement personnalisé.
+3694|Barres et projecteurs LED
+3695|Éclairage sous châssis et rock lights
+3696|Câblage et interrupteurs installés proprement
+3697|Éclairage entièrement personnalisé
+3698|Une vérification que tout fonctionne avant votre départ
+3699|Vous voulez une meilleure visibilité hors route ou la nuit
+3700|Vous voulez que votre véhicule se démarque
+3701|Vous ajoutez des accessoires à un pickup, une voiturette ou un autre véhicule
+3702|Vos feux actuels sont faibles ou défaillants
+3703|Quels éclairages installez-vous ?
+3704|Barres et projecteurs LED, éclairage sous châssis, rock lights et configurations personnalisées complètes. Indiquez-nous le véhicule et le style voulu.
+3705|Le câblage est-il fait correctement ?
+3706|Oui. Nous acheminons et protégeons les câbles et ajoutons des interrupteurs pour une installation propre et fiable.
+3707|Installez-vous l'éclairage sur les voiturettes et les équipements ?
+3708|Demandez à l'atelier en indiquant le véhicule et ce que vous avez en tête.
+3709|Faites-vous entendre. Nous installons des klaxons de train conçus pour durer, avec une pose propre et sur mesure.
+3710|Installation de klaxon de train
+3711|Fixation sur mesure pour votre véhicule
+3712|Câblage et commandes
+3713|Conseils sur l'emplacement et la configuration
+3714|Vous voulez un klaxon plus puissant
+3715|Vous terminez la personnalisation d'un pickup
+3716|Vous voulez un système robuste et durable
+3717|Quels véhicules peuvent recevoir un klaxon de train ?
+3718|Beaucoup de camions et d'autres véhicules. Dites-nous ce que vous conduisez et nous confirmerons ce qui convient.
+3719|Y a-t-il des règles sur leur utilisation ?
+3720|Des règles locales sur l'usage et le volume des klaxons peuvent s'appliquer. Vérifiez celles de votre secteur, et demandez-nous en cas de doute.
+3721|L'installation est-elle sur mesure ?
+3722|Oui. Nous le fixons et le câblons pour votre véhicule.
+3723|Personnalisez votre voiturette de golf : rehausse, jantes et pneus, éclairage et améliorations de performance.
+3724|Éclairage
+3725|Améliorations de performance
+3726|Une vérification que tout fonctionne avant de rouler
+3727|Vous voulez un style rehaussé et personnalisé
+3728|Vous voulez plus de confort ou d'adhérence
+3729|Vous voulez des feux pour rouler la nuit
+3730|Vous voulez plus de performance
+3731|Quelles améliorations proposez-vous ?
+3732|Rehausses, jantes, pneus, éclairage et améliorations de performance. Indiquez-nous la voiturette et ce que vous voulez.
+3733|Pouvez-vous améliorer toutes les voiturettes ?
+3734|Indiquez-nous la marque et le modèle et l'atelier confirmera.
+3735|Puis-je combiner les améliorations ?
+3736|Oui. Beaucoup de gens font la rehausse, les jantes et pneus et l'éclairage ensemble.
+3737|Gardez tous vos véhicules sur la route. Nous assurons l'entretien planifié et les réparations des flottes de voitures, de camions et d'équipements plus lourds.
+3738|Entretien planifié de vos véhicules
+3739|Réparations en cas de problème
+3740|Service de pneus
+3741|Service sur votre site ou à notre atelier, selon le cas
+3742|Un seul atelier pour toute la flotte
+3743|Vous avez plusieurs véhicules à entretenir régulièrement
+3744|Les immobilisations vous coûtent de l'argent
+3745|L'entretien est difficile à suivre
+3746|Vous voulez un seul endroit pour tout gérer
+3747|Qu'est-ce qu'une flotte ?
+3748|Tout groupe de véhicules utilisés pour votre entreprise, de quelques camionnettes aux camions, poids lourds et équipements.
+3749|Vous déplacez-vous ?
+3750|Souvent. Demandez à l'atelier ce que nous pouvons faire sur place pour votre flotte.
+3751|Comment mettre cela en place ?
+3752|Appelez l'atelier ou utilisez notre page Commercial et dites-nous quels véhicules vous exploitez.
+3753|Un poids lourd rapporte quand il roule. Nous le gardons sur la route : pneus, entretien et réparations.
+3754|Service de pneus pour poids lourds
+3755|Entretien courant
+3756|Réparations
+3757|Les pneus sont usés ou endommagés
+3758|L'entretien est dû
+3759|Un bruit ou une sensation n'est pas normal
+3760|Vous devez éviter les immobilisations
+3761|Pouvez-vous venir jusqu'à mon camion ?
+3762|Souvent. Demandez à l'atelier ce que nous pouvons faire là où se trouve votre camion.
+3763|Faites-vous les pneus et les réparations ?
+3764|Oui, pneus, entretien et réparations.
+3765|Pouvez-vous prendre en charge plusieurs camions ?
+3766|Oui. Consultez Entretien de flotte.
+3767|Gardez votre équipe d'entretien de pelouse au travail. Nous entretenons les tondeuses commerciales et résidentielles.
+3768|Service de pneus de tondeuse
+3769|Entretien
+3770|Service pour tondeuses commerciales et résidentielles
+3771|Un pneu de tondeuse crevé ou usé
+3772|La tondeuse est due pour un entretien
+3773|La tondeuse tourne mal ou ne démarre pas
+3774|Vous utilisez plusieurs tondeuses et voulez un seul atelier
+3775|Entretenez-vous les tondeuses commerciales ?
+3776|Oui, commerciales et résidentielles.
+3777|Faites-vous les pneus de tondeuse ?
+3778|Oui. Indiquez-nous la dimension ou la tondeuse et nous vous aiderons.
+3779|Pouvez-vous venir chez nous ?
+3780|Demandez à l'atelier ce que nous pouvons faire là où se trouve votre équipement.
+3781|Les chargeuses compactes et les petits engins sont mis à rude épreuve. Nous nous occupons des pneus, de l'entretien et des réparations.
+3782|Service sur votre chantier ou à notre atelier, selon le cas
+3783|Un pneu crevé ou usé
+3784|Quelque chose semble anormal pendant l'utilisation
+3785|Vous devez respecter le calendrier d'un chantier
+3786|Quels équipements entretenez-vous ?
+3787|Les chargeuses compactes et d'autres petits engins. Indiquez-nous la machine et le problème.
+3788|Pouvez-vous venir sur le chantier ?
+3789|Demandez à l'atelier ce que nous pouvons faire sur place.
+3790|Vous occupez-vous des pneus ?
+3791|Clés enfermées dans la voiture ou impossible d'entrer ? Notre équipe mobile vient sur place pour vous aider à ouvrir votre véhicule.
+3792|Intervention mobile sur place
+3793|Aide pour entrer dans votre véhicule verrouillé
+3794|Soin apporté pour éviter d'endommager la portière, la serrure ou la peinture
+3795|Service mobile seulement. Nous venons à vous
+3796|Clés enfermées dans le véhicule
+3797|Une clé perdue ou cassée
+3798|Une télécommande qui ne déverrouille pas les portières
+3799|Vous êtes bloqué à la maison, au travail ou sur la route
+3800|Faites-vous l'ouverture de portières à l'atelier ?
+3801|Non. L'ouverture de portières est un service mobile, donc nous venons à vous.
+3802|Comment faire la demande ?
+3803|Appelez le ({0}) {1}-{2} pour la réponse la plus rapide, ou envoyez une demande sur la page Rendez-vous.
+3804|Cela va-t-il endommager ma voiture ?
+3805|Nos techniciens s'efforcent d'ouvrir sans endommager la portière, la serrure ou la peinture.
+3806|Une batterie à plat ne doit pas gâcher votre journée. Notre équipe mobile vient sur place et vous aide à démarrer.
+3807|Démarrage d'appoint pour une batterie à plat ou faible
+3808|Le moteur fait un clic mais ne démarre pas
+3809|Des phares faibles ou un tableau de bord qui vacille
+3810|Vous avez laissé les phares allumés
+3811|Le véhicule n'a pas servi depuis un moment
+3812|Faites-vous le démarrage d'appoint à l'atelier ?
+3813|Non. Le démarrage d'appoint est un service mobile, donc nous venons à vous.
+3814|Comment en demander un ?
+3815|Et si le moteur ne reste pas allumé ?
+3816|Une batterie qui se décharge sans cesse doit peut-être être remplacée. Dites-le-nous quand vous appelez.
+3817|Mobile ou atelier
+3818|Détails &rarr;
+3819|Nous n'avons pas trouvé ce service
+3820|Voir tous les services
+3821|Ce qui est inclus
+3822|Raisons d'y penser
+3823|Signes que vous en avez peut-être besoin
+3824|Ce sont des signes généraux, pas un diagnostic. Faites inspecter le véhicule par un technicien pour en être sûr.
+3825|Durée habituelle
+3826|Demandez à l'atelier
+3827|À partir de
+3828|Appelez pour le prix
+3829|Alignement Hunter · Mobile + atelier
+3830|Des questions ? Appelez
+3831|Suivant &rarr;
+3832|Voir aussi
+3833|Souvent faits ensemble
+3834|Questions fréquentes
+3835|D'origine ou rehaussé, le déport et le backspacing déterminent le dégagement des pneus.
+3836|Des jantes plus grandes peuvent changer le confort. Nous gardons le diamètre total du pneu proche de l'origine.
+3837|Des pneus à profil bas sur des jantes plus grandes ont une allure plus sportive et une conduite généralement plus ferme.
+3839|noir brillant
+3842|noir brillant avec rebord taillé au diamant
+3845|hyper argent avec face usinée
+3847|argent avec face usinée
+3849|argent brillant usiné
+3850|argent brillant avec face usinée
+3851|bronze mat
+3852|bronze platine
+3856|chrome avec rebord noir brillant
+3859|anthracite mat
+3861|gris métal mat avec anneau noir
+3864|gris cuirassé
+3865|jante en
+3866|Affiché :
+3867|Répertorié en
+3868|pouces, pas
+3869|Nous confirmons le stock et la compatibilité avant de commander.
+3870|pouces, pour un
+3871|Suivant : vos besoins
+3872|Suivant : choisir une heure
+3873|Bonne nouvelle, nous desservons
+3874|Ce code postal (ZIP) est en dehors de notre secteur habituel. Appelez le
+3877|Ajoutez un e-mail pour que nous puissions vous joindre.
+3878|À mon adresse,
+3879|Atelier de Sunrise (
+3880|je laisse le véhicule
+3881|appel téléphonique
+3882|À L'ATELIER (
+3883|le client laisse le véhicule
+3884|le client attend sur place
+3885|Contacter par :
+3886|Il s'agit d'une demande, pas d'un rendez-vous confirmé. Nous vous contacterons par
+3887|pour confirmer le jour et l'heure.
+3888|Nous n'avons pas pu réserver en ligne. Veuillez appeler le
+3889|Ajoutez votre numéro de rue (ou une rue transversale), par exemple {0}
+3890|Faites toujours inspecter par un technicien.
+3891|Un voyant indique que quelque chose doit être vérifié, pas quelle est la réparation.
+3892|Aide les pneus avant et arrière à s'user également.
+3893|Tous les {0} à {1} miles
+3894|Environ tous les {0} miles
+3895|À ce kilométrage, cela fait environ
+3896|intervalles de permutation. Si vous ne vous souvenez pas de la dernière, demandez-en une.
+3897|Vérification de l'équilibrage
+3898|Réduit les vibrations et aide les pneus à s'user également.
+3899|Avec des pneus neufs, après une réparation ou quand vous sentez une vibration
+3900|Aussi après une conduite hors route difficile ou la perte d'une masse d'équilibrage
+3901|Vérification de l'alignement
+3902|Garde le véhicule en ligne droite et protège vos pneus.
+3903|Environ une fois par an ou après un choc contre un trottoir ou un nid-de-poule
+3904|Tous les {0} à {1} mois et après toute modification de la suspension
+3905|Inspection des freins
+3906|Les plaquettes et les disques s'usent peu à peu, et la pédale ne le signale parfois que tardivement.
+3907|Environ une fois par an
+3908|Tous les {0} à {1} mois, car la circulation dense use les plaquettes plus vite
+3909|Environ tous les {0} mois, car les charges sollicitent davantage les freins
+3910|L'huile fraîche protège le moteur.
+3911|Selon le programme normal du manuel du propriétaire
+3912|Selon le programme d'usage intensif de votre manuel
+3913|Vérification TPMS
+3914|Garde la surveillance de pression en état de marche pour repérer tôt les pneus sous-gonflés.
+3915|Pression chaque mois, capteurs lors du service des pneus
+3916|Les piles des capteurs ont une durée de vie limitée, alors demandez une vérification des capteurs à votre prochain service de pneus.
+3917|Vérification de la bande de roulement
+3918|Une bande de roulement usée réduit l'adhérence sur route mouillée.
+3919|Chaque mois, et remplacer avant {0} pouce
+3920|Beaucoup de techniciens conseillent de remplacer avant {0} pouce pour une meilleure adhérence sur route mouillée.
+3921|Inspection de la suspension
+3922|Des amortisseurs et des rotules usés affectent le contrôle et l'usure des pneus.
+3923|Vers {0} miles, puis au moins une fois par an
+3924|Chaque année, et plus tôt si le comportement change
+3925|surtout autoroute
+3926|remorquage ou hors route
+3927|Faible kilométrage. Suivez les premiers entretiens de votre manuel et continuez à vérifier la pression et la bande de roulement.
+3928|Kilométrage courant. Les permutations, la vidange et une vérification annuelle des freins et de l'alignement évitent que les petits problèmes grandissent.
+3929|Kilométrage moyen. Les freins, la suspension et les pneus ont subi une usure réelle, donc une inspection complète est une bonne idée.
+3930|Kilométrage élevé. Les freins, la suspension et l'âge des pneus méritent plus d'attention. Une inspection complète est une bonne idée.
+3932|Habituel :
+3933|Renseignez-vous sur ces services
+3934|Réserver ces services
+3935|Suivez le manuel du propriétaire.
+3936|Ce sont des intervalles généraux et des points de discussion, pas un diagnostic ni un plan d'entretien pour votre véhicule précis. Notre équipe confirmera ce dont votre véhicule a besoin.
+3937|sélectionné(s). Ils seront présélectionnés dans le formulaire de rendez-vous.
+3938|Cochez au moins un élément pour présélectionner des services dans le formulaire de rendez-vous.
+3939|Réserver ces services (
+3940|Entrez votre kilométrage en miles sous forme de nombre, par exemple {0}.
+3941|Ce nombre semble trop élevé. Vérifiez le compteur et réessayez.
+3951|Nous n'avons pas trouvé cette page
+3952|Le lien est peut-être ancien ou mal saisi. Revenez à la liste complète et choisissez à partir de là.
+3953|chacun, installé
+3954|Stock en direct
+3955|Commandez toute dimension
+3956|Obtenir un
+3957|Pneus par dimension
+3958|n'est pas encore dans notre catalogue de pneus en ligne. Indiquez-nous votre dimension de pneu et notre équipe établira le prix des pneus
+3959|pour vous, installation à l'atelier ou par notre camionnette mobile.
+3960|Nous n'avons pas de pneus
+3961|affichés en ligne pour le moment. Indiquez-nous votre dimension de pneu et notre équipe vous donnera un prix.
+3962|Les prix comprennent l'installation.
+3963|La liste en direct ne s'est pas chargée. Touchez Tout voir pour parcourir
+3964|La disponibilité, les dimensions et la gamme complète sont confirmées par notre équipe. Demandez tout pneu
+3965|non affiché ici.
+3966|Renseignez-vous sur les gammes populaires.
+3967|Indiquez-nous votre dimension de pneu et nous vérifierons les options
+3968|pour votre véhicule.
+3969|chez Extreme Tires, installation à l'atelier ou par notre camionnette mobile.
+3970|Gammes populaires
+3971|Populaire
+3972|Remboursement en cours
+3973|Demandez-nous
+3974|Les remboursements des fabricants changent souvent. Demandez à l'atelier ce qui est disponible pour vos pneus.
+3975|Voir les coupons et les offres
+3976|Installation là où vous êtes
+3977|Notre camionnette apporte les pneus et l'équilibreuse à votre domicile, bureau ou chantier dans les comtés de Broward, Miami-Dade et Palm Beach.
+3978|À propos de la marque
+3979|chez Extreme Tires
+3980|Marque précédente
+3981|Marque suivante
+3982|pneus de la marque
+3983|Une pression correcte est l'entretien de pneus le moins cher qui soit. Il faut cinq minutes et un manomètre, et elle influence l'usure, la tenue de route et la consommation de carburant.
+3984|Vérifiez la pression quand les pneus sont froids, avant de rouler ou après quelques heures d'arrêt.
+3985|Utilisez la pression (PSI) indiquée sur l'étiquette du montant de porte ou dans le manuel du propriétaire, pas le maximum imprimé sur le flanc du pneu.
+3986|La chaleur fait monter la pression. Ne dégonflez pas un pneu chaud pour atteindre la valeur de l'étiquette.
+3987|Quelle valeur utiliser
+3988|Le flanc indique la pression maximale que le pneu peut supporter, pas ce dont votre véhicule a besoin. La bonne valeur figure sur l'étiquette des pneus et de la charge, généralement sur le montant de la portière du conducteur, et dans le manuel du propriétaire. L'avant et l'arrière sont parfois différents.
+3989|Comment vérifier
+3990|Vérifiez quand les pneus sont froids : avant de rouler, ou après quelques heures de stationnement.
+3991|Retirez le bouchon de valve et appuyez le manomètre bien droit et fermement jusqu'à ce que le sifflement cesse.
+3992|Comparez la valeur avec l'étiquette. Ajoutez de l'air si elle est basse.
+3993|Si vous gonflez trop, relâchez un peu d'air à la fois et vérifiez de nouveau.
+3994|Remettez les bouchons de valve. Ils empêchent la saleté et l'humidité d'entrer dans la valve.
+3995|La chaleur de la Floride
+3996|L'air se dilate en se réchauffant, donc la pression monte au fil de la journée et quand les pneus chauffent en roulant sur la chaussée chaude. Selon une règle courante, la pression change d'environ {0} PSI pour chaque variation de {1} °F de la température. C'est pourquoi le petit matin est un bon moment pour vérifier, et pourquoi une mesure prise juste après un trajet sur autoroute sera plus élevée que la vraie pression à froid.
+3997|Vérifiez chaque mois et avant les longs trajets, et n'oubliez pas la roue de secours si votre véhicule en a une.
+3998|Les pneus avant et arrière s'usent différemment. La permutation place chaque pneu à une nouvelle position pour que le jeu s'use plus également et dure plus longtemps.
+3999|Suivez l'intervalle du manuel du propriétaire. C'est généralement tous les {0} à {1} miles.
+4000|La permutation se fait souvent en même temps que la vidange, ce qui ne laisse qu'un seul calendrier à retenir.
+4001|La permutation ne corrige pas une vibration ni un véhicule qui tire. Ces signes indiquent généralement un problème d'équilibrage ou d'alignement.
+4002|Pourquoi permuter
+4003|Les efforts de direction, de freinage et de traction ne sont pas répartis également. Sur beaucoup de voitures à traction avant, les pneus avant s'usent plus vite, tandis que sur les pickups à propulsion, le schéma peut être différent. Déplacer les pneus égalise l'usure, ce qui vous permet de remplacer tout le jeu à peu près en même temps plutôt que deux à la fois.
+4004|À quelle fréquence
+4005|Le manuel du propriétaire est la meilleure source. Un intervalle courant est tous les {0} à {1} miles, et beaucoup de conducteurs l'associent à la vidange. Si vous faites beaucoup de trajets courts par temps chaud, du remorquage ou transportez de lourdes charges, demandez à un technicien si un intervalle plus court est justifié.
+4006|Schémas et limites
+4007|Le bon schéma dépend du type de transmission (avant, arrière ou intégrale) et des pneus eux-mêmes. Les pneus directionnels doivent rester du même côté. Sur les véhicules dont les pneus avant et arrière ont des dimensions différentes, parfois appelées montes décalées, on ne peut pas permuter de l'avant à l'arrière.
+4008|La permutation est aussi un bon moment pour vérifier la profondeur de la bande de roulement, la pression et l'état des flancs.
+4009|Test du penny (pièce d'un cent) : si vous voyez toute la tête de Lincoln, la bande de roulement est à environ {0} pouce ou moins.
+4010|Une usure irrégulière est un indice de problème de pression, d'alignement ou de suspension.
+4011|Le test du penny (pièce d'un cent)
+4012|Placez un penny, la tête de Lincoln vers le bas, dans une rainure de la bande de roulement.
+4013|Si le haut de sa tête est caché par la bande de roulement, il vous reste plus d'environ {0} pouce.
+4014|Si vous voyez toute sa tête, le pneu est au minimum ou presque et doit être remplacé.
+4015|Le test du quarter (pièce de 25 cents)
+4016|Faites la même chose avec un quarter et la tête de Washington. Si la bande de roulement touche le haut de sa tête, il vous reste environ {0} pouce ou plus. Si vous voyez le haut de sa tête, vous êtes en dessous, et c'est un bon moment pour commencer à prévoir le remplacement, surtout en saison des pluies.
+4017|Témoins d'usure
+4018|La plupart des pneus de tourisme ont de petites barres en relief moulées au fond des rainures. Quand la bande de roulement arrive à leur niveau, le pneu a atteint {0} pouce. Vérifiez plusieurs endroits sur chaque pneu, car l'usure n'est pas toujours égale.
+4019|Remplacer avant le minimum
+4020|Une usure limitée au bord intérieur ou extérieur, ou en forme de vagues, mérite une vérification. Elle peut venir de la pression, de l'alignement ou de pièces de suspension usées.
+4021|Un alignement règle les angles des roues pour qu'elles touchent la route comme le constructeur l'a prévu. Quand ces angles se dérèglent, le véhicule et les pneus vous le signalent.
+4022|Un véhicule qui tire d'un côté ou un volant décentré sont les signes classiques.
+4023|Une usure irrégulière des pneus, surtout sur les bords, indique souvent un problème d'alignement.
+4024|Faites-le vérifier après un choc violent contre un trottoir ou un nid-de-poule, des travaux de suspension ou la pose de pneus neufs.
+4025|Ce que vous pouvez remarquer
+4026|Le véhicule dévie à gauche ou à droite sur une route droite et plane.
+4027|Le volant est de travers quand vous roulez en ligne droite.
+4028|Les pneus s'usent plus vite sur le bord intérieur ou extérieur.
+4029|La direction semble lâche ou revient mal au centre.
+4030|Ce qui modifie l'alignement
+4031|Les nids-de-poule, les trottoirs, les pièces de suspension usées et les changements de hauteur, comme un kit de rehausse ou de mise à niveau, peuvent tous modifier les angles. Les trois principaux angles sont le carrossage (l'inclinaison de la roue vers l'intérieur ou l'extérieur), le parallélisme (l'avant des pneus pointe vers l'intérieur ou l'extérieur) et la chasse (l'angle de l'axe de direction).
+4032|Ce n'est peut-être pas l'alignement
+4033|Une vibration à vitesse d'autoroute vient plus souvent de l'équilibrage que de l'alignement. Un véhicule qui tire peut aussi avoir une pression de pneus inégale ou un problème de pneu. Un technicien peut déterminer la cause, et commencer par vérifier la pression ne coûte rien.
+4034|Quand vérifier
+4035|Beaucoup d'ateliers conseillent de vérifier l'alignement à la pose de pneus neufs, après des réparations de suspension et chaque fois que vous remarquez les signes ci-dessus. Suivez les recommandations du constructeur pour votre véhicule.
+4036|Un pneu et une jante ne sont jamais parfaitement uniformes sur toute leur circonférence. L'équilibrage ajoute de petites masses pour que l'ensemble tourne en douceur au lieu de sautiller.
+4037|Le symptôme classique est une vibration qui apparaît à certaines vitesses, souvent sur autoroute.
+4038|L'équilibrage est vérifié chaque fois que des pneus sont montés, et de nouveau si une vibration apparaît plus tard.
+4039|À quoi sert l'équilibrage
+4040|Même quelques onces de déséquilibre sur une roue qui tourne créent une vibration. Une équilibreuse fait tourner la roue, trouve le point lourd, et un technicien ajoute de petites masses sur la jante pour compenser.
+4041|Signes d'un pneu mal équilibré
+4042|Un tremblement du volant à certaines vitesses.
+4043|Une vibration ressentie dans le siège ou le plancher.
+4044|Une usure des pneus irrégulière ou en creux avec le temps.
+4045|Causes courantes
+4046|Les pneus neufs sont équilibrés à l'installation. Plus tard, une masse peut tomber, un pneu peut s'user de façon irrégulière ou une jante peut être voilée par un nid-de-poule. Chacune de ces causes peut ramener la vibration.
+4047|Équilibrage, permutation ou alignement ?
+4048|Ce sont des travaux différents. L'équilibrage corrige les vibrations. La permutation égalise l'usure. L'alignement corrige un véhicule qui tire et l'usure des bords. Si vous ne savez pas lequel il vous faut, décrivez le symptôme et un technicien vous guidera.
+4049|Le symbole du tableau de bord qui ressemble à un pneu à plat avec un point d'exclamation est votre système de surveillance de la pression, qui vous demande de vérifier vos pneus.
+4050|Un voyant fixe signifie généralement qu'un ou plusieurs pneus manquent d'air. Vérifiez la pression avec un manomètre.
+4051|Un voyant qui clignote pendant une minute puis reste allumé indique généralement un défaut du système.
+4052|Une baisse de température peut déclencher le voyant. Gonflez à la pression (PSI) de l'étiquette.
+4053|Si le voyant est fixe
+4054|Vérifiez les quatre pneus avec un manomètre et comparez avec la pression (PSI) de l'étiquette sur le montant de la portière du conducteur. Les systèmes avertissent souvent quand un pneu est environ un quart en dessous de la pression recommandée, mais cela varie selon le véhicule. Ajoutez de l'air, puis roulez quelques minutes. Sur beaucoup de véhicules, le voyant s'éteint tout seul.
+4055|S'il clignote, puis reste allumé
+4056|Sur beaucoup de véhicules, un voyant qui clignote environ une minute au démarrage puis reste allumé indique un problème du système lui-même, comme un capteur qui ne communique pas. Le manuel du propriétaire explique le fonctionnement de votre véhicule.
+4057|Matins froids et travaux sur les pneus
+4058|La pression baisse quand l'air refroidit, donc le voyant peut s'allumer après un changement de température. Après une permutation ou la pose de pneus neufs, certains véhicules ont besoin d'une réinitialisation ou d'un réapprentissage des capteurs pour que le système sache où se trouve chacun d'eux.
+4059|Les capteurs s'usent
+4060|Les capteurs dans les roues fonctionnent avec de petites piles qui ne peuvent normalement pas être remplacées séparément, et ils finissent par devoir être remplacés. Si l'avertissement persiste alors que la pression est bonne, faites tester les capteurs.
+4061|La série de chiffres sur le flanc, comme {0}R{1}, est une description abrégée du pneu. Une fois que vous connaissez le principe, elle est facile à lire.
+4062|Respectez la dimension indiquée sur l'étiquette de portière ou dans le manuel du propriétaire, sauf avis contraire d'un technicien.
+4063|Comprendre {0}R{1}
+4064|R : construction radiale.
+4065|Autres marquages
+4066|Vous pouvez voir une lettre avant les chiffres : P pour les pneus de tourisme et LT pour les pneus de camionnette. Après la dimension, un indice de charge et une lettre d'indice de vitesse, par exemple {0}H, indiquent le poids que le pneu peut porter et sa vitesse nominale. Utilisez toujours des pneus dont les indices de charge et de vitesse sont au moins égaux à ceux prescrits par le constructeur de votre véhicule.
+4067|Où trouver votre dimension
+4068|Consultez l'étiquette du montant de porte, le manuel du propriétaire ou le flanc du pneu actuellement monté. Si vous avez changé la dimension des jantes ou rehaussé le véhicule, demandez à un technicien de confirmer ce qui convient.
+4069|Les pneus vieillissent même sans rouler. Le caoutchouc durcit lentement avec le temps, la chaleur et le soleil, donc la date de fabrication d'un pneu compte autant que sa bande de roulement.
+4070|Les quatre derniers chiffres du code DOT sont la semaine et l'année de fabrication. {0} signifie la semaine {1} de {2}.
+4071|Les fabricants de pneus et de véhicules conseillent généralement de faire inspecter les pneus à mesure qu'ils vieillissent, et beaucoup suggèrent de les remplacer vers dix ans, quel que soit l'état de la bande de roulement. Suivez le manuel de votre véhicule.
+4072|Vérifiez aussi la roue de secours et les pneus des remorques ou des véhicules saisonniers.
+4073|Trouver le code de date
+4074|Cherchez sur le flanc les lettres DOT suivies d'une série de caractères. Les quatre derniers chiffres sont la date : les deux premiers sont la semaine de l'année et les deux derniers sont l'année. Sur les pneus fabriqués avant {0}, le code utilise trois chiffres. La date peut ne figurer que d'un côté du pneu, alors vérifiez le flanc intérieur si vous ne la voyez pas.
+4075|Pourquoi l'âge compte
+4076|La chaleur, le soleil et l'ozone assèchent peu à peu le caoutchouc. Le sud de la Floride est dur pour les pneus à cet égard. Les signes d'un pneu vieillissant sont de fines fissures dans le flanc ou entre les blocs de la bande de roulement, et un caoutchouc raide ou d'apparence sèche.
+4077|À partir de quand un pneu est-il trop vieux ?
+4078|Il n'y a pas de chiffre unique pour tous les pneus. Beaucoup de fabricants de véhicules et de pneus recommandent des inspections annuelles une fois que les pneus ont dépassé environ cinq ans, et beaucoup suggèrent un remplacement vers dix ans après la date de fabrication, même si la bande de roulement semble bonne. Le manuel du propriétaire et les conseils du fabricant de pneus passent en premier.
+4079|L'huile moteur lubrifie, refroidit et nettoie les pièces mobiles de votre moteur. Une huile fraîche du bon grade est l'un des moyens les plus simples de le protéger.
+4080|Utilisez le grade d'huile et l'intervalle de vidange du manuel du propriétaire.
+4081|La circulation dense, la chaleur, le remorquage et les trajets courts comptent comme un usage intensif et peuvent demander des intervalles plus courts.
+4082|Vérifiez la jauge régulièrement. Un voyant rouge de pression d'huile signifie qu'il faut arrêter de rouler et demander de l'aide.
+4083|Le rôle de l'huile
+4084|L'huile réduit la friction entre les pièces métalliques, évacue la chaleur et retient les contaminants jusqu'à ce que le filtre les capte. Avec le temps, elle se dégrade et accumule des débris, d'où la nécessité de la remplacer.
+4085|L'ancienne règle des {0} miles ne s'applique plus à beaucoup de moteurs modernes. Le manuel du propriétaire donne l'intervalle pour votre moteur et votre type d'huile, et beaucoup de voitures ont aussi un indicateur de durée de vie de l'huile. Un usage intensif, comme le remorquage, les trajets courts fréquents et la circulation dense par temps chaud, peut exiger une vidange plus tôt.
+4086|Vérifier votre huile
+4087|Garez-vous sur un sol plat, moteur éteint depuis quelques minutes.
+4088|Sortez la jauge, essuyez-la, remettez-la à fond, puis sortez-la de nouveau.
+4089|Le niveau doit se situer entre les repères. Ajoutez la bonne huile s'il est bas.
+4090|Si vous devez souvent ajouter de l'huile entre les vidanges, faites vérifier le véhicule.
+4091|Le filtre et le grade
+4092|Un crissement au freinage vient souvent d'un témoin d'usure sur les plaquettes.
+4093|Un grincement, une pédale molle ou une distance d'arrêt plus longue : faites vérifier les freins rapidement.
+4094|Un voyant de frein doit être pris au sérieux. Faites inspecter le système.
+4095|Ce que vous pouvez entendre
+4096|Crissement ou couinement : beaucoup de plaquettes ont un témoin d'usure métallique intégré qui fait du bruit quand la plaquette est mince.
+4097|Grincement : le frottement métal contre métal peut signifier que la garniture a disparu, ce qui peut endommager les disques.
+4098|Cliquetis ou claquement venant d'une roue : faites-la inspecter.
+4099|Ce que vous pouvez sentir
+4100|Une pédale molle, spongieuse ou qui s'enfonce.
+4101|Une vibration ou une pulsation dans la pédale ou le volant au freinage, qui peut venir de disques irréguliers.
+4102|Le véhicule tire d'un côté au freinage.
+4103|Des distances d'arrêt plus longues que d'habitude.
+4104|Ce que vous pouvez voir
+4105|Un voyant de frein rouge ou un voyant ABS signifie que le système a besoin d'attention. Un liquide de frein bas ou foncé est un autre signe qu'une vérification s'impose. Le liquide de frein absorbe l'humidité avec le temps, c'est pourquoi les constructeurs indiquent un intervalle d'entretien dans le manuel du propriétaire.
+4106|N'attendez pas
+4107|Les freins sont un système de sécurité. Si une sensation ou un bruit est anormal, faites-les inspecter au lieu d'attendre que cela passe. Une intervention rapide est souvent plus simple que la réparation des dommages causés par des plaquettes usées à fond.
+4108|On s'attend à ce que les batteries lâchent les matins froids, mais la chaleur est plus dure pour elles. Les étés du sud de la Floride réduisent leur durée de vie.
+4109|La chaleur accélère l'usure chimique à l'intérieur d'une batterie, même si la panne apparaît souvent plus tard.
+4110|Un démarrage lent, des phares faibles, un voyant ou de la corrosion sur les bornes sont des signes qu'il faut la faire tester.
+4111|Un test est rapide. Faites-le avant que la batterie ne vous laisse en panne.
+4112|Pourquoi la chaleur est nocive
+4113|Signes d'alerte
+4114|Le moteur tourne lentement ou hésite avant de démarrer.
+4115|Les phares faiblissent au ralenti ou au démarrage.
+4116|Un voyant de batterie ou de charge.
+4117|Un dépôt blanc ou bleu-vert sur les bornes.
+4118|Un boîtier de batterie gonflé ou qui fuit.
+4119|Ce qui aide
+4120|Gardez les bornes propres et les connexions bien serrées.
+4121|Assurez-vous que la batterie est bien fixée pour qu'elle ne vibre pas.
+4122|Les trajets très courts ne laissent pas à l'alternateur le temps de recharger la batterie.
+4123|Faites tester la batterie et le système de charge si la voiture a plusieurs années.
+4124|Remplacez les balais d'essuie-glace quand ils laissent des traces, sautent ou broutent. La chaleur et le soleil les usent vite.
+4125|Vérifiez le liquide de refroidissement seulement moteur froid. N'ouvrez jamais un bouchon de radiateur chaud.
+4126|Utilisez le type de liquide de refroidissement indiqué dans le manuel du propriétaire et ne mélangez pas les types.
+4127|Essuie-glaces
+4128|Le caoutchouc des balais durcit au soleil et à la chaleur. Des traces, des couinements, des sauts ou un balai qui laisse une bande d'eau sont des signes qu'il est temps. Beaucoup de conducteurs les remplacent environ une fois par an, une bonne habitude avant la saison des pluies. Gardez le réservoir de lave-glace rempli.
+4129|Liquide de refroidissement
+4130|Moteur froid, regardez le réservoir de liquide de refroidissement. Le niveau doit se situer entre les repères MIN et MAX.
+4131|N'ouvrez jamais le bouchon du radiateur ou du réservoir sur un moteur chaud. Le système est sous pression et peut causer des brûlures.
+4132|Utilisez le type de liquide prescrit par le constructeur. Mélanger les types peut causer des problèmes.
+4133|Le liquide de refroidissement est toxique pour les personnes et les animaux. Essuyez tout déversement et gardez-le hors de portée.
+4134|Surveillez l'indicateur
+4135|Si l'indicateur de température monte vers le chaud ou si un voyant s'allume, arrêtez-vous en lieu sûr et coupez le moteur. Rouler avec un moteur en surchauffe peut causer des dommages coûteux. Des flaques sous la voiture, une odeur sucrée ou un niveau de liquide souvent bas signifient que le système doit être inspecté.
+4136|La suspension maintient les pneus sur la route, soutient le véhicule et absorbe les bosses. Quand des pièces s'usent, la conduite et vos pneus vous le disent.
+4137|Des claquements sur les bosses, une conduite qui rebondit et un véhicule qui penche dans les virages sont des signes courants.
+4138|Une usure des pneus irrégulière ou en creux peut indiquer des amortisseurs, des jambes de force ou d'autres composants usés.
+4139|L'usure de la suspension affecte l'alignement, donc les deux sont souvent vérifiés ensemble.
+4140|Une conduite qui rebondit ou qui flotte, ou des rebonds répétés après une bosse.
+4141|L'avant plonge fortement au freinage ou la caisse penche dans les virages.
+4142|Des claquements, des cognements ou des cliquetis sur les bosses.
+4143|Une direction qui semble lâche ou qui flotte.
+4144|De l'huile ou du liquide sur un amortisseur ou une jambe de force.
+4145|Ce que montrent vos pneus
+4146|Des pièces de suspension usées peuvent laisser des creux ou des vagues autour de la bande de roulement, ou une usure sur un bord. Si vous voyez cela, une inspection est utile même si la conduite semble bonne.
+4147|Pourquoi c'est important
+4148|Les amortisseurs, les jambes de force, les bras de suspension et les silentblocs travaillent ensemble. Des pièces usées peuvent réduire le contrôle, allonger la distance d'arrêt et dérégler l'alignement des roues. Les ajouts comme les kits de rehausse ou de mise à niveau changent la géométrie et doivent s'accompagner d'une vérification de l'alignement.
+4149|Un peu de préparation avant un long trajet évite la plupart des ennuis sur la route. Parcourez cette liste une semaine avant le départ, pour avoir le temps de réparer ce que vous trouvez.
+4150|Commencez par les pneus : pression, bande de roulement, état et roue de secours.
+4151|Vérifiez l'huile, le liquide de refroidissement, les essuie-glaces, les feux et la batterie.
+4152|Préparez une trousse d'urgence de base et communiquez votre itinéraire à quelqu'un.
+4153|Réglez la pression à froid selon l'étiquette du montant de porte. Si vous transportez une lourde charge, consultez le manuel.
+4154|Vérifiez la profondeur de la bande de roulement et cherchez les fissures, les bosses et les clous.
+4155|Vérifiez la roue de secours, le cric et la clé de roue.
+4156|Pensez à la permutation ou à l'alignement si vous ne les avez pas faits récemment.
+4157|Sous le capot
+4158|Niveau d'huile et intervalle de vidange.
+4159|Niveau du liquide de refroidissement, à froid.
+4160|Liquide lave-glace.
+4161|État de la batterie et des bornes.
+4162|Courroies et durites : recherche de fissures.
+4163|Freins, feux et essuie-glaces
+4164|Soyez attentif aux bruits et aux sensations qui signalent un problème de freins.
+4165|Testez les phares, les feux de freinage, les clignotants et les feux de détresse.
+4166|Remplacez les balais d'essuie-glace usés.
+4167|Assurez-vous que la climatisation fonctionne avant d'en avoir besoin.
+4168|Dans la voiture
+4169|Chargeur de téléphone, eau, lampe de poche et trousse de premiers soins.
+4170|Câbles de démarrage ou démarreur portatif.
+4171|Une carte papier ou un itinéraire hors ligne en cas de perte de signal.
+4172|Numéro d'assistance routière à portée de main.
+4173|min de lecture
+4174|Décodeur de dimension de pneu
+4175|Largeur (mm)
+4176|Rapport d'aspect (%)
+4177|Jante (po)
+4178|Calculé à partir des chiffres choisis. Confirmez toujours la compatibilité pour votre véhicule avec un technicien.
+4179|Largeur de section :
+4181|La hauteur du flanc est de
+4182|Construction radiale
+4183|Convient à une
+4184|Hauteur du flanc :
+4185|Vérificateur de code de date
+4186|Quatre derniers chiffres du code DOT
+4187|Entrez quatre chiffres, par exemple {0}.
+4188|Suppose un pneu fabriqué en {0} ou après. L'âge n'est qu'un repère. Suivez les recommandations des fabricants de votre véhicule et de vos pneus.
+4189|Les deux premiers chiffres doivent être une semaine de {0} à {1}. Vérifiez de nouveau le code.
+4190|Cette date est dans le futur. Vérifiez de nouveau le code.
+4191|Fabriqué en
+4192|Une inspection est utile s'il est sur le véhicule depuis aussi longtemps.
+4193|Services associés
+4195|Demandez à l'atelier ce que nous pouvons faire pour celui-ci.
+4196|Prendre rendez-vous
+4197|Brouillon · révision par un technicien en attente
+4198|Points clés
+4199|Informations générales, qui ne remplacent pas le manuel du propriétaire ni l'inspection d'un technicien. Texte provisoire à réviser par Extreme avant publication.
+4200|Article précédent
+4201|Article suivant
+4203|Offre maison
+4204|Alignement avec achat de pneus
+4205|Avec l'achat de {0} pneus, sur la plupart des véhicules. Véhicules admissibles et exclusions applicables.
+4206|Offre à durée limitée
+4207|Permutation gratuite avec {0} pneus neufs
+4208|Se termine le {0} mai {1}
+4209|Avec l'achat de {0} pneus neufs, votre permutation est gratuite quand elle est due, tous les {1} à {2} miles, à notre atelier. Avec le service mobile, la permutation reste gratuite et les frais de service mobile s'appliquent.
+4210|Offre d'appréciation des héros
+4211|Pour les anciens combattants, militaires en service actif, policiers, pompiers, secouristes (EMT) et ambulanciers paramédicaux. ${0} de réduction sur les achats de ${1} ou plus. Obtenez votre code avec Hero Pass. Chaque code est utilisable une fois et dure {2} jours. Ensuite, vous pouvez refaire la vérification pour en obtenir un nouveau. En magasin, veuillez apporter votre pièce d'identité ou une autre preuve de service. Non cumulable avec d'autres réductions ou promotions.
+4212|Mentionnez cette offre en réservant, ou montrez-la sur votre téléphone au comptoir.
+4213|Les règles de remboursement viennent du fabricant. Dites-le-nous en réservant et nous vous indiquerons le formulaire actuel.
+4214|Achetez vos pneus et gardez votre facture, puis faites votre demande auprès de
+4215|(site web). Cela prend quelques minutes.
+4216|Réserver avec ce remboursement
+4217|Obtenez votre code en ligne avec votre pièce d'identité ou votre e-mail professionnel. En magasin, veuillez apporter votre pièce d'identité ou une autre preuve de service.
+4218|Comment en profiter
+4219|Véhicules et dimensions admissibles, exclusions applicables. Demandez les détails à notre équipe.
+4220|Demander
+4221|Mentionnez cette offre en réservant
+4222|Utiliser à la réservation
+4223|Masquer le code
+4224|Entrez un numéro de mobile à {0} chiffres, comme ({1}) {2}-{3}.
+4225|Merci, c'est bien reçu. Des frais de messages et de données peuvent s'appliquer. Répondez STOP pour vous désabonner.
+4226|Pour environ $
+4227|Fermé actuellement. Ouvre
+4228|Fermé actuellement
+4229|Demandez un devis pour réserver la camionnette.
+4230|Entrez un numéro de téléphone à {0} chiffres.
+4231|Entrez un numéro de téléphone ou un e-mail.
+4232|Ajoutez un numéro de téléphone pour que nous puissions vous joindre par
+4233|Veuillez choisir un sujet.
+4234|Veuillez nous dire comment nous pouvons vous aider.
+4235|Cochez la case pour autoriser les SMS, ou choisissez un autre moyen de vous joindre.
+4236|Merci, c'est bien reçu. Nous répondrons par
+4238|Voir nos avis Google
+4239|Service mobile de pneus à
+4240|Choisissez votre ville ci-dessous ou demandez un devis.
+4241|Que peut faire la camionnette mobile ?
+4242|Que pouvez-vous faire sur place ?
+4243|La camionnette assure l'installation de pneus, l'équilibrage à haute vitesse, les réparations de crevaison et sur la route, et les vidanges. Les travaux qui exigent un pont élévateur ou un équipement d'alignement, comme l'alignement, les freins et la suspension, se font à notre atelier de Sunrise.
+4244|Comment organiser une visite ?
+4245|Quelle est la façon la plus simple de réserver ?
+4246|Demandez un devis en ligne ou appelez le
+4247|Commencez par une demande de devis ou appelez-nous au
+4248|Utilisez le formulaire de devis ou appelez le
+4249|Sunrise est notre base : notre atelier est au {0} West Oakland Park Blvd, et notre service mobile de pneus couvre aussi Sunrise. Venez chez nous, ou faites venir la camionnette.
+4250|Pneus neufs montés sur place.
+4251|Équilibrage à haute vitesse
+4252|Réparation de crevaison sans passer à l'atelier.
+4253|Une vidange courante sans vous déplacer.
+4254|Dites-nous ce qu'il vous faut
+4255|Demandez un devis ou appelez le
+4256|avec votre véhicule, la dimension des pneus si vous la connaissez et votre code postal (ZIP).
+4257|Choisissez une heure
+4258|Nous confirmons les détails et un créneau d'arrivée qui vous convient.
+4259|Notre technicien apporte les pneus et l'équipement chez vous à
+4260|et fait le travail sur place.
+4261|Ce que nous faisons sur place
+4262|La camionnette vous apporte les outils à
+4263|Facile
+4264|Services à l'atelier
+4265|Gros travaux à notre atelier de Sunrise
+4266|Certains travaux exigent un pont élévateur ou un banc d'alignement. Pour les clients de
+4267|cela signifie une visite à notre atelier.
+4268|Recherche de jantes personnalisées
+4270|Lun&ndash;ven {0} AM&ndash;{1} PM
+4271|Sam {0} AM&ndash;{1} PM
+4272|Dim fermé
+4273|À proximité
+4274|Zones à proximité
+4275|Nous desservons aussi ces villes.
+4276|Toutes les zones desservies
+4277|Réserver le service mobile
+4278|Confirmez votre code postal (ZIP)
+4279|Introuvable
+4280|Ville introuvable
+4281|Nous n'avons pas trouvé la page de cette ville.
+4282|Voir toutes les zones desservies
+4283|Préférence de refus enregistrée.
+4284|Préférence de refus supprimée.
+4285|Dites-nous quelle page ou quel lien n'a pas fonctionné.
+4286|Merci, c'est bien reçu. Notre équipe fera le suivi.
+4287|Réservez le service mobile ci-dessus.
+4288|En dehors de notre secteur habituel, mais demandez-nous, nous pourrons peut-être quand même vous aider.
+4290|Réservez en {0} secondes, ou appelez et parlez à une vraie personne.
+4291|Lun–ven {0}–{1} · Sam {2}–{3}.
+4293|Nous utilisons des cookies
+4294|Nous utilisons des cookies pour faire fonctionner ce site, mesurer le trafic et vous montrer des offres de pneus pertinentes. Vous choisissez ce que vous autorisez.
+4295|Tout accepter
+4296|Refuser
+4297|Préférences
+4298|Enregistrer
+4299|Statistiques
+4300|Nous aide à voir comment le site est utilisé.
+4302|Offres et publicités personnalisées.
+4303|Les cookies nécessaires sont toujours actifs.
+4304|Choix des cookies
+4316|Assistant Extreme Tires
+4317|Jantes, pneus, rehausses et réparations
+4318|Bonjour ! Posez-moi vos questions sur les jantes, les pneus ou les kits de rehausse. Un problème de voiture ? Nos techniciens la vérifieront, il suffit d'appeler ou de réserver. Choisissez votre véhicule ci-dessus et je peux vous montrer les jantes compatibles, avec les prix.
+4319|Jantes, pneus, rehausses, réparations…
+4320|Envoyer
+4321|Quelles jantes vont sur ma voiture ?
+4322|Kit de mise à niveau ou de rehausse ?
+4323|Quelle dimension de pneu me faut-il ?
+4324|Parler à une personne
+4325|Réserver une visite
+4326|Voir toutes les jantes
+4327|Appelez pour le stock
+4328|Recherche dans notre catalogue…
+4329|Désolé, je n'ai pas pu accéder au catalogue de l'atelier. Appelez-nous au
+4330|Meilleur numéro de téléphone
+4331|E-mail (facultatif)
+4332|Autre chose ? (pneus, rehausse, délai…)
+4333|Envoyer ma demande de devis
+4334|C'est noté ! Notre équipe vous contactera sous peu. Besoin tout de suite ? Appelez le
+4335|Veuillez entrer un numéro de téléphone à {0} chiffres.
+4336|Où ?
+4337|Soir
+4338|À tout moment
+4339|Dimension des pneus, problème, autre chose
+4340|M'envoyer des SMS au sujet de cette visite
+4341|Envoyer la demande
+4342|Demande envoyée ! Notre équipe vous appellera ou vous enverra un SMS pour confirmer l'heure exacte. Besoin plus tôt ? Appelez le
+4343|Ce service se fait à notre atelier.
+4344|Veuillez choisir un service.
+4345|Veuillez choisir un jour.
+4346|Veuillez entrer la marque et le modèle du véhicule.
+4347|Veuillez entrer l'adresse et le code postal (ZIP) à {0} chiffres.
+4348|Les prix sont par jante. Pneus, montage, équilibrage et taxe non compris. Notre équipe confirme la compatibilité avant l'installation.
+4349|Fermer le chat
+4350|Connectez-vous pour discuter avec un technicien
+4351|L'assistant Extreme Tires est gratuit pour les titulaires d'un compte. Créez votre compte gratuit avec votre numéro de mobile, ou connectez-vous, et posez vos questions.
+4352|Inscription gratuite
+4353|Se connecter
+4354|Ou appelez-nous au
+4362|Mon véhicule :
+4363|Avec plaisir. Envoyez une demande de devis avec votre nom et votre meilleur numéro de téléphone et notre équipe vous contactera, ou appelez-nous.
+4365|Votre session dans l'application du personnel a pris fin. Reconnectez-vous à l'application du personnel, puis ouvrez Chatbot.
+4366|CHAT DU SITE
+4367|Jante :
+4368|Question posée :
+4369|Question du chat du site
+4371|Recevez les offres de pneus et les nouvelles de service par SMS
+4372|Inscrivez-vous en quelques secondes. SMS de rendez-vous et de service, plus offres de pneus facultatives.
+4373|M'inscrire
+4374|Veuillez entrer votre prénom et votre nom.
+4375|Pour vous inscrire aux SMS, veuillez cocher la case des SMS de service ci-dessous. Nous ne vous envoyons que les SMS que vous acceptez.
+4376|Veuillez vérifier le formulaire.
+4377|Nous n'avons pas pu joindre le système de l'atelier. Veuillez vérifier votre connexion et réessayer.
+4378|Remplir depuis mes contacts
+4379|Vous êtes inscrit
+4380|Vous êtes inscrit aux SMS de service d'Extreme Tires. Répondez STOP pour annuler ou HELP pour obtenir de l'aide.
+4381|Rejoignez la liste VIP d'Extreme Tires
+4382|Offres réservées aux membres, nouveaux pneus et promotions saisonnières. Utilisez votre e-mail, votre téléphone ou les deux.
+4383|Téléphone mobile (pour les SMS)
+4384|Rejoindre la liste VIP
+4385|Inscription...
+4386|Bienvenue sur la liste VIP d'Extreme Tires. Surveillez nos offres et nos nouvelles.
+4387|Pour recevoir nos offres par SMS, veuillez cocher la case des SMS promotionnels ci-dessus. Ou effacez le numéro de téléphone pour vous inscrire par e-mail seulement.
+4388|Pour terminer l'inscription par SMS, veuillez aussi cocher la case des SMS de service ci-dessus. Ou effacez le numéro de téléphone pour vous inscrire par e-mail seulement.
+4389|Veuillez entrer votre e-mail ou votre téléphone mobile (ou les deux).
+4390|Pour recevoir nos e-mails, veuillez cocher la case e-mail.
+4391|Anniversaire
+4392|Mois
+4393|Veuillez choisir le mois et le jour, ou laisser les deux vides.
+4394|Votre compte My Extreme Tires est prêt.
+4395|Ouverture de votre compte...

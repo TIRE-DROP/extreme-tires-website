@@ -1,0 +1,831 @@
+3511|Chak konbyen tan pou balanse kawotchou yo?
+3512|Lè yo enstale, apre yon reparasyon kawotchou, ak chak fwa ou santi vibrasyon. Gen pwopriyetè ki fè tcheke sa tou nan chak wotasyon.
+3513|Poukisa ti pwa balansman yo tonbe?
+3514|Rebò twotwa, twou nan wout oswa wout ki an move eta ka fè yo dekole. Si ou santi yon nouvo vibrasyon, yon pwa ki tonbe se youn nan bagay pou tcheke.
+3515|Kawotchou yo ize yon fason diferan selon kote yo ye sou veyikil la. Wotasyon an fè yo ize pi egal. Nou fè sa nan garaj nou an nan Sunrise oswa nou vin jwenn ou ak kamyonèt la.
+3516|Deplase kawotchou yo nan nouvo pozisyon dapre yon modèl ki bon pou veyikil ou
+3517|Tcheke pwofondè desen kawotchou yo ak presyon yo
+3518|Gade chak kawotchou pou wè si li domaje oswa si li ize yon fason inegal
+3519|Tcheke balansman an si ou santi vibrasyon
+3520|Ou prèske rive nan entèval ki nan manyèl veyikil ou a (souvan chak {0} a {1} mil)
+3521|Kawotchou devan yo parèt pi ize pase sa ki dèyè yo, oswa lekontrè
+3522|Ou remake yon nouvo bri oswa yon nouvo vibrasyon
+3523|Manifakti kawotchou ou yo mande wotasyon regilye pou garanti a
+3524|Poukisa pou fè wotasyon kawotchou?
+3525|Kawotchou devan ak dèyè pa pote menm chaj epi yo pa fè menm travay, kidonk yo pa ize nan menm vitès. Wotasyon an repati sa sou tout kawotchou yo.
+3526|Ki modèl wotasyon ki bon?
+3527|Sa depann de sistèm traksyon an ak kawotchou yo. Kawotchou direksyonèl ak gwosè ki diferan devan ak dèyè limite kote ou ka deplase chak kawotchou. Nou sèvi ak modèl ki bon pou veyikil ou.
+3528|Èske sa gen enpòtans si ou sote wotasyon an?
+3529|Sa ka fè kawotchou yo ize yon fason inegal epi dire mwens tan. Gen garanti kawotchou ki mande wotasyon regilye tou, kidonk verifye papye pa ou yo.
+3530|Sispansyon an kenbe kawotchou yo sou wout la epi li kenbe veyikil la anba kontwòl. Nou jwenn pyès ki ize yo anvan yo lakòz pi gwo pwoblèm.
+3531|Enspeksyon amòtisè, strut, bra kontwòl, bushing ak wotil
+3532|Tcheke ba direksyon, lyen ba estabilizatè ak pyès direksyon yo pou wè si yo gen jwèt
+3533|Chèche fwit, domaj ak kawotchou ki ize yon fason inegal
+3534|Ranplase pyès ki ize
+3535|Aliyman apre nou ranplase pyès ki afekte li
+3536|Machin nan sote oswa flote sou wout la
+3537|Bri kou lè ou pase sou bòs
+3538|Devan veyikil la bese lè ou frennen oswa veyikil la panche nan koub
+3539|Kawotchou ki ize an kre oswa yon fason inegal
+3540|Direksyon ki pa kenbe dwat oswa ki gen jwèt
+3541|Yon kwen pi ba pase lòt yo
+3542|Konbyen tan amòtisè ak strut dire?
+3543|Sa varye anpil selon veyikil la ak wout yo. Anpil teknisyen kòmanse evalye yo ozanviwon {0} mil. Remòkaj, kondui tout-teren ak move wout fè yo ize pi vit.
+3544|Poukisa ou bezwen yon aliyman apre travay sou sispansyon?
+3545|Lè yo ranplase anpil nan pyès sispansyon yo, sa chanje ang wou yo. Yon aliyman remete yo nan mezi ki kòrèk pou kawotchou yo ize egal.
+3546|Èske yon bri kou se yon bagay grav?
+3547|Li kapab. Yon bri kou ka soti nan yon lyen oswa yon jwenti ki ize, epi gen pyès direksyon ak sispansyon ki afekte kontwòl la lè yo ize. Fè enspekte li talè.
+3548|Lwil fre ak yon nouvo filt se fason ki pi senp pou pran swen yon motè. Ekip mobil nou an ka fè sa pandan ou ap travay.
+3549|Vide ansyen lwil la epi ranplase filt la
+3550|Nouvo lwil ki koresponn ak sa manifakti a mande
+3551|Verifikasyon nivo likid yo ak presyon kawotchou yo
+3552|Reyajiste rapèl lwil la si veyikil la genyen youn
+3553|Sèvis mobil la bezwen yon kote ki plat epi ki solid pou travay
+3554|Limyè oswa rapèl chanjman lwil la limen
+3555|Ou prèske rive nan entèval mil oswa tan ki nan manyèl ou a
+3556|Lwil sou jòj la parèt nwa ak grenn ladan oswa nivo a ba
+3557|Motè a fè plis bri pase dabitid
+3558|Sa fè lontan, menmsi ou pa kondui anpil
+3559|Chak konbyen tan mwen dwe chanje lwil la?
+3560|Swiv manyèl veyikil ou a. Entèval yo varye anpil selon motè a ak lwil la. Dabitid, ti trajè kout, trafik ki kanpe-mache ak remòkaj konsidere kòm sèvis difisil ki mande entèval ki pi kout.
+3561|Sentetik oswa konvansyonèl?
+3562|Sèvi ak kalite lwil ak viskozite manyèl ou a mande. An jeneral, lwil sentetik kenbe pi lontan anba chalè ak gwo efò, men se manyèl la ki deside.
+3563|Èske nou ka vrèman fè li kote mwen ye a?
+3564|Wi, ekip mobil nou an fè chanjman lwil nan zòn sèvis nou an. Ou ap bezwen yon kote ki plat epi ki solid pou kamyonèt la travay, tankou yon antre garaj oswa yon pakin.
+3565|Lè limyè presyon kawotchou a rete limen, se swa yon presyon ki ba oswa yon pwoblèm detektè. Nou tcheke tou de.
+3566|Eskane chak detektè ak yon zouti TPMS
+3567|Tcheke presyon an ak siyal detektè yo
+3568|Reyajiste oswa repwograme sistèm nan apre travay sou kawotchou
+3569|Ranplase oswa pwograme detektè yo lè sa nesesè
+3570|Tcheke valv yo an menm tan
+3571|Limyè presyon kawotchou a limen, oswa li flache epi li rete limen
+3572|Limyè a limen apre yon chanjman oswa yon wotasyon kawotchou
+3573|Yon kawotchou pa montre okenn chif
+3574|Yon kawotchou ap pèdi lè tout tan
+3575|Limyè a limen nan maten ki fè frèt
+3576|Poukisa limyè presyon kawotchou mwen an limen?
+3577|Pi souvan, se yon kawotchou ki manke lè. Tcheke tou kat ak yon manomèt lè kawotchou yo frèt, epi konpare ak presyon ki sou etikèt ankadreman pòt la. Si limyè a rete limen, yon detektè ka bezwen swen.
+3578|Èske detektè TPMS yo fini pa ize?
+3579|Wi. Detektè yo gen batri sele ki pa dire pou tout tan, epi yo ka domaje tou pandan sèvis kawotchou. Mande yon verifikasyon detektè lè ou ap fè sèvis kawotchou.
+3580|Èske mwen ka kontinye kondui ak limyè a limen?
+3581|Si yon kawotchou jis manke yon ti kras lè, kondui ak prekosyon pou ale mete lè. Si yon kawotchou parèt plat oswa li ba anpil, pa kontinye kondui sou li.
+3582|Chwazi yon jant, nou ap matche kawotchou yo epi verifye konpatibilite a pou li parèt byen epi mache byen sou veyikil ou.
+3583|Èd pou chwazi yon jant nan fini, gwosè ak estil ou vle a
+3584|Verifye konpatibilite a: pozisyon boulon yo, offset ak espas lib
+3585|Matche gwosè kawotchou yo pou dyamèt total la rete toupre dyamèt orijinal la
+3586|Monte ak balanse kawotchou a ansanm ak jant lan
+3587|Okipe detektè TPMS yo
+3588|Enstale jant yo sou veyikil la
+3589|Jant ou yo kwochi, fann, grate sou twotwa oswa wouye
+3590|Ou vle yon lòt aparans oswa jant ki pi gwo
+3591|Ou ap ajoute yon kit elevasyon oswa yon kit nivelman epi ou vle nouvo jant ak kawotchou
+3592|Ou vle jant ki gen gwosè pou yon kawotchou espesifik
+3593|Èske jant ki pi gwo ap chanje jan machin nan woule?
+3594|Souvan, wi. Yon jant ki pi gwo anjeneral pran yon kawotchou ki gen flan ki pi kout, ki ka parèt pi di epi pi espòtif.
+3595|Èske mwen bezwen nouvo kawotchou ak nouvo jant?
+3596|Souvan wi, sitou si dyamèt jant lan chanje. Gwosè kawotchou a dwe matche ak jant lan.
+3597|Èske mwen ka kenbe detektè TPMS mwen yo?
+3598|Souvan, nou ka deplase detektè yo sou nouvo jant yo oswa ranplase yo. Ekip nou an ap eksplike ou sa veyikil ou bezwen.
+3599|Soti nan yon kit nivelman rive nan yon elevasyon konplè, nou ede ou planifye pwojè a epi nou enstale li nan garaj Sunrise la.
+3600|Yon konvèsasyon sou fason ou sèvi ak veyikil la ak konbyen wotè ou vle
+3601|Enstalasyon kit la
+3602|Verifye direksyon an, ang transmisyon yo ak tiyo fren yo, ki ka afekte lè ou leve veyikil la
+3603|Planifye konpatibilite kawotchou ak jant
+3604|Aliyman sou ekipman Hunter Engineering apre enstalasyon an
+3605|Ou vle mete kawotchou ki pi gwo
+3606|Ou vle plis espas anba veyikil la pou tout-teren
+3607|Devan kamyon ou pi ba pase dèyè a epi ou vle li nivo
+3608|Ou ap modifye yon Jeep, yon kamyon oswa yon SUV epi ou vle planifye tout pwojè a
+3609|Ki diferans ki genyen ant nivelman ak elevasyon?
+3610|Yon kit nivelman anjeneral leve devan yon kamyon oswa yon SUV pou li nan menm nivo ak dèyè a. Yon kit elevasyon leve tout veyikil la pi wo epi li sèvi ak lòt pyès.
+3611|Wi. Lè wotè veyikil la chanje, ang wou yo chanje tou, kidonk yon aliyman fè pati yon travay ki byen fèt.
+3612|Èske yon elevasyon chanje jan veyikil la kondui?
+3613|Li ka afekte konpòtman sou wout la, frennaj la, direksyon limyè devan yo ak presizyon kontè vitès la si kawotchou yo vin pi gwo. Se pou sa nou planifye tout pwojè a ansanm.
+3614|Lè èkondisyone a sispann voye lè frèt, nou chèche poukisa epi nou ranje li pou ou alèz ankò anndan machin nan.
+3615|Dyagnostik pou konnen poukisa A/C a pa refwadi
+3616|Verifikasyon nivo refrijeran ak fwit
+3617|Reparasyon konpresè, kondansè ak lòt pyès ki gen rapò
+3618|Verifikasyon vantilatè a ak kontwòl yo
+3619|Yon tès pou wè si sistèm nan refwadi byen apre travay la
+3620|Lè ki soti nan bouch vantilasyon yo cho oswa jis yon ti kras fre
+3621|Fredi a vini epi li ale
+3622|Bri dwòl lè A/C a limen
+3623|Lè a soti fèb nan bouch vantilasyon yo
+3624|Yon odè mwezi lè sistèm nan ap mache
+3625|Kisa ki ka fè yon A/C sispann refwadi?
+3626|Kòz ki pi komen yo se refrijeran ki ba akòz yon fwit, yon konpresè k ap lage, pwoblèm elektrik ak pyès ki bouche oswa domaje. Yon teknisyen tcheke sistèm nan pou jwenn vrè kòz la.
+3627|Èske yon rechaj ase?
+3628|Pafwa, men refrijeran ki ba anjeneral vle di gen yon fwit. Nou chèche kòz la pou reparasyon an dire.
+3629|Èske nou travay sou kamyon ak ekipman tou?
+3630|Mande garaj la. Di nou ki veyikil li ye ak sa li ap fè, epi nou ap konfime sa nou ka pran.
+3631|Soti nan antretyen regilye rive nan yon pwoblèm ou pa ka byen esplike, teknisyen nou yo fè dyagnostik la epi yo ranje li.
+3632|Enspeksyon ak dyagnostik pwoblèm nan
+3633|Antretyen ak sèvis regilye
+3634|Reparasyon apre ou fin apwouve travay la
+3635|Sèvis likid ak filt lè sa nesesè
+3636|Yon verifikasyon pou wè si veyikil la mache byen apre travay la
+3637|Yon limyè avètisman limen
+3638|Nouvo bri, vibrasyon oswa fwit
+3639|Veyikil la mache mal oswa li ezite
+3640|Antretyen an an reta
+3641|Ou vle yon dezyèm verifikasyon anvan yon long vwayaj
+3642|Èske mwen bezwen konnen ki pwoblèm li ye anvan mwen vini?
+3643|Non. Dekri sa ou remake a, nou ap fè dyagnostik la epi eksplike ou sa nou jwenn anvan nou kòmanse okenn travay.
+3644|Èske nou ka fè antretyen regilye tou?
+3645|Wi. Sèvis regilye fè pati travay nou, ansanm ak reparasyon.
+3646|Rele garaj la oswa mande yon estimasyon. Pri a depann de veyikil la ak travay la.
+3647|Etriye fren ki pentire bay yon bèl fini dèyè jant ou yo. Chwazi koulè a, nou ap okipe rès la.
+3648|Penti etriye fren nan koulè ou chwazi a
+3649|Preparasyon sifas la anvan penti a
+3650|Kouvri ak swen pyès ki pa dwe pentire yo
+3651|Remonte yo epi verifye sistèm fren an
+3652|Konsèy sou jan fini an ap kenbe
+3653|Ou vle jant ou yo atire je
+3654|Ou ap fè yon pwojè pèsonalize oswa ou ap chanje jant
+3655|Etriye ou yo wouye oswa yo pèdi koulè
+3656|Ou vle koulè ki matche ak veyikil ou
+3657|Ki koulè nou ka fè?
+3658|Nenpòt koulè. Di nou sa ou gen nan tèt ou, epi nou ap konfime opsyon yo.
+3659|Èske penti a afekte frennaj la?
+3660|Penti a se pou aparans. Nou tcheke sistèm fren an pandan etriye yo demonte pou li mache jan li dwe a.
+3661|Èske nou ka fè sa ansanm ak nouvo jant oswa fren?
+3662|Wi, li mache byen ansanm ak yon travay sou jant oswa fren. Mande garaj la konbyen tan sa ap pran.
+3663|Yon jant ki grate oswa kwochi pa toujou bezwen ranplase. Nou gade domaj la epi nou di ou sa ki ka repare.
+3664|Enspeksyon domaj jant lan
+3665|Reparasyon grafouyen twotwa ak sifas
+3666|Redrese jant ki kwochi lè sa posib
+3667|Refè fini an pou li matche
+3668|Verifye si jant lan ak kawotchou a fèmen byen epi balanse byen
+3669|Grafouyen oswa mak fon apre jant lan frape yon twotwa
+3670|Yon jant ki kwochi oswa yon vibrasyon lè ou ap kouri
+3671|Yon kawotchou k ap pèdi lè tout tan bò jant lan
+3672|Wouy oswa fini k ap dekale
+3673|Pa toujou. Gen domaj ki twò fon oswa ki fann. Yon teknisyen enspekte li epi li di ou laverite.
+3674|Èske jant ki repare a ap matche ak lòt yo?
+3675|Nou refè fini an pou li matche pi pre posib. Mande garaj la kisa pou atann pou jant ou an.
+3676|Èske nou ranplase jant tou?
+3677|Wi. Gade paj Jant Pèsonalize nou an oswa mande yon estimasyon.
+3678|Di nou aparans ou vle ak fason ou ap sèvi ak li, soti nan tout-teren rive nan espozisyon, epi nou planifye pwojè a avèk ou.
+3679|Yon konvèsasyon pou planifye sa ou vle
+3680|Leve oswa bese veyikil la, jant ak kawotchou
+3681|Limyè ak amelyorasyon eksteryè
+3682|Travay sispansyon ak mekanik pou soutni pwojè a
+3683|Yon dènye verifikasyon anvan ou vin chèche li
+3684|Ou vle yon veyikil ki atire je
+3685|Ou ap planifye yon veyikil tout-teren
+3686|Ou vle fè tout amelyorasyon yo yon sèl kote
+3687|Ou pa sèten ki kote pou kòmanse
+3688|Ki kalite pwojè nou fè?
+3689|Tout kalite, soti nan veyikil tout-teren rive nan veyikil pou espozisyon. Pote lide ou, epi nou ap pale sou li.
+3690|Èske nou ka fè travay la pa etap?
+3691|Souvan, wi. Di nou bidjè ou ak dat ou vle, epi nou ap pwopoze yon lòd.
+3692|Rele garaj la oswa mande yon estimasyon. Di nou ki veyikil li ye ak sa ou vle fè.
+3693|Klere wout ki devan ou ak veyikil ou tou, soti nan yon sèl ba limyè rive nan yon sistèm limyè pèsonalize konplè.
+3694|Ba limyè LED ak pwojektè LED
+3695|Limyè anba machin (underglow) ak rock lights
+3696|Fil ak switch ki enstale pwòp
+3697|Sistèm limyè pèsonalize konplè
+3698|Yon verifikasyon pou wè si tout bagay mache anvan ou ale
+3699|Ou vle wè pi byen nan tout-teren oswa lannwit
+3700|Ou vle veyikil ou atire je
+3701|Ou ap ajoute akseswa sou yon kamyon, yon machin gòf oswa yon lòt veyikil
+3702|Limyè ou genyen kounye a fèb oswa yo ap lage
+3703|Ki limyè nou enstale?
+3704|Ba ak pwojektè LED, underglow, rock lights ak sistèm pèsonalize konplè. Di nou ki veyikil ak ki aparans ou vle.
+3705|Èske fil yo byen enstale?
+3706|Wi. Nou pase fil yo byen, nou pwoteje yo epi nou ajoute switch pou sa pwòp epi fyab.
+3707|Èske nou mete limyè sou machin gòf ak ekipman?
+3708|Mande garaj la. Di nou ki veyikil li ye ak sa ou gen nan tèt ou.
+3709|Fè yo tande ou. Nou enstale sistèm klaksòn tren ki fèt pou dire, ak yon enstalasyon pèsonalize ki pwòp.
+3710|Enstalasyon sistèm klaksòn tren
+3711|Montaj pèsonalize pou veyikil ou
+3712|Fil ak kontwòl
+3713|Konsèy sou kote pou mete li ak jan pou regle li
+3714|Ou vle yon klaksòn ki pi fò
+3715|Ou ap fini yon kamyon pèsonalize
+3716|Ou vle yon sistèm solid ki dire lontan
+3717|Ki veyikil ki ka pran yon klaksòn tren?
+3718|Anpil kamyon ak lòt veyikil kapab. Di nou sa ou kondui, epi nou ap konfime sa ki bon pou li.
+3719|Èske gen règ sou jan pou sèvi ak yo?
+3720|Lwa lokal sou jan pou sèvi ak klaksòn ak sou fòs bri a ka aplike. Verifye sa pou zòn ou, epi mande nou si ou pa sèten.
+3721|Èske enstalasyon an pèsonalize?
+3722|Wi. Nou monte li epi nou konekte fil li yo pou veyikil ou.
+3723|Mete machin gòf ou jan ou vle li, ak elevasyon, jant ak kawotchou, limyè ak amelyorasyon pèfòmans.
+3724|Limyè
+3725|Amelyorasyon pèfòmans
+3726|Yon verifikasyon pou wè si tout bagay mache anvan ou monte li
+3727|Ou vle yon aparans pèsonalize ki pi wo
+3728|Ou vle li woule pi byen oswa kenbe pi byen
+3729|Ou vle limyè pou sèvi ak li lannwit
+3730|Ou vle plis pèfòmans
+3731|Ki amelyorasyon nou ofri?
+3732|Elevasyon, jant, kawotchou, limyè ak amelyorasyon pèfòmans. Di nou ki machin gòf li ye ak sa ou vle.
+3733|Èske nou ka amelyore nenpòt machin gòf?
+3734|Di nou mak ak modèl la, garaj la ap konfime.
+3735|Èske mwen ka fè plizyè amelyorasyon ansanm?
+3736|Wi. Anpil moun fè elevasyon, jant ak kawotchou, ak limyè ansanm.
+3737|Kenbe chak veyikil sou wout la. Nou okipe sèvis pwograme ak reparasyon pou flòt machin, kamyon ak ekipman ki pi gwo.
+3738|Antretyen pwograme pou veyikil ou yo
+3739|Reparasyon lè yon bagay gate
+3740|Sèvis kawotchou
+3741|Sèvis nan pakin ou oswa nan garaj nou an, selon sa ki bon
+3742|Yon sèl garaj pou tout flòt la
+3743|Ou gen plizyè veyikil ki bezwen sèvis regilye
+3744|Ou ap pèdi lajan lè veyikil yo kanpe
+3745|Li difisil pou swiv antretyen an
+3746|Ou vle yon sèl kote ki okipe tout bagay
+3747|Kisa ki konte kòm yon flòt?
+3748|Nenpòt gwoup veyikil k ap travay pou biznis ou, soti nan kèk kamyonèt rive nan kamyon, semi ak ekipman.
+3749|Èske nou vini kote mwen ye a?
+3750|Souvan. Mande garaj la kisa nou ka fè kote ou ye a pou flòt ou.
+3751|Kijan pou nou òganize sa?
+3752|Rele garaj la oswa sèvi ak paj Komèsyal nou an epi di nou ki veyikil ou genyen.
+3753|Yon kamyon semi fè lajan lè li ap woule. Nou kenbe li sou wout la ak kawotchou, antretyen ak reparasyon.
+3754|Sèvis kawotchou pou kamyon semi
+3755|Antretyen regilye
+3756|Reparasyon
+3757|Kawotchou yo ize oswa domaje
+3758|Li lè pou fè antretyen
+3759|Gen yon bagay ki pa sonnen byen oswa ou pa santi li byen
+3760|Ou bezwen evite pèdi tan travay
+3761|Èske nou ka vini kote kamyon mwen an ye?
+3762|Souvan. Mande garaj la kisa nou ka fè kote kamyon ou an ye.
+3763|Èske nou fè kawotchou ak reparasyon?
+3764|Wi, kawotchou, antretyen ak reparasyon.
+3765|Èske nou ka okipe plizyè kamyon?
+3766|Wi. Gade Antretyen Flòt.
+3767|Kenbe ekip gazon an ap travay. Nou fè sèvis sou tondèz gazon, komèsyal oswa rezidansyèl.
+3768|Sèvis kawotchou pou tondèz
+3769|Antretyen
+3770|Sèvis pou tondèz komèsyal ak rezidansyèl
+3771|Yon kawotchou tondèz ki plat oswa ize
+3772|Li lè pou fè sèvis sou tondèz la
+3773|Tondèz la mache mal oswa li pa vle estat
+3774|Ou gen plizyè tondèz epi ou vle yon sèl garaj
+3775|Èske nou fè sèvis sou tondèz komèsyal?
+3776|Wi, komèsyal ak rezidansyèl.
+3777|Èske nou ka fè kawotchou tondèz?
+3778|Wi. Di nou gwosè a oswa ki tondèz li ye, epi nou ap ede ou.
+3779|Èske nou ka vini kote mwen ye a?
+3780|Mande garaj la kisa nou ka fè kote ekipman ou an ye.
+3781|Skid steer ak ekipman konpak travay di. Nou okipe kawotchou, antretyen ak reparasyon.
+3782|Sèvis sou chantye ou oswa nan garaj nou an, selon sa ki bon
+3783|Yon kawotchou plat oswa ize
+3784|Gen yon bagay ki pa nòmal lè machin nan ap travay
+3785|Ou bezwen kenbe yon travay nan dat li
+3786|Sou ki ekipman nou fè sèvis?
+3787|Skid steer ak lòt ekipman konpak. Di nou ki machin li ye ak ki pwoblèm li genyen.
+3788|Èske nou ka vini sou chantye a?
+3789|Mande garaj la kisa nou ka fè kote ou ye a.
+3790|Èske nou ka okipe kawotchou?
+3791|Kle ou fèmen anndan machin nan oswa ou pa ka antre? Ekip mobil nou an vini kote ou ye a pou ede ou antre ladan.
+3792|Ekip mobil ki vini kote ou ye a
+3793|Èd pou antre nan veyikil ou ki fèmen
+3794|Nou pran prekosyon pou pa domaje pòt la, seri a oswa penti a
+3795|Mobil sèlman. Nou vin jwenn ou
+3796|Kle ki fèmen anndan veyikil la
+3797|Yon kle ki pèdi oswa ki kase
+3798|Yon kle elektwonik ki pa ouvri pòt yo
+3799|Ou bloke lakay ou, nan travay ou oswa sou wout la
+3800|Èske nou ouvri machin ki fèmen nan garaj la?
+3801|Non. Asistans pou machin ki fèmen se yon sèvis mobil, kidonk nou vin jwenn ou.
+3802|Kijan pou mwen mande li?
+3803|Rele ({0}) {1}-{2} pou repons ki pi rapid la, oswa voye yon demann sou paj Pran Randevou a.
+3804|Èske sa ap domaje machin mwen?
+3805|Teknisyen nou yo travay pou fè ou antre san yo pa domaje pòt la, seri a oswa penti a.
+3806|Yon batri mouri pa oblije gate jounen ou. Ekip mobil nou an vini kote ou ye a epi li fè machin ou estat.
+3807|Jump start pou yon batri mouri oswa fèb
+3808|Motè a fè klik men li pa estat
+3809|Limyè ki fèb oswa tablo bò ki ap flache
+3810|Ou te kite limyè yo limen
+3811|Veyikil la rete yon bon moman san li pa mache
+3812|Èske nou fè jump start nan garaj la?
+3813|Non. Jump start se yon sèvis mobil, kidonk nou vin jwenn ou.
+3814|Kijan pou mwen mande youn?
+3815|E si motè a pa rete ap mache?
+3816|Yon batri ki mouri tout tan ka bezwen ranplase. Di nou sa lè ou rele.
+3817|Mobil oswa nan garaj
+3818|Detay &rarr;
+3819|Nou pa jwenn sèvis sa a
+3820|Gade tout sèvis yo
+3821|Sa ki ladan
+3822|Rezon pou konsidere li
+3823|Siy ki montre ou ka bezwen li
+3824|Sa yo se siy jeneral, se pa yon dyagnostik. Fè yon teknisyen enspekte veyikil la pou ou konnen vre.
+3825|Tan abityèl
+3826|Mande garaj la
+3827|Apati de
+3828|Rele pou pri a
+3829|Aliyman Hunter · Mobil + garaj
+3830|Ou gen kesyon? Rele
+3831|Swivan &rarr;
+3832|Ki gen rapò
+3833|Souvan fèt ansanm
+3834|Kesyon yo poze souvan
+3835|Kit veyikil la orijinal kit li leve, offset ak backspacing deside konbyen espas kawotchou yo genyen.
+3836|Jant ki pi gwo ka chanje jan ou santi wout la. Nou kenbe dyamèt total kawotchou a toupre dyamèt orijinal la.
+3837|Kawotchou ki gen flan ba sou jant ki pi gwo parèt pi espòtif epi yo anjeneral woule pi di.
+3839|nwa briyan
+3842|nwa briyan ak yon rebò diamond cut
+3845|ajan hyper ak yon fas izine
+3847|ajan ak yon fas izine
+3849|ajan briyan izine
+3850|ajan briyan ak yon fas izine
+3851|bwonz mat
+3852|bwonz platin
+3856|kwòm ak yon rebò nwa briyan
+3859|antrasit mat
+3861|gri metalik fonse mat ak yon sèk nwa
+3864|gri batiman lagè
+3865|jant an
+3866|Sou foto a:
+3867|Nan lis la an
+3868|pous, pa
+3869|Nou konfime disponiblite ak konpatibilite anvan nou kòmande.
+3870|pous, pou yon
+3871|Swivan: Sa ou bezwen
+3872|Swivan: Chwazi yon lè
+3873|Bòn nouvèl, nou kouvri
+3874|Kòd ZIP sa a pa nan wout regilye nou. Rele
+3877|Ajoute yon imèl pou nou ka kontakte ou.
+3878|Kote mwen ye a,
+3879|Garaj Sunrise (
+3880|ap kite veyikil la
+3881|apèl telefòn
+3882|NAN GARAJ (
+3883|kliyan an ap kite veyikil la
+3884|kliyan an ap tann
+3885|Kontakte pa:
+3886|Sa se te yon demann, se pa yon randevou ki konfime. Nou ap kontakte ou pa
+3887|pou konfime jou a ak lè a.
+3888|Nou pa t kapab pran randevou sa a sou entènèt. Tanpri rele
+3889|Ajoute nimewo kay ou (oswa yon ri ki kwaze ak li) tankou {0}
+3890|Toujou fè yon teknisyen enspekte li.
+3891|Yon limyè montre gen yon bagay pou tcheke, li pa di ki reparasyon ki nesesè.
+3892|Ede kawotchou devan ak dèyè yo ize egal.
+3893|Chak {0} a {1} mil
+3894|Apeprè chak {0} mil
+3895|Ak kantite mil sa a, sa fè apeprè
+3896|entèval wotasyon. Si ou pa sonje dènye wotasyon ou, mande youn.
+3897|Verifikasyon balansman
+3898|Diminye vibrasyon epi ede kawotchou yo ize egal.
+3899|Ak nouvo kawotchou, apre yon reparasyon oswa lè ou santi vibrasyon
+3900|Epi tou apre kondui tout-teren ki di oswa si yon pwa balansman tonbe
+3901|Verifikasyon aliyman
+3902|Kenbe veyikil la mache dwat epi pwoteje kawotchou ou yo.
+3903|Apeprè yon fwa pa ane oswa apre ou frape yon twotwa oswa yon twou nan wout
+3904|Chak {0} a {1} mwa ak apre nenpòt chanjman nan sispansyon
+3905|Enspeksyon fren
+3906|Plakèt ak disk fren yo ize piti piti, epi pedal la ka pa fè ou konnen sa anvan li ta.
+3907|Apeprè yon fwa pa ane
+3908|Chak {0} a {1} mwa, paske trafik ki kanpe-mache fè plakèt yo ize pi vit
+3909|Apeprè chak {0} mwa, paske chaj yo mande plis fòs frennaj
+3910|Lwil fre pwoteje motè a.
+3911|Dapre orè nòmal ki nan manyèl veyikil ou a
+3912|Dapre orè sèvis difisil ki nan manyèl ou a
+3913|Verifikasyon TPMS
+3914|Kenbe siveyans presyon an ap mache pou ou wè bonè lè yon kawotchou ba.
+3915|Tcheke presyon an chak mwa, detektè yo lè ou fè sèvis kawotchou
+3916|Batri detektè yo pa dire pou tout tan, kidonk mande yon verifikasyon detektè nan pwochen sèvis kawotchou ou.
+3917|Verifikasyon pwofondè desen kawotchou
+3918|Lè desen kawotchou a ize, li kenbe mwens sou wout mouye.
+3919|Chak mwa, epi ranplase li anvan {0} pous
+3920|Anpil teknisyen konseye pou ranplase li pi bonè pase {0} pous pou li kenbe pi byen sou wout mouye.
+3921|Enspeksyon sispansyon
+3922|Amòtisè ak jwenti ki ize afekte kontwòl la ak jan kawotchou yo ize.
+3923|Ozanviwon {0} mil, apre sa omwen chak ane
+3924|Chak ane, epi pi bonè si jan machin nan woule a chanje
+3925|sitou sou otowout
+3926|remòkaj oswa tout-teren
+3927|Kantite mil ki ba. Swiv premye sèvis ki nan manyèl ou a, epi kontinye tcheke presyon ak desen kawotchou yo.
+3928|Kantite mil pou antretyen regilye. Wotasyon, lwil ak yon verifikasyon fren ak aliyman chak ane anpeche ti pwoblèm vin gwo.
+3929|Kantite mil mwayen. Fren, sispansyon ak kawotchou yo deja ize vre, kidonk yon enspeksyon konplè se yon bon lide.
+3930|Kantite mil ki wo. Fren, sispansyon ak laj kawotchou yo merite plis atansyon. Yon enspeksyon konplè se yon bon lide.
+3931|mil ·
+3932|Abityèl:
+3933|Mande sou sa yo
+3934|Pran randevou pou sa yo
+3935|Swiv manyèl veyikil ou a.
+3936|Sa yo se entèval jeneral ak pwen pou kòmanse konvèsasyon an, se pa yon dyagnostik ni yon plan sèvis pou veyikil ou an espesyalman. Ekip nou an ap konfime sa veyikil ou bezwen.
+3937|chwazi. Yo ap deja make sou fòm randevou a.
+3938|Make omwen yon bagay pou sèvis yo deja chwazi sou fòm randevou a.
+3939|Pran randevou pou sa yo (
+3940|Antre kantite mil ou an chif, tankou {0}.
+3941|Sa sanble twò wo. Verifye kontè mil la epi eseye ankò.
+3951|Nou pa jwenn sa
+3952|Lyen an ka ansyen oswa mal ekri. Retounen nan lis konplè a epi chwazi la.
+3953|chak, enstale
+3954|Envantè an dirèk
+3955|Kòmande nenpòt gwosè
+3956|Jwenn yon
+3957|Achte kawotchou pa gwosè
+3958|kawotchou yo poko nan katalòg nou an sou entènèt. Di nou gwosè kawotchou ou, epi ekip nou an ap bay pri
+3959|pou ou, enstale nan garaj la oswa ak kamyonèt mobil nou an.
+3960|Nou pa gen
+3961|kawotchou nan lis sou entènèt la kounye a. Di nou gwosè kawotchou ou, epi ekip nou an ap ba ou pri yo.
+3962|Pri yo gen enstalasyon ladan.
+3963|Lis an dirèk la pa chaje. Peze Gade tout pou wè
+3964|Ekip nou an konfime disponiblite, gwosè ak tout modèl yo. Mande pou nenpòt
+3965|kawotchou ki pa parèt isit la.
+3966|Mande sou modèl popilè yo.
+3967|Di nou gwosè kawotchou ou, epi nou ap tcheke
+3968|opsyon pou veyikil ou.
+3969|nan Extreme Tires, enstale nan garaj la oswa ak kamyonèt mobil nou an.
+3970|Modèl popilè
+3971|Popilè
+3972|Ranbousman aktyèl
+3973|Mande nou
+3974|Ranbousman manifakti yo chanje souvan. Mande garaj la kisa ki disponib pou kawotchou ou yo.
+3975|Gade koupon ak òf yo
+3976|Enstale li kote ou ye a
+3977|Kamyonèt nou an pote kawotchou yo ak machin balansman an lakay ou, nan biwo ou oswa sou chantye ou nan konte Broward, Miami-Dade ak Palm Beach.
+3978|Konsènan mak la
+3979|nan Extreme Tires
+3980|Mak anvan
+3981|Mak swivan
+3983|Presyon ki kòrèk se antretyen kawotchou ki pi bon mache ki genyen. Li pran senk minit ak yon manomèt, epi li afekte jan kawotchou yo ize, konpòtman sou wout la ak konsomasyon gaz.
+3984|Tcheke presyon an lè kawotchou yo frèt, anvan ou kondui oswa apre machin nan fin kanpe pandan kèk èdtan.
+3985|Sèvi ak PSI ki sou etikèt ankadreman pòt la oswa nan manyèl veyikil la, pa sèvi ak chif maksimòm ki ekri sou flan kawotchou a.
+3986|Chalè fè presyon an monte. Pa retire lè nan yon kawotchou cho pou rive nan chif ki sou etikèt la.
+3987|Ki chif pou sèvi
+3988|Flan kawotchou a montre presyon maksimòm li ka kenbe, se pa sa veyikil ou bezwen. Chif ki kòrèk la sou etikèt kawotchou ak chaj la, anjeneral sou ankadreman pòt chofè a, ak nan manyèl veyikil la. Pafwa devan ak dèyè pa menm.
+3989|Kijan pou tcheke
+3990|Tcheke lè kawotchou yo frèt: anvan ou kondui, oswa apre veyikil la fin estasyone pandan kèk èdtan.
+3991|Retire bouchon valv la epi peze manomèt la dwat ak fòs jiskaske bri lè a sispann.
+3992|Konpare chif la ak etikèt la. Ajoute lè si li ba.
+3993|Si ou mete twòp lè, retire yon ti kras alafwa epi tcheke ankò.
+3994|Remete bouchon valv yo. Yo anpeche salte ak imidite antre nan valv la.
+3995|Chalè Florid
+3996|Lè a gonfle lè li chofe, kidonk presyon an monte pandan jounen an ap vin pi cho ak pandan kawotchou yo ap chofe sou asfalt cho. Yon règ jeneral se ke presyon an chanje apeprè {0} PSI pou chak {1}°F chanjman nan tanperati. Se pou sa granmaten se yon bon lè pou tcheke, epi se pou sa yon chif ou pran touswit apre ou soti sou otowout ap pi wo pase vrè presyon a frèt la.
+3997|Tcheke chak mwa ak anvan long vwayaj, epi pa bliye kawotchou sekou a si veyikil ou genyen youn.
+3998|Kawotchou devan ak dèyè ize yon fason diferan. Wotasyon an deplase chak kawotchou nan yon nouvo pozisyon pou yo tout ize pi egal epi dire pi lontan.
+3999|Swiv entèval ki nan manyèl veyikil ou a. Souvan, se chak {0} a {1} mil.
+4000|Yo fè wotasyon an souvan ansanm ak yon chanjman lwil, konsa ou gen yon sèl orè pou sonje.
+4001|Wotasyon pa ranje yon vibrasyon oswa yon machin ki rale sou kote. Anjeneral, sa yo gen rapò ak balansman oswa aliyman.
+4002|Poukisa pou fè wotasyon
+4003|Fòs direksyon, frennaj ak traksyon pa separe egal. Sou anpil machin ki gen traksyon devan, kawotchou devan yo ize pi vit, alòske sou kamyon ki gen traksyon dèyè sa ka diferan. Lè ou deplase kawotchou yo, yo ize pi egal, konsa ou ranplase tout ansanm prèske an menm tan olye ou ranplase de pa de.
+4004|Chak konbyen tan
+4005|Manyèl veyikil ou a se pi bon referans lan. Yon entèval yo itilize souvan se chak {0} a {1} mil, epi anpil chofè fè li ansanm ak chanjman lwil. Si ou fè anpil ti trajè kout nan chalè, remòkaj oswa gwo chaj, mande yon teknisyen si yon entèval ki pi kout ta bon.
+4006|Modèl ak limit
+4007|Bon modèl la depann de si veyikil la gen traksyon devan, dèyè oswa sou tout kat wou yo, ak de kawotchou yo menm. Kawotchou direksyonèl dwe rete sou menm bò a. Veyikil ki gen gwosè kawotchou ki diferan devan ak dèyè, yo rele pafwa staggered, pa ka fè wotasyon devan-dèyè.
+4008|Yon wotasyon se yon bon moman tou pou tcheke pwofondè desen kawotchou yo, presyon an ak eta flan yo.
+4009|Tès penny a: si ou ka wè tout tèt Lincoln, desen kawotchou a apeprè {0} pous oswa mwens.
+4010|Kawotchou ki ize yon fason inegal se yon siy pwoblèm presyon, aliyman oswa sispansyon.
+4011|Tès penny a
+4012|Mete yon penny nan yon kannal desen kawotchou a ak tèt Lincoln anba.
+4013|Si desen kawotchou a kache anwo tèt li, ou gen plis pase apeprè {0} pous.
+4014|Si ou ka wè tout tèt li, kawotchou a rive nan minimòm nan oswa toupre li, epi ou ta dwe ranplase li.
+4015|Tès quarter a
+4016|Fè menm bagay la ak yon quarter ak tèt Washington. Si desen kawotchou a touche anwo tèt li, ou gen apeprè {0} pous oswa plis. Si ou ka wè anwo tèt li, ou anba sa, epi se yon bon lè pou kòmanse planifye ranplasman an, sitou nan sezon lapli.
+4017|Ba endikatè izaj
+4018|Pifò kawotchou machin gen ti ba leve ki moule nan fon kannal yo. Lè desen an ize rive nan menm nivo ak yo, kawotchou a rive nan {0} pous. Tcheke plizyè kote sou lajè chak kawotchou, paske yo pa toujou ize egal.
+4019|Ranplase li anvan minimòm nan
+4020|Si se sèlman bò anndan oswa bò deyò a ki ize, oswa si li ize an fòm vag, li bon pou fè tcheke sa. Sa ka soti nan presyon, aliyman oswa pyès sispansyon ki ize.
+4021|Yon aliyman ajiste ang wou yo pou yo poze sou wout la jan manifakti a te vle a. Lè ang sa yo deplase, veyikil la ak kawotchou yo fè ou konnen.
+4022|Yon machin ki rale sou yon bò oswa yon volan ki pa dwat se siy klasik yo.
+4023|Kawotchou ki ize yon fason inegal, sitou sou bò yo, souvan montre yon pwoblèm aliyman.
+4024|Fè tcheke li apre ou frape yon twotwa oswa yon twou nan wout byen fò, apre travay sou sispansyon, oswa apre nouvo kawotchou.
+4025|Sa ou ka remake
+4026|Veyikil la ale agoch oswa adwat sou yon wout dwat epi plat.
+4027|Volan an kwochi lè ou ap kondui dwat.
+4028|Kawotchou yo ize pi vit sou bò anndan oswa bò deyò.
+4029|Direksyon an gen jwèt oswa li pa retounen byen nan mitan.
+4030|Sa ki chanje aliyman an
+4031|Twou nan wout, twotwa, pyès sispansyon ki ize ak chanjman nan wotè veyikil la, tankou yon kit elevasyon oswa yon kit nivelman, tout ka deplase ang yo. Twa ang prensipal yo se camber (jan wou a panche anndan oswa deyò), toe (si devan kawotchou yo pwente anndan oswa deyò) ak caster (ang aks direksyon an).
+4032|Li ka pa yon pwoblèm aliyman
+4033|Yon vibrasyon nan vitès otowout pi souvan se yon pwoblèm balansman pase yon pwoblèm aliyman. Yon machin ki rale sou yon bò ka soti tou nan presyon kawotchou ki pa egal oswa yon pwoblèm kawotchou. Yon teknisyen ka detèmine kiyès li ye, epi tcheke presyon an an premye pa koute anyen.
+4034|Kilè pou tcheke
+4035|Anpil garaj konseye pou tcheke aliyman an lè ou enstale nouvo kawotchou, apre reparasyon sispansyon, ak nenpòt lè ou remake siy ki anwo yo. Swiv konsèy manifakti a pou veyikil ou.
+4036|Yon kawotchou ak yon jant pa janm pafètman egal toutotou. Balansman an ajoute ti pwa pou yo vire dous olye yo sote.
+4037|Siy klasik la se yon vibrasyon ki parèt nan sèten vitès, souvan nan vitès otowout.
+4038|Yo tcheke balansman an chak fwa yo monte kawotchou, epi ankò si vibrasyon parèt pita.
+4039|Sa balansman fè
+4040|Menm kèk ons ki pa balanse sou yon wou k ap vire kreye yon vibrasyon. Yon machin balansman fè wou a vire, li jwenn kote ki lou a, epi yon teknisyen mete ti pwa sou jant lan pou konpanse li.
+4041|Siy yon kawotchou ki pa balanse
+4042|Volan an tranble nan sèten vitès.
+4043|Yon vibrasyon ou santi nan chèz la oswa nan planche a.
+4044|Kawotchou ki ize yon fason inegal oswa an kre avèk tan.
+4045|Kòz ki komen
+4046|Yo balanse nouvo kawotchou yo lè yo enstale yo. Pita, yon pwa ka tonbe, yon kawotchou ka ize yon fason inegal, oswa yon jant ka kwochi akòz yon twou nan wout. Nenpòt nan sa yo ka fè vibrasyon an tounen.
+4047|Balansman, wotasyon oswa aliyman?
+4048|Se travay ki diferan. Balansman ranje vibrasyon. Wotasyon fè kawotchou yo ize egal. Aliyman ranje machin ki rale sou kote ak kawotchou ki ize sou bò. Si ou pa sèten kiyès ou bezwen, dekri siy la epi yon teknisyen ka gide ou.
+4049|Senbòl sou tablo bò a ki sanble ak yon kawotchou plat ak yon pwen esklamasyon se sistèm siveyans presyon kawotchou a k ap mande ou tcheke kawotchou ou yo.
+4050|Yon limyè ki rete limen anjeneral vle di youn oswa plizyè kawotchou ba. Tcheke presyon an ak yon manomèt.
+4051|Yon limyè ki flache pandan yon minit epi ki rete limen apre sa souvan montre yon pwoblèm nan sistèm nan.
+4052|Lè tanperati a bese, sa ka fè limyè a limen. Mete lè jiska PSI ki sou etikèt la.
+4053|Si limyè a rete limen san flache
+4054|Tcheke tou kat kawotchou yo ak yon manomèt epi konpare yo ak PSI ki sou etikèt ankadreman pòt chofè a. Sistèm yo souvan avèti lè yon kawotchou apeprè yon ka anba presyon yo rekòmande a, men sa varye selon veyikil la. Mete lè, apre sa kondui pandan kèk minit. Sou anpil veyikil, limyè a etenn poukont li.
+4055|Si li flache, epi li rete limen
+4056|Sou anpil veyikil, yon limyè ki flache pandan apeprè yon minit lè ou estat epi ki rete limen apre sa montre yon pwoblèm nan sistèm nan menm, tankou yon detektè ki pa kominike. Manyèl veyikil ou a eksplike kijan pa ou a fonksyone.
+4057|Maten ki frèt ak travay sou kawotchou
+4058|Presyon an bese lè lè a vin pi frèt, kidonk limyè a ka limen apre yon chanjman tanperati. Apre yon wotasyon oswa nouvo kawotchou, gen veyikil ki bezwen yon reyajisteman oswa yon repwogramasyon detektè pou sistèm nan konnen kote chak detektè ye.
+4059|Detektè yo fini pa ize
+4060|Detektè ki nan wou yo mache ak ti batri ki nòmalman pa ka ranplase apa, epi alafen yo bezwen ranplase. Si avètisman an rete limen alòske presyon an bon, fè teste detektè yo.
+4061|Seri chif ki sou flan kawotchou a, tankou {0}R{1}, se yon deskripsyon kout kawotchou a. Yon fwa ou konnen modèl la, li fasil pou li.
+4062|Sèvi ak gwosè ki sou etikèt pòt la oswa nan manyèl veyikil la, sof si yon teknisyen konseye ou yon lòt bagay.
+4063|Sa {0}R{1} vle di
+4064|R: konstriksyon radyal.
+4065|Lòt mak
+4066|Ou ka wè yon lèt anvan chif yo: P pou kawotchou machin pasaje ak LT pou kawotchou kamyon lejè. Apre gwosè a, yon endis chaj ak yon lèt endis vitès, pa egzanp {0}H, montre konbyen pwa kawotchou a ka pote ak vitès li fèt pou li. Toujou sèvi ak kawotchou ki gen endis chaj ak vitès omwen egal ak sa manifakti veyikil ou a mande.
+4067|Kote pou jwenn gwosè ou
+4068|Gade etikèt ankadreman pòt la, manyèl veyikil la, oswa flan kawotchou ki sou veyikil la kounye a. Si ou te chanje gwosè jant yo oswa ou te leve veyikil la, mande yon teknisyen konfime sa ki bon pou li.
+4069|Kawotchou vyeyi menm lè yo pa woule. Kawotchou a vin di piti piti ak tan, chalè ak solèy, kidonk dat yo fabrike li a enpòtan menm jan ak desen li.
+4070|Kat dènye chif kòd DOT la se semèn ak ane fabrikasyon an. {0} vle di semèn {1} nan ane {2}.
+4071|Manifakti kawotchou ak veyikil souvan konseye pou fè enspekte kawotchou yo pandan yo ap vyeyi, epi anpil konseye pou ranplase yo apre apeprè dizan, kèlkeswa eta desen an. Swiv manyèl veyikil ou a.
+4072|Tcheke kawotchou sekou a tou, ansanm ak kawotchou ki sou trelè oswa veyikil sezon.
+4073|Jwenn kòd dat la
+4074|Gade sou flan kawotchou a pou lèt DOT yo ak yon seri karaktè apre yo. Kat dènye chif yo se dat la: de premye yo se semèn nan ane a, de dènye yo se ane a. Sou kawotchou ki fabrike anvan {0}, kòd la gen twa chif. Dat la ka sou yon sèl bò kawotchou a, kidonk gade flan anndan an si ou pa wè li.
+4075|Poukisa laj la enpòtan
+4076|Chalè, solèy ak ozòn seche kawotchou a piti piti. Sid Florid di anpil pou kawotchou sou pwen sa a. Siy yon kawotchou k ap vyeyi se ti fant fen nan flan an oswa ant blòk desen yo, ak kawotchou ki vin rèd oswa ki parèt sèch.
+4077|Ki laj ki twò vye?
+4078|Pa gen yon sèl chif pou tout kawotchou. Anpil manifakti veyikil ak kawotchou rekòmande enspeksyon chak ane apre kawotchou yo fin gen apeprè senkan, epi anpil konseye ranplasman ozanviwon dizan apre dat fabrikasyon an, menm si desen an parèt bon. Konsèy ki nan manyèl veyikil ou a ak konsèy manifakti kawotchou a pase an premye.
+4079|Lwil motè grese, refwadi epi netwaye pyès k ap deplase nan motè ou. Lwil fre ak bon kalite a se youn nan fason ki pi senp pou pwoteje li.
+4080|Sèvi ak kalite lwil ak entèval chanjman ki nan manyèl veyikil ou a.
+4081|Trafik ki kanpe-mache, chalè, remòkaj ak ti trajè kout konte kòm itilizasyon difisil epi yo ka mande entèval ki pi kout.
+4082|Tcheke jòj lwil la regilyèman. Yon limyè wouj presyon lwil vle di sispann kondui epi chèche èd.
+4083|Sa lwil fè
+4084|Lwil diminye friksyon ant pyès metal yo, li retire chalè epi li kenbe salte yo jiskaske filt la pran yo. Avèk tan li pèdi kalite li epi li ranmase debri, se pou sa li bezwen ranplase.
+4085|Ansyen règ {0} mil la pa aplike ankò pou anpil motè modèn. Manyèl veyikil ou a bay entèval la pou motè ou ak kalite lwil ou, epi anpil machin gen yon endikatè lavi lwil tou. Itilizasyon difisil tankou remòkaj, ti trajè kout souvan ak kondui kanpe-mache nan chalè ka mande sèvis pi bonè.
+4086|Tcheke lwil ou
+4087|Estasyone sou yon teren plat ak motè a etenn pandan kèk minit.
+4088|Rale jòj la, siye li, remete li nèt, epi rale li ankò.
+4089|Nivo a dwe ant mak yo. Ajoute lwil ki kòrèk la si li ba.
+4090|Si ou souvan bezwen ajoute lwil ant chanjman yo, fè yon moun tcheke sa.
+4091|Filt la ak kalite lwil la
+4092|Yon bri egi lè ou ap frennen souvan soti nan endikatè ki sou plakèt fren yo.
+4093|Yon bri fwotman metal, yon pedal mou, oswa yon distans ki pi long pou kanpe vle di fè tcheke fren yo san pèdi tan.
+4094|Ou dwe pran yon limyè avètisman fren oserye. Fè enspekte sistèm nan.
+4095|Sa ou ka tande
+4096|Bri egi oswa grensman: anpil plakèt gen yon endikatè metal ladan ki fè bri lè plakèt la prèske fini.
+4097|Bri fwotman: metal sou metal ka vle di materyèl plakèt la fini, sa ki ka domaje disk yo.
+4098|Bri klik oswa kou nan yon wou: fè enspekte li.
+4099|Sa ou ka santi
+4100|Yon pedal mou, ki tankou eponj oswa ki desann.
+4101|Vibrasyon oswa batman nan pedal la oswa nan volan an lè ou frennen, ki ka soti nan disk ki pa egal.
+4102|Veyikil la rale sou yon bò lè ou frennen.
+4103|Distans pou kanpe ki pi long pase dabitid.
+4104|Sa ou ka wè
+4105|Yon limyè wouj avètisman fren, oswa yon limyè ABS, vle di sistèm nan bezwen swen. Likid fren ki ba oswa ki fonse se yon lòt siy ki montre gen yon bagay pou tcheke. Likid fren absòbe imidite avèk tan, kidonk manifakti yo mete yon entèval sèvis nan manyèl veyikil la.
+4106|Pa tann
+4107|Fren yo se yon sistèm sekirite. Si ou santi oswa ou tande yon bagay ki pa nòmal, fè enspekte yo olye ou tann pou wè si li ap ale. Yon sèvis bonè souvan pi senp pase repare domaj ki fèt lè plakèt yo fin ize.
+4108|Moun panse batri yo lage nan maten ki frèt, men chalè pi di pou yo. Ete nan Sid Florid fè batri yo dire mwens tan.
+4109|Chalè akselere degradasyon chimik anndan yon batri, menm si pàn nan souvan parèt pita.
+4110|Motè ki vire dousman lè ou estat, limyè fèb, yon limyè avètisman oswa kowozyon sou tèminal yo se siy pou fè teste li.
+4111|Yon tès fèt vit. Fè li anvan batri a kite ou sou wout.
+4112|Poukisa chalè fè batri a mal
+4113|Siy avètisman
+4114|Motè a vire dousman oswa li ezite anvan li estat.
+4115|Limyè devan yo bese lè machin nan kanpe ak motè a limen oswa lè ou estat.
+4116|Yon limyè avètisman batri oswa chaj.
+4117|Yon kwout blan oswa ble-vèt sou tèminal yo.
+4118|Yon batri ki anfle oswa ki koule.
+4119|Sa ki ede
+4120|Kenbe tèminal yo pwòp ak koneksyon yo byen sere.
+4121|Asire ou batri a byen tache pou li pa vibre.
+4122|Trajè ki kout anpil pa bay altènatè a tan pou li rechaje batri a.
+4123|Fè teste batri a ak sistèm chaj la si machin nan gen plizyè ane.
+4124|Ranplase lam wiper yo lè yo kite tras, sote oswa tranble. Chalè ak solèy fè yo ize vit.
+4125|Tcheke likid refwadisman an sèlman lè motè a frèt. Pa janm ouvri yon bouchon radyatè ki cho.
+4126|Sèvi ak kalite likid refwadisman ki nan manyèl veyikil la, epi pa melanje plizyè kalite.
+4127|Wiper
+4128|Lam kawotchou yo vin di nan solèy ak chalè. Tras, bri egi, lam ki sote oswa ki kite yon bann dlo dèyè se siy ki montre li lè. Anpil chofè ranplase yo apeprè yon fwa pa ane, ki se yon bon abitid anvan sezon lapli. Kenbe rezèvwa likid lave vit la plen.
+4129|Likid refwadisman
+4130|Lè motè a frèt, gade rezèvwa likid refwadisman an. Nivo a dwe ant mak MIN ak MAX yo.
+4131|Pa janm ouvri bouchon radyatè a oswa rezèvwa a sou yon motè cho. Sistèm nan anba presyon epi li ka boule ou.
+4132|Sèvi ak kalite likid refwadisman manifakti a mande. Melanje plizyè kalite ka lakòz pwoblèm.
+4133|Likid refwadisman se pwazon pou moun ak bèt kay. Siye sa ki tonbe epi kenbe likid la kote yo pa ka rive jwenn li.
+4134|Veye kadran an
+4135|Si kadran tanperati a ap monte bò cho a oswa yon limyè avètisman limen, kanpe sou kote an sekirite epi etenn motè a. Kondui ak yon motè ki chofe twòp ka lakòz domaj ki koute chè. Dlo anba machin nan, yon odè dous oswa likid refwadisman ki ba tout tan vle di sistèm nan bezwen enspeksyon.
+4136|Sispansyon an kenbe kawotchou yo sou wout la, li sipòte veyikil la epi li absòbe bòs yo. Lè pyès yo ize, jan machin nan woule ak kawotchou ou yo fè ou konnen.
+4137|Bri kou sou bòs, yon machin ki sote ak yon veyikil ki panche nan koub se siy ki komen.
+4138|Kawotchou ki ize yon fason inegal oswa an kre ka montre amòtisè, strut oswa lòt pyès ki ize.
+4139|Sispansyon ki ize afekte aliyman an, kidonk yo souvan tcheke tou de ansanm.
+4140|Yon machin ki sote oswa ki flote, oswa ki kontinye sote apre yon bòs.
+4141|Devan an bese fò lè ou frennen oswa kabin nan panche nan koub.
+4142|Bri kou, frap oswa pyès ki souke sou bòs.
+4143|Direksyon ki gen jwèt oswa ki pa kenbe dwat.
+4144|Lwil oswa likid sou yon amòtisè oswa yon strut.
+4145|Sa kawotchou ou yo montre
+4146|Pyès sispansyon ki ize ka kite pati an fòm vag oswa an kre toutotou desen kawotchou a, oswa fè li ize sou yon sèl bò. Si ou wè sa, li bon pou fè yon enspeksyon menm si machin nan woule byen.
+4147|Poukisa sa enpòtan
+4148|Amòtisè, strut, bra kontwòl ak bushing yo tout travay ansanm. Pyès ki ize ka diminye kontwòl la epi ogmante distans pou kanpe, epi yo ka deranje aliyman wou yo. Pyès ou ajoute tankou kit elevasyon oswa kit nivelman chanje jeyometri a, epi yo dwe fèt ansanm ak yon verifikasyon aliyman.
+4149|Yon ti preparasyon anvan yon long wout evite pifò pwoblèm sou wout la. Swiv lis sa a yon semèn anvan ou pati, pou ou gen tan ranje nenpòt bagay ou jwenn.
+4150|Kòmanse ak kawotchou yo: presyon, desen, eta yo ak kawotchou sekou a.
+4151|Tcheke lwil, likid refwadisman, wiper, limyè ak batri a.
+4152|Pare yon ti twous ijans epi di yon moun ki wout ou ap pran.
+4153|Mete presyon an nan chif ki sou etikèt ankadreman pòt la, a frèt. Si ou ap pote yon gwo chaj, gade manyèl la pou konsèy.
+4154|Tcheke pwofondè desen kawotchou yo epi chèche fant, boul ak klou.
+4155|Tcheke kawotchou sekou a, djak la ak kle wou a.
+4156|Panse fè yon wotasyon oswa yon aliyman si ou pa fè yo dènyèman.
+4157|Anba kapo a
+4158|Nivo lwil ak entèval chanjman.
+4159|Nivo likid refwadisman, a frèt.
+4160|Likid lave vit.
+4161|Eta batri a ak tèminal yo.
+4162|Kouwa ak tiyo yo pou wè si yo fann.
+4163|Fren, limyè ak wiper
+4164|Koute epi santi si gen siy avètisman nan fren yo.
+4165|Teste limyè devan, limyè fren, siyal vire ak limyè ijans yo.
+4166|Ranplase lam wiper ki ize.
+4167|Asire ou èkondisyone a mache anvan ou bezwen li.
+4168|Nan machin nan
+4169|Chajè telefòn, dlo, flach ak yon twous premye swen.
+4170|Kab batri oswa yon aparèy jump start.
+4171|Yon kat sou papye oswa direksyon san entènèt si siyal la koupe.
+4172|Nimewo asistans sou wout la sou men ou.
+4173|min lekti
+4174|Dekodè gwosè kawotchou
+4175|Lajè (mm)
+4176|Rapò wotè/lajè (%)
+4177|Jant (pous)
+4178|Kalkile ak chif ou chwazi yo. Toujou konfime konpatibilite pou veyikil ou ak yon teknisyen.
+4179|Lajè seksyon:
+4181|Wotè flan an se
+4182|Konstriksyon radyal
+4183|Fèt pou yon
+4184|Wotè flan:
+4185|Verifikatè kòd dat
+4186|Kat dènye chif kòd DOT la
+4187|Antre kat chif, pa egzanp {0}.
+4188|Sipoze kawotchou a fabrike an {0} oswa apre. Laj la se yon gid sèlman. Swiv konsèy manifakti veyikil ou a ak manifakti kawotchou a.
+4189|De premye chif yo dwe yon semèn ant {0} ak {1}. Verifye kòd la ankò.
+4190|Dat sa a nan lavni. Verifye kòd la ankò.
+4191|Fabrike nan
+4192|Li bon pou fè yon enspeksyon si li sou veyikil la depi tout tan sa a.
+4193|Sèvis ki gen rapò
+4195|Mande garaj la kisa nou ka fè pou sa a.
+4196|Pran randevou
+4197|Bouyon · yon teknisyen poko revize li
+4198|Pwen prensipal yo
+4199|Enfòmasyon jeneral, li pa ranplase manyèl veyikil ou a ni enspeksyon yon teknisyen. Bouyon tèks pou Extreme revize anvan piblikasyon.
+4200|Atik anvan
+4201|Atik swivan
+4203|Òf garaj la
+4204|Aliyman ak acha kawotchou
+4205|Ak yon acha {0} kawotchou, sou pifò veyikil. Se pou veyikil ki kalifye, epi gen eksklizyon ki aplike.
+4206|Òf pou yon tan limite
+4207|Wotasyon kawotchou gratis ak {0} nouvo kawotchou
+4208|Fini {0} me {1}
+4209|Lè ou achte {0} nouvo kawotchou, wotasyon kawotchou ou gratis lè li lè pou fè li, chak {1} a {2} mil, nan garaj nou an. Ak sèvis mobil, wotasyon an toujou gratis epi frè sèvis mobil la aplike.
+4210|Òf Apresyasyon pou Ewo
+4211|Pou veteran, militè an sèvis aktif, polis, ponpye, EMT ak paramedik. ${0} rabè sou acha ${1} oswa plis. Debloke kòd ou ak Hero Pass. Chak kòd mache yon sèl fwa epi li dire {2} jou. Apre sa, ou ka verifye ankò pou jwenn yon nouvo kòd. Nan garaj la, tanpri pote ID ou oswa yon lòt prèv sèvis. Ou pa ka konbine li ak lòt rabè oswa pwomosyon.
+4212|Pale de òf sa a lè ou ap pran randevou, oswa montre li sou telefòn ou nan kontwa a.
+4213|Règ ranbousman yo soti nan manifakti a. Di nou lè ou ap pran randevou, epi nou ap montre ou fòm aktyèl la.
+4214|Achte kawotchou ou yo epi kenbe fakti ou, apre sa fè demann ou an sou sit
+4215|la. Li pran kèk minit.
+4216|Pran randevou ak ranbousman sa a
+4217|Debloke kòd ou sou entènèt ak ID ou oswa imèl travay ou. Nan garaj la, tanpri pote ID ou oswa yon lòt prèv sèvis.
+4218|Kijan pou itilize li
+4219|Se pou veyikil ak gwosè ki kalifye, epi gen eksklizyon ki aplike. Mande ekip nou an plis detay.
+4220|Reklame
+4221|Pale de òf sa a lè ou ap pran randevou
+4222|Itilize lè ou ap pran randevou
+4223|Kache kòd la
+4224|Antre yon nimewo selilè {0} chif, tankou ({1}) {2}-{3}.
+4225|Mèsi, nou resevwa li. Frè mesaj ak done ka aplike. Reponn STOP pou sispann resevwa mesaj.
+4226|Pou apeprè $
+4227|Fèmen kounye a. Ouvri
+4228|Fèmen kounye a
+4229|Mande yon estimasyon pou rezève kamyonèt la.
+4230|Antre yon nimewo telefòn {0} chif.
+4231|Antre yon nimewo telefòn oswa yon imèl.
+4232|Ajoute yon nimewo telefòn pou nou ka kontakte ou pa
+4233|Tanpri chwazi yon sijè.
+4234|Tanpri di nou kijan nou ka ede ou.
+4235|Make kare a pou pèmèt mesaj tèks, oswa chwazi yon lòt fason pou nou kontakte ou.
+4236|Mèsi, nou resevwa li. Nou ap reponn ou pa
+4238|Gade evalyasyon nou yo sou Google
+4239|Sèvis kawotchou mobil nan
+4240|Chwazi vil ou anba a, oswa mande yon estimasyon.
+4241|Kisa kamyonèt mobil la ka fè?
+4242|Kisa nou ka fè sou plas?
+4243|Kamyonèt la fè enstalasyon kawotchou, balansman gwo vitès, reparasyon kawotchou kreve ak reparasyon sou wout, ak chanjman lwil. Travay ki bezwen yon pon levaj oswa ekipman aliyman, tankou aliyman, fren ak sispansyon, fèt nan garaj nou an nan Sunrise.
+4244|Kijan pou mwen òganize yon vizit?
+4245|Ki fason ki pi fasil pou pran randevou?
+4246|Mande yon estimasyon sou entènèt oswa rele
+4247|Kòmanse ak yon demann estimasyon oswa rele nou nan
+4248|Sèvi ak fòm estimasyon an oswa rele
+4249|Sunrise se baz nou: garaj nou an nan {0} West Oakland Park Blvd, epi sèvis kawotchou mobil nou an kouvri Sunrise tou. Vin jwenn nou, oswa fè kamyonèt la vin jwenn ou.
+4250|Nouvo kawotchou monte kote ou ye a.
+4251|Balansman gwo vitès
+4252|Reparasyon kawotchou kreve san ou pa ale nan garaj la.
+4253|Yon chanjman lwil regilye san ou pa deplase.
+4254|Di nou sa ou bezwen
+4255|Mande yon estimasyon oswa rele
+4256|ak veyikil ou, gwosè kawotchou ou si ou konnen li, ak kòd ZIP ou.
+4257|Chwazi yon lè
+4258|Nou konfime detay yo ak yon entèval lè pou nou rive ki bon pou ou.
+4259|Teknisyen nou an pote kawotchou yo ak ekipman an kote ou ye a nan
+4260|epi li fè travay la la.
+4261|Sa nou fè kote ou ye a
+4262|Kamyonèt la pote zouti yo ba ou nan
+4263|Senp
+4264|Sèvis nan garaj la
+4265|Pi gwo travay nan garaj nou an nan Sunrise
+4266|Gen travay ki bezwen yon pon levaj oswa yon platfòm aliyman. Pou moun ki nan
+4267|sa vle di yon vizit nan garaj nou an.
+4268|Rechèch jant pèsonalize
+4270|Len&ndash;Ven {0} AM&ndash;{1} PM
+4271|Sam {0} AM&ndash;{1} PM
+4272|Dim fèmen
+4273|Toupre
+4274|Zòn ki toupre
+4275|Nou sèvi vil sa yo tou.
+4276|Tout zòn sèvis yo
+4277|Rezève sèvis mobil
+4278|Konfime kòd ZIP ou
+4279|Nou pa jwenn li
+4280|Nou pa jwenn vil la
+4281|Nou pa jwenn paj vil sa a.
+4282|Gade tout zòn sèvis yo
+4283|Preferans refi a anrejistre.
+4284|Preferans refi a efase.
+4285|Di nou ki paj oswa ki lyen ki pa t mache.
+4286|Mèsi, nou resevwa li. Ekip nou an ap fè swivi.
+4287|Rezève sèvis mobil anwo a.
+4288|Li pa nan wout regilye nou, men mande nou, nou ka toujou ede ou petèt.
+4290|Pran randevou nan {0} segond, oswa rele epi pale ak yon vrè moun.
+4291|Len–Ven {0}–{1} · Sam {2}–{3}.
+4293|Nou sèvi ak cookies
+4294|Nou sèvi ak cookies pou fè sit sa a mache, mezire trafik epi montre ou òf kawotchou ki gen rapò avèk ou. Se ou ki chwazi sa ou pèmèt.
+4295|Aksepte tout
+4296|Refize
+4297|Preferans
+4298|Anrejistre chwa yo
+4299|Analiz
+4300|Ede nou wè kijan moun sèvi ak sit la.
+4301|Maketing
+4302|Òf ak piblisite pèsonalize.
+4303|Cookies ki nesesè yo toujou aktif.
+4304|Chwa cookies
+4316|Asistan Extreme Tires
+4317|Jant, kawotchou, elevasyon ak reparasyon
+4318|Bonjou! Mande mwen nenpòt bagay sou jant, kawotchou oswa kit elevasyon. Machin ou gen pwoblèm? Teknisyen nou yo ap tcheke li, jis rele oswa pran randevou. Chwazi veyikil ou anwo a epi mwen ka montre ou jant ki bon pou li, ak pri yo.
+4319|Mande sou jant, kawotchou, elevasyon, reparasyon…
+4320|Voye
+4321|Ki jant ki bon pou machin mwen?
+4322|Kit nivelman oswa kit elevasyon?
+4323|Ki gwosè kawotchou mwen bezwen?
+4324|Pale ak yon moun
+4325|Pran randevou
+4326|Gade tout jant yo
+4327|Rele pou disponiblite
+4328|Nou ap tcheke katalòg nou an…
+4329|Padon, mwen pa t ka jwenn katalòg garaj la. Rele nou nan
+4330|Pi bon nimewo telefòn
+4331|Imèl (opsyonèl)
+4332|Lòt bagay? (kawotchou, elevasyon, dat…)
+4333|Voye demann estimasyon mwen
+4334|Nou resevwa li! Ekip nou an ap kontakte ou talè. Ou bezwen li kounye a? Rele
+4335|Tanpri antre yon nimewo telefòn {0} chif.
+4336|Ki kote?
+4337|Aswè
+4338|Nenpòt lè
+4339|Gwosè kawotchou, ki pwoblèm, lòt bagay
+4340|Voye tèks ban mwen sou vizit sa a
+4341|Voye demann randevou a
+4342|Demann nan voye! Ekip nou an ap rele ou oswa voye yon tèks pou konfime lè egzak la. Ou bezwen li pi bonè? Rele
+4343|Sèvis sa a fèt nan garaj nou an.
+4344|Tanpri chwazi yon sèvis.
+4345|Tanpri chwazi yon jou.
+4346|Tanpri antre mak ak modèl veyikil la.
+4347|Tanpri antre adrès la ak kòd ZIP {0} chif la.
+4348|Pri yo se pou chak jant. Kawotchou, montaj, balansman ak taks pa ladan. Ekip nou an konfime konpatibilite a anvan enstalasyon an.
+4349|Fèmen chat la
+4350|Konekte pou chat ak yon teknisyen
+4351|Asistan Extreme Tires la gratis pou moun ki gen kont. Kreye kont gratis ou ak nimewo selilè ou, oswa konekte, epi kòmanse poze kesyon.
+4352|Enskri gratis
+4353|Konekte
+4354|Oswa rele nou nan
+4362|Veyikil mwen:
+4363|Nou kontan ede ou. Voye yon demann estimasyon ak non ou ak pi bon nimewo telefòn ou, epi ekip nou an ap kontakte ou, oswa rele nou.
+4365|Sesyon ou nan aplikasyon anplwaye a fini. Konekte ankò nan aplikasyon anplwaye a, apre sa ouvri Chatbot.
+4366|CHAT SIT ENTÈNÈT
+4367|Jant:
+4368|Kesyon:
+4369|Kesyon nan chat sit la
+4371|Resevwa òf kawotchou ak nouvèl sèvis pa tèks
+4372|Enskri nan kèk segond. Tèks sou randevou ak sèvis, plis òf kawotchou si ou vle.
+4373|Enskri mwen
+4374|Tanpri antre non ou ak siyati ou.
+4375|Pou enskri pou mesaj tèks, tanpri make kare tèks sèvis ki anba a. Nou voye ba ou sèlman tèks ou dakò resevwa.
+4376|Tanpri verifye fòm nan.
+4377|Nou pa t ka konekte ak sistèm garaj la. Tanpri verifye koneksyon ou epi eseye ankò.
+4378|Ranpli ak kontak mwen yo
+4379|Ou enskri
+4380|Ou enskri pou tèks sèvis Extreme Tires. Reponn STOP pou anile oswa HELP pou jwenn èd.
+4381|Antre nan lis VIP Extreme Tires la
+4382|Òf pou manm sèlman, nouvo kawotchou ki fèk rive ak òf espesyal sezon. Sèvi ak imèl ou, telefòn ou, oswa tou de.
+4383|Telefòn selilè (pou tèks)
+4384|Antre nan lis VIP la
+4385|Enskripsyon ap fèt...
+4386|Byenvini nan lis VIP Extreme Tires la. Siveye òf ak nouvèl nou yo.
+4387|Pou resevwa òf nou yo pa tèks, tanpri make kare tèks pwomosyon ki anwo a. Oswa efase nimewo telefòn nan pou enskri pa imèl sèlman.
+4388|Pou fini enskri pa tèks, tanpri make kare tèks sèvis ki anwo a tou. Oswa efase nimewo telefòn nan pou enskri pa imèl sèlman.
+4389|Tanpri antre imèl ou oswa telefòn selilè ou (oswa tou de).
+4390|Pou resevwa imèl nou yo, tanpri make kare imèl la.
+4391|Dat nesans
+4392|Mwa
+4393|Tanpri chwazi ni mwa a ni jou a, oswa kite tou de vid.
+4394|Kont My Extreme Tires ou a pare.
+4395|Nou ap ouvri kont ou...
