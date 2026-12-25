@@ -8,12 +8,12 @@ Merging to `main` deploys (about 1 minute).
 |---|---|---|
 | `api/` | Serverless functions. File path = public URL (`api/wheelpros/search.js` → `/api/wheelpros/search/`). Keep these thin; logic goes in `lib/`. Never rename: Shopify calls them | Yes |
 | `lib/` | Function logic: `wheelpros/` (catalog, prices, ATD sheet), `chat/` (assistant + site guide), `google/` (rating) | Yes |
-| `site/` | Static files copied to `out/` by `scripts/build-site.sh`: `index.html`, `media/`, `chat/et-chat.js` (embedded by Shopify), `scan/`, `i18n/` (site languages, embedded by Shopify; built by `tools/i18n`), `pay/` (pay.extremetires.com), `.well-known/` (Apple Pay). `source/` = the old prototype builder (`build6.py`), not deployed | Yes (except `source/`) |
+| `site/` | Static files copied to `out/` by `scripts/build-site.sh`: `index.html`, `media/`, `chat/et-chat.js` (embedded by Shopify), `scan/`, `i18n/` (site languages, embedded by Shopify; built by `tools/i18n`), `pay/` (pay.extremetires.com), `.well-known/` (Apple Pay). `source/` = the old prototype builder, not deployed. Never rebuild `index.html` from it: the live file has newer sections | Yes (except `source/`) |
 | `seo/` | `build-seo.js` + config: city/service SEO pages built into `out/` | Yes |
 | `scripts/build-site.sh` | The Vercel build command (`vercel.json` → `buildCommand`) | Yes |
 | `review-sync/` | `skip.json` is read/written by the `/api/sync-review-photos` cron through GitHub; harvest scripts for the review gallery | Cron only |
 | `docs/` | API notes: `wheelpros-api.md`, `google-rating-api.md`, image shot list | No |
-| `tests/` | `npm test` (Node test runner: chat, google, wheelpros). `recaptcha.test.js` needs Playwright + a local server, run by hand | No |
+| `tests/` | `npm test` (Node test runner: chat, google, wheelpros). `cardpay.test.js` (Playwright) and `recaptcha.test.js` (Playwright + a local server) are run by hand | No |
 | `tools/` | Dev-only: `site-checks/` (link crawl, phone audit, conversion audit, hero video check), `build-atd-wheels.py` (makes `lib/wheelpros/atdWheels.json`), `Setup-ExtremeCowork.ps1` | No |
 | `archive/` | History: Melissa's design mockups, the old-site audit, the Nov Cowork brief/prompt, the never-enabled Instagram sync | No |
 

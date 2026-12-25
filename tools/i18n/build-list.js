@@ -1,6 +1,5 @@
 const fs=require('fs');const en=require('./keys-en.json'),js=require('./keys-js.json'),ex=require('./ex.json');
 const legal=new Set(ex.legal);const out={};
-const PAT=[/^Mobile tire service in .+/,/ logo$/,/View details$/,/ wheels$/,/ tires$/,/^Show photo/];
 const strip=k=>k.replace(/<\/?[a-z]\/?>/g,'');
 let d={};const drop=(k,w)=>{d[w]=(d[w]||0)+1};
 for(const [k,v] of Object.entries(en)){const s=strip(k);

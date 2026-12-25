@@ -1,3 +1,5 @@
+> **History only. Do not rebuild `site/index.html` from this folder.** The live file has newer sections that are not in these parts, so a rebuild would erase them. Edit `site/index.html` directly.
+
 # Extreme Tires v6 — page-module contract (read fully before building)
 
 You are building part of ONE static prototype site for **Extreme Tires** (mobile tire service + tire shop, Sunrise FL).
@@ -45,7 +47,7 @@ Escape any dynamic text with ET.esc. No external network calls. No external imag
 - Existing placeholders in the prototype: install $25/tire, FL $1/tire fee, 7% tax (sample pricing only).
 
 ## How to test (required)
-`cd /tmp/claude-0/-home-user-swarm-hq/5b315b9d-531a-53d8-9091-103f4a3c4fbc/scratchpad/proto`
+`cd site/source`
 `python3 build6.py --parts <letter> --out parts/test-<letter>.html`
 Then Playwright (node, `require('/opt/node22/lib/node_modules/playwright')`, `chromium.launch({executablePath:'/opt/pw-browsers/chromium'})`): open `file://…/parts/test-<letter>.html#viewname` (or `#service/brake-repair`), at 1440×900 and 400×844, take full-page screenshots, READ them and fix visible problems; assert `document.documentElement.scrollWidth <= innerWidth`, zero console/page errors, every param slug renders, forms validate + show the prototype-only confirmation. Fonts load from Google Fonts in this sandbox; don't change them.
 When done reply in ≤200 words: view ids built, params, what's interactive, placeholders needing Simon/Melissa, anything you couldn't finish. Do not paste code.

@@ -37,7 +37,7 @@ The dealer cost (NIP) is only used inside the function. It is never sent to the 
 
 - Only `GET` (and `OPTIONS` preflight). Other methods: `405`.
 - **Whitelist validation.** Unknown, duplicated or malformed query params give `400 {"error":"unknown_param"|"duplicate_param"|"invalid_param"|"missing_param"|"param_not_for_type","param":"<name>"}`. `company`, `customer`, `priceType` and `currencyCode` are set by the server and are rejected if a client sends them.
-- **CORS** is allowed for `https://extrememobiletires.com`, `https://www.extrememobiletires.com`, `https://yte3rp-um.myshopify.com`, any `https://*.shopifypreview.com`, plus `WHEELPROS_ALLOWED_ORIGINS`. Responses send `Vary: Origin`.
+- **CORS** is allowed for `https://extremetires.com`, `https://www.extremetires.com`, `https://extrememobiletires.com`, `https://www.extrememobiletires.com`, `https://yte3rp-um.myshopify.com`, any `https://*.shopifypreview.com`, plus `WHEELPROS_ALLOWED_ORIGINS`. Responses send `Vary: Origin`.
 - **Caching.** Successful search, vehicle, brands and product responses send `Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=3600`, so stock can be up to 5 minutes old. Errors and health send `no-store`.
 - **Upstream.** There is a 9 s overall timeout (`504 upstream_timeout`). The access token is cached in memory until 5 minutes before it expires. On an upstream 401 the function gets a new token and retries once. Other upstream failures return `502 {"error":"upstream_error","status":N}` and the upstream body is not passed through. An upstream 404 returns `404 not_found`.
 - **Rate limit.** About 90 requests per minute per IP on each warm instance (`429` with `Retry-After`). This is best effort, and CDN-cached hits do not count.
