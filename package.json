@@ -6,7 +6,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test tests/chat/*.test.js tests/google/*.test.js tests/wheelpros/*.test.js"
+    "test": "node --test tests/chat/*.test.js tests/fit/*.test.js tests/google/*.test.js tests/wheelpros/*.test.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0"
