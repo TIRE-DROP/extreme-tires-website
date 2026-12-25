@@ -75,7 +75,8 @@ Params: `year`, `make`, `model` (all required), `mock`. The tire sizes of the in
   (fast). `{"vehicle":{...},"factoryOnly":true,"found":true,"sizes":[{"size":"215/55R17","width":215,"aspectRatio":55,"diameter":17,"factory":true,"option":false,"lt":false}],"factory":{"oeSizes":[...],"optionSizes":[...],"bolt":"5x114.3","staggered":false,"source":"Wheel-Size.com"}}`.
   `factory` also carries what the product pages' "Fits your vehicle" box checks (Dec 25 2026), when Wheel-Size sent the trims:
   `bolts` (`["5x127"]`), `hubs` (mm, `[71.6]`), `rims` (`[{"d":17,"w":7.5,"et":44.45}]`) and `tires`
-  (`[{"size":"245/75R17","axles":["all"],"oe":true,"load":112}]`; `axles` is `front` / `rear` on staggered cars).
+  (`[{"size":"245/75R17","axles":["all"],"oe":true,"load":112}]`; `axles` is `front` / `rear` on staggered cars, `load` is the highest any version lists).
+  `minRim`: the smallest factory wheel of the version with the biggest brakes; under it, brake clearance is not certain.
   Unknown vehicle or Wheel-Size down: `found:false`, `sizes:[]`, `factory:null` (200, never an error). Without the flag nothing changes.
 
 ### `GET /api/wheelpros/tires-for-wheel/`
