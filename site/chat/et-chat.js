@@ -97,10 +97,14 @@
       ".etc-fab{position:fixed;right:16px;bottom:calc(16px + var(--etc-lift,0px));z-index:2147483000;display:flex;align-items:center;gap:8px;background:#e3161b;color:#fff;border:0;border-radius:999px;padding:12px 18px 12px 14px;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase;font-style:italic;box-shadow:0 10px 28px rgba(0,0,0,.45);cursor:pointer}",
       ".etc-fab svg{width:24px;height:24px}.etc-fab:focus-visible,.etc button:focus-visible,.etc a:focus-visible,.etc select:focus-visible,.etc input:focus-visible,.etc textarea:focus-visible{outline:2px solid #FCD12A;outline-offset:2px}",
       ".etc-win{position:fixed;right:16px;bottom:calc(16px + var(--etc-lift,0px));z-index:2147483001;width:400px;max-width:calc(100vw - 24px);height:min(640px,calc(100dvh - 32px - var(--etc-lift,0px)));background:#0d0d0e;color:#f2f2f2;border:1px solid #2a2a2c;border-radius:16px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6)}",
+      /* display:flex above beats the browser's own [hidden] rule: without this line the X does nothing in the signed-in chat */
+      ".etc-win[hidden]{display:none!important}",
       "@media (max-width:560px){.etc-win{right:0;left:0;bottom:0;width:100%;max-width:none;height:100dvh;border-radius:0}}",
       ".etc-hd{display:flex;align-items:center;gap:10px;padding:12px 14px;background:linear-gradient(90deg,#1a0a0b,#0d0d0e);border-bottom:2px solid #e3161b}",
+      /* full screen on phones: keep the X below the iPhone status bar / notch */
+      "@media (max-width:560px){.etc-hd{padding-top:calc(12px + env(safe-area-inset-top,0px))}}",
       ".etc-hd b{display:block;font-style:italic;text-transform:uppercase;font-weight:900;letter-spacing:.03em;font-size:15px}.etc-hd small{color:#a9a9ad;font-size:11.5px}",
-      ".etc-hd .sp{flex:1}.etc-ib{background:transparent;border:1px solid #3a3a3d;color:#f2f2f2;border-radius:8px;min-width:36px;height:36px;font-weight:800;cursor:pointer}",
+      ".etc-hd .sp{flex:1}.etc-ib{touch-action:manipulation;background:transparent;border:1px solid #3a3a3d;color:#f2f2f2;border-radius:8px;min-width:36px;height:36px;font-weight:800;cursor:pointer}",
       ".etc-veh{display:grid;grid-template-columns:76px 1fr 1fr;gap:6px;padding:10px 12px;border-bottom:1px solid #222}",
       ".etc-veh select{width:100%;height:40px;background:#1a1a1c;color:#f2f2f2;border:1px solid #333;border-radius:8px;padding:0 6px;font-size:14px}",
       ".etc-log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}",

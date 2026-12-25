@@ -632,3 +632,9 @@ test('Good/Better/Best: at the same price a shelf tire, then a fast supplier tir
   const shelf = [r('Michelin', 100, true), r('Toyo', 150, true), r('Nitto', 160, true), r('Dunlop', 160, false, 'shop')];
   for (const list of [shelf, shelf.slice().reverse()]) assert.strictEqual(chat.pickGbb(list)[2].brand, 'Dunlop');
 });
+
+test('widget: a hidden chat window is really hidden (the X closes it on every page)', () => {
+  const src = require('node:fs').readFileSync(require('node:path').join(__dirname, '../../site/chat/et-chat.js'), 'utf8');
+  // .etc-win is display:flex, which beats the browser's [hidden] rule unless the widget says so itself
+  assert.match(src, /\.etc-win\[hidden\]\{display:none!important\}/);
+});
