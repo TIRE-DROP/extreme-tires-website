@@ -25,7 +25,7 @@
     window.addEventListener("message", function (e) {
       if (!e || !STAFF_ORIGINS.test(String(e.origin)) || !e.data || e.data.type !== "et-staff-token") return;
       STAFF_TOK = typeof e.data.token === "string" ? e.data.token : "";
-      if (e.data.lang === "es" || e.data.lang === "en") { try { if (!sessionStorage.getItem("et_chat_lang")) lang = e.data.lang; } catch (x) {} }
+      if (e.data.lang === "es" || e.data.lang === "en") { try { if (!sessionStorage.getItem("et_chat_lang")) { document.documentElement.lang = e.data.lang; lang = e.data.lang; } } catch (x) {} }
       var w = tokWait; tokWait = []; w.forEach(function (f) { f(); });
     });
     try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: "et-chat-ready" }, "*"); } catch (e) {}
@@ -54,7 +54,7 @@
       addr: "Street address", zip: "ZIP", bNote: "Tire size, what's wrong, anything else", bSms: "Text me about this visit", bSend: "Send booking request",
       bDone: "Request sent! Our team will call or text to confirm the exact time. Need it sooner? Call " + PHONE + ".", bShopOnly: "This service is done at our shop.",
       eSvc: "Please pick a service.", eDate: "Please pick a day.", eVeh: "Please enter the vehicle make and model.", eAddr: "Please enter the street address and 5-digit ZIP.",
-      fine: "Prices are per wheel. Tires, mounting, balancing and tax not included. Our team confirms fitment before install.", close: "Close chat", lang: "ES",
+      fine: "Prices are per wheel. Tires, mounting, balancing and tax not included. Our team confirms fitment before install.", close: "Close chat",
       gEye: "Members only", gTitle: "Sign in to chat with a tech", gText: "The Extreme Tires Assistant is free for account members. Create your free account with your cell number, or log in, and start asking.",
       gUp: "Sign up free", gIn: "Log in", gCall: "Or call us at " + PHONE },
     es: { open: "Pregunte a un técnico", dock: "Chat técnico", title: "Asistente Extreme Tires", sub: "Rines, gomas, lifts y reparaciones", year: "Año", make: "Marca", model: "Modelo",
@@ -70,14 +70,98 @@
       addr: "Dirección", zip: "Código postal", bNote: "Medida de goma, qué le pasa, algo más", bSms: "Envíenme textos sobre esta cita", bSend: "Enviar solicitud de cita",
       bDone: "¡Solicitud enviada! Nuestro equipo le llama o le escribe para confirmar la hora. ¿Lo necesita antes? Llame al " + PHONE + ".", bShopOnly: "Este servicio se hace en el taller.",
       eSvc: "Elija un servicio.", eDate: "Elija un día.", eVeh: "Escriba la marca y el modelo.", eAddr: "Escriba la dirección y el código postal de 5 dígitos.",
-      fine: "Precio por rin. No incluye gomas, montaje, balanceo ni impuestos. Nuestro equipo confirma la medida antes de instalar.", close: "Cerrar chat", lang: "EN",
+      fine: "Precio por rin. No incluye gomas, montaje, balanceo ni impuestos. Nuestro equipo confirma la medida antes de instalar.", close: "Cerrar chat",
       gEye: "Solo para miembros", gTitle: "Inicie sesión para hablar con un técnico", gText: "El Asistente Extreme Tires es gratis para los miembros. Cree su cuenta gratis con su número de celular, o inicie sesión, y empiece a preguntar.",
-      gUp: "Crear cuenta gratis", gIn: "Iniciar sesión", gCall: "O llámenos al " + PHONE }
+      gUp: "Crear cuenta gratis", gIn: "Iniciar sesión", gCall: "O llámenos al " + PHONE },
+    /* Dec 25 2026 (Justin): the same languages as the website. Word list: tools/i18n/tr/BRIEF.md */
+    ht: { open: "Mande yon teknisyen", dock: "Teknisyen", title: "Asistan Extreme Tires", sub: "Jant, kawotchou, lift ak reparasyon", year: "Ane", make: "Mak", model: "Modèl",
+      hello: "Bonjou! Mande m nenpòt kesyon sou jant, kawotchou oswa lift kit. Ou gen pwoblèm ak machin nan? Teknisyen nou yo ap tcheke l, annik rele oswa pran yon randevou. Chwazi machin ou anlè a epi m ap montre ou jant ki bon pou li, ak pri yo.",
+      ph: "Poze yon kesyon sou jant, kawotchou, lift…", send: "Voye", chips: ["Ki jant ki bon pou machin mwen?", "Leveling kit oswa lift kit?", "Ki gwosè kawotchou mwen bezwen?", "Pale ak yon moun", "Pran randevou"],
+      quote: "Mande yon estimasyon", call: "Rele " + PHONE, book: "Pran randevou", wheels: "Gade tout jant yo", each: "chak", stock: { in_stock: "Disponib", low: "Pa rete anpil", call: "Rele pou nou verifye" },
+      think: "N ap chèche nan katalòg nou an…", err: "Padon, nou pa t ka konekte ak katalòg la. Rele nou nan " + PHONE + ".",
+      qTitle: "Mande yon estimasyon", qFor: "Pou", name: "Non ak siyati", phone: "Pi bon nimewo telefòn", email: "Imèl (si ou vle)", note: "Lòt bagay? (kawotchou, lift, kilè…)",
+      ok: "Mwen dakò pou yo rele m oswa voye imèl ban mwen sou demann sa a.", qSend: "Voye demann mwen an", qDone: "Nou resevwa l. Ekip nou an ap kontakte ou byento. Ou bezwen l kounye a? Rele " + PHONE + ".",
+      eName: "Tanpri ekri non ou.", ePhone: "Tanpri ekri yon nimewo telefòn 10 chif.", eOk: "Tanpri tcheke kare a pou nou ka kontakte ou sou demann sa a.",
+      bTitle: "Pran randevou", bWhere: "Ki kote?", bShop: "Nan garaj Sunrise la", bMobile: "Kote mwen ye a", bSvc: "Sèvis", bDate: "Jou", bWin: "Lè",
+      wins: { morning: "Maten", midday: "Midi", afternoon: "Apremidi", evening: "Aswè", any: "Nenpòt lè" }, bVeh: "Machin", vYear: "Ane", vMake: "Mak", vModel: "Modèl",
+      addr: "Adrès", zip: "Kòd postal (ZIP)", bNote: "Gwosè kawotchou, ki pwoblèm, lòt detay", bSms: "Voye tèks ban mwen sou randevou sa a", bSend: "Voye demann randevou a",
+      bDone: "Nou resevwa demann ou an. Ekip nou an ap rele ou oswa voye yon tèks pou konfime lè a. Ou bezwen l pi bonè? Rele " + PHONE + ".", bShopOnly: "Sèvis sa a fèt nan garaj nou an.",
+      eSvc: "Tanpri chwazi yon sèvis.", eDate: "Tanpri chwazi yon jou.", eVeh: "Tanpri ekri mak ak modèl machin nan.", eAddr: "Tanpri ekri adrès la ak kòd postal 5 chif la.",
+      fine: "Pri a se pou chak jant. Kawotchou, montaj, balansman ak taks pa ladan l. Ekip nou an verifye gwosè a anvan enstalasyon.", close: "Fèmen chat la",
+      gEye: "Pou manm sèlman", gTitle: "Konekte pou pale ak yon teknisyen", gText: "Asistan Extreme Tires la gratis pou manm yo. Kreye kont gratis ou ak nimewo selilè ou, oswa konekte, epi kòmanse poze kesyon.",
+      gUp: "Kreye kont gratis", gIn: "Konekte", gCall: "Oswa rele nou nan " + PHONE },
+    pt: { open: "Fale com um técnico", dock: "Técnico", title: "Assistente Extreme Tires", sub: "Rodas, pneus, lifts e reparos", year: "Ano", make: "Marca", model: "Modelo",
+      hello: "Olá! Pergunte o que quiser sobre rodas, pneus ou lift kits. Problema no carro? Nossos técnicos verificam, é só ligar ou agendar. Escolha seu veículo acima e eu mostro as rodas que servem nele, com preços.",
+      ph: "Pergunte sobre rodas, pneus, lifts, reparos…", send: "Enviar", chips: ["Quais rodas servem no meu carro?", "Leveling kit ou lift kit?", "Qual medida de pneu eu preciso?", "Falar com uma pessoa", "Agendar visita"],
+      quote: "Pedir orçamento", call: "Ligar " + PHONE, book: "Agendar visita", wheels: "Ver todas as rodas", each: "cada", stock: { in_stock: "Em estoque", low: "Poucas unidades", call: "Ligue para consultar" },
+      think: "Consultando nosso catálogo…", err: "Desculpe, não consegui acessar o catálogo. Ligue para " + PHONE + ".",
+      qTitle: "Pedir orçamento", qFor: "Para", name: "Nome e sobrenome", phone: "Melhor telefone", email: "E-mail (opcional)", note: "Algo mais? (pneus, lift, quando…)",
+      ok: "Autorizo que me liguem ou enviem e-mail sobre este pedido.", qSend: "Enviar meu pedido", qDone: "Recebemos seu pedido. Nossa equipe entrará em contato em breve. Precisa agora? Ligue para " + PHONE + ".",
+      eName: "Digite seu nome.", ePhone: "Digite um telefone com 10 dígitos.", eOk: "Marque a caixa para podermos falar com você sobre este pedido.",
+      bTitle: "Agendar visita", bWhere: "Onde?", bShop: "Na loja de Sunrise", bMobile: "No meu endereço", bSvc: "Serviço", bDate: "Dia", bWin: "Horário",
+      wins: { morning: "Manhã", midday: "Meio-dia", afternoon: "Tarde", evening: "Noite", any: "Qualquer horário" }, bVeh: "Veículo", vYear: "Ano", vMake: "Marca", vModel: "Modelo",
+      addr: "Endereço", zip: "Código postal (ZIP)", bNote: "Medida do pneu, qual o problema, algo mais", bSms: "Envie mensagens de texto sobre esta visita", bSend: "Enviar pedido de agendamento",
+      bDone: "Pedido enviado. Nossa equipe vai ligar ou enviar mensagem para confirmar o horário. Precisa antes? Ligue para " + PHONE + ".", bShopOnly: "Este serviço é feito na nossa loja.",
+      eSvc: "Escolha um serviço.", eDate: "Escolha um dia.", eVeh: "Digite a marca e o modelo do veículo.", eAddr: "Digite o endereço e o código postal de 5 dígitos.",
+      fine: "Preço por roda. Pneus, montagem, balanceamento e impostos não incluídos. Nossa equipe confirma a medida antes de instalar.", close: "Fechar chat",
+      gEye: "Só para membros", gTitle: "Entre para falar com um técnico", gText: "O Assistente Extreme Tires é grátis para membros. Crie sua conta grátis com seu número de celular, ou entre, e comece a perguntar.",
+      gUp: "Criar conta grátis", gIn: "Entrar", gCall: "Ou ligue para " + PHONE },
+    fr: { open: "Demander à un technicien", dock: "Technicien", title: "Assistant Extreme Tires", sub: "Jantes, pneus, lifts et réparations", year: "Année", make: "Marque", model: "Modèle",
+      hello: "Bonjour ! Posez-moi vos questions sur les jantes, les pneus ou les kits de rehausse. Un problème avec la voiture ? Nos techniciens la vérifieront, il suffit d'appeler ou de réserver. Choisissez votre véhicule ci-dessus et je vous montrerai les jantes qui lui conviennent, avec les prix.",
+      ph: "Jantes, pneus, kits de rehausse, réparations…", send: "Envoyer", chips: ["Quelles jantes vont sur ma voiture ?", "Mise à niveau ou kit de rehausse ?", "Quelle dimension de pneu me faut-il ?", "Parler à une personne", "Prendre rendez-vous"],
+      quote: "Demander un devis", call: "Appeler " + PHONE, book: "Prendre rendez-vous", wheels: "Voir toutes les jantes", each: "pièce", stock: { in_stock: "En stock", low: "Stock limité", call: "Appelez pour vérifier" },
+      think: "Recherche dans notre catalogue…", err: "Désolé, impossible d'accéder au catalogue. Appelez-nous au " + PHONE + ".",
+      qTitle: "Demander un devis", qFor: "Pour", name: "Prénom et nom", phone: "Meilleur numéro de téléphone", email: "E-mail (facultatif)", note: "Autre chose ? (pneus, lift, délai…)",
+      ok: "J'accepte d'être contacté par téléphone ou par e-mail au sujet de cette demande.", qSend: "Envoyer ma demande", qDone: "Nous avons bien reçu votre demande. Notre équipe vous contactera sous peu. C'est urgent ? Appelez le " + PHONE + ".",
+      eName: "Veuillez saisir votre nom.", ePhone: "Veuillez saisir un numéro de téléphone à 10 chiffres.", eOk: "Veuillez cocher la case pour que nous puissions vous contacter au sujet de cette demande.",
+      bTitle: "Prendre rendez-vous", bWhere: "Où ?", bShop: "À l'atelier de Sunrise", bMobile: "À mon adresse", bSvc: "Service", bDate: "Jour", bWin: "Heure",
+      wins: { morning: "Matin", midday: "Midi", afternoon: "Après-midi", evening: "Soir", any: "N'importe quand" }, bVeh: "Véhicule", vYear: "Année", vMake: "Marque", vModel: "Modèle",
+      addr: "Adresse", zip: "Code postal (ZIP)", bNote: "Dimension des pneus, problème, autre détail", bSms: "Envoyez-moi des SMS au sujet de ce rendez-vous", bSend: "Envoyer la demande",
+      bDone: "Demande envoyée. Notre équipe vous appellera ou vous écrira pour confirmer l'heure. Besoin plus tôt ? Appelez le " + PHONE + ".", bShopOnly: "Ce service se fait à notre atelier.",
+      eSvc: "Veuillez choisir un service.", eDate: "Veuillez choisir un jour.", eVeh: "Veuillez saisir la marque et le modèle du véhicule.", eAddr: "Veuillez saisir l'adresse et le code postal à 5 chiffres.",
+      fine: "Prix par jante. Pneus, montage, équilibrage et taxes non compris. Notre équipe confirme la compatibilité avant la pose.", close: "Fermer le chat",
+      gEye: "Réservé aux membres", gTitle: "Connectez-vous pour parler à un technicien", gText: "L'Assistant Extreme Tires est gratuit pour les membres. Créez votre compte gratuit avec votre numéro de portable, ou connectez-vous, et posez vos questions.",
+      gUp: "Créer un compte gratuit", gIn: "Se connecter", gCall: "Ou appelez-nous au " + PHONE }
   };
-  var lang = /^es/i.test(document.documentElement.lang || "") ? "es" : "en";
-  try { var sl = sessionStorage.getItem("et_chat_lang"); if (sl === "es" || sl === "en") lang = sl; } catch (e) {}
+  var MORE = {   /* service names in the booking form (the team always gets the English name), and small lines */
+    en: { veh: "My vehicle: ", cfp: "Call for price", lang: "Language", acts: "Happy to help. Send a quote request with your name and best phone number and our team will reach out, or give us a call." },
+    es: { veh: "Mi vehículo: ", cfp: "Llame para el precio", lang: "Idioma", acts: "Con gusto. Pida una cotización con su nombre y su mejor número de teléfono y le contactamos, o llámenos.",
+      svc: ["Gomas nuevas / instalación", "Reparación de goma ponchada", "Montaje y balanceo", "Rotación / revisión de gomas", "Cambio de aceite", "Frenos", "Alineación / suspensión", "A/C, TPMS o mecánica general", "Rines, reparación de rines o pintura de calipers", "Lift kits, proyectos, luces, bocinas o carritos de golf", "Flotas, camiones, cortadoras o minicargadores", "Carro cerrado con llave o batería descargada"] },
+    ht: { veh: "Machin mwen: ", cfp: "Rele pou pri a", lang: "Lang", acts: "Avèk plezi. Voye yon demann estimasyon ak non ou ak pi bon nimewo telefòn ou epi ekip nou an ap kontakte ou, oswa rele nou.",
+      svc: ["Kawotchou nèf / enstalasyon", "Reparasyon kawotchou kreve", "Montaj ak balansman", "Wotasyon / verifikasyon kawotchou", "Chanjman lwil", "Fren", "Aliyman / sispansyon", "A/C, TPMS oswa mekanik jeneral", "Jant, reparasyon jant oswa penti kalipè", "Lift kit, pwojè, limyè, klaksòn oswa machin gòlf", "Flòt, kamyon, tondèz oswa skid steer", "Machin fèmen ak kle a anndan oswa batri mouri"] },
+    pt: { veh: "Meu veículo: ", cfp: "Ligue para saber o preço", lang: "Idioma", acts: "Com prazer. Envie um pedido de orçamento com seu nome e seu melhor telefone e nossa equipe entrará em contato, ou ligue para nós.",
+      svc: ["Pneus novos / instalação", "Reparo de pneu furado", "Montagem e balanceamento", "Rodízio / verificação de pneus", "Troca de óleo", "Freios", "Alinhamento / suspensão", "Ar-condicionado, TPMS ou mecânica geral", "Rodas, reparo de rodas ou pintura de pinças", "Lift kits, projetos, iluminação, buzinas ou carros de golfe", "Frotas, caminhões, cortadores ou minicarregadeiras", "Carro trancado ou bateria descarregada"] },
+    fr: { veh: "Mon véhicule : ", cfp: "Appelez pour le prix", lang: "Langue", acts: "Avec plaisir. Envoyez une demande de devis avec votre nom et votre meilleur numéro de téléphone et notre équipe vous contactera, ou appelez-nous.",
+      svc: ["Pneus neufs / installation", "Réparation de crevaison", "Montage et équilibrage", "Permutation / vérification des pneus", "Vidange", "Freins", "Alignement / suspension", "Climatisation, TPMS ou mécanique générale", "Jantes, réparation de jantes ou peinture d'étriers", "Kits de rehausse, projets, éclairage, klaxons ou voiturettes de golf", "Flottes, camions, tondeuses ou chargeuses", "Véhicule verrouillé ou batterie à plat"] }
+  };
+  var NAMES = { en: "English", es: "Español", ht: "Kreyòl", pt: "Português", fr: "Français" }, IN_EN = { ht: "Haitian Creole", pt: "Portuguese", fr: "French" };
+  /* The chat opens in the language the site is shown in (its 5-language menu). A language picked inside the chat holds for this
+     tab until the site's own language changes. */
+  function siteLang() {
+    if (!STAFF) {
+      try { var g = window.ETI18n && window.ETI18n.get && window.ETI18n.get(); if (T[g]) return g; } catch (e) {}
+      try { var x = JSON.parse(localStorage.getItem("et_xlang")); if (x !== "en" && x !== "es" && T[x]) return x; } catch (e) {}
+      try { var v = JSON.parse(localStorage.getItem("et_lang")); if (v === "es" || v === "en") return v; } catch (e) {}
+    }
+    var h = String(document.documentElement.lang || "").slice(0, 2).toLowerCase(); return T[h] ? h : "en";
+  }
+  function startLang() {
+    var site = siteLang();
+    try { var p = String(sessionStorage.getItem("et_chat_lang") || "").split(":"); if (T[p[0]] && (!p[1] || p[1] === site)) return p[0]; } catch (e) {}
+    return site;
+  }
+  function saveLang() { try { sessionStorage.setItem("et_chat_lang", lang + ":" + siteLang()); } catch (e) {} }
+  var lang = startLang();
   var S = { msgs: [], veh: { year: "", make: "", model: "" }, busy: false, quoteWheel: null, cfg: null };
   function t(k) { return T[lang][k]; }
+  function mt(k) { return MORE[lang][k]; }
+  /* bookings and quotes store English or Spanish; the other languages go in the notes, worded like the site's own forms */
+  function dbLang() { return lang === "es" ? "es" : "en"; }
+  function langNote() { return !STAFF && IN_EN[lang] ? "Customer language: " + IN_EN[lang] + " | " : ""; }
+  function langBtn() {
+    return '<span class="etc-ib etc-lg"><span aria-hidden="true">' + lang.toUpperCase() + ' \u25be</span><select data-lang aria-label="' + esc(mt("lang")) + '">' +
+      Object.keys(NAMES).map(function (k) { return '<option value="' + k + '" lang="' + k + '"' + (k === lang ? " selected" : "") + '>' + NAMES[k] + '</option>'; }).join("") + '</select></span>';
+  }
   /* Dec 17 2026 (Justin): the assistant is for signed-in customers only. The My Extreme Tires sign-in on /pages/my-account keeps
      its session in localStorage "et-acct-s" (same check as the members-only coupons). The server checks it too (401 sign_in). */
   var ACCT = "/pages/my-account";
@@ -104,7 +188,7 @@
       /* full screen on phones: keep the X below the iPhone status bar / notch */
       "@media (max-width:560px){.etc-hd{padding-top:calc(12px + env(safe-area-inset-top,0px))}}",
       ".etc-hd b{display:block;font-style:italic;text-transform:uppercase;font-weight:900;letter-spacing:.03em;font-size:15px}.etc-hd small{color:#a9a9ad;font-size:11.5px}",
-      ".etc-hd .sp{flex:1}.etc-ib{touch-action:manipulation;background:transparent;border:1px solid #3a3a3d;color:#f2f2f2;border-radius:8px;min-width:36px;height:36px;font-weight:800;cursor:pointer}",
+      ".etc-hd .sp{flex:1}.etc-lg{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;padding:0 9px;font-size:13px}.etc-lg:focus-within{outline:2px solid #FCD12A;outline-offset:2px}.etc-lg select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:pointer;color:#111;background:#fff}.etc-ib{touch-action:manipulation;background:transparent;border:1px solid #3a3a3d;color:#f2f2f2;border-radius:8px;min-width:36px;height:36px;font-weight:800;cursor:pointer}",
       ".etc-veh{display:grid;grid-template-columns:76px 1fr 1fr;gap:6px;padding:10px 12px;border-bottom:1px solid #222}",
       ".etc-veh select{width:100%;height:40px;background:#1a1a1c;color:#f2f2f2;border:1px solid #333;border-radius:8px;padding:0 6px;font-size:14px}",
       ".etc-log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}",
@@ -122,7 +206,7 @@
       ".etc-links{display:flex;flex-direction:column;gap:6px}.etc-links a{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:#1d1d1d;border:1px solid #333;color:#fff;font-size:13px;font-weight:700;text-decoration:none;line-height:1.3}.etc-links a:after{content:'\\203A';margin-left:auto;color:#e3161b;font-size:18px}",
       ".etc-chips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px}.etc-chips button{flex:none;background:#1a1a1c;border:1px solid #333;color:#ddd;border-radius:999px;padding:7px 12px;font-size:12.5px;cursor:pointer}",
       ".etc-in{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #222}",
-      ".etc-in input{flex:1;height:44px;background:#1a1a1c;color:#f2f2f2;border:1px solid #333;border-radius:10px;padding:0 12px;font-size:16px}",
+      ".etc-in input{flex:1;min-width:0;height:44px;background:#1a1a1c;color:#f2f2f2;border:1px solid #333;border-radius:10px;padding:0 12px;font-size:16px}",
       ".etc-in button{height:44px;padding:0 16px;background:#e3161b;color:#fff;border:0;border-radius:10px;font-weight:800;cursor:pointer}.etc-in button:disabled{opacity:.5}",
       ".etc-form{background:#161618;border:1px solid #2a2a2c;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:13.5px}",
       ".etc-form b{font-style:italic;text-transform:uppercase}.etc-form input,.etc-form textarea{width:100%;background:#0d0d0e;color:#f2f2f2;border:1px solid #333;border-radius:8px;padding:10px;font-size:16px}",
@@ -167,7 +251,7 @@
     ["#actionbar", ".xbar", ".etdc-a"].forEach(function (sel) {
       var bar = document.querySelector(sel); if (!bar || bar.querySelector(".etc-dock")) return;
       var like = bar.querySelector("a"), last = bar.lastElementChild; if (!like) return;
-      var a = document.createElement("a"); a.className = like.className + " etc-dock"; a.setAttribute("role", "button"); a.tabIndex = 0; a.setAttribute("aria-haspopup", "dialog");
+      var a = document.createElement("a"); a.className = like.className + " etc-dock"; a.setAttribute("role", "button"); a.setAttribute("data-no-i18n", ""); a.tabIndex = 0; a.setAttribute("aria-haspopup", "dialog");
       a.addEventListener("click", function (e) { e.preventDefault(); open(); });
       a.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
       bar.insertBefore(a, last); if (sel !== ".etdc-a") bar.classList.add("etc-bar4");
@@ -178,35 +262,32 @@
   function place() { if (fab && !STAFF) fab.hidden = !!(win && !win.hidden) || docks.some(shown) || (docks.length > 0 && window.innerWidth <= 860); }
   function boot() {
     css();
-    root = document.createElement("div"); root.className = "etc"; document.body.appendChild(root);
+    root = document.createElement("div"); root.className = "etc"; root.setAttribute("data-no-i18n", ""); document.body.appendChild(root);
     fab = document.createElement("button"); fab.type = "button"; fab.className = "etc-fab"; fab.setAttribute("aria-haspopup", "dialog");
     fab.addEventListener("click", open); root.appendChild(fab); if (!STAFF) dock(); paintFab();
     if (STAFF) { fab.hidden = true; open(); return; }
     watchSignIn();
     lift(); window.addEventListener("resize", lift); window.addEventListener("scroll", lift, { passive: true }); setTimeout(lift, 1500);
   }
-  function siteEs() {   /* the site's saved EN/ES choice, else the chat's own language */
-    try { if (window.ETLang && window.ETLang.get) return window.ETLang.get() === "es"; } catch (e) {}
-    try { var v = JSON.parse(localStorage.getItem("et_lang")); if (v === "es" || v === "en") return v === "es"; } catch (e) {}
-    return lang === "es";
-  }
   function paintFab() {
     fab.innerHTML = WHEEL + "<span>" + esc(t("open")) + "</span>";
     docks.forEach(function (a) {
-      a.innerHTML = WHEEL + '<span data-es="' + esc(T.es.dock) + '">' + esc(siteEs() ? T.es.dock : T.en.dock) + "</span>";
+      var sl = siteLang();
+      if (IN_EN[sl]) { a.innerHTML = WHEEL + "<span>" + esc(T[sl].dock) + "</span>"; return; }
+      a.innerHTML = WHEEL + '<span data-es="' + esc(T.es.dock) + '">' + esc(T[sl].dock) + "</span>";
       a.lastChild.__en = T.en.dock;   /* the site's EN/ES switch reads data-es and __en */
     });
   }
   function gate() {
     win.innerHTML = '<div class="etc-hd">' + '<img src="' + base + '/chat/et-rim.webp" alt="" width="36" height="36" style="width:36px;height:36px;flex:none;border-radius:50%">' + '<div><b>' + esc(t("title")) + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
-      '<button type="button" class="etc-ib" data-lang aria-label="Español / English">' + t("lang") + '</button><button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
+      langBtn() + '<button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
       '<div class="etc-gate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>' +
       '<div class="ey">' + esc(t("gEye")) + '</div><h3>' + esc(t("gTitle")) + '</h3><p>' + esc(t("gText")) + '</p>' +
       '<a class="lk up" data-go href="' + ACCT + '?src=chat">' + esc(t("gUp")) + '</a><a class="lk in" data-go href="' + ACCT + '?src=chat">' + esc(t("gIn")) + '</a>' +
       '<a class="tel" href="' + TEL + '">' + esc(t("gCall")) + '</a></div>';
     win.querySelector("[data-x]").addEventListener("click", close);
     win.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
-    win.querySelector("[data-lang]").addEventListener("click", function () { lang = lang === "en" ? "es" : "en"; try { sessionStorage.setItem("et_chat_lang", lang); } catch (e) {} gate(); paintFab(); });
+    win.querySelector("[data-lang]").addEventListener("change", function () { lang = this.value; saveLang(); gate(); paintFab(); });
     Array.prototype.forEach.call(win.querySelectorAll("[data-go]"), function (a) { a.addEventListener("click", function () { want(); gtag("event", "website_chat_signin_click", { button: a.classList.contains("up") ? "sign_up" : "log_in" }); }); });
     win.querySelector(".lk.up").focus();
     gtag("event", "website_chat_gate");
@@ -224,20 +305,20 @@
   function open() {
     if (win && win.getAttribute("data-gate") && !needSignIn()) { win.remove(); win = null; }
     if (win) { win.hidden = false; fab.hidden = true; if (input && !win.getAttribute("data-gate")) input.focus(); return; }
-    fab.hidden = true;
+    fab.hidden = true; lang = startLang();   /* the site language may have changed since the page loaded */
     if (needSignIn()) {
       win = document.createElement("div"); win.className = "etc-win"; win.setAttribute("role", "dialog"); win.setAttribute("aria-label", t("title")); win.setAttribute("data-gate", "1");
       root.appendChild(win); gate(); return;
     }
     win = document.createElement("div"); win.className = "etc-win" + (STAFF ? " full" : ""); win.setAttribute("role", "dialog"); win.setAttribute("aria-label", t("title"));
     root.appendChild(win); draw(); gtag("event", "website_chat_open");
-    if (!S.msgs.length) say("a", t("hello"));
+    if (!S.msgs.length) say("a", t("hello")).hello = true;
     loadYears();
   }
   function close() { if (STAFF) return; win.hidden = true; place(); (docks.filter(shown)[0] || fab).focus({ preventScroll: true }); if (win.getAttribute("data-gate")) { win.remove(); win = null; } }
   function draw() {
     win.innerHTML = '<div class="etc-hd">' + '<img src="' + base + '/chat/et-rim.webp" alt="" width="36" height="36" style="width:36px;height:36px;flex:none;border-radius:50%">' + '<div><b>' + esc(t("title")) + (STAFF ? ' <span class="etc-staff">STAFF</span>' : '') + '</b><small>' + esc(t("sub")) + '</small></div><span class="sp"></span>' +
-      '<button type="button" class="etc-ib" data-lang aria-label="Español / English">' + t("lang") + '</button><button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
+      langBtn() + '<button type="button" class="etc-ib" data-x aria-label="' + esc(t("close")) + '">✕</button></div>' +
       '<div class="etc-veh"><select aria-label="' + esc(t("year")) + '" data-y><option value="">' + esc(t("year")) + '</option></select><select aria-label="' + esc(t("make")) + '" data-mk disabled><option value="">' + esc(t("make")) + '</option></select><select aria-label="' + esc(t("model")) + '" data-md disabled><option value="">' + esc(t("model")) + '</option></select></div>' +
       '<div class="etc-log" aria-live="polite"></div><div class="etc-fine">' + esc(t("fine")) + '</div><div class="etc-chips"></div>' +
       '<form class="etc-in"><input type="text" maxlength="500" autocomplete="off" placeholder="' + esc(t("ph")) + '" aria-label="' + esc(t("ph")) + '"><button type="submit">' + esc(t("send")) + '</button></form>';
@@ -245,11 +326,11 @@
     input = win.querySelector(".etc-in input"); sendBtn = win.querySelector(".etc-in button"); chipsEl = win.querySelector(".etc-chips");
     win.querySelector("[data-x]").addEventListener("click", close);
     win.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
-    win.querySelector("[data-lang]").addEventListener("click", function () { lang = lang === "en" ? "es" : "en"; try { sessionStorage.setItem("et_chat_lang", lang); } catch (e) {} var keep = S.msgs.slice(); draw(); paintFab(); S.msgs = []; keep.forEach(function (m) { S.msgs.push(m); paint(m); }); refillVeh(); });
+    win.querySelector("[data-lang]").addEventListener("change", function () { lang = this.value; saveLang(); var keep = S.msgs.slice(); if (keep[0] && keep[0].hello) keep[0].text = t("hello"); draw(); paintFab(); S.msgs = []; keep.forEach(function (m) { S.msgs.push(m); paint(m); }); refillVeh(); });
     win.querySelector(".etc-in").addEventListener("submit", function (e) { e.preventDefault(); var v = input.value.trim(); if (v) { input.value = ""; ask(v); } });
     ysel.addEventListener("change", function () { S.veh = { year: ysel.value, make: "", model: "" }; loadMakes(); });
     msel.addEventListener("change", function () { S.veh.make = msel.value; S.veh.model = ""; loadModels(); });
-    dsel.addEventListener("change", function () { S.veh.model = dsel.value; if (S.veh.model) ask(lang === "es" ? "Mi vehículo: " + S.veh.year + " " + S.veh.make + " " + S.veh.model : "My vehicle: " + S.veh.year + " " + S.veh.make + " " + S.veh.model); });
+    dsel.addEventListener("change", function () { S.veh.model = dsel.value; if (S.veh.model) ask(mt("veh") + S.veh.year + " " + S.veh.make + " " + S.veh.model); });
     t("chips").forEach(function (c, i) { var b = document.createElement("button"); b.type = "button"; b.textContent = c; b.addEventListener("click", function () { if (i === 3) { showActs(["quote", "call"]); return; } if (i === 4) { bookForm({}); return; } ask(c); }); chipsEl.appendChild(b); });
     if (!STAFF || !matchMedia("(pointer:coarse)").matches) input.focus();
   }
@@ -285,7 +366,7 @@
       var st = c.stock === "in_stock" || c.stock === "low" ? c.stock : "call";
       el.innerHTML = '<div class="im"' + (c.image ? ' style="background-image:url(' + esc(JSON.stringify(String(c.image))) + ')"' : "") + ' role="img" aria-label="' + esc(c.name) + '"></div><div class="bd"><div class="nm">' + esc(c.name) + '</div>' +
         '<div class="sz">' + esc([c.size, c.boltPattern, c.offset != null ? (c.offset > 0 ? "+" : "") + c.offset + "mm" : "", c.finish].filter(Boolean).join(" · ")) + '</div>' +
-        '<div class="pr">' + (c.price != null ? esc(money(c.price)) + ' <small>' + esc(t("each")) + '</small>' : '<small>' + esc(c.priceLabel || "Call for price") + '</small>') + '</div>' +
+        '<div class="pr">' + (c.price != null ? esc(money(c.price)) + ' <small>' + esc(t("each")) + '</small>' : '<small>' + esc(!c.priceLabel || /^call for price$/i.test(c.priceLabel) ? mt("cfp") : c.priceLabel) + '</small>') + '</div>' +
         '<div class="st ' + st + '">' + esc(t("stock")[st]) + '</div><button type="button">' + esc(t("quote")) + '</button></div>';
       el.querySelector("button").addEventListener("click", function () { S.quoteWheel = c; form(); });
       w.appendChild(el);
@@ -314,7 +395,7 @@
     });
     return w;
   }
-  function showActs(list) { say("a", lang === "es" ? "Con gusto. Pida una cotización con su nombre y su mejor número de teléfono y le contactamos, o llámenos." : "Happy to help. Send a quote request with your name and best phone number and our team will reach out, or give us a call.", { acts: list }); }
+  function showActs(list) { say("a", mt("acts"), { acts: list }); }
 
   function ask(text) {
     if (S.busy) return;
@@ -366,8 +447,8 @@
       if (w) bits.push("Wheel: " + [w.name, w.size, w.sku ? "SKU " + w.sku : "", w.price != null ? money(w.price) + " each" : ""].filter(Boolean).join(", "));
       if (lastQ && !w) bits.push("Asked: " + lastQ.text.slice(0, 160));
       if (g("notes").value.trim()) bits.push(g("notes").value.trim());
-      var body = { kind: "quote", name: name, phone: phone, services: w ? "Wheels" : "Website chat question", location_type: "shop", timing: "Just pricing for now", notes: ((STAFF ? "STAFF CHAT | " : "") + bits.join(" | ")).slice(0, 500),
-        consent: true, lang: lang, website: g("website").value };
+      var body = { kind: "quote", name: name, phone: phone, services: w ? "Wheels" : "Website chat question", location_type: "shop", timing: "Just pricing for now", notes: (langNote() + (STAFF ? "STAFF CHAT | " : "") + bits.join(" | ")).slice(0, 500),
+        consent: true, lang: dbLang(), website: g("website").value };
       if (email) body.email = email;
       if (v.year) body.vehicle_year = String(v.year); if (v.make) body.vehicle_make = v.make; if (v.model) body.vehicle_model = v.model;
       var btn = f.querySelector("button[type=submit]"); btn.disabled = true;
@@ -406,7 +487,7 @@
     pre = pre || {};
     var old = log.querySelector(".etc-form"); if (old) old.remove();
     var v = (S.veh && S.veh.year) ? S.veh : { year: pre.year || "", make: pre.make || "", model: pre.model || "" }, f = document.createElement("form"); f.className = "etc-form"; f.noValidate = true;
-    var svcOpts = SVC_FALLBACK.map(function (x) { return '<option value="' + x[0] + '"' + (pre.service === x[0] ? " selected" : "") + '>' + esc(x[1]) + '</option>'; }).join("");
+    var svcOpts = SVC_FALLBACK.map(function (x, i) { return '<option value="' + x[0] + '"' + (pre.service === x[0] ? " selected" : "") + '>' + esc((mt("svc") || [])[i] || x[1]) + '</option>'; }).join("");
     var winOpts = ["any", "morning", "midday", "afternoon", "evening"].map(function (k) { return '<option value="' + k + '"' + ((pre.window || "any") === k ? " selected" : "") + '>' + esc(t("wins")[k]) + '</option>'; }).join("");
     var inp = function (n, ph, extra) { return '<input name="' + n + '" placeholder="' + esc(ph) + '" aria-label="' + esc(ph) + '"' + (extra || "") + '>'; };
     f.innerHTML = '<b>' + esc(t("bTitle")) + '</b>' +
@@ -466,7 +547,7 @@
       if (g("notes").value.trim()) bits.push(g("notes").value.trim());
       var body = { name: name, phone: phone, service_type: svc, services: label, location_type: where, pref_date: date, pref_window: g("win").value,
         address: where === "shop" ? "7712 W Oakland Park Blvd, Sunrise, FL" : addr, zip: where === "shop" ? "33351" : zip,
-        vehicle_make: vm, vehicle_model: vd, notes: ((STAFF ? "STAFF CHAT | " : "") + bits.join(" | ")).slice(0, 500), consent: true, sms_consent: g("sms").checked, lang: lang, website: g("website").value };
+        vehicle_make: vm, vehicle_model: vd, notes: (langNote() + (STAFF ? "STAFF CHAT | " : "") + bits.join(" | ")).slice(0, 500), consent: true, sms_consent: g("sms").checked, lang: dbLang(), website: g("website").value };
       if (/^\d{4}$/.test(vy)) body.vehicle_year = vy;
       if (email) body.email = email;
       var btn = f.querySelector("button[type=submit]"); btn.disabled = true;

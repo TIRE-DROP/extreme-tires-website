@@ -638,3 +638,26 @@ test('widget: a hidden chat window is really hidden (the X closes it on every pa
   // .etc-win is display:flex, which beats the browser's [hidden] rule unless the widget says so itself
   assert.match(src, /\.etc-win\[hidden\]\{display:none!important\}/);
 });
+
+// Dec 25 2026: the chat speaks the website's five languages
+test('languages: prompt, guided answers and error lines in Creole, Portuguese and French', withEnv({ CHAT_ENABLED: '1', CHAT_AI_OFF: '1' }, async () => {
+  for (const [l, name] of [['ht', 'Haitian Creole'], ['pt', 'Portuguese'], ['fr', 'French'], ['es', 'Spanish'], ['en', 'English'], ['xx', 'English'], ['constructor', 'English']])
+    assert.match(chat.systemPrompt({ lang: l, vehicle: null }), new RegExp('the customer picked ' + name + '\\.'));
+  const ask = async (lang, content, vehicle) => (await call({ body: { lang, vehicle, messages: [{ role: 'user', content }] } })).json();
+  const b = await ask('ht', 'Mwen ta renmen pran yon randevou'); assert.match(b.reply, /non konplè/); assert.strictEqual(b.form.type, 'book');
+  const q = await ask('pt', 'Quero um orçamento'); assert.match(q.reply, /nome completo/); assert.strictEqual(q.form.type, 'quote');
+  const r = await ask('fr', 'Ma voiture fait un bruit'); assert.match(r.reply, /Nos techniciens/); assert.deepStrictEqual(r.actions, ['call', 'book']);
+  const w = await ask('ht', 'Ki jant ki bon pou machin mwen?', VEH); assert.match(w.reply, /jant/); assert.ok(w.cards.length > 0);
+  assert.match((await ask('pt', 'xyz')).reply, /Escolha seu veículo/);
+}));
+test('languages: the widget has every line in all five languages and sends the language to the team', () => {
+  const src = require('node:fs').readFileSync(require('node:path').join(__dirname, '../../site/chat/et-chat.js'), 'utf8');
+  const cut = (a, b) => src.slice(src.indexOf(a), src.indexOf(b, src.indexOf(a)));
+  const { T, MORE } = new Function('PHONE', cut('  var T = {', '  /* The chat opens') + ';return { T: T, MORE: MORE };')('X');
+  for (const l of ['es', 'ht', 'pt', 'fr']) {
+    assert.deepStrictEqual(Object.keys(T[l]).sort(), Object.keys(T.en).sort(), l);
+    assert.strictEqual(T[l].chips.length, 5); assert.deepStrictEqual(Object.keys(T[l].wins), Object.keys(T.en.wins)); assert.deepStrictEqual(Object.keys(T[l].stock), Object.keys(T.en.stock));
+    assert.strictEqual(MORE[l].svc.length, (cut('var SVC_FALLBACK', 'var SHOP_ONLY').match(/\["[a-z_]+",/g) || []).length, l);
+  }
+  assert.strictEqual((src.match(/lang: dbLang\(\)/g) || []).length, 2); assert.strictEqual((src.match(/notes: \(langNote\(\)/g) || []).length, 2);
+});
