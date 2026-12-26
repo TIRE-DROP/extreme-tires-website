@@ -736,3 +736,46 @@ test('product: details 404 falls back to the exact SKU from search; a near match
   C._resetMemo(); status = 500;
   assert.strictEqual((await call(H.product, '/x?sku=ABL18-20850015CH')).statusCode, 404);
 }));
+
+// ---------- /fit/: is this wheel size on Wheel Pros' list for the vehicle ----------
+const F = require('../../lib/wheelpros/fit');
+// table: trim -> { stock: [sizes], lift: [sizes] }; '*' = one entry for all trims
+const fitServer = (table, asked = []) => async (url) => {
+  if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
+  const q = new URL(url).searchParams, trim = q.get('vehicleSubModel'), lifted = q.get('includeLifted') === 'true'; asked.push(url);
+  assert.strictEqual(q.get('availabilityType'), 'ALL');
+  const row = trim ? table['*'] || table[trim] : null;
+  if (!table || (trim && !row) || (lifted && !row) || !Object.keys(table).length) return jsonResp(400, { errorCode: 'VALIDATION_FAILED' });
+  if (!q.get('diameter')) return jsonResp(200, { totalCount: 900, results: [] });
+  const z = [q.get('diameter'), q.get('width'), (Number(q.get('minOffset')) + Number(q.get('maxOffset'))) / 2, q.get('boltPattern')].join(' ');
+  const rows = row ? [row] : Object.values(table).flatMap(t => [t, { stock: t.lift }]);
+  return jsonResp(200, { totalCount: rows.some(t => (t.stock || []).includes(z) || (lifted && (t.lift || []).includes(z))) ? 3 : 0, results: [] });
+};
+const fitUrl = (o = {}) => '/x?' + new URLSearchParams({ year: '2021', make: 'Jeep', model: 'Wrangler', diameter: '17', width: '9', offset: '-12', boltPattern: '5x127', ...o });
+const Z = '17.0 9.00 -12 5X127', ZL = '20.0 10.00 -18 5X127';
+test('fit: stock, only with a lift, some versions, not listed; trims found once and remembered', withEnv(CREDS, async () => {
+  F._resetFit(); const asked = [];
+  C._setFetch(fitServer({ Sport: { stock: [Z], lift: [ZL] }, Rubicon: { stock: [Z, '17.0 8.50 0 5X127'], lift: [ZL] } }, asked));
+  const j = (await call(F.fit, fitUrl())).json();
+  assert.deepStrictEqual([j.listed, j.trims, j.source], ['stock', ['Sport', 'Rubicon'], 'Wheel Pros']);
+  const n = asked.length;
+  assert.strictEqual((await call(F.fit, fitUrl({ diameter: '20', width: '10', offset: '-18' }))).json().listed, 'lift');
+  assert.strictEqual(asked.length - n, 5, 'trims are not looked up again');
+  const s = (await call(F.fit, fitUrl({ width: '8.5', offset: '0' }))).json(); assert.deepStrictEqual([s.listed, s.on], ['some', ['Rubicon']]);
+  assert.strictEqual((await call(F.fit, fitUrl({ width: '7', offset: '50' }))).json().listed, 'no');
+}));
+test('fit: one entry for all trims; one known trim never speaks for all; no known trim -> "any"; unknown vehicle -> null', withEnv(CREDS, async () => {
+  const listed = async table => { F._resetFit(); C._setFetch(fitServer(table)); return (await call(F.fit, fitUrl())).json(); };
+  assert.strictEqual((await listed({ '*': { stock: [Z] } })).listed, 'stock');
+  assert.strictEqual((await listed({ '*': { lift: [Z] } })).listed, 'lift');
+  assert.strictEqual((await listed({ Rubicon: { stock: [Z] } })).listed, 'some');
+  assert.strictEqual((await listed({ 'Rubicon 392': { stock: [Z] } })).listed, 'any');
+  assert.strictEqual((await listed({})).listed, null);
+}));
+test('fit: Wheel Pros down answers busy and is not cached; params are checked', withEnv(CREDS, async () => {
+  F._resetFit(); C._setFetch(async url => (url.endsWith('/authorize') ? jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 }) : jsonResp(503, {})));
+  const r = await call(F.fit, fitUrl()); assert.deepStrictEqual([r.statusCode, r.json().busy, r.json().listed], [200, true, null]);
+  assert.ok(!/s-maxage/.test(r.headers['cache-control'] || r.headers['Cache-Control'] || ''));
+  assert.strictEqual((await call(F.fit, fitUrl({ offset: '' }))).statusCode, 400);
+  assert.strictEqual((await call(F.fit, fitUrl({ boltPattern: 'BLANK' }))).statusCode, 400);
+}));
