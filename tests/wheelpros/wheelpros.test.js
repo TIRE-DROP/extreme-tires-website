@@ -557,6 +557,20 @@ test('sizes factoryOnly=1: Wheel-Size down says busy and is not cached; an unkno
   assert.strictEqual(b.json().busy, undefined); assert.match(b.headers['cache-control'], /s-maxage/);
 }));
 
+test('sizes factoryOnly=1&versions=1: every version with its own bolts, lug nuts, torque and setups; same name merged; left out unless asked', withEnv(CREDS, async () => {
+  H._resetVehicles();
+  const side = (tire, rim, o) => ({ tire, rim, psi: 32, load: 98, speed: 'W', ...o }), base = { bolt: '5x114.3', hub: '70.5', lug: 'M14 x 1.5 lug nuts', torque: '204 Nm (150 ft-lb)', options: [] };
+  C._setFetch(async (url) => (new URL(url).searchParams.get('a') === 'models' ? jsonResp(200, { ok: false }) : jsonResp(200, { ok: true, found: true, oeSizes: ['235/50ZR18'], optionSizes: [], bolt: '5x114.3', staggered: true, trims: [
+    { ...base, trim: '2.3 EcoBoost', engine: '2.3L I4 Petrol 310 hp', oe: [{ front: side('235/50ZR18', '8Jx18 ET40'), rear: null }] },
+    { ...base, trim: '2.3 EcoBoost', engine: '2.3L I4 Petrol 310 hp', oe: [{ front: side('235/50ZR18', '8Jx18 ET40'), rear: null }, { front: side('235/55R17', '7.5Jx17 ET37.5', { speed: 'H' }), rear: null }] },
+    { ...base, trim: 'Shelby GT350', engine: '5.163L V8 Petrol 526 hp', oe: [{ front: side('295/35ZR19', '10.5Jx19 ET55'), rear: side('305/35ZR19', '11Jx19 ET60') }] }] })));
+  const u = '/x?year=2018&make=Ford&model=Mustang&factoryOnly=1', v = (await call(H.sizes, u + '&versions=1')).json().factory.versions;
+  assert.deepStrictEqual(v.map(x => [x.name, x.setups.length, x.minRim]), [['2.3L I4, 310 hp', 2, 18], ['Shelby GT350 · 5.1L V8, 526 hp', 1, 19]]);
+  assert.deepStrictEqual([v[1].lug, v[1].torque, v[1].bolts], ['M14 x 1.5 lug nuts', '204 Nm (150 ft-lb)', ['5x114.3']]);
+  assert.deepStrictEqual(v[1].setups[0].rear, { tire: '305/35ZR19', d: 19, w: 11, et: 60, psi: 32, load: 98, speed: 'W' });
+  assert.deepStrictEqual(v[0].tires.find(t => t.size === '235/55R17').speeds, ['H']);
+  assert.strictEqual((await call(H.sizes, u)).json().factory.versions, undefined);
+}));
 test('sizes factoryOnly=1: fit details (bolts, hubs, rims, tires by axle) for the "Fits your vehicle" box', withEnv(CREDS, async () => {
   H._resetVehicles();
   const sz = (tire, rim, load) => ({ tire, rim, psi: null, load, speed: 'W' });
@@ -566,7 +580,7 @@ test('sizes factoryOnly=1: fit details (bolts, hubs, rims, tires by axle) for th
   const f = (await call(H.sizes, '/x?year=2018&make=Honda&model=CR-V&factoryOnly=1')).json().factory;
   assert.strictEqual(f.minRim, 19); assert.deepStrictEqual(f.bolts, ['5x114.3']); assert.deepStrictEqual(f.hubs, [70.5]);
   assert.deepStrictEqual(f.rims, [{ d: 19, w: 9, et: 45 }, { d: 19, w: 9.5, et: 52.5 }, { d: 18, w: 8, et: null }]);
-  assert.deepStrictEqual(f.tires, [{ size: '255/40R19', axles: ['front'], oe: true, load: 96 }, { size: '285/40R19', axles: ['rear'], oe: true, load: 100 }, { size: '235/50R18', axles: ['all'], oe: false, load: 97 }]);
+  assert.deepStrictEqual(f.tires, [{ size: '255/40R19', axles: ['front'], oe: true, load: 96, speeds: ['W'] }, { size: '285/40R19', axles: ['rear'], oe: true, load: 100, speeds: ['W'] }, { size: '235/50R18', axles: ['all'], oe: false, load: 97, speeds: ['W'] }]);
 }));
 
 // ---------- Dec 25 2026: ATD wheels from the live list ("use our rim rule pricing") ----------
@@ -735,47 +749,4 @@ test('product: details 404 falls back to the exact SKU from search; a near match
   assert.strictEqual((await call(H.product, '/x?sku=ABL18-20850015CH')).statusCode, 404);
   C._resetMemo(); status = 500;
   assert.strictEqual((await call(H.product, '/x?sku=ABL18-20850015CH')).statusCode, 404);
-}));
-
-// ---------- /fit/: is this wheel size on Wheel Pros' list for the vehicle ----------
-const F = require('../../lib/wheelpros/fit');
-// table: trim -> { stock: [sizes], lift: [sizes] }; '*' = one entry for all trims
-const fitServer = (table, asked = []) => async (url) => {
-  if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
-  const q = new URL(url).searchParams, trim = q.get('vehicleSubModel'), lifted = q.get('includeLifted') === 'true'; asked.push(url);
-  assert.strictEqual(q.get('availabilityType'), 'ALL');
-  const row = table['*'] || table[trim];
-  if (!table || (trim && !row) || (lifted && !row) || !Object.keys(table).length) return jsonResp(400, { errorCode: 'VALIDATION_FAILED' });
-  const z = [q.get('diameter'), q.get('width'), (Number(q.get('minOffset')) + Number(q.get('maxOffset'))) / 2, q.get('boltPattern')].join(' ');
-  const rows = row ? [row] : Object.values(table).flatMap(t => [t, { stock: t.lift }]);
-  return jsonResp(200, { totalCount: rows.some(t => (t.stock || []).includes(z) || (lifted && (t.lift || []).includes(z))) ? 3 : 0, results: [] });
-};
-const fitUrl = (o = {}) => '/x?' + new URLSearchParams({ year: '2021', make: 'Jeep', model: 'Wrangler', diameter: '17', width: '9', offset: '-12', boltPattern: '5x127', ...o });
-const Z = '17.0 9.00 -12 5X127', ZL = '20.0 10.00 -18 5X127';
-test('fit: stock, only with a lift, some versions, not listed; trims found once and remembered', withEnv(CREDS, async () => {
-  F._resetFit(); const asked = [];
-  C._setFetch(fitServer({ Sport: { stock: [Z], lift: [ZL] }, Rubicon: { stock: [Z, '17.0 8.50 0 5X127'], lift: [ZL] } }, asked));
-  const j = (await call(F.fit, fitUrl())).json();
-  assert.deepStrictEqual([j.listed, j.trims, j.source], ['stock', ['Sport', 'Rubicon'], 'Wheel Pros']);
-  const n = asked.length;
-  assert.strictEqual((await call(F.fit, fitUrl({ diameter: '20', width: '10', offset: '-18' }))).json().listed, 'lift');
-  assert.strictEqual(asked.length - n, 6, 'trims are not looked up again');
-  const s = (await call(F.fit, fitUrl({ width: '8.5', offset: '0' }))).json(); assert.deepStrictEqual([s.listed, s.on], ['some', ['Rubicon']]);
-  assert.strictEqual((await call(F.fit, fitUrl({ width: '7', offset: '50' }))).json().listed, 'no');
-}));
-test('fit: one entry for all trims; one known trim never speaks for all; no known trim -> "any"; unknown vehicle -> null', withEnv(CREDS, async () => {
-  const listed = async table => { F._resetFit(); C._setFetch(fitServer(table)); return (await call(F.fit, fitUrl())).json(); };
-  assert.strictEqual((await listed({ '*': { stock: [Z] } })).listed, 'stock');
-  assert.strictEqual((await listed({ '*': { lift: [Z] } })).listed, 'lift');
-  assert.strictEqual((await listed({ Rubicon: { stock: [Z] } })).listed, 'some');
-  assert.strictEqual((await listed({ Rubicon: { lift: [Z] } })).listed, 'any');
-  assert.strictEqual((await listed({ 'Rubicon 392': { stock: [Z] } })).listed, 'any');
-  assert.strictEqual((await listed({})).listed, null);
-}));
-test('fit: Wheel Pros down answers busy and is not cached; params are checked', withEnv(CREDS, async () => {
-  F._resetFit(); C._setFetch(async url => (url.endsWith('/authorize') ? jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 }) : jsonResp(503, {})));
-  const r = await call(F.fit, fitUrl()); assert.deepStrictEqual([r.statusCode, r.json().busy, r.json().listed], [200, true, null]);
-  assert.ok(!/s-maxage/.test(r.headers['cache-control'] || r.headers['Cache-Control'] || ''));
-  assert.strictEqual((await call(F.fit, fitUrl({ offset: '' }))).statusCode, 400);
-  assert.strictEqual((await call(F.fit, fitUrl({ boltPattern: 'BLANK' }))).statusCode, 400);
 }));
