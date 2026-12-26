@@ -274,7 +274,10 @@ test('vehicles: makes by year, model names fixed for Wheel Pros, spellings to tr
   assert.deepStrictEqual(V.displayModels('Chevrolet', ['Tahoe', 'Silverado', 'Silverado', '4500HD', 'Bolt Incomplete', 'Prius Prime (PHEV)']),
     ['Prius Prime', 'Silverado 1500', 'Silverado 2500 HD', 'Silverado 3500 HD', 'Tahoe']);
   assert.deepStrictEqual(V.displayModels('Ford', ['F-150', 'F-250', "'34", 'Malibu Sedan']), ['F-150', 'F-250 Super Duty']);
+  assert.deepStrictEqual(V.displayModels('Ram', ['1500', '2500', '3500', '4500', 'ProMaster 1500']), ['1500', '2500', '3500', 'ProMaster 1500']); // the truck itself, not a weight class
   assert.deepStrictEqual(V.candidates('Ford', 'F-150'), ['F-150']);
+  const ws = (mk, md) => V.wheelSizeName(mk, md, 2021).model; // names as the shop's work orders spell them
+  assert.deepStrictEqual([ws('TESLA', 'Y'), ws('LEXUS', 'RX350'), ws('LEXUS', 'IS F'), ws('MERCEDES-BENZ', 'GLE350 4MATIC'), ws('MERCEDES-BENZ', 'C43 AMG')], ['Model Y', 'RX', 'IS F', 'GLE-Class', 'C-Class']);
   assert.deepStrictEqual(V.candidates('Tesla', 'Model 3'), ['3', 'Model 3']);
   assert.deepStrictEqual(V.candidates('Mazda', 'Mazda3'), ['3', 'Mazda3']);
   assert.strictEqual(V.candidates('Lexus', 'ES')[0], 'ES350');
