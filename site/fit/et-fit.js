@@ -1,4 +1,4 @@
-/* et-fit.js (Dec 25 2026): two things on the wheel and tire product pages (the theme's assets/et-item.js draws the page and calls this file;
+/* et-fit.js (Dec 25 2026): three things. 1 and 2 are on the wheel and tire product pages (the theme's assets/et-item.js draws the page and calls this file;
    templates/page.item.liquid loads it from extreme-tires-website.vercel.app/fit/et-fit.js, so a change here needs a merge, not a theme publish).
    1. "Fits your vehicle" (Justin: "like it fits your vehicle feature like ebay and amazon"): the shopper picks year, make and model once
       (localStorage et_garage). Every wheel and tire page then says if the item fits. Checked against the vehicle's factory data
@@ -8,7 +8,11 @@
       account picks one of their vehicles, or saves the one they typed. The list is asked for on the tap, for that session only, and is
       never stored. A vehicle that came from the account goes away here too once they sign out.
    2. Good / Better / Best matching tires on every wheel page (Justin: "the matching tires on the wheel always gvie a good better best").
-      Same brand tiers as the tires page (et-finder.js gbbTier) and the staff app: change all three together. */
+      Same brand tiers as the tires page (et-finder.js gbbTier) and the staff app: change all three together.
+   3. "Fits" badges on the wheel and tire lists (/pages/wheels, /pages/tires, the finders on the home page; Dec 26 2026). The theme's
+      assets/et-finder.js draws the lists, loads this file and calls ETFit.list(). Same vehicle, same rules: a green "Fits" needs all of the data.
+      Above the list the shopper adds the vehicle, then sees only the wheels with its bolt pattern, or picks one of its factory tire sizes.
+      Nothing is filtered until they tap (owner rule, Dec 7 2026: the lists open in full). */
 (function(){
   'use strict';
   /* ================= rules (no page access, tested on their own) ================= */
@@ -102,6 +106,7 @@
   function wheelFit(it,specs,f){var s=it.size||{},fb=[];((f.bolts&&f.bolts.length)?f.bolts:[f.bolt]).forEach(function(b){fb=fb.concat(bolts(b))});
     var wb=bolts(s.boltPattern),fbt=(f.bolts&&f.bolts.length?f.bolts:[f.bolt]).filter(Boolean).join(' / ').toUpperCase(),l=[];
     if(!fb.length)return {s:'check',h:'ask',l:[['nobolt']]};
+    if(it.trailer)return {s:'no',h:'no',l:[['trailer']]};
     if(!wb.length)return {s:'check',h:'check',l:[['blank',fbt]]};
     if(!sameBolt(wb,fb))return {s:'no',h:'no',l:[['bolt-no',fbt,String(s.boltPattern).replace(/\//g,' / ')]]};
     var ok=true,all=(f.bolts||[]).every(function(b){return sameBolt(wb,bolts(b))});
@@ -113,7 +118,8 @@
     if(pos.length&&w&&o!=null){var half=w*25.4/2,out=half-o,inn=half+o,mo=Math.max.apply(null,pos.map(function(r){return r.w*25.4/2-r.et})),mi=Math.max.apply(null,pos.map(function(r){return r.w*25.4/2+r.et}));
       if(out>mo+13){ok=false;l.push(['out',inch(out-mo)])}else if(inn>mi+8){ok=false;l.push(['in',inch(inn-mi)])}else l.push(['pos-ok'])}else{ok=false;l.push(['pos-check'])}
     return {s:ok?'yes':'check',h:ok?'yes':'bolts',l:l}}
-  function tireFit(it,f,specs){var s=it.size||{},w=num(s.section||s.width),a=num(s.aspectRatio),d=num(s.diameter),l=[];
+  function tireFit(it,f,specs){if(/trailer/i.test(it.finish||''))return {s:'no',h:'no',l:[['trailer']]};
+    var s=it.size||{},w=num(s.section||s.width),a=num(s.aspectRatio),d=num(s.diameter),l=[];
     var ts=(f.tires&&f.tires.length)?f.tires:(f.oeSizes||[]).map(function(z){return {size:(parse(z)||{}).z,oe:true,axles:['all']}}).concat((f.optionSizes||[]).map(function(z){return {size:(parse(z)||{}).z,axles:['all']}}));
     ts=ts.filter(function(t){return t.size});if(!ts.length||!w||!a||!d)return {s:'check',h:'ask',l:[['nosize']]};
     var z=w+'/'+a+'R'+d,hit=ts.filter(function(t){return t.size===z})[0],names=ts.filter(function(t){return t.oe}).concat(ts.filter(function(t){return !t.oe})).map(function(t){return t.size}).filter(function(x,i,r){return r.indexOf(x)===i}).slice(0,6);
@@ -127,7 +133,23 @@
     if(ds.indexOf(d)<0)return {s:'no',h:'rim',l:[['rim-no',d,ds.filter(function(x,i,r){return r.indexOf(x)===i}).sort().join('", ')]],sizes:names};
     return near?{s:'check',h:'near',l:[['near',z]],sizes:names}:{s:'no',h:'size',l:[['size-no',z]],sizes:names}}
 
-  var R={tier:tier,pick:pick,full:full,sizesFor:sizesFor,kindOf:kindOf,needsLT:needsLT,wheelFit:wheelFit,tireFit:tireFit,pickVersion:pickVersion,setups:setups,parse:parse,bolts:bolts,sameBolt:sameBolt,nice:nice,cars:cars,matchModel:matchModel};
+  /* the short answer on a card of the lists -> {s, t: text, n: how good} or null when there is nothing to say */
+  function listFit(type,it,f){if(!f)return null;var r;
+    if(it.trailer||(type==='tire'&&/trailer/i.test(it.finish||'')))return {s:'no',t:'For trailers only',n:0};
+    if(type==='tire'){r=tireFit(it,f,null);
+      return r.s==='yes'?{s:'yes',t:r.h==='front'?'Fits the front':r.h==='rear'?'Fits the rear':'Fits your vehicle',n:100}:r.h==='match'?{s:'check',t:'Size matches',n:50}:r.h==='ask'?null:{s:'no',t:'Not a factory size',n:0}}
+    if(kindOf(it.size||{})==='utv')return null;r=wheelFit(it,it,f);/* list items carry their center bore when we have it */
+    return r.s==='yes'?{s:'yes',t:'Fits your vehicle',n:100}:r.s==='no'?{s:'no',t:'This size does not fit',n:0}:r.h==='bolts'?{s:'check',t:'Bolt pattern matches',n:50-10*r.l.filter(function(x){return /^(small|brake|big|out|in|bolt-some)$/.test(x[0])}).length}:null}
+  /* one card = one wheel design with several sizes: the size that fits best goes first, because the card's photo and links open the first one */
+  function bestFirst(type,list,f){var k=0,n=0;(list||[]).forEach(function(it,i){var r=listFit(type,it,f);if(r&&r.n>n){n=r.n;k=i}});return k?[list[k]].concat(list.slice(0,k),list.slice(k+1)):list}
+  /* the badge of a card. None of the sizes on it fit = no badge, the design can come in others */
+  function cardFit(type,list,f){var r=listFit(type,list[0]||{},f);return r&&r.s==='no'&&list.length>1?null:r}
+  function boltsOf(f){return ((f&&f.bolts&&f.bolts.length?f.bolts:[f&&f.bolt])||[]).filter(Boolean).map(function(b){return String(b).toUpperCase()}).filter(function(x,i,a){return a.indexOf(x)===i})}
+  /* the vehicle's own tire sizes, factory first: [{z, at: ''|'front'|'rear'}] */
+  function sizesOf(f){var seen={},a=((f&&f.tires)||[]).filter(function(t){return t.size&&parse(t.size)});if(!a.length&&f)a=(f.oeSizes||[]).concat(f.optionSizes||[]).map(function(z,i){return {size:(parse(z)||{}).z,oe:i<(f.oeSizes||[]).length}}).filter(function(t){return t.size});
+    return a.filter(function(t){return t.oe}).concat(a.filter(function(t){return !t.oe})).filter(function(t){return seen[t.size]?0:seen[t.size]=1}).slice(0,8).map(function(t){var x=t.axles||['all'];return {z:t.size,at:x.length===1&&x[0]!=='all'?x[0]:''}})}
+
+  var R={listFit:listFit,bestFirst:bestFirst,cardFit:cardFit,boltsOf:boltsOf,sizesOf:sizesOf,tier:tier,pick:pick,full:full,sizesFor:sizesFor,kindOf:kindOf,needsLT:needsLT,wheelFit:wheelFit,tireFit:tireFit,pickVersion:pickVersion,setups:setups,parse:parse,bolts:bolts,sameBolt:sameBolt,nice:nice,cars:cars,matchModel:matchModel};
   if(typeof module!=='undefined'&&module.exports){module.exports=R;return}
   if(window.ETFit)return;
   var CSS=[
@@ -144,6 +166,10 @@
     '.efit-d table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;color:#26292e}.efit-d caption{text-align:left;padding:0 0 4px;font-weight:700;color:#16171a}.efit-d th{padding:6px 8px 6px 0;text-align:left;font-size:12.5px;font-weight:600;color:#565c66}.efit-d td{padding:7px 8px 7px 0;border-top:1px solid rgba(22,23,26,.12);vertical-align:bottom}.efit-d .efit-r td{padding-top:0;border-top:0}.efit-d td{white-space:nowrap}.efit-d td i{display:block;font-style:normal;font-size:12px;color:#565c66}.efit-d small{display:block;font-size:12px;color:#565c66}',
     '.efit--row>.efit-b{flex:0 1 auto;margin:0}.efit-m{display:grid;gap:8px;margin:10px 0 0}.efit-m button{appearance:none;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;padding:8px 14px;border:1px solid #c4c8cf;border-radius:10px;background:#fff;color:#16171a;font:700 15px/1.3 Inter,Arial,sans-serif;text-align:left;cursor:pointer}.efit-m button:after{content:"";flex:none;width:8px;height:8px;border:solid #5b616b;border-width:2px 2px 0 0;transform:rotate(45deg)}.efit-m button:hover{border-color:#16171a}.efit-m small{display:block;font-weight:500;font-size:13px;color:#565c66}',
     '@media(min-width:700px){.efit-m{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}}',
+    '.efit--bar{margin:0;text-align:left}.efit--bar .efit-h i{display:block;font:600 12.5px/1.3 Inter,Arial,sans-serif;color:#565c66}.efit-c{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.efit-c button{appearance:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid #8a919c;border-radius:10px;background:#fff;color:#16171a;font:700 14px/1.2 Inter,Arial,sans-serif;cursor:pointer}.efit-c button:hover{border-color:#16171a}.efit-c small{font-size:12px;font-weight:600;color:#565c66}.efit-c button[aria-pressed=true]{background:#15803d;border-color:#15803d;color:#fff}.efit-c button[aria-pressed=true] small{color:#fff}.efit-c button[aria-pressed=true]:before{content:"";width:6px;height:11px;margin:-3px 2px 0 1px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}',
+    '.etf-fit{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin:0 0 4px;padding:5px 9px;border-radius:6px;font:700 12.5px/1.2 Inter,Arial,sans-serif;background:#eceef1;color:#4a505a}.etf-fit--yes{background:#15803d;color:#fff}.etf-fit--yes:before{content:"";width:5px;height:9px;margin:-2px 1px 0;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}.etf-fit--check{background:#ffedc2;color:#7a3a05}',
+    '@media(max-width:699px){.etf-grid>.etf-card--row .etf-fit{grid-area:brand;justify-self:end;align-self:end;margin:8px 0 0}.efit-c button{padding:0 11px;font-size:13.5px}}',
+    '@media(min-width:700px){.efit--bar:not(.efit--row):not(.efit--ask){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:20px}.efit--bar>*{grid-column:1/-1}.efit--bar>.efit-h{grid-column:1}.efit--bar>.efit-h+.efit-b{grid-column:2;margin:0}}',
     '.efit .efit-e{color:#991b1b;font-weight:700}.efit-z a{display:inline-block;padding:4px 0;margin-right:8px;font-weight:700}',
     '.egbb-w{margin-top:14px;min-width:0}.egbb-h{display:grid;gap:8px;margin:0 0 12px}.egbb-h p{margin:0;font-size:14px;color:#3d434c}',
     '.egbb-s span{white-space:nowrap}.egbb-s{display:inline-flex;align-items:center;gap:10px;font:700 14px Inter,Arial,sans-serif;color:#16171a}.egbb-s select{min-height:44px;padding:0 10px;border:1px solid #c4c8cf;border-radius:8px;background:#fff;color:#16171a;font:700 16px Inter,Arial,sans-serif;color-scheme:light}',
@@ -162,7 +188,9 @@
 
   /* ================= page ================= */
   var ES=(function(){try{var v=JSON.parse(localStorage.getItem('et_lang'));if(v==='es'||v==='en')return v==='es'}catch(_){}return /^es/i.test(navigator.language||'')})();
-  var D={'Add my vehicle':'Agregar mi vehículo','Use a vehicle from my account':'Usar un vehículo de mi cuenta','Enter another vehicle':'Escribir otro vehículo','Save to my account':'Guardar en mi cuenta','Your vehicles':'Tus vehículos','Pick the one to check.':'Elige el que quieres verificar.','Opening your account…':'Abriendo tu cuenta…','No vehicle is saved in your account yet.':'Todavía no hay vehículos guardados en tu cuenta.','Add it here, then save it to your account.':'Agrégalo aquí y guárdalo en tu cuenta.','We could not open your account right now.':'No pudimos abrir tu cuenta ahora.','Pick the exact model of your vehicle.':'Elige el modelo exacto de tu vehículo.','Saving…':'Guardando…','Saved to your account.':'Guardado en tu cuenta.','Already in your account.':'Ya está en tu cuenta.','Your account is full (10 vehicles). Remove one in My Account first.':'Tu cuenta está llena (10 vehículos). Quita uno en Mi Cuenta primero.','We could not save it right now. Please try again.':'No pudimos guardarlo ahora. Intenta de nuevo.',
+  var D={'Fits your vehicle':'Le queda a tu vehículo','Fits the front':'Va adelante','Fits the rear':'Va atrás','Bolt pattern matches':'Pernos coinciden','Change':'Cambiar','Size matches':'La medida coincide','This size does not fit':'Esta medida no le queda','Not a factory size':'No es medida de fábrica','For trailers only':'Solo para remolques',
+    'See what fits your vehicle':'Mira lo que le queda a tu vehículo','Add it once. We mark every wheel that matches.':'Agrégalo una vez. Marcamos cada rin que coincide.','Add it once. We mark every tire in your size.':'Agrégalo una vez. Marcamos cada goma de tu medida.','Pick your vehicle':'Elige tu vehículo','Show what fits':'Ver lo que le queda','Your vehicle':'Tu vehículo','Show only matching wheels':'Ver solo rines que coinciden','Show only your size:':'Ver solo tu medida:','Your size is printed on the side of your tires.':'Tu medida está escrita en el costado de tus gomas.','We do not have the sizes for this vehicle on file. Our team can confirm the fit.':'No tenemos las medidas de este vehículo. Nuestro equipo puede confirmarlas.','Pick the one to use.':'Elige el que quieres usar.',
+    'Add my vehicle':'Agregar mi vehículo','Use a vehicle from my account':'Usar un vehículo de mi cuenta','Enter another vehicle':'Escribir otro vehículo','Save to my account':'Guardar en mi cuenta','Your vehicles':'Tus vehículos','Pick the one to check.':'Elige el que quieres verificar.','Opening your account…':'Abriendo tu cuenta…','No vehicle is saved in your account yet.':'Todavía no hay vehículos guardados en tu cuenta.','Add it here, then save it to your account.':'Agrégalo aquí y guárdalo en tu cuenta.','We could not open your account right now.':'No pudimos abrir tu cuenta ahora.','Pick the exact model of your vehicle.':'Elige el modelo exacto de tu vehículo.','Saving…':'Guardando…','Saved to your account.':'Guardado en tu cuenta.','Already in your account.':'Ya está en tu cuenta.','Your account is full (10 vehicles). Remove one in My Account first.':'Tu cuenta está llena (10 vehículos). Quita uno en Mi Cuenta primero.','We could not save it right now. Please try again.':'No pudimos guardarlo ahora. Intenta de nuevo.',
     'Your version':'Tu versión','All versions':'Todas las versiones','Fitment data for this vehicle':'Datos de medidas de este vehículo','Bolt pattern':'Patrón de pernos','Center bore':'Diámetro central','Lug nuts':'Tuercas','Lug bolts':'Pernos','Lug torque':'Torque','Tire':'Goma','Wheel':'Rin','Pressure':'Presión','Front':'Adelante','Rear':'Atrás','Optional size':'Medida opcional','Factory wheels and tires':'Rines y gomas de fábrica','Fitment data: Wheel-Size.com. The sticker on the driver door has the final pressure.':'Datos: Wheel-Size.com. La etiqueta de la puerta del conductor tiene la presión final.',
     'Does this fit your vehicle?':'¿Le queda a tu vehículo?','Add your vehicle once. We check every wheel and tire you open.':'Agrega tu vehículo una vez. Revisamos cada rin y goma que abras.','Add your vehicle':'Agregar tu vehículo','Check fit':'Verificar','Change vehicle':'Cambiar vehículo','Remove':'Quitar','Cancel':'Cancelar','Year':'Año','Make':'Marca','Model':'Modelo','Loading…':'Cargando…',
     'Checking the fit for your':'Verificando la medida para tu','Fits your':'Le queda a tu','Fits the front of your':'Va adelante en tu','Fits the rear of your':'Va atrás en tu','Does not fit your':'No le queda a tu','Bolt pattern matches your':'El patrón de pernos coincide con tu','Size matches your':'La medida coincide con tu','Needs a fit check for your':'Necesita verificación para tu','Different rim size than your':'Rin de otra medida que tu','Not a listed size for your':'No es una medida listada para tu','Close in height, not a listed size for your':'Altura parecida, no es medida listada para tu',
@@ -173,11 +201,13 @@
     'We will find one for you':'Te la conseguimos','No tire in this group is listed for this wheel right now. Ask us and we will price one.':'No hay goma de este grupo listada para este rin ahora. Pregúntanos y te damos precio.',
     'Tire size':'Medida de goma','Finding tires…':'Buscando gomas…','In stock today':'En existencia hoy','Ready in 1-2 days':'Lista en 1-2 días','Ships in 3-5 days':'Se envía en 3-5 días','In stock':'En existencia','Low stock':'Pocas piezas',
     'This is a UTV wheel. Tell us your machine and we will match three tires to it.':'Este rin es para UTV. Dinos cuál tienes y te combinamos tres gomas.','Factory size for your':'Medida de fábrica para tu','Close to the factory height of your':'Altura parecida a la de fábrica de tu','A common size for this wheel. Add your vehicle above to see its size.':'Medida común para este rin. Agrega tu vehículo arriba para ver la suya.','A common size for this wheel. Our team confirms the size for your vehicle.':'Medida común para este rin. Nuestro equipo confirma la medida para tu vehículo.','A common size for this wheel.':'Medida común para este rin.','Common sizes for this wheel. Our team confirms the size for your vehicle.':'Medidas comunes para este rin. Nuestro equipo confirma la medida para tu vehículo.','Try again':'Intentar de nuevo','Tire prices did not load.':'No cargaron los precios de gomas.'};
+  document.addEventListener('et:lang',function(e){if(!LS.length||!e.detail||!e.detail.lang)return;ES=e.detail.lang==='es';node=null;draw();LS.forEach(function(x){x.render()})});
   function T(s){return ES&&D[s]||s}
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function m2(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
   function ls(k,v){try{if(arguments.length>1){if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v));return null}return JSON.parse(localStorage.getItem(k))}catch(_){return null}}
   function line(x){var a=x[0],b=x[1],c=x[2],E=ES;switch(a){
+    case 'trailer':return E?'Es solo para remolques. No es para carros ni camionetas.':'Made for trailers only, not for cars or trucks.';
     case 'nobolt':return E?'No tenemos el patrón de pernos de este vehículo en archivo.':'We do not have this vehicle\'s bolt pattern on file.';
     case 'nosize':return E?'No tenemos las medidas de goma de este vehículo en archivo.':'We do not have this vehicle\'s tire sizes on file.';
     case 'blank':return E?'Este rin se perfora a la medida. Tu vehículo usa '+b+'.':'This wheel is drilled to order. Your vehicle uses '+b+'.';
@@ -213,7 +243,7 @@
   var HEAD={yes:'Fits your',front:'Fits the front of your',rear:'Fits the rear of your',no:'Does not fit your',bolts:'Bolt pattern matches your',match:'Size matches your',check:'Needs a fit check for your',ask:'Needs a fit check for your',rim:'Different rim size than your',size:'Not a listed size for your',near:'Close in height, not a listed size for your'};
 
   /* ---------- the saved vehicle. et_vehicle is the finder's own last search; it is read here, never written, so the finders keep opening the way they do ---------- */
-  var KEY='et_garage',X=null,box=null,gbox=null,fits={},open=false,node=null,cur={};
+  var KEY='et_garage',LS=[],X=null,box=null,gbox=null,fits={},open=false,node=null,cur={};
   function clean(v){return v&&v.year&&v.make&&v.model?{year:String(v.year),make:String(v.make),model:String(v.model),version:v.version?String(v.version):'',acct:v.acct?1:0,saved:v.saved?1:0}:null}
   function veh(){var g=ls(KEY);if(g&&g.acct&&!sig()&&!ses()){ls(KEY,null);ls('et_fit',null);g=null}/* signed out of My Account: their vehicle goes too */
     if(g&&g.off)return null;return clean(g)||clean(ls('et_vehicle'))}
@@ -237,10 +267,13 @@
   function post(b){var c=window.AbortController?new AbortController():null,t=c?setTimeout(function(){c.abort()},15000):0;return fetch(ACC,{method:'POST',credentials:'omit',signal:c?c.signal:undefined,headers:{'content-type':'application/json'},body:JSON.stringify(b)}).then(function(r){clearTimeout(t);return r.json()})}
   /* back from My Account: the one-time code is taken out of the address at once, and only used when this tab asked for it */
   (function(){var m=/^#h=([0-9a-f]{64})$/.exec(location.hash||'');try{back=JSON.parse(sessionStorage.getItem('et_fit_back'));sessionStorage.removeItem('et_fit_back')}catch(_){}
+    if(m&&back&&/^\/pages\//.test(back.u||'')&&back.u!==location.pathname+location.search){var u=back.u;back.u='';try{sessionStorage.setItem('et_fit_back',JSON.stringify(back));location.replace(u+location.hash);return}catch(_){}}
     if(m)try{history.replaceState(history.state,'',location.pathname+location.search)}catch(_){}
     if(m&&back&&Date.now()-back.t<36e5)code=m[1];else back=null})();
-  function go(what){acct={st:'load'};open=false;node=null;draw();try{sessionStorage.setItem('et_fit_back',JSON.stringify({what:what,t:Date.now()}))}catch(_){}
-    location.assign(MY+'?src=fit&p='+X.type+'&sku='+encodeURIComponent(X.sku())+(ES?'&lang=es':''))}
+  function go(what){acct={st:'load'};open=false;node=null;draw();var on=/^\/pages\//.test(location.pathname);
+    /* from a list: back to the same list with the same filters. The account only ever sends people to /pages/wheels or /pages/tires; u stays in this tab */
+    try{sessionStorage.setItem('et_fit_back',JSON.stringify({what:what,t:Date.now(),p:X.type,u:X.list&&on?location.pathname+location.search:''}))}catch(_){}
+    location.assign(MY+'?src=fit&p='+X.type+(X.list?'':'&sku='+encodeURIComponent(X.sku()))+(ES?'&lang=es':''))}
   window.addEventListener('pageshow',function(e){if(e.persisted&&acct){acct=null;draw()}});
   function resume(){var c=code,w=back.what,me=acct={st:'load'};code='';back=null;draw();if(box)box.scrollIntoView({block:'center'});
     post({a:'carry_in',code:c}).then(function(j){if(j&&j.ok&&/^[0-9a-f]{64}$/.test(j.session||'')){localStorage.setItem('et-acct-s',j.session);localStorage.setItem('et-acct-co','1')}}).catch(function(){}).then(function(){if(acct!==me)return;if(w==='save'){acct=null;keep(1)}else mine(1)})}
@@ -270,31 +303,35 @@
     if(a.st==='load')return '<div class="efit" role="status"><b class="efit-h">'+(a.v?esc(T('Checking the fit for your')+' '+name(a.v))+'…':esc(T('Opening your account…')))+'</b></div>';
     if(a.st==='err')return '<div class="efit efit--ask" role="alert">'+h('We could not open your account right now.')+'<div class="efit-b">'+btn('mine','Try again','etf-btn etf-btn--ghost')+btn('open','Enter another vehicle','efit-l')+btn('close','Cancel','efit-l')+'</div></div>';
     if(!a.list.length)return '<div class="efit efit--ask" role="status">'+h('No vehicle is saved in your account yet.')+'<p>'+esc(T('Add it here, then save it to your account.'))+'</p><div class="efit-b">'+btn('open','Add your vehicle','etf-btn etf-btn--red')+btn('close','Cancel','efit-l')+'</div></div>';
-    return '<div class="efit efit--ask">'+h('Your vehicles')+'<p>'+esc(T('Pick the one to check.'))+'</p><div class="efit-m">'+a.list.map(function(v,i){return '<button type="button" data-fit-pick="'+i+'" translate="no"><span>'+esc(name(v))+(v.nick||v.trim?'<small>'+esc([v.nick,v.trim].filter(Boolean).join(' · '))+'</small>':'')+'</span></button>'}).join('')+'</div><div class="efit-b">'+btn('open','Enter another vehicle','efit-l')+btn('close','Cancel','efit-l')+'</div></div>'}
+    return '<div class="efit efit--ask">'+h('Your vehicles')+'<p>'+esc(T(X.list?'Pick the one to use.':'Pick the one to check.'))+'</p><div class="efit-m">'+a.list.map(function(v,i){return '<button type="button" data-fit-pick="'+i+'" translate="no"><span>'+esc(name(v))+(v.nick||v.trim?'<small>'+esc([v.nick,v.trim].filter(Boolean).join(' · '))+'</small>':'')+'</span></button>'}).join('')+'</div><div class="efit-b">'+btn('open','Enter another vehicle','efit-l')+btn('close','Cancel','efit-l')+'</div></div>'}
 
   function btn(a,t,cls){return '<button type="button" class="'+cls+'" data-fit-'+a+'>'+esc(T(t))+'</button>'}
   function ask(v,why){return X.cta('quote',T('Ask us to confirm the fit'),'Please confirm fitment for my '+long(v)+': '+X.line()+(why?' · '+why:''),'etf-btn--ghost')}
   function form(v){var F=['year','make','model'],L={year:'Year',make:'Make',model:'Model'};
-    return '<form class="efit-f" novalidate><div class="efit-s">'+F.map(function(k){return '<label><span>'+esc(T(L[k]))+'</span><select name="'+k+'" disabled><option value="">'+esc(T(L[k]))+'</option></select></label>'}).join('')+'</div><p class="efit-e" role="alert" hidden></p><div class="efit-b"><button type="submit" class="etf-btn etf-btn--red">'+esc(T('Check fit'))+'</button>'+btn('mine',sig()||ses()?'Add my vehicle':'Use a vehicle from my account','efit-l')+btn('close','Cancel','efit-l')+'</div></form>'}
+    return '<form class="efit-f" novalidate><div class="efit-s">'+F.map(function(k){return '<label><span>'+esc(T(L[k]))+'</span><select name="'+k+'" disabled><option value="">'+esc(T(L[k]))+'</option></select></label>'}).join('')+'</div><p class="efit-e" role="alert" hidden></p><div class="efit-b"><button type="submit" class="etf-btn etf-btn--red">'+esc(T(X.list?'Show what fits':'Check fit'))+'</button>'+btn('mine',sig()||ses()?'Add my vehicle':'Use a vehicle from my account','efit-l')+btn('close','Cancel','efit-l')+'</div></form>'}
+  function links(v){var say=msg&&msg.k===key(v)?msg:null,mineOk=v.acct||(v.saved&&(sig()||ses()));
+    return '<div class="efit-b">'+btn('open',X.list?'Change':'Change vehicle','efit-l')+(mineOk||(say&&!say.bad)?'':btn('keep','Save to my account','efit-l'))+btn('clear','Remove','efit-l')+'</div>'+(say?'<p class="efit-n" role="status">'+esc(T(say.t))+'</p>':'')}
+  function start(h,p){return '<div class="efit efit--ask efit--row'+(X.list?' efit--bar':'')+'"><div><b class="efit-h">'+esc(T(h))+'</b><p>'+esc(T(p))+'</p></div><div class="efit-b">'+(sig()||ses()?btn('mine','Add my vehicle','etf-btn etf-btn--red')+btn('open','Enter another vehicle','efit-l'):btn('open','Add your vehicle','etf-btn etf-btn--ghost')+btn('mine','Use a vehicle from my account','efit-l'))+'</div></div>'}
   function draw(){if(!box)return;var v=veh(),h='';
+    if(X.list)LS.forEach(function(x){if(x!==X)bar(x)});
     /* UTV wheels: the vehicle lists are cars and trucks only */
-    if(X.type==='wheel'&&kindOf(X.item().size||{})==='utv'){box.innerHTML='';return}
-    if(open){h='<div class="efit efit--ask"><b class="efit-h">'+esc(T('Does this fit your vehicle?'))+'</b>'+(pre?'<p>'+esc(T('Pick the exact model of your vehicle.'))+'</p>':'')+form(v)+'</div>';/* a repaint (live price arriving) must not wipe what the shopper already picked */
+    else if(X.type==='wheel'&&kindOf(X.item().size||{})==='utv'){box.innerHTML='';return}
+    if(open){h='<div class="efit efit--ask"><b class="efit-h">'+esc(T(X.list?'Pick your vehicle':'Does this fit your vehicle?'))+'</b>'+(pre?'<p>'+esc(T('Pick the exact model of your vehicle.'))+'</p>':'')+form(v)+'</div>';/* a repaint (live price arriving) must not wipe what the shopper already picked */
       if(node){box.innerHTML='';box.appendChild(node);return}box.innerHTML=h;node=box.firstChild;fill(pre||v);return}
     node=null;
     if(acct){box.innerHTML=panel();return}
-    if(!v){box.innerHTML='<div class="efit efit--ask efit--row"><div><b class="efit-h">'+esc(T('Does this fit your vehicle?'))+'</b><p>'+esc(T('Add your vehicle once. We check every wheel and tire you open.'))+'</p></div><div class="efit-b">'+(sig()||ses()?btn('mine','Add my vehicle','etf-btn etf-btn--red')+btn('open','Enter another vehicle','efit-l'):btn('open','Add your vehicle','etf-btn etf-btn--ghost')+btn('mine','Use a vehicle from my account','efit-l'))+'</div></div>';return}
-    var say=msg&&msg.k===key(v)?msg:null,mineOk=v.acct||(v.saved&&(sig()||ses())),links='<div class="efit-b">'+btn('open','Change vehicle','efit-l')+(mineOk||(say&&!say.bad)?'':btn('keep','Save to my account','efit-l'))+btn('clear','Remove','efit-l')+'</div>'+(say?'<p class="efit-n" role="status">'+esc(T(say.t))+'</p>':'');
+    if(X.list){bar(X);return}
+    if(!v){box.innerHTML=start('Does this fit your vehicle?','Add your vehicle once. We check every wheel and tire you open.');return}
     if(cur.k!==key(v)){cur={k:key(v)};var mine=cur;box.innerHTML='<div class="efit"><b class="efit-h">'+esc(T('Checking the fit for your')+' ')+esc(name(v))+'…</b></div>';
       data(v).then(function(f){mine.f=f},function(){}).then(function(){if(cur===mine){mine.done=1;draw()}});return}
     if(!cur.done){box.innerHTML='<div class="efit"><b class="efit-h">'+esc(T('Checking the fit for your')+' ')+esc(name(v))+'…</b></div>';return}
-    if(!cur.f){box.innerHTML='<div class="efit efit--check"><b class="efit-h">'+esc(T('Needs a fit check for your')+' '+name(v))+'</b><p>'+esc(T('We could not check this vehicle right now. Our team can confirm the fit.'))+'</p>'+ask(v)+links+'</div>';return}
+    if(!cur.f){box.innerHTML='<div class="efit efit--check"><b class="efit-h">'+esc(T('Needs a fit check for your')+' '+name(v))+'</b><p>'+esc(T('We could not check this vehicle right now. Our team can confirm the fit.'))+'</p>'+ask(v)+links(v)+'</div>';return}
     var f=pickVersion(cur.f,v.version),r=X.type==='tire'?tireFit(X.item(),f,X.specs()):wheelFit(X.item(),X.specs(),f),more='';
     /* the full specs are still loading: the center bore and load index are in them */
     if(!X.ready()&&r.s!=='no'){box.innerHTML='<div class="efit"><b class="efit-h">'+esc(T('Checking the fit for your')+' ')+esc(name(v))+'…</b></div>';return}
     if(X.type==='tire'&&r.s!=='yes'&&r.sizes&&r.sizes.length)more='<p class="efit-z"><b>'+esc(T('Listed sizes:'))+'</b> '+r.sizes.map(function(z){return '<a href="/pages/tires?tf='+encodeURIComponent('z:'+z)+'">'+esc(z)+'</a>'}).join(' ')+'</p>';
     if(X.type==='wheel'&&r.s==='no'){var b0=(f.bolts&&f.bolts[0]||f.bolt||'').toUpperCase();if(b0)more='<p class="efit-z"><a href="/pages/wheels?wf='+encodeURIComponent('z:||'+b0)+'">'+esc(T('See wheels with this bolt pattern'))+' ('+esc(b0)+')</a></p>'}
-    box.innerHTML='<div class="efit efit--'+r.s+'" role="status"><b class="efit-h">'+esc(T(HEAD[r.h]))+' '+esc(name(v))+'</b>'+versions(cur.f,f)+'<ul>'+r.l.map(function(x){return '<li>'+esc(line(x))+'</li>'}).join('')+'</ul>'+more+(r.s==='yes'?'':r.s==='check'?ask(v):'')+'<p class="efit-n">'+esc(T('Based on factory specs for a stock vehicle. Lifted, lowered or modified? Ask us first.'))+'</p>'+sheet(f)+links+'</div>';
+    box.innerHTML='<div class="efit efit--'+r.s+'" role="status"><b class="efit-h">'+esc(T(HEAD[r.h]))+' '+esc(name(v))+'</b>'+versions(cur.f,f)+'<ul>'+r.l.map(function(x){return '<li>'+esc(line(x))+'</li>'}).join('')+'</ul>'+more+(r.s==='yes'?'':r.s==='check'?ask(v):'')+'<p class="efit-n">'+esc(T('Based on factory specs for a stock vehicle. Lifted, lowered or modified? Ask us first.'))+'</p>'+sheet(f)+links(v)+'</div>';
     var dt=box.querySelector('.efit-d');if(dt)dt.addEventListener('toggle',function(){shown=dt.open});
     if(refocus){refocus=false;var vs=box.querySelector('[data-fit-version]');if(vs)vs.focus({preventScroll:true})}}
   var shown=false,refocus=false;
@@ -325,10 +362,45 @@
       if(pre&&alnum(pre.year)===alnum(n.year)&&alnum(pre.make)===alnum(n.make))n.acct=1;/* their own vehicle, only the model name was picked */
       save(n)})}
   function put(n,saved){ls(KEY,{year:n.year,make:n.make,model:n.model,version:n.version||'',acct:n.acct?1:0,saved:saved||n.saved?1:0,at:Date.now()})}
-  function save(n){if(n)put(n);else ls(KEY,{off:1});open=false;acct=null;pre=null;msg=null;cur={};draw();if(X.changed)X.changed();G={};gdraw()}
-  document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-fit-open],[data-fit-close],[data-fit-clear],[data-fit-mine],[data-fit-pick],[data-fit-keep],[data-gbb-retry]');if(!t)return;
+  function save(n){if(n)put(n);else ls(KEY,{off:1});open=false;acct=null;pre=null;msg=null;cur={};draw();if(X.changed)X.changed();LS.forEach(lload);G={};gdraw()}
+  document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-fit-open],[data-fit-close],[data-fit-clear],[data-fit-mine],[data-fit-pick],[data-fit-keep],[data-fit-only],[data-fit-size],[data-gbb-retry]');if(!t)return;
+    if(LS.length){var l=LS.filter(function(x){return x.box.contains(t)})[0];if(!l)return;if(t.hasAttribute('data-fit-only')||t.hasAttribute('data-fit-size')){tap(l,t);return}
+      if(l!==X){if(open||acct){open=false;acct=null;pre=null;node=null}X=l;box=l.box}}
     if(t.hasAttribute('data-fit-mine')){pre=null;mine();return}if(t.hasAttribute('data-fit-pick')){take(+t.getAttribute('data-fit-pick'));return}if(t.hasAttribute('data-fit-keep')){keep();return}
     if(t.hasAttribute('data-fit-open')){acct=null;pre=null;node=null;open=true;draw();var s=box.querySelector('select');if(s)setTimeout(function(){s.focus()},400)}else if(t.hasAttribute('data-fit-close')){open=false;acct=null;pre=null;draw()}else if(t.hasAttribute('data-fit-clear'))save(null);else{G={};near=1;gdraw()}});
+
+  /* ================= the wheel and tire lists =================
+     x = one finder (et-finder.js FX): list, type 'wheels'|'tires', api, box (the bar above the results), S (its state), search(reset), render(), size('275/65R18'|'') */
+  function kind(x){return x.type==='tires'?'tire':'wheel'}
+  function lload(x){var v=veh(),k=v?pickedKey(v):'';if(x.k===k)return;var had=x.k!=null,on=had&&x.f&&pressed(x);x.k=k;x.f=null;x.st=v?'load':'';
+    function done(){if(x.k!==k)return;x.st=x.f?'ok':v?'none':'';draw();
+      /* the "only matching" filter follows the vehicle; without a vehicle it goes away */
+      if(on){if(kind(x)==='wheel'){only(x,x.f?boltsOf(x.f):[]);x.search(true)}else x.size('')}else if(had||v)x.render()}
+    if(!v){done();return}
+    draw();data(v).then(function(f){if(x.k===k&&f)x.f=pickVersion(f,v.version)},function(){}).then(done)}
+  function only(x,b){if(b.length)x.S.f.boltPattern=b.slice();else delete x.S.f.boltPattern}
+  function curSize(x){var z=x.S.size||{};return x.S.mode==='size'&&z.width&&z.aspectRatio&&z.diameter?z.width+'/'+z.aspectRatio+'R'+z.diameter:''}
+  function pressed(x){if(!x.f)return '';if(kind(x)==='tire'){var z=curSize(x);return z&&sizesOf(x.f).some(function(t){return t.z===z})?z:''}
+    var b=boltsOf(x.f),c=x.S.f.boltPattern||[];return b.length&&b.length===c.length&&b.every(function(y){return c.indexOf(y)>-1})?'1':''}
+  function tap(x,t){var on=t.getAttribute('aria-pressed')==='true';if(t.hasAttribute('data-fit-size')){x.size(on?'':t.getAttribute('data-fit-size'))}else{only(x,on?[]:boltsOf(x.f));x.search(true)}sync(x)}
+  /* the buttons follow the finder's own filters, however those were changed */
+  function sync(x){var p=pressed(x);[].forEach.call(x.box.querySelectorAll('[data-fit-only],[data-fit-size]'),function(b){b.setAttribute('aria-pressed',String(!!p&&(b.hasAttribute('data-fit-only')||b.getAttribute('data-fit-size')===p)))})}
+  function bar(x){var v=veh(),w=kind(x)==='wheel',c='',b,z;
+    if(!v){var o=X;X=x;x.box.innerHTML=start('See what fits your vehicle',w?'Add it once. We mark every wheel that matches.':'Add it once. We mark every tire in your size.');X=o;return}
+    if(x.st==='load')c='<p role="status">'+esc(T('Loading…'))+'</p>';
+    else if(w&&(b=boltsOf(x.f)).length)c='<div class="efit-c"><button type="button" data-fit-only aria-pressed="false"><span>'+esc(T('Show only matching wheels'))+'</span><small translate="no">'+esc(b.join(' / '))+'</small></button></div>';
+    else if(!w&&(z=sizesOf(x.f)).length)c='<p>'+esc(T('Show only your size:'))+'</p><div class="efit-c">'+z.map(function(t){return '<button type="button" data-fit-size="'+esc(t.z)+'" aria-pressed="false"><span translate="no">'+esc(t.z)+'</span>'+(t.at?'<small>'+esc(T(t.at==='front'?'Front':'Rear'))+'</small>':'')+'</button>'}).join('')+'</div>'+(z.length>1?'<p class="efit-n">'+esc(T('Your size is printed on the side of your tires.'))+'</p>':'');
+    else c='<p>'+esc(T('We do not have the sizes for this vehicle on file. Our team can confirm the fit.'))+'</p>';
+    x.box.innerHTML='<div class="efit efit--bar"><b class="efit-h"><i>'+esc(T('Your vehicle'))+'</i><span translate="no">'+esc(long(v))+'</span></b>'+links(v)+c+'</div>';sync(x)}
+  function list(x){LS.push(x);if(!X){X=x;box=x.box}
+    x.best=function(a){return x.f?bestFirst(kind(x),a,x.f):a};
+    x.badge=function(a){var r=x.f&&cardFit(kind(x),a,x.f);return r?'<span class="etf-fit etf-fit--'+r.s+'">'+esc(T(r.t))+'</span>':''};
+    x.sync=function(){sync(x)};
+    lload(x);draw();
+    if(code&&(!back||!back.p||back.p===x.type)){X=x;box=x.box;resume()}}
+  /* a vehicle picked on a product page in another tab, or before coming back with the back button */
+  function again(){if(LS.length&&!open&&!acct)LS.forEach(lload)}
+  window.addEventListener('pageshow',function(e){if(e.persisted)again()});window.addEventListener('storage',function(e){if(e.key===KEY)again()});document.addEventListener('et:vehicle',function(){setTimeout(again,0)});/* the home page search box */
 
   /* ================= Good / Better / Best ================= */
   var G={},near=0,io=null,LAB=[['Good','Great price'],['Better','Name brand'],['Best','Top brand']];
@@ -375,7 +447,7 @@
 
   /* et-item.js calls this after every paint. x = what this page is about (see fitCtx there) */
   var last='';
-  window.ETFit={rules:R,vehicle:veh,label:function(){return name(veh())},
+  window.ETFit={rules:R,list:list,vehicle:veh,label:function(){return name(veh())},
     /* a card opened from a vehicle search on the finder: that vehicle becomes the saved one */
     adopt:function(){var f=clean(ls('et_vehicle'));if(f&&!same(f,ls(KEY)))ls(KEY,{year:f.year,make:f.make,model:f.model,at:Date.now()})},
     mount:function(x){X=x;var m=x.main;if(last!==x.sku()){last=x.sku();G={}}box=m.querySelector('[data-efit]');gbox=m.querySelector('[data-egbb]');var had=open&&document.activeElement&&document.activeElement.closest&&document.activeElement.closest('.efit');draw();if(had){var s=box&&box.querySelector('select');if(s)s.focus()}if(code)resume();gdraw();watch()}};
