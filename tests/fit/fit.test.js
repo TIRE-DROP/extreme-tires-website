@@ -82,3 +82,16 @@ test('tire: speed rating under every factory listing has to be confirmed; under 
   assert.strictEqual(why(at('101(Y)', ['Y'])).pop(), 'speed-ok'); assert.strictEqual(why(at('101W XL', ['W'])).pop(), 'speed-ok');
   assert.strictEqual(at(null, ['W'], { loadIndex: '101', speedRating: 'H' }).s, 'check'); assert.strictEqual(at('Light truck (LT) · 121/118S', ['T']).s, 'check');
 });
+test('account vehicles: work-order names read well, the same car is listed once', () => {
+  const n = (make, model) => { const v = R.nice({ year: 2020, make, model }); return v.make + ' ' + v.model; };
+  assert.deepStrictEqual([n('FORD', 'F150 SUPERCREW'), n('TESLA', 'Y'), n('BMW', '328I XDRIVE'), n('MERCEDES-BENZ', 'GLE350'), n('LAND ROVER', 'RANGE ROVER SPORT'), n('Honda', 'Civic'), n('RAM', '1500'), n('GMC', 'GMC YUKON XL')],
+    ['Ford F-150 Supercrew', 'Tesla Model Y', 'BMW 328i xDrive', 'Mercedes-Benz GLE350', 'Land Rover Range Rover Sport', 'Honda Civic', 'Ram 1500', 'GMC Yukon XL']);
+  const l = R.cars([{ year: 2021, make: 'Toyota', model: 'RAV4', nickname: 'Work car' }], [{ year: 2021, make: 'TOYOTA', model: 'RAV4' }, { year: 2020, make: 'FORD', model: 'F-150' }, { year: 2019, make: '', model: 'X' }, null]);
+  assert.deepStrictEqual(l.map(v => v.make + ' ' + v.model + ' ' + v.nick), ['Toyota RAV4 Work car', 'Ford F-150 ']);
+  assert.deepStrictEqual(R.cars(), []);
+});
+test('account vehicles: a name is matched to the model list only when it can mean one model', () => {
+  const F = ['F-150', 'F-250 Super Duty', 'Mustang'], C = ['Silverado 1500', 'Silverado 2500 HD'], M = ['CX-5', 'CX-9'];
+  assert.deepStrictEqual([R.matchModel('F150 SUPERCREW', F), R.matchModel('F-250', F), R.matchModel('MUSTANG GT', F), R.matchModel('SILVERADO 1500 CREW', C)], ['F-150', 'F-250 Super Duty', 'Mustang', 'Silverado 1500']);
+  assert.deepStrictEqual([R.matchModel('SILVERADO', C), R.matchModel('MAVRICK', F), R.matchModel('CX-50', M), R.matchModel('', F), R.matchModel('F-150', null)], [null, null, null, null, null]);
+});
