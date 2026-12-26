@@ -21,16 +21,6 @@ Code: `lib/wheelpros/core.js` (config, CORS, validation, token cache, price rule
 
 If the username or password is missing, every data endpoint returns `503 {"error":"not_configured"}` (mock mode still works).
 
-### GET /api/wheelpros/fit/ (Dec 25 2026)
-`?year&make&model&diameter&width&offset&boltPattern` (all required, one bolt pattern). Is a wheel of this size on Wheel Pros'
-fitment list for the vehicle? Used by "Fits your vehicle" (`site/fit/et-fit.js`) next to the Wheel-Size.com factory data.
-- `listed`: `stock` (at stock height, every version checked), `some` (at stock height, versions in `on`), `lift` (only with a lift),
-  `any` (some version, height unknown), `no`, or `null` (Wheel Pros has no data). `trims` = the versions checked.
-- Matched by size and offset (1 mm either way), not part number, so ATD wheels and out-of-stock listings count.
-- Wheel Pros' Vehicle API is closed for this account, so trim names are tried from a list in `lib/wheelpros/fit.js` (`TRIMS`) and
-  remembered for a day. If the account gets Vehicle API access, replace that list with the real submodels.
-- Wheel Pros slow or down: 200 with `busy: true`, never cached.
-
 ## Price rules (enforced server-side)
 
 **Dec 16 2026 (owner): every Wheel Pros item goes out as `"Call for price"` (`display: null`).** `send()` in `lib/wheelpros/core.js` blanks the price on every item in every 200 answer (search, product, catalog, family, tires-for-wheel, the chat). ATD items (sku `A123456`) are untouched. Checkout refuses a wheel with no price, so Wheel Pros items are sold by phone. Set env `WHEELPROS_SHOW_PRICES=1` and redeploy to bring the rules below back.
@@ -88,6 +78,16 @@ Params: `year`, `make`, `model` (all required), `mock`. The tire sizes of the in
   (`[{"size":"245/75R17","axles":["all"],"oe":true,"load":112}]`; `axles` is `front` / `rear` on staggered cars, `load` is the highest any version lists).
   `minRim`: the smallest factory wheel of the version with the biggest brakes; under it, brake clearance is not certain.
   Unknown vehicle or Wheel-Size down: `found:false`, `sizes:[]`, `factory:null` (200, never an error). Without the flag nothing changes.
+
+### `GET /api/wheelpros/fit/`
+`?year&make&model&diameter&width&offset&boltPattern` (all required, one bolt pattern). Is a wheel of this size on Wheel Pros'
+fitment list for the vehicle? Used by "Fits your vehicle" (`site/fit/et-fit.js`) next to the Wheel-Size.com factory data.
+- `listed`: `stock` (at stock height, every version checked), `some` (at stock height, versions in `on`), `lift` (only with a lift),
+  `any` (some version, height unknown), `no`, or `null` (Wheel Pros has no data). `trims` = the versions checked.
+- Matched by size and offset (1 mm either way), not part number, so ATD wheels and out-of-stock listings count.
+- Wheel Pros' Vehicle API is closed for this account, so trim names are tried from a list in `lib/wheelpros/fit.js` (`TRIMS`) and
+  remembered for a day. If the account gets Vehicle API access, replace that list with the real submodels.
+- Wheel Pros slow or down: 200 with `busy: true`, never cached.
 
 ### `GET /api/wheelpros/tires-for-wheel/`
 "Show matching tires" on a wheel. Params: `diameter` (required, rim inches), `rimWidth` (wheel width inches), `boltPattern`, `offset`,
