@@ -744,9 +744,8 @@ const fitServer = (table, asked = []) => async (url) => {
   if (url.endsWith('/auth/v1/authorize')) return jsonResp(200, { accessToken: 'TKN', expiresIn: 3600 });
   const q = new URL(url).searchParams, trim = q.get('vehicleSubModel'), lifted = q.get('includeLifted') === 'true'; asked.push(url);
   assert.strictEqual(q.get('availabilityType'), 'ALL');
-  const row = trim ? table['*'] || table[trim] : null;
+  const row = table['*'] || table[trim];
   if (!table || (trim && !row) || (lifted && !row) || !Object.keys(table).length) return jsonResp(400, { errorCode: 'VALIDATION_FAILED' });
-  if (!q.get('diameter')) return jsonResp(200, { totalCount: 900, results: [] });
   const z = [q.get('diameter'), q.get('width'), (Number(q.get('minOffset')) + Number(q.get('maxOffset'))) / 2, q.get('boltPattern')].join(' ');
   const rows = row ? [row] : Object.values(table).flatMap(t => [t, { stock: t.lift }]);
   return jsonResp(200, { totalCount: rows.some(t => (t.stock || []).includes(z) || (lifted && (t.lift || []).includes(z))) ? 3 : 0, results: [] });
@@ -760,7 +759,7 @@ test('fit: stock, only with a lift, some versions, not listed; trims found once 
   assert.deepStrictEqual([j.listed, j.trims, j.source], ['stock', ['Sport', 'Rubicon'], 'Wheel Pros']);
   const n = asked.length;
   assert.strictEqual((await call(F.fit, fitUrl({ diameter: '20', width: '10', offset: '-18' }))).json().listed, 'lift');
-  assert.strictEqual(asked.length - n, 5, 'trims are not looked up again');
+  assert.strictEqual(asked.length - n, 6, 'trims are not looked up again');
   const s = (await call(F.fit, fitUrl({ width: '8.5', offset: '0' }))).json(); assert.deepStrictEqual([s.listed, s.on], ['some', ['Rubicon']]);
   assert.strictEqual((await call(F.fit, fitUrl({ width: '7', offset: '50' }))).json().listed, 'no');
 }));
@@ -769,6 +768,7 @@ test('fit: one entry for all trims; one known trim never speaks for all; no know
   assert.strictEqual((await listed({ '*': { stock: [Z] } })).listed, 'stock');
   assert.strictEqual((await listed({ '*': { lift: [Z] } })).listed, 'lift');
   assert.strictEqual((await listed({ Rubicon: { stock: [Z] } })).listed, 'some');
+  assert.strictEqual((await listed({ Rubicon: { lift: [Z] } })).listed, 'any');
   assert.strictEqual((await listed({ 'Rubicon 392': { stock: [Z] } })).listed, 'any');
   assert.strictEqual((await listed({})).listed, null);
 }));
