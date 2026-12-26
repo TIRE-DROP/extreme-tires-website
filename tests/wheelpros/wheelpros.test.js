@@ -547,6 +547,16 @@ test('sizes factoryOnly=1: factory + option sizes from Wheel-Size only, no Wheel
   assert.strictEqual(k.statusCode, 200); assert.deepStrictEqual(k.json(), { vehicle: { year: 2018, make: 'Honda', model: 'Nope' }, factoryOnly: true, found: false, sizes: [], factory: null });
 }));
 
+test('sizes factoryOnly=1: Wheel-Size down says busy and is not cached; an unknown vehicle is cached', withEnv(CREDS, async () => {
+  H._resetVehicles(); let down = true;
+  C._setFetch(async () => (down ? jsonResp(503, {}) : jsonResp(200, { ok: true, found: false })));
+  const u = '/x?year=2018&make=Honda&model=Busytest&factoryOnly=1', a = await call(H.sizes, u);
+  assert.strictEqual(a.statusCode, 200); assert.strictEqual(a.json().busy, true); assert.strictEqual(a.json().found, false);
+  assert.strictEqual(a.headers['cache-control'], 'no-store');
+  down = false; const b = await call(H.sizes, u);
+  assert.strictEqual(b.json().busy, undefined); assert.match(b.headers['cache-control'], /s-maxage/);
+}));
+
 test('sizes factoryOnly=1: fit details (bolts, hubs, rims, tires by axle) for the "Fits your vehicle" box', withEnv(CREDS, async () => {
   H._resetVehicles();
   const sz = (tire, rim, load) => ({ tire, rim, psi: null, load, speed: 'W' });
