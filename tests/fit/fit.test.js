@@ -54,3 +54,31 @@ test('tire sizes for a wheel: right rim, approved width, the vehicle size first;
   assert.ok(b.length && b.every(x => x.d === 17 && x.w >= 205 && x.w <= 255));
   assert.deepStrictEqual(R.sizesFor({ diameter: 20, width: 7, boltPattern: '4X137', offset: 10 }, null), []);
 });
+
+const V8 = { name: '5.0L V8, 460 hp', bolt: '5x114.3', hub: '70.5', bolts: ['5x114.3'], hubs: [70.5], minRim: 18, rims: [{ d: 18, w: 8, et: 40 }], tires: [{ size: '235/50R18', axles: ['all'], oe: true, load: 97, speeds: ['W'] }],
+  setups: [{ oe: true, front: { tire: '235/50ZR18', d: 18, w: 8, et: 40 }, rear: null }, { oe: false, front: { tire: '245/45R18', d: 18, w: 8, et: 40 }, rear: null }] };
+const I4 = { ...V8, name: '2.3L I4, 310 hp', minRim: 17, rims: [{ d: 17, w: 7.5, et: 37.5 }], tires: [{ size: '235/55R17', axles: ['all'], oe: true, load: 99, speeds: ['H'] }],
+  setups: [{ oe: true, front: { tire: '235/55R17', d: 17, w: 7.5, et: 37.5 }, rear: null }, { oe: true, front: { tire: '245/45R18', d: 18, w: 8, et: 40 }, rear: null }] };
+const PONY = { bolts: ['5x114.3'], hubs: [70.5], minRim: 18, rims: [...V8.rims, ...I4.rims], tires: [...V8.tires, ...I4.tires], versions: [V8, I4] };
+test('version: the picked version is checked on its own; an unknown one means all versions', () => {
+  const w = wheel(17, 7.5, '5X114.3', 40), at = n => R.wheelFit(w, { centerbore: 73.1 }, R.pickVersion(PONY, n));
+  assert.ok(why(at('')).includes('brake')); assert.ok(why(at(V8.name)).includes('small')); assert.strictEqual(at(I4.name).s, 'yes');
+  assert.strictEqual(R.pickVersion(PONY, 'gone'), PONY); assert.strictEqual(R.pickVersion(null, 'x'), null);
+  assert.strictEqual(R.tireFit(tire(235, 55, 17, '99H'), R.pickVersion(PONY, V8.name)).h, 'rim');
+  assert.strictEqual(R.tireFit(tire(235, 55, 17, '99H'), R.pickVersion(PONY, I4.name)).s, 'yes');
+});
+test('version: factory setups listed once, factory before optional', () => {
+  assert.deepStrictEqual(R.setups(PONY).map(x => [x.front.tire, x.oe]), [['235/50ZR18', true], ['245/45R18', true], ['235/55R17', true]]);
+  assert.deepStrictEqual(R.setups(R.pickVersion(PONY, V8.name)).map(x => x.oe), [true, false]);
+});
+test('wheel: a larger center bore clears the hub and asks for hub rings', () => {
+  assert.deepStrictEqual(R.wheelFit(wheel(17, 8, '5X127', 40), { centerbore: 78.1 }, JEEP).l[1], ['hub-ring', 78.1, 71.6]);
+  assert.deepStrictEqual(R.wheelFit(wheel(17, 8, '5X127', 40), { centerbore: 71.6 }, JEEP).l[1], ['hub-ok']);
+});
+test('tire: speed rating under every factory listing has to be confirmed; under some of them says so', () => {
+  const f = sp => ({ tires: [{ size: '235/50R18', axles: ['all'], oe: true, load: 97, speeds: sp }] }), at = (fin, sp, specs) => R.tireFit(tire(235, 50, 18, fin), f(sp), specs);
+  assert.deepStrictEqual([at('101H', ['W']).s, why(at('101H', ['W'])).pop()], ['check', 'speed']);
+  assert.deepStrictEqual([at('101V', ['Y', 'H']).s, why(at('101V', ['Y', 'H'])).pop()], ['yes', 'speed-some']);
+  assert.strictEqual(why(at('101(Y)', ['Y'])).pop(), 'speed-ok'); assert.strictEqual(why(at('101W XL', ['W'])).pop(), 'speed-ok');
+  assert.strictEqual(at(null, ['W'], { loadIndex: '101', speedRating: 'H' }).s, 'check'); assert.strictEqual(at('Light truck (LT) · 121/118S', ['T']).s, 'check');
+});

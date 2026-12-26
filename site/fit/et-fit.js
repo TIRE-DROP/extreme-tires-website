@@ -66,6 +66,15 @@
   function full(p){return !!(p[0]&&p[1]&&p[2])}
   function count(p){return p.filter(Boolean).length}
 
+  /* the data for one version of the vehicle ("5.0L V8, 460 hp"); no version picked, or one no longer listed = every version together */
+  function pickVersion(f,name){var v=f&&name&&(f.versions||[]).filter(function(x){return x.name===name})[0];if(!v)return f;var o={};for(var k in f)o[k]=f[k];
+    o.bolts=v.bolts;o.bolt=v.bolt;o.hubs=v.hubs;o.rims=v.rims;o.tires=v.tires;o.minRim=v.minRim;o.version=v.name;return o}
+  /* speed ratings from slow to fast; "(Y)" is over Y */
+  var SPEED='LMNPQRSTUHVWY';function speedOf(x){x=String(x||'').toUpperCase();var i=SPEED.indexOf(x.replace(/[()]/g,''));return x&&x.length<4&&i>-1?i+(x[0]==='('?.5:0):-1}
+  /* factory wheel and tire setups as table rows, factory first; same setup on several versions is one row */
+  function setups(f){var a=[],seen={};(f.version?(f.versions||[]).filter(function(v){return v.name===f.version}):f.versions||[]).forEach(function(v){(v.setups||[]).forEach(function(s){var k=JSON.stringify([s.front&&[s.front.tire,s.front.d,s.front.w,s.front.et],s.rear&&[s.rear.tire,s.rear.d,s.rear.w,s.rear.et]]);if(!seen[k]){seen[k]=1;a.push(s)}else if(s.oe)a.forEach(function(x,i){if(!x.oe&&JSON.stringify([x.front&&[x.front.tire,x.front.d,x.front.w,x.front.et],x.rear&&[x.rear.tire,x.rear.d,x.rear.w,x.rear.et]])===k)a[i]=s})})});
+    return a.filter(function(x){return x.oe}).concat(a.filter(function(x){return !x.oe}))}
+
   /* ---------- does it fit? -> {s:'yes'|'check'|'no', h: headline, l:[lines]} ---------- */
   function inch(mm){return (Math.round(mm/25.4*10)/10).toFixed(1)}
   function wheelFit(it,specs,f){var s=it.size||{},fb=[];((f.bolts&&f.bolts.length)?f.bolts:[f.bolt]).forEach(function(b){fb=fb.concat(bolts(b))});
@@ -76,7 +85,7 @@
     var ok=true,all=(f.bolts||[]).every(function(b){return sameBolt(wb,bolts(b))});
     if(all)l.push(['bolt-ok',fbt]);else{ok=false;l.push(['bolt-some',fbt])}
     var cb=num(specs&&(specs.centerbore!=null?specs.centerbore:specs.centerBore)),hubs=(f.hubs||[]).filter(Boolean);
-    if(cb&&hubs.length){var mn=Math.min.apply(null,hubs),mx=Math.max.apply(null,hubs);if(cb<mn-.3)return {s:'no',h:'no',l:[['hub-no',cb,mn]]};if(cb>=mx-.3)l.push(['hub-ok']);else{ok=false;l.push(['hub-check'])}}else{ok=false;l.push(['hub-check'])}
+    if(cb&&hubs.length){var mn=Math.min.apply(null,hubs),mx=Math.max.apply(null,hubs);if(cb<mn-.3)return {s:'no',h:'no',l:[['hub-no',cb,mn]]};if(cb>=mx-.3)l.push(cb>mx+.3?['hub-ring',cb,mx]:['hub-ok']);else{ok=false;l.push(['hub-check'])}}else{ok=false;l.push(['hub-check'])}
     var d=num(s.diameter),w=num(s.width),o=num(s.offset),rims=(f.rims||[]).filter(function(r){return r.d&&r.w}),ds=rims.map(function(r){return r.d}),pos=rims.filter(function(r){return r.et!=null});
     if(ds.length&&d){var dm=Math.min.apply(null,ds),dx=Math.max.apply(null,ds);var br=Math.max(dm,f.minRim||0);if(d<dm){ok=false;l.push(['small',d,dm])}else if(d<br){ok=false;l.push(['brake',br])}else if(d>dx+2){ok=false;l.push(['big',d,dx])}else l.push(['dia-ok',d])}else ok=false;
     if(pos.length&&w&&o!=null){var half=w*25.4/2,out=half-o,inn=half+o,mo=Math.max.apply(null,pos.map(function(r){return r.w*25.4/2-r.et})),mi=Math.max.apply(null,pos.map(function(r){return r.w*25.4/2+r.et}));
@@ -88,12 +97,15 @@
     var z=w+'/'+a+'R'+d,hit=ts.filter(function(t){return t.size===z})[0],names=ts.filter(function(t){return t.oe}).concat(ts.filter(function(t){return !t.oe})).map(function(t){return t.size}).filter(function(x,i,r){return r.indexOf(x)===i}).slice(0,6);
     if(hit){var ax=hit.axles||['all'],one=ax.indexOf('all')<0&&ax.length===1?ax[0]:'';l.push([hit.oe?'size-oe':'size-opt',z]);var li=/\b(\d{2,3})(?:\/\d{2,3})?[A-Z]\b/.exec(String(it.finish||'').replace(/\d+K-mile/i,''));if(one)l.push([one]);else if(ax.length>1)l.push(['mixed']);
       li=li?+li[1]:num(specs&&specs.loadIndex);var low=0;if(hit.load&&!li){low=1;l.push(['load-ask',hit.load])}else if(hit.load&&li<hit.load){low=1;l.push(['load',li,hit.load])}else if(hit.load)l.push(['load-ok',li]);
+      /* speed rating: under every factory listing for this size = to confirm; under only some of them = said, the version decides */
+      var sm=/\b\d{2,3}(?:\/\d{2,3})?(\([A-Z]\)|[A-Z])(?![A-Za-z])/.exec(String(it.finish||'').replace(/\d+K-mile/i,'')),sp=sm?sm[1]:specs&&specs.speedRating,sr=speedOf(sp),fs=(hit.speeds||[]).slice().sort(function(x,y){return speedOf(x)-speedOf(y)});
+      if(fs.length&&sr>-1){if(sr<speedOf(fs[0])){low=1;l.push(['speed',sp,fs[0]])}else if(sr<speedOf(fs[fs.length-1]))l.push(['speed-some',sp,fs[fs.length-1]]);else l.push(['speed-ok',sp])}
       return low?{s:'check',h:'match',l:l,sizes:names}:{s:'yes',h:one||'yes',l:l,sizes:names}}
     var ds=ts.map(function(t){return parse(t.size).d}),mine=od(w,a,d),near=ts.some(function(t){var p=parse(t.size);return Math.abs(p.od-mine)/p.od<=.03});
     if(ds.indexOf(d)<0)return {s:'no',h:'rim',l:[['rim-no',d,ds.filter(function(x,i,r){return r.indexOf(x)===i}).sort().join('", ')]],sizes:names};
     return near?{s:'check',h:'near',l:[['near',z]],sizes:names}:{s:'no',h:'size',l:[['size-no',z]],sizes:names}}
 
-  var R={tier:tier,pick:pick,full:full,sizesFor:sizesFor,kindOf:kindOf,needsLT:needsLT,wheelFit:wheelFit,tireFit:tireFit,parse:parse,bolts:bolts,sameBolt:sameBolt};
+  var R={tier:tier,pick:pick,full:full,sizesFor:sizesFor,kindOf:kindOf,needsLT:needsLT,wheelFit:wheelFit,tireFit:tireFit,pickVersion:pickVersion,setups:setups,parse:parse,bolts:bolts,sameBolt:sameBolt};
   if(typeof module!=='undefined'&&module.exports){module.exports=R;return}
   if(window.ETFit)return;
   var CSS=[
@@ -105,6 +117,9 @@
     '.efit--row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}.efit--row>div{flex:1 1 200px}.efit--row p{margin-top:3px}.efit--row .etf-btn{margin:0}',
     '.efit-b{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:6px}.efit-l{appearance:none;border:0;background:none;padding:10px 0;font:700 14px/1.2 Inter,Arial,sans-serif;color:#16171a;text-decoration:underline;text-underline-offset:3px;cursor:pointer}',
     '.efit-s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.efit-s span{display:block;margin:0 0 4px;font:600 12px/1.3 Inter,Arial,sans-serif;color:#565c66}.efit-s select{width:100%;min-height:46px;padding:0 8px;border:1px solid #c4c8cf;border-radius:8px;background:#fff;color:#16171a;font:600 16px Inter,Arial,sans-serif;color-scheme:light}.efit-s select:disabled{background:#eceef1;color:#767c86}',
+    '.efit-v{display:block;margin-top:10px}.efit-v span{display:block;margin:0 0 4px;font:600 12px/1.3 Inter,Arial,sans-serif;color:#565c66}.efit-v select{width:100%;max-width:360px;min-height:46px;padding:0 10px;border:1px solid #c4c8cf;border-radius:8px;background:#fff;color:#16171a;font:600 16px Inter,Arial,sans-serif;color-scheme:light}',
+    '.eti .efit .efit-d{margin:10px 0 0;padding:0;border:0;border-top:1px solid rgba(22,23,26,.14);border-radius:0;background:none!important}.eti .efit .efit-d summary{padding:12px 0;font:700 14px/1.3 Inter,Arial,sans-serif;color:#16171a;cursor:pointer}.efit-d dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px 16px;margin:0 0 14px}.efit-d dt{font-size:12.5px;color:#565c66}.efit-d dd{margin:2px 0 0;font-weight:700;color:#16171a}',
+    '.efit-d table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;color:#26292e}.efit-d caption{text-align:left;padding:0 0 4px;font-weight:700;color:#16171a}.efit-d th{padding:6px 8px 6px 0;text-align:left;font-size:12.5px;font-weight:600;color:#565c66}.efit-d td{padding:7px 8px 7px 0;border-top:1px solid rgba(22,23,26,.12);vertical-align:bottom}.efit-d .efit-r td{padding-top:0;border-top:0}.efit-d td{white-space:nowrap}.efit-d td i{display:block;font-style:normal;font-size:12px;color:#565c66}.efit-d small{display:block;font-size:12px;color:#565c66}',
     '.efit .efit-e{color:#991b1b;font-weight:700}.efit-z a{display:inline-block;padding:4px 0;margin-right:8px;font-weight:700}',
     '.egbb-w{margin-top:14px;min-width:0}.egbb-h{display:grid;gap:8px;margin:0 0 12px}.egbb-h p{margin:0;font-size:14px;color:#3d434c}',
     '.egbb-s span{white-space:nowrap}.egbb-s{display:inline-flex;align-items:center;gap:10px;font:700 14px Inter,Arial,sans-serif;color:#16171a}.egbb-s select{min-height:44px;padding:0 10px;border:1px solid #c4c8cf;border-radius:8px;background:#fff;color:#16171a;font:700 16px Inter,Arial,sans-serif;color-scheme:light}',
@@ -123,7 +138,8 @@
 
   /* ================= page ================= */
   var ES=(function(){try{var v=JSON.parse(localStorage.getItem('et_lang'));if(v==='es'||v==='en')return v==='es'}catch(_){}return /^es/i.test(navigator.language||'')})();
-  var D={'Does this fit your vehicle?':'¿Le queda a tu vehículo?','Add your vehicle once. We check every wheel and tire you open.':'Agrega tu vehículo una vez. Revisamos cada rin y goma que abras.','Add your vehicle':'Agregar tu vehículo','Check fit':'Verificar','Change vehicle':'Cambiar vehículo','Remove':'Quitar','Cancel':'Cancelar','Year':'Año','Make':'Marca','Model':'Modelo','Loading…':'Cargando…',
+  var D={'Your version':'Tu versión','All versions':'Todas las versiones','Fitment data for this vehicle':'Datos de medidas de este vehículo','Bolt pattern':'Patrón de pernos','Center bore':'Diámetro central','Lug nuts':'Tuercas','Lug bolts':'Pernos','Lug torque':'Torque','Tire':'Goma','Wheel':'Rin','Pressure':'Presión','Front':'Adelante','Rear':'Atrás','Optional size':'Medida opcional','Factory wheels and tires':'Rines y gomas de fábrica','Fitment data: Wheel-Size.com. The sticker on the driver door has the final pressure.':'Datos: Wheel-Size.com. La etiqueta de la puerta del conductor tiene la presión final.',
+    'Does this fit your vehicle?':'¿Le queda a tu vehículo?','Add your vehicle once. We check every wheel and tire you open.':'Agrega tu vehículo una vez. Revisamos cada rin y goma que abras.','Add your vehicle':'Agregar tu vehículo','Check fit':'Verificar','Change vehicle':'Cambiar vehículo','Remove':'Quitar','Cancel':'Cancelar','Year':'Año','Make':'Marca','Model':'Modelo','Loading…':'Cargando…',
     'Checking the fit for your':'Verificando la medida para tu','Fits your':'Le queda a tu','Fits the front of your':'Va adelante en tu','Fits the rear of your':'Va atrás en tu','Does not fit your':'No le queda a tu','Bolt pattern matches your':'El patrón de pernos coincide con tu','Size matches your':'La medida coincide con tu','Needs a fit check for your':'Necesita verificación para tu','Different rim size than your':'Rin de otra medida que tu','Not a listed size for your':'No es una medida listada para tu','Close in height, not a listed size for your':'Altura parecida, no es medida listada para tu',
     'Ask us to confirm the fit':'Pídenos confirmar la medida','See wheels with this bolt pattern':'Ver rines con este patrón de pernos','Listed sizes:':'Medidas listadas:','Based on factory specs for a stock vehicle. Lifted, lowered or modified? Ask us first.':'Según los datos de fábrica de un vehículo original. ¿Levantado, bajado o modificado? Pregúntanos primero.',
     'We could not check this vehicle right now. Our team can confirm the fit.':'No pudimos verificar este vehículo ahora. Nuestro equipo puede confirmar la medida.',
@@ -145,6 +161,7 @@
     case 'bolt-some':return E?'Las versiones de este vehículo usan '+b+'. Confirma cuál tienes.':'Versions of this vehicle use '+b+'. Confirm which one you have.';
     case 'hub-no':return E?'El centro del rin ('+b+' mm) es más pequeño que el de tu vehículo ('+c+' mm).':'The wheel\'s center opening ('+b+' mm) is smaller than your vehicle\'s hub ('+c+' mm).';
     case 'hub-ok':return E?'Diámetro central: entra en tu vehículo.':'Center bore: clears your vehicle\'s hub.';
+    case 'hub-ring':return E?'Diámetro central: '+b+' mm entra en tu vehículo ('+c+' mm). Lleva aros centradores.':'Center bore: '+b+' mm clears your vehicle\'s '+c+' mm hub. Use hub rings.';
     case 'hub-check':return E?'Falta confirmar el diámetro central.':'Center bore still to confirm.';
     case 'small':return E?b+'" es más pequeño que el rin de fábrica ('+c+'"). Hay que confirmar que libre los frenos.':b+'" is smaller than the factory wheel ('+c+'"). Brake clearance has to be confirmed.';
     case 'brake':return E?'Algunas versiones solo traen rines de '+b+'" o más. Hay que confirmar que este libre los frenos.':'Some versions only come with '+b+'" or larger wheels. Brake clearance has to be confirmed.';
@@ -162,6 +179,9 @@
     case 'load':return E?'El índice de carga de esta goma es '+b+'. La lista de fábrica llega a '+c+', así que hay que confirmarlo.':'This tire\'s load index is '+b+'. Factory listings go up to '+c+', so it has to be confirmed.';
     case 'load-ask':return E?'Falta confirmar el índice de carga. La lista de fábrica llega a '+b+'.':'Load index still to confirm. Factory listings go up to '+b+'.';
     case 'load-ok':return E?'Índice de carga '+b+': cumple con la lista de fábrica.':'Load index '+b+': meets the factory listing.';
+    case 'speed-ok':return E?'Índice de velocidad '+b+': cumple con la lista de fábrica.':'Speed rating '+b+': meets the factory listing.';
+    case 'speed-some':return E?'Algunas versiones piden un índice de velocidad mayor que '+b+'. Elige tu versión.':'Some versions need a higher speed rating than '+b+'. Pick your version.';
+    case 'speed':return E?'Índice de velocidad '+b+': menor que el de la lista de fábrica, así que hay que confirmarlo.':'Speed rating '+b+': lower than the factory listing, so it has to be confirmed.';
     case 'rim-no':return E?'Esta goma es para un rin de '+b+'". Los rines listados son de '+c+'". Solo sirve si cambiaste los rines.':'This tire is for a '+b+'" wheel. Listed wheels are '+c+'". It only works if you have changed wheels.';
     case 'near':return E?b+' mide casi lo mismo de alto que una medida de fábrica. Hay que confirmar el espacio.':b+' is within 3% of a factory size in height. Clearance has to be confirmed.';
     case 'size-no':return E?b+' no es de fábrica y cambia la altura más de 3%.':b+' is not a factory size and changes the height by more than 3%.'}return ''}
@@ -169,20 +189,21 @@
 
   /* ---------- the saved vehicle. et_vehicle is the finder's own last search; it is read here, never written, so the finders keep opening the way they do ---------- */
   var KEY='et_garage',X=null,box=null,gbox=null,fits={},open=false,node=null,cur={};
-  function clean(v){return v&&v.year&&v.make&&v.model?{year:String(v.year),make:String(v.make),model:String(v.model)}:null}
+  function clean(v){return v&&v.year&&v.make&&v.model?{year:String(v.year),make:String(v.make),model:String(v.model),version:v.version?String(v.version):''}:null}
   function veh(){var g=ls(KEY);if(g&&g.off)return null;return clean(g)||clean(ls('et_vehicle'))}
   function same(a,b){return !!a&&!!b&&[a.year,a.make,a.model].join('|').toLowerCase()===[b.year,b.make,b.model].join('|').toLowerCase()}
   function name(v){return v?[v.year,v.make,v.model].join(' '):''}
+  function long(v){return name(v)+(v.version?' ('+v.version+')':'')}
   function get(u){var c=window.AbortController?new AbortController():null,t=c?setTimeout(function(){c.abort()},15000):0;return fetch(u,{credentials:'omit',signal:c?c.signal:undefined,headers:{Accept:'application/json'}}).then(function(r){clearTimeout(t);if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})}
   function q(o){return Object.keys(o).filter(function(k){return o[k]!=null&&o[k]!==''}).map(function(k){return k+'='+encodeURIComponent(o[k])}).join('&')}
   /* factory data for a vehicle; kept a week on this device */
-  function data(v){var k=name(v).toLowerCase();if(fits[k])return fits[k];var c=ls('et_fit');if(c&&c.k===k&&Date.now()-c.at<6048e5&&c.f&&c.f.bolts)return fits[k]=Promise.resolve(c.f);
-    var u=X.api+'/sizes/?'+q({year:v.year,make:v.make,model:v.model,factoryOnly:1}),wait=function(){return new Promise(function(r){setTimeout(r,1500)})};
+  function data(v){var k=name(v).toLowerCase();if(fits[k])return fits[k];var c=ls('et_fit');if(c&&c.k===k&&Date.now()-c.at<6048e5&&c.f&&c.f.versions)return fits[k]=Promise.resolve(c.f);
+    var u=X.api+'/sizes/?'+q({year:v.year,make:v.make,model:v.model,factoryOnly:1,versions:1}),wait=function(){return new Promise(function(r){setTimeout(r,1500)})};
     /* the fitment source can be slow on the first ask for a vehicle: ask once more before giving up */
     return fits[k]=get(u).then(function(j){return j&&j.busy?wait().then(function(){return get(u)}):j},function(){return wait().then(function(){return get(u)})}).then(function(j){if(j&&j.busy)throw new Error('busy');var f=(j&&j.found&&j.factory)||null;if(f)ls('et_fit',{k:k,at:Date.now(),f:f});return f}).catch(function(e){delete fits[k];throw e})}
 
   function btn(a,t,cls){return '<button type="button" class="'+cls+'" data-fit-'+a+'>'+esc(T(t))+'</button>'}
-  function ask(v,why){return X.cta('quote',T('Ask us to confirm the fit'),'Please confirm fitment for my '+name(v)+': '+X.line()+(why?' · '+why:''),'etf-btn--ghost')}
+  function ask(v,why){return X.cta('quote',T('Ask us to confirm the fit'),'Please confirm fitment for my '+long(v)+': '+X.line()+(why?' · '+why:''),'etf-btn--ghost')}
   function form(v){var F=['year','make','model'],L={year:'Year',make:'Make',model:'Model'};
     return '<form class="efit-f" novalidate><div class="efit-s">'+F.map(function(k){return '<label><span>'+esc(T(L[k]))+'</span><select name="'+k+'" disabled><option value="">'+esc(T(L[k]))+'</option></select></label>'}).join('')+'</div><p class="efit-e" role="alert" hidden></p><div class="efit-b"><button type="submit" class="etf-btn etf-btn--red">'+esc(T('Check fit'))+'</button>'+btn('close','Cancel','efit-l')+'</div></form>'}
   function draw(){if(!box)return;var v=veh(),h='';
@@ -197,13 +218,29 @@
       data(v).then(function(f){mine.f=f},function(){}).then(function(){if(cur===mine){mine.done=1;draw()}});return}
     if(!cur.done){box.innerHTML='<div class="efit"><b class="efit-h">'+esc(T('Checking the fit for your')+' ')+esc(name(v))+'…</b></div>';return}
     if(!cur.f){box.innerHTML='<div class="efit efit--check"><b class="efit-h">'+esc(T('Needs a fit check for your')+' '+name(v))+'</b><p>'+esc(T('We could not check this vehicle right now. Our team can confirm the fit.'))+'</p>'+ask(v)+links+'</div>';return}
-    var r=X.type==='tire'?tireFit(X.item(),cur.f,X.specs()):wheelFit(X.item(),X.specs(),cur.f),more='';
+    var f=pickVersion(cur.f,v.version),r=X.type==='tire'?tireFit(X.item(),f,X.specs()):wheelFit(X.item(),X.specs(),f),more='';
     /* the full specs are still loading: the center bore and load index are in them */
     if(!X.ready()&&r.s!=='no'){box.innerHTML='<div class="efit"><b class="efit-h">'+esc(T('Checking the fit for your')+' ')+esc(name(v))+'…</b></div>';return}
     if(X.type==='tire'&&r.s!=='yes'&&r.sizes&&r.sizes.length)more='<p class="efit-z"><b>'+esc(T('Listed sizes:'))+'</b> '+r.sizes.map(function(z){return '<a href="/pages/tires?tf='+encodeURIComponent('z:'+z)+'">'+esc(z)+'</a>'}).join(' ')+'</p>';
-    if(X.type==='wheel'&&r.s==='no'){var b0=(cur.f.bolts&&cur.f.bolts[0]||cur.f.bolt||'').toUpperCase();if(b0)more='<p class="efit-z"><a href="/pages/wheels?wf='+encodeURIComponent('z:||'+b0)+'">'+esc(T('See wheels with this bolt pattern'))+' ('+esc(b0)+')</a></p>'}
-    box.innerHTML='<div class="efit efit--'+r.s+'" role="status"><b class="efit-h">'+esc(T(HEAD[r.h]))+' '+esc(name(v))+'</b><ul>'+r.l.map(function(x){return '<li>'+esc(line(x))+'</li>'}).join('')+'</ul>'+more+(r.s==='yes'?'':r.s==='check'?ask(v):'')+'<p class="efit-n">'+esc(T('Based on factory specs for a stock vehicle. Lifted, lowered or modified? Ask us first.'))+'</p>'+links+'</div>'}
+    if(X.type==='wheel'&&r.s==='no'){var b0=(f.bolts&&f.bolts[0]||f.bolt||'').toUpperCase();if(b0)more='<p class="efit-z"><a href="/pages/wheels?wf='+encodeURIComponent('z:||'+b0)+'">'+esc(T('See wheels with this bolt pattern'))+' ('+esc(b0)+')</a></p>'}
+    box.innerHTML='<div class="efit efit--'+r.s+'" role="status"><b class="efit-h">'+esc(T(HEAD[r.h]))+' '+esc(name(v))+'</b>'+versions(cur.f,f)+'<ul>'+r.l.map(function(x){return '<li>'+esc(line(x))+'</li>'}).join('')+'</ul>'+more+(r.s==='yes'?'':r.s==='check'?ask(v):'')+'<p class="efit-n">'+esc(T('Based on factory specs for a stock vehicle. Lifted, lowered or modified? Ask us first.'))+'</p>'+sheet(f)+links+'</div>';
+    var dt=box.querySelector('.efit-d');if(dt)dt.addEventListener('toggle',function(){shown=dt.open});
+    if(refocus){refocus=false;var vs=box.querySelector('[data-fit-version]');if(vs)vs.focus({preventScroll:true})}}
+  var shown=false,refocus=false;
+  function versions(all,f){var a=all.versions||[];if(a.length<2)return '';
+    return '<label class="efit-v"><span>'+esc(T('Your version'))+'</span><select data-fit-version><option value="">'+esc(T('All versions'))+'</option>'+a.map(function(x){return '<option translate="no" value="'+esc(x.name)+'"'+(x.name===f.version?' selected':'')+'>'+esc(x.name)+'</option>'}).join('')+'</select></label>'}
+  /* everything the fitment source has on this vehicle */
+  function sheet(f){var vs=(f.versions||[]).filter(function(v){return !f.version||v.name===f.version});if(!vs.length)return '';
+    function uniq(k,fn){return vs.map(function(v){return v[k]&&fn(v[k])}).filter(function(x,i,a){return x&&a.indexOf(x)===i}).join(' / ')}
+    var bolt=/bolts/i.test(vs[0].lug||''),rows=[['Bolt pattern',uniq('bolt',function(x){return x.toUpperCase()})],['Center bore',uniq('hub',function(x){return x+' mm'})],[bolt?'Lug bolts':'Lug nuts',uniq('lug',function(x){return x.replace(/\s*lug (nuts|bolts)/i,'')})],['Lug torque',uniq('torque',function(x){var m=/([\d.]+)\s*Nm\s*\((\d+)/.exec(x);return m?m[2]+' ft-lb ('+m[1]+' Nm)':x})]].filter(function(r){return r[1]});
+    function side(s,l){return s?{t:(l?'<i>'+esc(T(l))+'</i> ':'')+esc(s.tire)+(s.load?' '+esc(s.load+(s.speed||'')):''),w:s.d?esc(s.d+'x'+s.w+(s.et!=null?' '+(s.et>0?'+':'')+Math.round(s.et):'')):'',p:s.psi?esc(s.psi+' psi'):''}:null}
+    var a=setups(f).slice(0,24),psi=a.filter(function(x){return x.front.psi}).length*2>=a.length;
+    function row(y,opt,more){return '<tr'+(more?' class="efit-r"':'')+'><td>'+y.t+(opt?'<small>'+esc(T('Optional size'))+'</small>':'')+'</td><td>'+(y.w||'–')+'</td>'+(psi?'<td>'+(y.p||'–')+'</td>':'')+'</tr>'}
+    return '<details class="efit-d"'+(shown?' open':'')+'><summary>'+esc(T('Fitment data for this vehicle'))+'</summary><dl>'+rows.map(function(r){return '<div><dt>'+esc(T(r[0]))+'</dt><dd>'+esc(r[1])+'</dd></div>'}).join('')+'</dl>'+
+      (a.length?'<table><caption>'+esc(T('Factory wheels and tires'))+'</caption><thead><tr><th scope="col">'+esc(T('Tire'))+'</th><th scope="col">'+esc(T('Wheel'))+'</th>'+(psi?'<th scope="col">'+esc(T('Pressure'))+'</th>':'')+'</tr></thead><tbody>'+a.map(function(x){return x.rear?row(side(x.front,'Front'))+row(side(x.rear,'Rear'),!x.oe,1):row(side(x.front),!x.oe)}).join('')+'</tbody></table>':'')+
+      '<p class="efit-n">'+esc(T('Fitment data: Wheel-Size.com. The sticker on the driver door has the final pressure.'))+'</p></details>'}
   function key(v){return name(v).toLowerCase()}
+  function pickedKey(v){return key(v)+'|'+(v.version||'')}
 
   /* year -> make -> model, from the same lists as the wheel finder */
   function fill(v){var f=box.querySelector('form');if(!f)return;var s={year:f.elements.year,make:f.elements.make,model:f.elements.model},K=['year','make','model'],R2={year:'years',make:'makes',model:'models'};
@@ -215,7 +252,7 @@
     load(0,v&&v.year);
     f.addEventListener('submit',function(e){e.preventDefault();var n={year:s.year.value,make:s.make.value,model:s.model.value},er=f.querySelector('.efit-e');if(!clean(n)){er.hidden=false;er.textContent=T('Pick the year, make and model.');(s[!n.year?'year':!n.make?'make':'model']).focus();return}
       save(n)})}
-  function save(n){ls(KEY,n?{year:n.year,make:n.make,model:n.model,at:Date.now()}:{off:1});open=false;cur={};draw();if(X.changed)X.changed();G={};gdraw()}
+  function save(n){ls(KEY,n?{year:n.year,make:n.make,model:n.model,version:n.version||'',at:Date.now()}:{off:1});open=false;cur={};draw();if(X.changed)X.changed();G={};gdraw()}
   document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-fit-open],[data-fit-close],[data-fit-clear],[data-gbb-retry]');if(!t)return;
     if(t.hasAttribute('data-fit-open')){open=true;draw();var s=box.querySelector('select');if(s)setTimeout(function(){s.focus()},400)}else if(t.hasAttribute('data-fit-close')){open=false;draw()}else if(t.hasAttribute('data-fit-clear'))save(null);else{G={};near=1;gdraw()}});
 
@@ -230,9 +267,9 @@
       .then(function(a){return a.filter(function(t){var z=t.fit||{},w=num((t.size||{}).width);if(!usable(t)||!inStock(t)||/^(call|out)/.test((t.stock||{}).status))return false;if(z.size)return !needsLT(s);return w>=rw-.5&&w<=rw+4.5&&w>=10.5&&w<20}).map(function(t){var z=t.fit||{};t.__z=z.size||(z.overallDiameter+'x'+num(t.size.width).toFixed(2)+'R'+s.diameter);return t})})}
   function wpPick(a,p){p=p.slice();var by={};a.forEach(function(t){(by[t.__z]=by[t.__z]||[]).push(t)});var bz=null,n=-1;Object.keys(by).forEach(function(z){var h={};by[z].forEach(function(t){h[tier(t.brand)]=1});var c=Object.keys(h).length*10+Math.min(9,by[z].length);if(c>n){n=c;bz=z}});
     [0,1,2].forEach(function(k){if(p[k])return;var f=function(t){return tier(t.brand)===k};p[k]=(by[bz]||[]).filter(f)[0]||a.filter(f)[0]||null});return p}
-  function gload(){var it=X.item(),s=it.size||{},v=veh(),k=X.sku()+'|'+key(v||{})+'|'+(G.want||'');if(G.k===k)return;var g=G={k:k,want:G.want,busy:1};gdraw();
+  function gload(){var it=X.item(),s=it.size||{},v=veh(),k=X.sku()+'|'+(v?pickedKey(v):'')+'|'+(G.want||'');if(G.k===k)return;var g=G={k:k,want:G.want,busy:1};gdraw();
     if(kindOf(s)==='utv'){g.busy=0;g.utv=1;gdraw();return}
-    (v?data(v).catch(function(){return null}):Promise.resolve(null)).then(function(f){if(f&&!sameBolt(bolts(s.boltPattern),(f.bolts&&f.bolts.length?f.bolts:[f.bolt]).reduce(function(a,b){return a.concat(bolts(b))},[]))){f=null;g.nofit=1}
+    (v?data(v).then(function(f){return pickVersion(f,v.version)},function(){return null}):Promise.resolve(null)).then(function(f){if(f&&!sameBolt(bolts(s.boltPattern),(f.bolts&&f.bolts.length?f.bolts:[f.bolt]).reduce(function(a,b){return a.concat(bolts(b))},[]))){f=null;g.nofit=1}
       var c=sizesFor(s,f),lt=needsLT(s),err=0,best=null;g.list=c.slice(0,8);if(g.want)c=c.filter(function(x){return x.z===g.want});
       function one(x){return atd(x).then(function(a){var p=pick(a,lt);p.forEach(function(t){if(t)t.__z=x.z});return {c:x,p:p}},function(){err++;return null})}
       function take(r){r.forEach(function(x){if(x&&count(x.p)&&(!best||count(x.p)>count(best.p)))best=x})}
@@ -258,7 +295,8 @@
     var sel=g.c&&g.list&&g.list.length>1?'<label class="egbb-s"><span>'+esc(T('Tire size'))+'</span><select data-gbb-size>'+g.list.map(function(x){return '<option value="'+x.z+'"'+(x.z===g.c.z?' selected':'')+'>'+x.z+'</option>'}).join('')+'</select></label>':'';
     gbox.innerHTML=(sel||why?'<div class="egbb-h">'+sel+'<p>'+esc(why)+'</p></div>':'')+'<ul class="egbb-l">'+[0,1,2].map(function(k){return card(g.p[k],k)}).join('')+'</ul>'}
   function ph(){return '<ul class="egbb-l" aria-hidden="true"><li class="eti-ph"></li><li class="eti-ph"></li><li class="eti-ph"></li></ul>'}
-  document.addEventListener('change',function(e){var s=e.target;if(s.matches&&s.matches('[data-gbb-size]')){G={want:s.value};gload()}});
+  document.addEventListener('change',function(e){var s=e.target;if(s.matches&&s.matches('[data-fit-version]')){var v=veh();if(v){v.version=s.value;refocus=true;save(v)}return}
+    if(s.matches&&s.matches('[data-gbb-size]')){G={want:s.value};gload()}});
   function watch(){if(near||!gbox)return;if(!window.IntersectionObserver){near=1;gdraw();return}if(io)io.disconnect();io=new IntersectionObserver(function(x){if(x.some(function(y){return y.isIntersecting})){io.disconnect();near=1;gdraw()}},{rootMargin:'300px'});io.observe(gbox)}
 
   /* et-item.js calls this after every paint. x = what this page is about (see fitCtx there) */
