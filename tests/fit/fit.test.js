@@ -95,3 +95,29 @@ test('account vehicles: a name is matched to the model list only when it can mea
   assert.deepStrictEqual([R.matchModel('F150 SUPERCREW', F), R.matchModel('F-250', F), R.matchModel('MUSTANG GT', F), R.matchModel('SILVERADO 1500 CREW', C)], ['F-150', 'F-250 Super Duty', 'Mustang', 'Silverado 1500']);
   assert.deepStrictEqual([R.matchModel('SILVERADO', C), R.matchModel('MAVRICK', F), R.matchModel('CX-50', M), R.matchModel('', F), R.matchModel('F-150', null)], [null, null, null, null, null]);
 });
+/* ---------- the "Fits" badges on the lists ---------- */
+test('list badge, wheel: green only with the center bore on file, else the bolt pattern answer', () => {
+  const w = { ...wheel(17, 8, '5X127', 40), centerbore: 71.6 }, b = R.listFit('wheel', w, JEEP);
+  assert.deepStrictEqual([b.s, b.t], ['yes', 'Fits your vehicle']);
+  assert.strictEqual(R.listFit('wheel', wheel(17, 8, '5X127', 40), JEEP).t, 'Bolt pattern matches');
+  assert.strictEqual(R.listFit('wheel', wheel(17, 8, '6X135', 40), JEEP).t, 'This size does not fit');
+  assert.strictEqual(R.listFit('wheel', { ...wheel(17, 8, '5X127', 40), centerbore: 60 }, JEEP).s, 'no');
+  assert.strictEqual(R.listFit('wheel', wheel(14, 7, '4X137', 10), JEEP), null, 'UTV wheel'); assert.strictEqual(R.listFit('wheel', wheel(20, 9, 'BLANK', 0), JEEP), null, 'drilled to order');
+  assert.strictEqual(R.listFit('wheel', w, null), null, 'no vehicle');
+  assert.deepStrictEqual([R.listFit('wheel', { ...w, trailer: true }, JEEP).t, R.wheelFit({ ...w, trailer: true }, { centerbore: 71.6 }, JEEP).s], ['For trailers only', 'no']);
+});
+test('list badge, tire: factory size, not a factory size, trailer tire', () => {
+  const f = { tires: [{ size: '235/50R18', axles: ['all'], oe: true, load: 97 }, { size: '265/45R18', axles: ['rear'], oe: true, load: 97 }] }, t = (w, a, d, fin) => R.listFit('tire', tire(w, a, d, fin), f);
+  assert.deepStrictEqual([t(235, 50, 18, '101V').t, t(265, 45, 18, '101V').t, t(235, 50, 18, '94V').t, t(235, 55, 18, '101V').t, t(225, 65, 17, '101V').t], ['Fits your vehicle', 'Fits the rear', 'Size matches', 'Not a factory size', 'Not a factory size']);
+  assert.deepStrictEqual([t(235, 50, 18, 'Trailer (ST) · 101V').t, R.tireFit(tire(235, 50, 18, 'Trailer (ST) · 101V'), f).s], ['For trailers only', 'no']);
+});
+test('one card for a wheel design: the size that fits goes first; none fits = no badge on the design', () => {
+  const no = { ...wheel(17, 8, '6X135', 40), sku: 'a' }, big = { ...wheel(26, 10, '5X127', 40), sku: 'b' }, bolt = { ...wheel(17, 8, '5X127', 40), sku: 'c' }, yes = { ...bolt, sku: 'd', centerbore: 71.6 };
+  assert.deepStrictEqual(R.bestFirst('wheel', [no, big, bolt, yes], JEEP).map(x => x.sku), ['d', 'a', 'b', 'c']);
+  assert.deepStrictEqual(R.bestFirst('wheel', [no, big, bolt], JEEP).map(x => x.sku), ['c', 'a', 'b']);
+  const l = [no, { ...no, sku: 'e' }]; assert.strictEqual(R.bestFirst('wheel', l, JEEP), l); assert.strictEqual(R.cardFit('wheel', l, JEEP), null); assert.strictEqual(R.cardFit('wheel', [no], JEEP).s, 'no');
+});
+test('vehicle bar: bolt patterns as the finder writes them, factory sizes first, staggered sizes marked', () => {
+  assert.deepStrictEqual(R.boltsOf({ bolts: ['5x114.3', '5X114.3', '5x127'] }), ['5X114.3', '5X127']); assert.deepStrictEqual(R.boltsOf(null), []);
+  assert.deepStrictEqual(R.sizesOf({ tires: [{ size: '245/45R18', axles: ['all'] }, { size: '235/50R18', oe: true, axles: ['front'] }, { size: '235/50R18', axles: ['all'] }] }), [{ z: '235/50R18', at: 'front' }, { z: '245/45R18', at: '' }]);
+});
