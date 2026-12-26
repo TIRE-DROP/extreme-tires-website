@@ -177,7 +177,9 @@
   function q(o){return Object.keys(o).filter(function(k){return o[k]!=null&&o[k]!==''}).map(function(k){return k+'='+encodeURIComponent(o[k])}).join('&')}
   /* factory data for a vehicle; kept a week on this device */
   function data(v){var k=name(v).toLowerCase();if(fits[k])return fits[k];var c=ls('et_fit');if(c&&c.k===k&&Date.now()-c.at<6048e5&&c.f&&c.f.bolts)return fits[k]=Promise.resolve(c.f);
-    return fits[k]=get(X.api+'/sizes/?'+q({year:v.year,make:v.make,model:v.model,factoryOnly:1})).then(function(j){var f=(j&&j.found&&j.factory)||null;if(f)ls('et_fit',{k:k,at:Date.now(),f:f});return f}).catch(function(e){delete fits[k];throw e})}
+    var u=X.api+'/sizes/?'+q({year:v.year,make:v.make,model:v.model,factoryOnly:1}),wait=function(){return new Promise(function(r){setTimeout(r,1500)})};
+    /* the fitment source can be slow on the first ask for a vehicle: ask once more before giving up */
+    return fits[k]=get(u).then(function(j){return j&&j.busy?wait().then(function(){return get(u)}):j},function(){return wait().then(function(){return get(u)})}).then(function(j){if(j&&j.busy)throw new Error('busy');var f=(j&&j.found&&j.factory)||null;if(f)ls('et_fit',{k:k,at:Date.now(),f:f});return f}).catch(function(e){delete fits[k];throw e})}
 
   function btn(a,t,cls){return '<button type="button" class="'+cls+'" data-fit-'+a+'>'+esc(T(t))+'</button>'}
   function ask(v,why){return X.cta('quote',T('Ask us to confirm the fit'),'Please confirm fitment for my '+name(v)+': '+X.line()+(why?' · '+why:''),'etf-btn--ghost')}
